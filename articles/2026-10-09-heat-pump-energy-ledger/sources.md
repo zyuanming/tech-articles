@@ -21,7 +21,6 @@
 - https://www.energy.gov/cmei/buildings/articles/radiation-defrosting-technique
 - https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/low_temp_air_source_heat_pump.pdf
 - https://research-hub.nlr.gov/en/publications/field-validation-of-air-source-heat-pumps-for-cold-climates/
-- https://www.energy.gov/cmei/buildings/articles/cold-climate-air-source-heat-pumps-innovative-technology-stay-warm-winter)[5
 - https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-air-source-heat-pumps
 - https://commons.wikimedia.org/wiki/File:Heat_Pump.jpg
 - https://creativecommons.org/licenses/by-sa/3.0/

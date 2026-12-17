@@ -47,11 +47,11 @@
   },
   {
     "id": "2026-10-08-python-315-lazy-import-trial",
-    "title": "Python 3.15 的 lazy import：启动省下的时间，后来谁来付？",
+    "title": "只看个 --help，别急着加载报表：Python 3.15 的延迟导入",
     "date": "2026-10-08",
     "collection": "technical-trial",
     "path": "articles/2026-10-08-python-315-lazy-import-trial/read.md",
-    "public_sha256": "98ece6b7041f123ec20f2e9a5359c1995a749e29727804b694b3e91ab5eb87b8",
+    "public_sha256": "08625c13ff0bbee245410a93a151ed52519675a12c5acee2fcea76e98cdad090",
     "images": 1,
     "status": "archived_trial",
     "related_versions": []
@@ -103,11 +103,11 @@
   },
   {
     "id": "2026-10-09-aerogel-catching-comet-dust",
-    "title": "一块几乎空的“玻璃”，怎么接住每秒6公里的彗星尘？",
+    "title": "彗星尘每秒飞 6 公里，为什么要用一团「烟」去接？",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-aerogel-catching-comet-dust/read.md",
-    "public_sha256": "762c51edb86f09743f9d26e5052fa5a7115472401d647704ad7ed15e33f079c3",
+    "public_sha256": "97d4f70404a3ff15f4695b49236b51f2455109b3df6501194de8dc473c81b5d1",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -136,11 +136,11 @@
   },
   {
     "id": "2026-10-09-astar-promises-cost",
-    "title": "A* 为什么敢猜前面的路，还能保证找到最短路？",
+    "title": "A* 第一次找到终点，为什么还不能停？",
     "date": "2026-10-09",
     "collection": "explainers",
     "path": "articles/2026-10-09-astar-promises-cost/read.md",
-    "public_sha256": "30bcf727e588fd4c031933748dc1040b10efb804cf363eac6be58a130ea76990",
+    "public_sha256": "07a8875e9725a78d739bbdce4efb512b31bcf3267c70c54d4d4b29ab5089e926",
     "images": 7,
     "status": "archived_article",
     "related_versions": [
@@ -208,11 +208,11 @@
   },
   {
     "id": "2026-10-09-fft-reuse-symmetry",
-    "title": "一百万次计算，怎样变成五千次？FFT 没有删掉任何声音",
+    "title": "1024 个采样点，一个也没删：FFT 省下的那百万次计算去哪了？",
     "date": "2026-10-09",
     "collection": "explainers",
     "path": "articles/2026-10-09-fft-reuse-symmetry/read.md",
-    "public_sha256": "9d1e1b181a680159a716d5beb6ab231aae64017ec67ea819a893f4ed589e7001",
+    "public_sha256": "febcc481fbd91738cce668ca42e6ce1f5aa7374d96a3c3ab76173680bce7fc70",
     "images": 7,
     "status": "archived_article",
     "related_versions": [
@@ -234,11 +234,11 @@
   },
   {
     "id": "2026-10-09-foucault-turning-earth",
-    "title": "地球正在转，为什么博物馆里的一颗摆球能把它“抓现行”？",
+    "title": "盯着摆球看，你可能错过了地球在转",
     "date": "2026-10-09",
     "collection": "student-explorations",
     "path": "articles/2026-10-09-foucault-turning-earth/read.md",
-    "public_sha256": "b0a673f591ae6e5f8853d79d805a11a6161988d74c63d91be90b7836d4b62867",
+    "public_sha256": "9b93bb091cbf11983108c7a2e5b1c6f64973a4638ad822a5ecf505c14db0dc68",
     "images": 9,
     "status": "archived_article",
     "related_versions": []
@@ -267,11 +267,11 @@
   },
   {
     "id": "2026-10-09-heat-pump-energy-ledger",
-    "title": "一度电，怎么搬来三度热？热泵没有和物理定律讨价还价",
+    "title": "热泵花一度电送来三度热，另外两度从哪儿来？",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-heat-pump-energy-ledger/read.md",
-    "public_sha256": "4fd0f73611310863f0bbe5c094838da9c401f22867249a6ff1053d90f9907364",
+    "public_sha256": "2206f7dc3cfa0dfe342f1e303756f49cbf339c54697d69bcae8cac8278b91194",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -1365,10 +1365,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "Fenwick 树：改一个数为什么不用重算",
+    "title": "Fenwick 树：第 11 个摊位加了 4 票，谁该改账？",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-fenwick-binary-ledger/read.md",
-    "public_sha256": "d3477e524cfc11cebb8595f77d78f328a809218642a61e288b5b25d1993c5391",
+    "public_sha256": "bbb541128bf631e9c8b3a4cec2dc13ada226e591f73303e04a29775d6c0b4612",
     "images": 25
   },
   {
@@ -1617,10 +1617,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "已经显示“保存成功”，断电后还算数吗？WAL把承诺写在修改前面",
+    "title": "断电之后，那句「保存成功」还算数吗？",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-wal-crash-recovery/read.md",
-    "public_sha256": "ae3bf74dc8f6eab13f4b6c7ea7593be1d1cb44a88ef086136894f0efd9a34511",
+    "public_sha256": "2fedc76042334381aaae3a3d4a7f160464a9dacd2a289e96990518689289c4ab",
     "images": 24
   },
   {
@@ -1683,7 +1683,7 @@
     "title": "Doom 入门⑥：画完一列墙，下一格不用从头算",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-doom-06-small-computer/read.md",
-    "public_sha256": "63cbda2238b253540c36e76ba877d051389320ffea19d44b67a6db7c35beed0d",
+    "public_sha256": "f92ac7f2c4fd2b8dd92f5dd894ff4822d441770b77d20274dedba573550eef93",
     "images": 22,
     "status": "archived_article",
     "related_versions": [],

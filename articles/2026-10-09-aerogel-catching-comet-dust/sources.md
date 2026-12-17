@@ -29,3 +29,5 @@
 - https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/07/Stardust_768.jpg
 - https://assets.science.nasa.gov/content/dam/science/psd/solar/internal_resources/3556/People_in_clean_room_around_sample_collection_instrument-1.jpeg
 - https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia03/pia03685/PIA03685.tif
+
+本次正文改写使用 AI 辅助编校；没有进行气凝胶捕获实测。
