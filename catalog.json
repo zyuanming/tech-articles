@@ -853,10 +853,10 @@
   },
   {
     "id": "2026-10-11-boids-local-rules",
-    "title": "天空里没有总指挥，一群鸟为什么能一起转弯？",
+    "title": "鸟群从柱子两边绕过去，谁也没看过全景",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-boids-local-rules/read.md",
-    "public_sha256": "1b18d2ce9b8c252194de90ccdcaad979af46f2da83aab391f280e74f336fc9cd",
+    "public_sha256": "e850d4146f6afcf1c23964ee25abdf978e2a2cb6a91486637452ba7ae78b5cfa",
     "images": 21,
     "status": "archived_article",
     "related_versions": [],
@@ -1178,11 +1178,11 @@
   },
   {
     "id": "2026-10-11-union-find-connected-world",
-    "title": "两个岛已经连通了吗？并查集为什么只记「你归谁管」",
+    "title": "只修一座桥，两群岛怎么就成了一组",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-union-find-connected-world/read.md",
-    "public_sha256": "27b5d2f2103588d480b1c2654cac9865c12e2d2a8df3f00281957deda58dafe7",
+    "public_sha256": "199d9b0eaaeda547913a5fcf22e0927bf55d196a40bef44c036ae5ad6e2c31fb",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -1239,10 +1239,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "Bode 图：控制器为什么越帮越忙",
+    "title": "电机已经太快了，控制器却还在加力",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-bode-delay-feedback/read.md",
-    "public_sha256": "bc549ac0c1f98a65eb1b7227ccc9efd792e5044d180760cb0bc4b17aa3b1d9f7",
+    "public_sha256": "03e0c085662c4d4a18f129b1b90c81679fd8412fc34ec351e8a2713dfbe4e62f",
     "images": 25
   },
   {
@@ -1295,10 +1295,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "闭包：函数返回后还记得什么",
+    "title": "两次做出来的计分器，记住的不只是那个分数",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-closures-remember-environments/read.md",
-    "public_sha256": "7215e18a19271bd4d7a751757604bc6c64dfb56e0dec8d8a3f804d2a07d53e05",
+    "public_sha256": "b0337a28e7e077db66c8ef3b5d3ca0602394fcb0351b19d9a2d31b8f20356380",
     "images": 23
   },
   {
@@ -1323,10 +1323,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "协程：函数停在半路怎么接着跑",
+    "title": "充能到 13 就停：一段程序怎样把下半场留到后来",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-coroutines-save-continuations/read.md",
-    "public_sha256": "124e0f8a8578701f3c5bd6098f74e6a2de631df824fa4d91e5b394e1421e2c45",
+    "public_sha256": "551dc481234d5f189edd516f53fa423f714acc3c571cddaa2b947ffb97d67b48",
     "images": 25
   },
   {
@@ -1393,10 +1393,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "KMP：看过的字为什么还要重看",
+    "title": "模式挪了两格，文本里的 B 留在原地",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-kmp-remember-the-match/read.md",
-    "public_sha256": "0afeb67c65943f66cf26700b8a1abe24fed10b5b66a2722c317e81471de34e80",
+    "public_sha256": "4b4ad9cf335b93a03302bb532fcb65f7cb1be7a794d460929777052f41dab67b",
     "images": 24
   },
   {
@@ -1421,10 +1421,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "队伍有多长，等待有多久？Little 定律把两本账变成同一张图",
+    "title": "同一个领取点，两本账怎么都数出了 17",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-little-law-customer-time/read.md",
-    "public_sha256": "a69dbd369418762b79e096115eb955179d8edc3b1fe34050469b773268123c3f",
+    "public_sha256": "42e442935400df38a8e3aee84853e8330ee95bb12d3c7947fd6e7240ffe10b3e",
     "images": 23
   },
   {
@@ -1463,10 +1463,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "不移动刻度，一条直线为什么会算题？d’Ocagne 与印在纸上的方程",
+    "title": "一把不会滑动的尺，连两点就能算出第三个数",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-nomogram-straightedge-equations/read.md",
-    "public_sha256": "ea5bd05a9a033e5d365779ac005e36d6d9a255cd2b5686d9336c2ca3ce7764da",
+    "public_sha256": "99f579776faa678fd6963ee8a2ba1af2193e768ea1ce8a9c42f4743a78242ea4",
     "images": 26
   },
   {
@@ -1477,10 +1477,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "地板没有弯，格子为什么折了？透视校正把“平均”放回正确的地方",
+    "title": "地板没动，换一条对角线，格子却歪了",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-perspective-correct-interpolation/read.md",
-    "public_sha256": "a23f4e1669737fd6a957d29708aa0dc797a8bef076d27980d846cd062d7f9cde",
+    "public_sha256": "302539e32553d5469f929915fda48240bbfb7a3e3723fccc5a5b22272254d9a9",
     "images": 25
   },
   {
@@ -1533,10 +1533,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "变量只能赋值一次，循环怎么还能转？SSA给每个值一个清楚的来处",
+    "title": "名字只写一次，累加循环怎么还能转",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-ssa-phi-control-flow/read.md",
-    "public_sha256": "8c02ae30f550882c2e8a1c0bd15b64c9ca1713421ea49e6e29eb7d8f228db4be",
+    "public_sha256": "d3d18726090ef2bf564217b3a79d7604371c2fcb049b15f16e8676ff46553b55",
     "images": 26
   },
   {
