@@ -1,11 +1,11 @@
 [
   {
     "id": "2026-10-08-asml-larger-masks",
-    "title": "芯片越做越小，ASML 和台积电为什么要把“底片”做大？",
+    "title": "光刻机把线印细了，怎么反倒少印半幅？",
     "date": "2026-10-08",
     "collection": "features",
     "path": "articles/2026-10-08-asml-larger-masks/read.md",
-    "public_sha256": "35ad1251ed2edef1ffb5bac5767cbe0fd6909a90acb0db72bcb78fe24a0ba1bd",
+    "public_sha256": "2968148a895349bf3fbf4f1fd8b4403c555dde069f77aa5f79dabcd4c83da891",
     "images": 3,
     "status": "archived_article",
     "related_versions": [],
@@ -80,11 +80,11 @@
   },
   {
     "id": "2026-10-08-voyager-power-budget",
-    "title": "旅行者号怎样从电力预算里，再挤出一年？",
+    "title": "旅行者 1 号关掉了一台仪器，为什么还让马达转着？",
     "date": "2026-10-08",
     "collection": "features",
     "path": "articles/2026-10-08-voyager-power-budget/read.md",
-    "public_sha256": "3e18c2fc0a51dcef9c427e26824210f8e37052f3b59260df0ef5b53402b9bb7d",
+    "public_sha256": "4d44ee30b062ded7ef93ec64e484f0cfaf7975e11500446684d132fba0bdacb3",
     "images": 4,
     "status": "archived_article",
     "related_versions": []
@@ -313,22 +313,22 @@
   },
   {
     "id": "2026-10-09-ligo-measuring-space",
-    "title": "两条四公里的光路，怎样量出比质子还小的伸缩？",
+    "title": "两条四公里的光路只差了一点，LIGO 凭什么说是黑洞？",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-ligo-measuring-space/read.md",
-    "public_sha256": "72529e8833ceebd03fa72c67f7725cb465278a26385268fe351b651c06d9d9e7",
+    "public_sha256": "d6968c6b99f6f39b2f3a0622f2327acf826ebfedad6a3fdd2f833c17ad6b145b",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-09-moxie-mars-oxygen",
-    "title": "火星上那122克氧气，真正想解决的是返航",
+    "title": "做出来，又放掉：火星上那122克氧气有什么用？",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-moxie-mars-oxygen/read.md",
-    "public_sha256": "8a2f0b05c8ee2ece91cc0c3a89160b7a49b7a41952f4851500f672a7f05cf52e",
+    "public_sha256": "b7056955c73e0914e2ace4dfe1c786641b10807b3e9242f75f8d2a9c512dcd7d",
     "images": 6,
     "status": "archived_article",
     "related_versions": []
@@ -1760,10 +1760,10 @@
     "series": "游戏物理与碰撞响应",
     "series_order": 8,
     "batch": "student-exploration-30-2026-10-13",
-    "title": "两个物体已经撞上，下一步往哪走？",
+    "title": "两个箱子撞上，为什么一个转起来了？",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-impulse-change-contact-motion/read.md",
-    "public_sha256": "5116d790cd9dc0e6915776b1490482f04564151eef40e0bd1c2fbbdeef396ddb",
+    "public_sha256": "3a59fad6444cf4978a7348fc51e2796d8150c3df3cc5a40f72abccfca307a92e",
     "images": 34,
     "status": "archived_article",
     "related_versions": []
@@ -2154,7 +2154,7 @@
     "title": "一面墙没变，为什么还要算第二遍？Abrash笔下的Quake表面缓存",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-abrash-software-rendering/read.md",
-    "public_sha256": "5c7e08dd1c7cba3f55e3e9a65da6e48e2b3b51e8e34733a766f2df2ac0811fac",
+    "public_sha256": "5b59cf06f25ad4fc0737e12582c5da9cc362ed069ca1111b20459b05a8907007",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2171,10 +2171,10 @@
   },
   {
     "id": "2026-10-23-arithmetic-coding-intervals",
-    "title": "三个字母，为什么能变成一个小数？",
+    "title": "把 BAC 发给朋友，为什么发一个区间就够了？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-arithmetic-coding-intervals/read.md",
-    "public_sha256": "daac3e90234700c3b994372cb5f52c13f48707871436a506a1b9fefcc100d5dd",
+    "public_sha256": "1ff5f9a6b2e46c8c60ba3fa129da4f03227e51717f5955d400259cebd45468ae",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2184,7 +2184,7 @@
     "title": "写得像公式，还要跑得像手写：Backus 团队面对的那道难题",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-backus-fortran-history/read.md",
-    "public_sha256": "aab2be82beb067155da36b106525424762dcbd27b83cf97e4942069fed492b75",
+    "public_sha256": "4e7fc23efb3cb00d72da492f3b6ff4e4c4421e6ea2c7b66645b2fc0f96d15a2d",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2561,10 +2561,10 @@
   },
   {
     "id": "2026-10-24-ligo-pendulum-isolation",
-    "title": "把镜子吊起来，为什么反而更稳？LIGO 悬挂系统里的频率选择",
+    "title": "LIGO 把镜子吊起来：慢慢推它会动，抖快一点呢？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-ligo-pendulum-isolation/read.md",
-    "public_sha256": "4f49124c8351bf0be5982e0d189c7350f4a7c08e82df57499ee28c8aca5646a5",
+    "public_sha256": "ff2eb811cc78f0abae008c65101af9f6d427c905d4c2d446eba08cb3214365a5",
     "images": 11,
     "status": "archived_article",
     "related_versions": []
@@ -2651,10 +2651,10 @@
   },
   {
     "id": "2026-10-24-shannon-relay-boolean",
-    "title": "Shannon 怎样把继电器接成代数？",
+    "title": "一道总许可，为什么要接两遍？Shannon 的开关代数",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-shannon-relay-boolean/read.md",
-    "public_sha256": "a4363aa8ffcb4bf5f1bdab62b1151758c50fe8c19b4e0b140743bf4a2e7cf553",
+    "public_sha256": "6a63b3d97900852bb37c8f51c8dae655b4fa8e2ec2309ec439778ef104b718b6",
     "images": 13,
     "status": "archived_article",
     "related_versions": []

@@ -1,141 +1,58 @@
-# 旅行者号怎样从电力预算里，再挤出一年？
+# 旅行者 1 号关掉了一台仪器，为什么还让马达转着？
 
-要让一艘科学探测器继续工作，工程师有时得先让它少做一点科学。
+2026 年 4 月，NASA 决定关掉旅行者 1 号上一台工作了近 49 年的仪器。指令要飞大约 23 小时，关停过程还要三个多小时。等这一切结束，仪器里负责转动传感器的马达却不会停。它仍要从本来就不够用的电里拿走半瓦。
 
-旅行者 1 号和 2 号，是美国国家航空航天局（NASA）在 1977 年发射的两艘无人探测器。它们最初去近距离考察外行星，如今已经越过太阳风主导区域的边界，进入星际空间。它们带回来的不再主要是行星照片，而是沿途粒子、磁场和等离子体波动的测量。
+如果只盯着用电表，这半瓦看起来省得不够彻底。但假如以后腾出了电，让马达继续转，能给整台仪器重新开起来多留一点机会。没人保证那一天会来；工程师还是决定付这半瓦。
 
-2026 年 4 月 17 日，地面的任务团队向旅行者 1 号发出了关机指令。被关掉的低能带电粒子仪，已经近乎连续工作了 49 年。任务负责人 Kareem Badaruddin 在[当天的公告](https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/)里解释：谁都不愿意关闭科学仪器，但这是当时维持探测器运行的最佳选择。
-
-到了 8 月，旅行者 2 号却获得了一种不同的喘息机会。[8 月 4 日的任务公告](https://science.nasa.gov/blogs/voyager/2026/08/04/nasa-engineers-help-prolong-voyager-2s-science-mission/)确认，一套重新安排用电设备的方案已经实施成功，预计能让它的三台科学仪器额外一起工作至少一年，推迟原本在 2026 年底前就要进行的下一次仪器关停。
-
-同一场电力危机，一边要舍弃一种观测，一边又设法保住全部现役仪器。这中间的区别，藏在一张越来越难平衡的电力预算表里。
+[4 月 17 日的 NASA 公告](https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/)说，2 月 27 日一次例行滚转中，旅行者 1 号的电力意外下降。再来一次，欠压保护可能自行切掉设备，恢复起来耗时且有风险。所以地面得先选一台关。科学和工程团队多年前已经排过关停顺序；这一次轮到低能带电粒子仪 LECP。它测的是离子和电子等带电粒子，和看更高能粒子的宇宙线仪有重叠，却不能拿一台的读数去替代另一台。
 
 ![旅行者号的官方艺术概念图，可见碟形天线、仪器和伸展的支臂](assets/images/voyager-artist-concept.jpg)
 
-碟形天线负责与地球通信，科学仪器则分布在机身和支臂上。这是艺术概念图，不是在星际空间拍摄的照片。
+这张是艺术概念图。两艘探测器都在 1977 年出发，各靠一面碟形天线与地面通信；天线指不准，再好的仪器也没法把读数带回来。
 
-## 每年少掉的 4 瓦，意味着什么？
+## 省四瓦，为什么能多出一年？
 
-先把“快没电”想得准确一点。
-
-旅行者号的电源是三台放射性同位素热电发生器，简称 RTG。里面的钚-238 在自然衰变时持续放热；热电转换部件利用温差发电，向航天器供电。这种电源可以远离阳光工作，转换过程没有需要转动的机械部件。[官方电源资料](https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/power-radioisotope-thermoelectric-generators/)解释了它的工作方式。
-
-但是，稳定不等于永不衰减。钚产生的热量逐渐减少，转换装置的效率也会随时间下降。旅行者任务的公开资料给出的近年量级是：**每艘探测器每年可用的电功率约少 4 瓦。**
-
-“瓦”表示的是每一刻能供应多少功率，不是一个剩余电量百分比。只要机上设备合计需要的功率高于电源当时能提供的功率，即使核燃料仍在放热，系统也会遇到麻烦。
-
-可以把它理解成一个每年都在缩水的运行额度。通信、计算机、保持朝向的控制系统、加热器、科学仪器，都得从同一个额度里取电。关掉其中一项，能降低需求，却不能让钚停止衰变、把省下来的电存回核燃料。
+太阳离得太远了，两艘旅行者各靠三台放射性同位素热电发生器（RTG）发电。钚-238 自然衰变产生热量，装置用温差发电，不靠阳光，也不需要发电部件转动。问题是热在变少，转换效率也在下降。按任务团队公布的近年量级，每艘探测器能供应的功率，每年大约少 4 瓦。
 
 ![旅行者任务使用的放射性同位素热电发生器硬件照片](assets/images/rtg-hardware.jpg)
 
-旅行者任务的 RTG 硬件。电源把衰变产生的热转为电，因此发电不依赖照到航天器上的阳光。
+这是旅行者任务用到的那类电源。想象的不是手机右上角一格一格掉的电量，而是同一时刻能带得动多少设备：计算机、通信、维持朝向的系统、加热器和科学仪器一起用电，需求一旦超过供给，钚还在发热也没用。
 
-为什么少用几瓦，就值得如此费力？
-
-时任旅行者项目经理 Suzanne Dodd 在 [2022 年的一次访谈](https://www.nasa.gov/podcasts/small-steps-giant-leaps/small-steps-giant-leaps-episode-98-voyager/)里给过一个直观量级：一些加热器需要约 4 到 6 瓦；如果能关掉一个 4 瓦的加热器，就相当于抵消了大约一年的供电衰减。
-
-这是一笔理解问题的近似账：在其他条件不变、供电继续按这个量级下降的前提下，少用 4 瓦，就把下一次“供不应求”往后推大约一年。它不是精确的寿命公式，更不能用来反推今年的新方案到底省了多少瓦。
+旅行者项目经理 Suzanne Dodd 在 [2022 年的访谈](https://www.nasa.gov/podcasts/small-steps-giant-leaps/small-steps-giant-leaps-episode-98-voyager/)里给过一组好记的数字：有些加热器要用 4 到 6 瓦。假如能关掉一台 4 瓦的加热器，其他需求不动，电源又照每年少 4 瓦的速度走，那就相当于把下一次供不应求往后推一年。下面这张图画的是两条线什么时候碰上，不是飞船的实测曲线，也不能反过来拿它算后来哪次调整究竟省了多少电。
 
 ![供电能力逐渐降低，需求下调后，供需相交的时间向后移动](assets/images/power-budget-explainer.png)
 
-供电仍在下降，节电把需求线向下移，使两条线更晚相交。这是关系示意，不是旅行者号的遥测曲线。
+## 能关的，要先问一句会冷到哪里
 
-## 为什么不能把加热器统统关掉？
+2019 年，团队关掉了旅行者 2 号宇宙线仪的一台加热器。发射前，这台仪器的低温测试做到约零下 45 摄氏度。当它真的冷到约零下 59 摄氏度时，地面还是收到了数据。[那一年的任务报道](https://www.nasa.gov/missions/voyager-program/a-new-plan-for-keeping-nasas-oldest-explorers-going/)记录的是一次具体的结果，不是说整个飞船都能承受那个温度。
 
-最容易想到的节电办法，是先关掉不直接产出科学数据的设备。旅行者团队早就这样做了，但“辅助设备”并不等于“可有可无”。
+但这次结果不能照搬到推进器的燃料管路。燃料管路一旦冻住，小推进器可能无法把天线转回地球方向。关一台加热器能省多少电不难算；难的是少了这块地方的热，哪一段管子会先受不了。看耗电排名，回答不了这个问题。
 
-2019 年，团队关闭了旅行者 2 号宇宙线仪的一台加热器。这台仪器负责探测高能粒子。在[当年的任务报道](https://www.nasa.gov/missions/voyager-program/a-new-plan-for-keeping-nasas-oldest-explorers-going/)中，团队初步确认，它降到约零下 59 摄氏度后仍在返回数据，比发射前测试到的零下 45 摄氏度还低。
+2023 年，二号还动过另一笔原本不打算花的钱：为应付电压波动留的一小部分供电能力。[当时的 NASA 报道](https://www.nasa.gov/missions/voyager-program/voyager-2/nasas-voyager-will-do-more-science-with-new-power-strategy/)说，长年的运行记录让团队愿意承担电压不再受到原先那般严格调节的风险，同时继续监测。发电机没有变强；他们只是把留给保护机制的份额借给了科学仪器。那篇报道预测可把一次关停推迟到 2026 年，后来的安排有变，不能把当时的计划当成实际发生的事。
 
-这件事很容易被读成“原来加热器不需要”。实际意义更窄：这台老仪器在那个温度下表现出了超出既有测试范围的耐受能力，给团队留下了一点继续工作的空间。不能据此把其他部件的温度限制一并抹掉。
+## 三样东西得一起换
 
-特别是推进器的燃料管路。
+一号关掉粒子仪，当时预计能争取约一年的缓冲时间。团队没打算等满这一年。他们还有一项调整：让某些机上设备下线，换成机上已有、用电更少的替代设备。团队先选二号做，因为它更近，电力余量也稍多。
 
-旅行者号需要用小推进器调整朝向，让天线继续对准地球。倘若管路冻住，影响的不只是某台仪器的温度：探测器可能失去正确朝向，地面也就可能无法继续给它发指令或接收数据。2019 年的报道把这条依赖关系说得很清楚。
+[2026 年 8 月 4 日](https://science.nasa.gov/blogs/voyager/2026/08/04/nasa-engineers-help-prolong-voyager-2s-science-mission/)，NASA 确认二号调整成功：原本 2026 年底前得再关一台仪器；调整后，三台预计至少能额外一起工作一年。至于一号，[10 月 29 日的公告](https://science.nasa.gov/blogs/voyager/2026/10/29/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/)给出了后来才知道的结果：九月初，三组设备已经完成切换。若不这样做，一号最早可能要在 2027 年夏天再关一台仪器。
 
-所以，电力预算旁边一直还有一份热量预算。降低用电需求时，必须同时确认关键位置不会冷到无法运行。少开一个设备，也可能少掉它原来提供的热量；“关掉它能省几瓦”只是问题的一半。
-
-这就是为什么把加热器、计算机、仪器分别列成一张耗电排行榜，还不足以决定关闭顺序。工程师要保住的是能够一起工作的系统。
-
-## 连安全余量，也要重新估价
-
-除了关闭设备，团队还重新审视过留给保护机制的电力。
-
-[2023 年的一次调整](https://www.nasa.gov/missions/voyager-program/voyager-2/nasas-voyager-will-do-more-science-with-new-power-strategy/)中，旅行者 2 号开始使用原先为电压保护机制预留的一小部分供电能力，把它用于维持科学仪器运行。
-
-电压大幅波动可能损伤仪器，所以预留这部分能力本来是有道理的。启用新策略后，电压不再像原来那样受到严格调节。团队当时判断，长期飞行记录显示电气系统仍较稳定，新增风险可以接受，并继续监测电压变化。
-
-这不是凭空“发现了一块备用电池”，也不是发电机突然变强。更准确地说，原先必须留给保护机制的份额，被允许拿来承担正常工作。
-
-同一个安全选择，在任务早期和晚期，可能有不同答案。当科学仪器已经面临立即停机，放宽一部分保护余量也可能值得。但这需要针对具体系统的证据，不能概括成“关闭保护就能延寿”。
-
-2023 年那篇报道还曾预计，可以把一次仪器关停推迟到 2026 年。后来实际发生的关停安排已有变化。读这类持续几十年的任务，日期很重要：旧报道里的预测，是当时做决策的背景，不能当成后来已经实现的结果。
-
-## 关掉仪器后，为什么还留着半瓦电机？
-
-2026 年 2 月 27 日，旅行者 1 号在一次预定的滚转动作中，出现了意料之外的电力下降。到这时，余量已经非常薄。再发生下降，就可能触发欠压故障保护，由航天器自行关闭部件；后续恢复又是一项耗时、有风险的操作。
-
-任务团队选择抢先减少负载。
-
-4 月决定关闭的低能带电粒子仪，英文缩写是 LECP，用来测量包括离子和电子在内的带电粒子。它与专门看更高能粒子的宇宙线仪有所重叠，但并不是同一台设备，也不是可以任意替换的一种读数。
-
-关闭顺序也不是临时按照“哪台最费电”挑出来的。[4 月公告](https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/)说明，多年前，科学和工程团队就一起商定过逐步关停的顺序；对旅行者 1 号来说，这次轮到了 LECP。
-
-这里有一个值得停下来的细节：团队关闭了仪器，却让其中一个小电机继续转。
-
-这个电机负责带动传感器转向不同方向，只耗约 0.5 瓦。让它保持工作，可以为将来一旦腾出更多电力、尝试重新启用仪器，保留较好的机会。**省电并不总是把一个设备彻底切断；有时要为恢复能力付一点持续成本。**
-
-对写程序的人，可以把它类比为一次经过设计的功能降级：停止主要工作，但保留某些恢复所需的状态。不过，硬件电机不等于软件进程，这个类比只能帮助理解取舍，不能推出它以后必然能重新启动。
-
-还有距离带来的约束。4 月公告给出的通信条件是，关闭指令要飞行约 23 小时才能到达旅行者 1 号，随后关停过程本身约需 3 小时 15 分钟。这里的 23 小时只是单程。地面不能像调试桌边的一块开发板那样，改完一个设置就立刻看到结果。
-
-4 月的关停预计给一号争取约一年喘息时间。这一年，也是继续完善另一套方案的时间。
-
-## “Big Bang”没有更换电源，它改了用电方式
-
-那套方案被团队起了一个很响亮的名字：“Big Bang”。
-
-这里没有爆炸。名字来自一次成组实施的调整：同时关闭某些通电设备，改用耗电更少的替代方式，并确保航天器仍然足够温暖，能够继续工作。
-
-地面当然没有去几百亿公里外更换零件。公开说明描述的是对机上设备使用方式的调整。至于具体切换了哪些部件、各项省下多少瓦，[8 月公告](https://science.nasa.gov/blogs/voyager/2026/08/04/nasa-engineers-help-prolong-voyager-2s-science-mission/)没有给出足够细节，因此不能把它画成一份已经公开的接线改造图。
-
-但结果的边界相当清楚：团队已经在旅行者 2 号上成功腾出了电力。没有这项操作，它原本需要在 2026 年底前再关掉一台科学仪器；现在，三台现役仪器预计可以额外一起运行至少一年。
-
-**这次争取到的，是保留三种观测的时间，不是一张保证整艘航天器再活一年的保单。** 电源仍在衰减，其他老化部件也不会因为电力安排改变而变新。
-
-一号和二号的进度不能混在一起。4 月的方案安排中，团队先选二号，因为它稍多一些电力余量，也更靠近地球，是风险较低的试验对象。到了 8 月 4 日，公告确认二号完成，而一号的相同调整仍计划在随后几个月实施。
-
-截至本文 10 月 8 日核查，旅行者官方任务博客列出的最新相关更新仍是这则 8 月公告。本文不把一号的计划写成已经完成，也不把 LECP 的潜在重启机会写成已经恢复观测。
+团队管这叫“Big Bang”，因为需要把几组设备同时切换。只省电还不够；新安排得让热留在该留的地方。NASA 解释了为什么不能把切换拆开做，没有公布每个部件具体省了几瓦。这里多争取的是可以继续观测的机会，不是保证飞船还能健康运行一年。
 
 ![旅行者1号与2号的现役科学仪器对照，磁强计与等离子体波仪均运行，宇宙线仪只在2号运行](assets/images/instrument-status.png)
 
-一号保留两台科学仪器，二号保留三台。图据 4 月 17 日更新的仪器状态表，并与 8 月 4 日任务公告核对；“Big Bang”在二号上的成功，推迟了下一次关停。
+图记录的是 2026 年 4 月到 8 月公布的仪器配置，不是实时回传状态。一号剩磁强计和等离子体波仪，二号还留了宇宙线仪。到 [12 月 10 日的更新](https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/)，一号在另一次通信故障后恢复了工程数据回传。任务团队检查飞船状况期间，仍让它停在不回传科学数据的模式。收到数据、收到科学数据、重新打开 LECP，是三件不同的事；节电调整完成并不等于后两件也完成了。
 
-## 多保住一台仪器，多得到的是什么？
+## 半瓦究竟想留下什么？
 
-一艘探测器“还在发信号”，与“还能做哪些科学”，是两件需要分别回答的事。
+旅行者 1 号在 2012 年越过日球层边界，2 号在 2018 年越过。太阳吹出的带电粒子和磁场撑起了这片区域；越过边界后，到现场采样的仍只有这两艘飞船。[任务概览](https://science.nasa.gov/mission/voyager/mission-overview/)和[仪器状态表](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)解释了它们能测什么。磁强计看磁场，等离子体波仪测带电粒子气体里的波动，宇宙线仪数高能粒子。少一种读数，今天飞船经过的地方就少一种观察，而飞船不会沿原路回来再测一遍。
 
-[任务状态表](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)列出的现役仪器中，两艘都有磁强计和等离子体波仪：前者测量磁场，后者探测等离子体中的波动。等离子体是含有自由带电粒子的气体；测量其中的波动，可以提供与单纯数粒子不同的信息。二号还保留宇宙线仪，继续测量高能粒子。
-
-这些测量放在一起，才能从不同侧面描绘航天器身边的空间。关掉一台仪器，其他仪器未必会停止工作，但观测会少掉一个维度。
-
-旅行者 1 号在 2012 年进入星际空间，2 号在 2018 年进入。它们越过的日球层，是太阳不断吹出的粒子和磁场形成的巨大区域。两艘探测器目前是人类仅有的、在这片边界之外实际运行的航天器。[任务概览](https://science.nasa.gov/mission/voyager/mission-overview/)解释了这段从行星探访到星际测量的转变。
-
-因此，再多一年不只是让计时器上的数字继续增加。探测器会走到新的地方，也会记录环境随时间的变化。今天丢掉的那段现场观测，不能等到明年给另一台望远镜补一个拍摄任务，就原样拿回来。
-
-旅行者团队正在做的，是一连串有代价的选择：让某台仪器承受更冷的环境，把一小部分保护余量交给科学观测，关闭一个主要功能却留住重启机会，再把若干设备一起切换到更节省的工作安排。
-
-最值得记住的，并不是“老机器总能挤出潜力”。而是每次节省，都要回答同一个具体问题：**少用这一点电以后，温度、通信、控制和科学观测，还能不能一起成立？**
-
-只要答案还能是“可以”，来自星际空间的下一份数据，就仍值得等待。
+我觉得这也是那半瓦值得记住的地方。电实在不够，就先关掉仪器；只要还付得起马达的电，就留一个往后再开的可能。对一艘得花近两天才能和地球打一次来回的飞船，这比一句“还能撑多久”更接近工程师真正要做的决定。
 
 ## 参考资料与图片出处
 
-- [NASA 任务公告，2026 年 8 月 4 日：二号完成新的节电调整](https://science.nasa.gov/blogs/voyager/2026/08/04/nasa-engineers-help-prolong-voyager-2s-science-mission/)。本文最新进展的主要来源。
-- [NASA 任务公告，2026 年 4 月 17 日：一号关停 LECP](https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/)。用于关停原因、通信延迟、电机保留与后续计划。
-- [Voyager 任务状态及仪器表](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)、[航天器资料](https://science.nasa.gov/mission/voyager/spacecraft/)、[任务概览](https://science.nasa.gov/mission/voyager/mission-overview/)。用于硬件、仪器功能和任务背景；动态状态以有明确日期的更新为准。
-- [2019 年电力与热管理报道](https://www.nasa.gov/missions/voyager-program/a-new-plan-for-keeping-nasas-oldest-explorers-going/)、[2023 年供电策略报道](https://www.nasa.gov/missions/voyager-program/voyager-2/nasas-voyager-will-do-more-science-with-new-power-strategy/)。用于说明此前的工程取舍，历史预测不作为当前状态。
-- [Suzanne Dodd 的 2022 年访谈](https://www.nasa.gov/podcasts/small-steps-giant-leaps/small-steps-giant-leaps-episode-98-voyager/)、[RTG 工作原理资料](https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/power-radioisotope-thermoelectric-generators/)。用于每年功率衰减量级、加热器用电及电源机制。
+- [NASA 任务公告，2026 年 8 月 4 日：二号完成新的节电调整](https://science.nasa.gov/blogs/voyager/2026/08/04/nasa-engineers-help-prolong-voyager-2s-science-mission/)；[2026 年 4 月 17 日：一号关停 LECP](https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/)。
+- [Voyager 任务状态及仪器表](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)、[航天器资料](https://science.nasa.gov/mission/voyager/spacecraft/)、[任务概览](https://science.nasa.gov/mission/voyager/mission-overview/)。仪器配置与实际回传请分开看。
+- [2019 年电力与热管理报道](https://www.nasa.gov/missions/voyager-program/a-new-plan-for-keeping-nasas-oldest-explorers-going/)、[2023 年供电策略报道](https://www.nasa.gov/missions/voyager-program/voyager-2/nasas-voyager-will-do-more-science-with-new-power-strategy/)。
+- [Suzanne Dodd 的 2022 年访谈](https://www.nasa.gov/podcasts/small-steps-giant-leaps/small-steps-giant-leaps-episode-98-voyager/)、[RTG 工作原理资料](https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/power-radioisotope-thermoelectric-generators/)。
 - 旅行者号概念图：NASA/JPL-Caltech，见 8 月 4 日公告。RTG 照片：NASA/JPL-Caltech，见[硬件图片页](https://science.nasa.gov/resource/voyagers-radioisotope-thermoelectric-generator-rtg-2/)。Courtesy NASA/JPL-Caltech；按 [NASA 媒体使用指南](https://www.nasa.gov/nasa-brand-center/images-and-media/)与 [JPL 图片使用政策](https://www.jpl.nasa.gov/jpl-image-use-policy/)用于新闻与知识说明，不表示 NASA、JPL 或 Caltech 对本文的认可。
-- 电力关系图和仪器对照图为本文绘制；关系图没有使用遥测数据，仪器状态来自上述公开资料。
-
-资料核查日期：2026 年 10 月 8 日。本文使用 AI 辅助资料研究、写作和图表制作，由本文作者承担解释责任；不代表 NASA 的审阅或立场。
+- 电力关系图和仪器对照图为本文绘制；关系图没有使用遥测数据。
