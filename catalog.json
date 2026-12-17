@@ -335,11 +335,11 @@
   },
   {
     "id": "2026-10-09-nisar-reading-earth-motion",
-    "title": "地面只挪了一厘米，七百多公里外的卫星怎么看见？",
+    "title": "卫星看不清一厘米宽的东西，却可能量到一厘米的移动",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-nisar-reading-earth-motion/read.md",
-    "public_sha256": "122af47e2fb85cd155d54837581be8c57e0724682c5435932adf18995f7a5386",
+    "public_sha256": "21824a89c59a49fb681ca472878c9b69fc0514ff13a68654ef65fab02c85b325",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -754,11 +754,11 @@
   },
   {
     "id": "2026-10-10-soap-film-shortest-networks",
-    "title": "肥皂水不会做几何题，怎么能画出一张更省材料的路网？",
+    "title": "多修两个路口，四个村子反而能少铺一点路",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-soap-film-shortest-networks/read.md",
-    "public_sha256": "55b872a24a61b0fed31e809bed370e007cba96a92069e917ebd597e9eaafbec1",
+    "public_sha256": "71855d2f94337d503150d3a9806dd2b972265921b596a93b07441b6c182095e1",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -878,11 +878,11 @@
   },
   {
     "id": "2026-10-11-cloth-constraint-projection",
-    "title": "不让它变长，为什么一张网就会垂成布？",
+    "title": "披风拉住了肩膀，哪一端该让步？",
     "date": "2026-10-11",
     "collection": "exploration-trio",
     "path": "articles/2026-10-11-cloth-constraint-projection/read.md",
-    "public_sha256": "d1063d75d1d6755c468eddd5e293003b9cd051847a821173857b1b8468a2df48",
+    "public_sha256": "c1359ce7efecbd0ea9708ff5b3a4555ae04867938840f95874e3f14e164303e5",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
@@ -1189,44 +1189,44 @@
   },
   {
     "id": "2026-10-11-unix-pipes-small-tools",
-    "title": "一根竖线，为什么能拼出新程序？Unix 管道的组合魔法",
+    "title": "六个名字排好了，最后一段却还在等",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-unix-pipes-small-tools/read.md",
-    "public_sha256": "6b254b84b073922b9c79698d24e2b71dd94b23e62667ae8d4f05963709180b8d",
+    "public_sha256": "21eff81b5fed7f8af8ddaf70e4dff5bd0af773fbd747092d74f006a727051b59",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-11-virtual-memory-addresses",
-    "title": "虚拟内存：同一个地址为什么不打架",
+    "title": "两个程序都要读 0x2345，内存把它翻去了哪里",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-virtual-memory-addresses/read.md",
-    "public_sha256": "16d04cf4b22a9aa01c70d37806578ee7cd1e161fd0265b5f178deda34ac5646f",
+    "public_sha256": "f77b25b3207a04736ea8bdfd3cd0ab62fc5bbaa733981c2ef885834f78808c03",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-11-voronoi-nearest-neighbor",
-    "title": "四座补给站，为什么会把地图切成多边形？",
+    "title": "补给站明明离得近，真走起来却更远",
     "date": "2026-10-11",
     "collection": "exploration-trio",
     "path": "articles/2026-10-11-voronoi-nearest-neighbor/read.md",
-    "public_sha256": "37e4fb1fc0d09f0d3c3e15ec66961bb55a6f9ab9182b95a00fbaaa20405cbd7f",
+    "public_sha256": "24d68257beeba8628fb14668063aa0798b03d0b4f5cc0ff1bbaf820165dad3ba",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-11-wfc-constraint-worlds",
-    "title": "WFC：怎样让程序自己拼出地图",
+    "title": "路口都接对了，这张地图却还是走不通",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-wfc-constraint-worlds/read.md",
-    "public_sha256": "9c909348c7b7e6e70eab62e4a9b10a3c13fbeb0f0078ee94790b926b37267e5e",
+    "public_sha256": "1d2bc838dea15fe648453ef1dcadf62bd77cef0cf7f633f1d3344244ed038a42",
     "images": 6,
     "status": "archived_article",
     "related_versions": []
@@ -1267,10 +1267,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "两个线程改不同变量，为什么还会互相拖慢？",
+    "title": "两个计数器能分开写，装它们的缓存行却要轮着借",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-cache-coherence-false-sharing/read.md",
-    "public_sha256": "c24d91ec924d4610cedb17b16c392fc94735a4285449b6fa007c1a809eb93ef6",
+    "public_sha256": "8f03d20e901b9ecaa18f9bf30d7447204081c68f5aee6f3f330e56579ec4545e",
     "images": 25
   },
   {
@@ -1281,10 +1281,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "一只方盒子，反复切几刀为什么会变圆？",
+    "title": "给盒子加到九十六张面，它为什么还不圆？",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-catmull-clark-subdivision/read.md",
-    "public_sha256": "dfd3cd4c67bc55e485b059b3f2254a221420aea76b9f9fb4a70a5778f269e092",
+    "public_sha256": "b3afe039a0b6f914007907a5307af1e79a61979d37de194c4ba8ca7ef4cdb5fb",
     "images": 18
   },
   {
@@ -1575,10 +1575,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "两台数据库都说“准备好了”，为什么还不能各自决定？两阶段提交把一声YES变成承诺",
+    "title": "等了十分钟，那十颗宝石还是不能退",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-two-phase-commit-prepared/read.md",
-    "public_sha256": "05369481e143f2bb631814bcf5b5ad7a83803222653e16ab40631e06d4d87bd0",
+    "public_sha256": "4d079f5c4ef7b4c193e94d0a2336566aeb3d251a30d027f36762d4ee30e085e8",
     "images": 26
   },
   {
