@@ -245,11 +245,11 @@
   },
   {
     "id": "2026-10-09-gecko-gripper-directional-adhesion",
-    "title": "壁虎脚底的“开关”，为什么适合太空抓手？",
+    "title": "浮着的方块，一碰就跑：壁虎脚给机器人出了什么主意？",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-gecko-gripper-directional-adhesion/read.md",
-    "public_sha256": "0da71fe7d9df27054c818f64773726e7c4a470a2b05414c7ec75839e43faa739",
+    "public_sha256": "959e6fd12933a45ad280db6fdefa2ea26684cbeff90a348cb0b87e4d586eb41f",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -346,11 +346,11 @@
   },
   {
     "id": "2026-10-09-optical-clock-height",
-    "title": "光学原子钟究竟在数什么？当钟足够准，时间就成了一把测高尺",
+    "title": "一毫米高低，钟能读出多少差别？",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-optical-clock-height/read.md",
-    "public_sha256": "530107e31f580ba7c3c610cccd87ded0c4e23a0d416796b090d5657a02182239",
+    "public_sha256": "8e34dde0d2bc42ec411955eb9bfa523e2a1cef8260220ebc536895ddd37fafaf",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -532,11 +532,11 @@
   },
   {
     "id": "2026-10-10-fixed-timestep-game-loop",
-    "title": "屏幕变快了，世界不能乱跑：游戏循环与固定时间步",
+    "title": "同一个小游戏，怎么换台电脑就跑快了？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-fixed-timestep-game-loop/read.md",
-    "public_sha256": "90d0d7b0dd4e8b2ea66401b5bad984d91b3c07c60b8d6094d0594068f085b8cf",
+    "public_sha256": "059b4b8c811e15363ac779831ceb67ba0fcf1a7fff6d4cf7b20fb948ad0f444f",
     "images": 7,
     "status": "archived_article",
     "related_versions": [
@@ -743,11 +743,11 @@
   },
   {
     "id": "2026-10-10-shannon-information-compression",
-    "title": "一条消息究竟有多重？从香农的信息熵，走到一棵压缩树",
+    "title": "为什么把压缩包再压一次，省不出多少地方？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-shannon-information-compression/read.md",
-    "public_sha256": "c1c4ef1580e97ed1329863d9631bd79a12b4dba102b762570dd2fb3e05840f11",
+    "public_sha256": "ca980be150962761b2004fd94da17dec884462a6114d2619e54750f4a4778a00",
     "images": 9,
     "status": "archived_article",
     "related_versions": []
@@ -933,11 +933,11 @@
   },
   {
     "id": "2026-10-11-dynamic-programming-knapsack",
-    "title": "背包只剩七格：动态规划怎样把「所有可能」折成一张表",
+    "title": "背包只有七格，为什么最贵的装备该留在家里？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-dynamic-programming-knapsack/read.md",
-    "public_sha256": "939d00f2ced234f4c3bf8730fe4327748a4ee8441e83a08bda634e45a0b34d47",
+    "public_sha256": "b13c7e2a67d10b012cd164a85d67c15b01503bb4f4412f7a9abc8d7233cff1bd",
     "images": 6,
     "status": "archived_article",
     "related_versions": []
@@ -1010,11 +1010,11 @@
   },
   {
     "id": "2026-10-11-mandelbrot-infinite-boundary",
-    "title": "一行公式，为什么能长出看不完的边界",
+    "title": "放大这道边界，电脑为什么还要重新算一遍？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-mandelbrot-infinite-boundary/read.md",
-    "public_sha256": "6182a974fe1a77df80f368bc95566137fe1f6f1ee70385d9f1f902af422445c2",
+    "public_sha256": "41357c9282fb2118f09f166bb5b657de9a8db655def872d28bdfd345fc218a1d",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -2081,20 +2081,20 @@
   },
   {
     "id": "2026-10-17-cantor-counting-infinity",
-    "title": "无穷也有大小：一条对角线怎样分出两种无穷",
+    "title": "号称一个不漏的小数表，怎么总能漏掉一个数？",
     "date": "2026-10-17",
     "path": "articles/2026-10-17-cantor-counting-infinity/read.md",
-    "public_sha256": "436918b6923e1b587499715cc2ea04c59106c80a94f8e0831f6d47b5f97b0222",
+    "public_sha256": "3b776506e58ea0e31b06e34b720dcfce5a21fcf5a4711c8a37a83f1873038ad4",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-17-float-0-1-plus-0-2",
-    "title": "0.1 + 0.2 为什么不等于 0.3？",
+    "title": "0.1 加 0.2，末尾那个 4 是谁选出来的？",
     "date": "2026-10-17",
     "path": "articles/2026-10-17-float-0-1-plus-0-2/read.md",
-    "public_sha256": "f38e7ed9d486777bb59e7575f0e6da66ab354cb03e6bad5f337bcc2eac7bd21a",
+    "public_sha256": "17c89c737d514fe241c3d949f8df369459bb9bc6b857d82c56b9f454ae3a9ebc",
     "images": 23,
     "status": "archived_article",
     "related_versions": []
@@ -2211,10 +2211,10 @@
   },
   {
     "id": "2026-10-23-delta-debugging",
-    "title": "一万行输入出了错，先别盯一万行：把失败样例一点点缩小",
+    "title": "删掉半份输入，原来的错为什么也没了？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-delta-debugging/read.md",
-    "public_sha256": "a8e51f4976d3f1e7b3b52740e0aa6218e4d3f161e7a312ada64a266ed2097ce6",
+    "public_sha256": "f4048f026764b080ddb5e66604d3b44dbf7068e7aed6b64dd3731cf6d2cdc87a",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2241,10 +2241,10 @@
   },
   {
     "id": "2026-10-23-event-sourcing-replay",
-    "title": "库存只剩5件，能不能知道它是怎样变成5的？从一本事件账本讲起",
+    "title": "仓库剩了 5 件，账上能看出它是怎么剩下的吗？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-event-sourcing-replay/read.md",
-    "public_sha256": "364083f6bcab9f2653747a71506a5f5923b8e5664430b4554ffca0d80bbfdb04",
+    "public_sha256": "6ba9eaefa50f98fc5e68695bb7adbfb9d8da16fb598b2064af80f02dad7b5c1f",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
