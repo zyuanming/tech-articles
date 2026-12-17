@@ -16,3 +16,5 @@
 - https://lamport.azurewebsites.net/pubs/time-clocks.pdf
 - https://lamport.azurewebsites.net/
 - https://commons.wikimedia.org/wiki/File:Leslie_Lamport_September_2006.jpg
+
+本文由 AI 辅助资料整理、写作与制图；历史依据及算法假设见上述一手论文和作者说明，场景与数字为教学构造。

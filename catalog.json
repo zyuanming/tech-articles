@@ -593,7 +593,7 @@
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-hamming-correct-errors/read.md",
-    "public_sha256": "a7cd37c72cc2f8c15c14f3a20aa2df878b94a1f8c96c0dcc87881335712d485d",
+    "public_sha256": "ab0b74961548bf7938fb98a4a66d33dc85e8c97f5f3fd700ccddc1913a8209b4",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -622,11 +622,11 @@
   },
   {
     "id": "2026-10-10-lamport-causal-clocks",
-    "title": "Lamport 时钟：先发出的消息为什么排在后面？",
+    "title": "回复怎么会排在提醒前面？Lamport 的钟怎么认先后",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-lamport-causal-clocks/read.md",
-    "public_sha256": "68485c0c7847fd276eb24503779fd942cbb221b82eb362eefd32cfd97ee5a68d",
+    "public_sha256": "32ac8ef21937308ef8668f7c07975e5216a114c7f8859c42e689b183db3466f2",
     "images": 6,
     "status": "archived_article",
     "related_versions": []
@@ -666,11 +666,11 @@
   },
   {
     "id": "2026-10-10-noise-growing-mountains",
-    "title": "一串随机数，怎样长成游戏里连绵的山？",
+    "title": "随机数造不出一座山，除非邻居商量一下",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-noise-growing-mountains/read.md",
-    "public_sha256": "4280ac1e9d04d4436dd00dacedd4f3316572ef78fc8eee64e77ecf0e85f54d61",
+    "public_sha256": "5205538e5b53ef9fc4f87029658b8c2023e654e70b53eaf164ae1b35abdbf8eb",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -870,10 +870,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "Bresenham：画一条直线为什么只要加减法",
+    "title": "向右走十一格，哪四步该往上？Bresenham 的整数账本",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-bresenham-error-ledger/read.md",
-    "public_sha256": "c37529f3aec075c931cb91284b5c7ee5123a18cb2e990913a2e0fbf94c1a22e0",
+    "public_sha256": "2cbe99f927178fffe536dea8bb45c7cda77a698f927716a91b881f2c437e62b1",
     "images": 24
   },
   {
@@ -944,10 +944,10 @@
   },
   {
     "id": "2026-10-11-ecs-data-travel",
-    "title": "十万颗子弹，CPU 为什么忙着搬没用的数据",
+    "title": "宝箱要长腿跑路，为什么得先搬一次家？",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-ecs-data-travel/read.md",
-    "public_sha256": "ca1d02cf0a692a25b7cfbc10f3a527987159326724ef139d6486b8c9b701f328",
+    "public_sha256": "8abd78c360267f0279fd0e76f09456d6a375bf4652c7561bd062f9e88fe2f41d",
     "images": 16,
     "status": "archived_article",
     "related_versions": [],
@@ -988,11 +988,11 @@
   },
   {
     "id": "2026-10-11-karplus-strong-plucked-string",
-    "title": "把一小段噪声放进回路，为什么会听起来像拨弦？",
+    "title": "一小段噪声，在回路里绕出了拨弦声",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-karplus-strong-plucked-string/read.md",
-    "public_sha256": "e6e526749da240965eed769adf70ec998fca311f70b311e7e44664c13a117fc7",
+    "public_sha256": "f98969d40da0d78cb3ef08743014411eee868918b4fb72c59cc422bf650fc2dd",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -1021,10 +1021,10 @@
   },
   {
     "id": "2026-10-11-marching-squares-contours",
-    "title": "一张数字表，怎样长出海岸线",
+    "title": "海水涨到三格，地图上该在哪儿画海岸？",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-marching-squares-contours/read.md",
-    "public_sha256": "a5eeba49ea1976b8a959e0592bf4ce6542be2d25d967f0b7b2701bf2ecbae03e",
+    "public_sha256": "cf9ff19f0472859d2f14778da2f090124555fa8282457043e65d745065130d74",
     "images": 19,
     "status": "archived_article",
     "related_versions": [],
@@ -1491,10 +1491,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "只沿着边缘走一圈，仪器怎么知道里面有多大？",
+    "title": "你只把池塘描了一圈，它却把里面的面积算了出来",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-planimeter-area-from-boundary/read.md",
-    "public_sha256": "a1d72962565de0d74c73277f5ff325d13064ca5e40650e1436461a949de512af",
+    "public_sha256": "a993cedcff93c877f6004402900dfeb062d6ea2610b6861819e79eed9a283182",
     "images": 26
   },
   {
@@ -1561,10 +1561,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "一柜子齿轮，怎样提前画出明年的潮汐？",
+    "title": "一条绷紧的链子，替人加出了明年的潮汐",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-tide-predictor-harmonic-machine/read.md",
-    "public_sha256": "ced9e30b82c8f97fbd6d5a8422b785454380032ba447e056f4158172fc150b30",
+    "public_sha256": "2fc25427ef037c982c9eaff6c18cd052e557c0ba45bb4e592f2ce00978f1edf9",
     "images": 30
   },
   {
@@ -1734,10 +1734,10 @@
     "batch": "student-exploration-30-2026-10-13",
     "status": "archived_article",
     "related_versions": [],
-    "title": "旋钮只走一格，读数为什么跳了四格？Gray 码给现实留出的余地",
+    "title": "旋钮明明从 3 转到 4，为什么屏幕先报了 7？",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-gray-code-one-bit/read.md",
-    "public_sha256": "0c720f3533e3eb362c1e15d4881ebb09f620d8e711152fee645b5026d3d7fcbe",
+    "public_sha256": "2a8e292544ae7d9886d467a21352bd3d96c53f7346fb70feefbbe81c2ebd3aa8",
     "images": 28
   },
   {
@@ -1930,10 +1930,10 @@
   },
   {
     "id": "2026-10-14-ransac-find-line",
-    "title": "一堆点里混了干扰，程序怎样找出直线？",
+    "title": "桥边没歪，是那几个远点把直线拽跑了",
     "date": "2026-10-14",
     "path": "articles/2026-10-14-ransac-find-line/read.md",
-    "public_sha256": "cb9fad9d9d3f6a710ead369265f1d4c8355c99d8cafc3932b836ef012f9ce69e",
+    "public_sha256": "654eec5a8a81b7cf59def889e456f2a0cefb03e18b22f0a663854b9b8b1308cf",
     "images": 14,
     "status": "archived_article",
     "related_versions": [],
