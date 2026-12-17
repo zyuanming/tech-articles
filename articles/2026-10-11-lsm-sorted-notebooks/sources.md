@@ -10,7 +10,7 @@
 
 以下是本文相关公开资料；资料链接本身不代表其全部配图获得复用许可。
 
-- https://github.com/facebook/rocksdb/wiki/Write-Ahead-Log-(WAL
+- https://github.com/facebook/rocksdb/wiki/Write-Ahead-Log-(WAL)
 - https://github.com/facebook/rocksdb/wiki/Compaction
 - https://dsf.berkeley.edu/cs286/papers/lsm-acta1996.pdf
 - https://github.com/facebook/rocksdb/wiki/RocksDB-Overview

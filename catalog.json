@@ -173,11 +173,11 @@
   },
   {
     "id": "2026-10-09-ct-reconstructing-shadows",
-    "title": "不把身体切开，CT 怎么算出里面的一片？",
+    "title": "CT 没拍到那一片，屏幕上的图是怎么算出来的？",
     "date": "2026-10-09",
     "collection": "student-explorations",
     "path": "articles/2026-10-09-ct-reconstructing-shadows/read.md",
-    "public_sha256": "ca50a3cd7b79d1b847cb1f34b002c680d69ef8e9b2f0148a33f748d92b7c0fe1",
+    "public_sha256": "47f550f6555ac6b432c86a72b14d7bc23f34aac14fbc2ae29ebcfbb0af34dcf4",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -361,7 +361,7 @@
     "date": "2026-10-09",
     "collection": "visual-stories",
     "path": "articles/2026-10-09-qr-repairing-information/read.md",
-    "public_sha256": "9866e6bd0f5b15b88f34e3720f5c24427955bec8fb19a75924545c19ad4c8202",
+    "public_sha256": "933500ebd8eec72fb65abbdcad2b5f0f3bcc2fe920a4af52f6319341357ad027",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -436,11 +436,11 @@
   },
   {
     "id": "2026-10-10-butterfly-color-without-blue-paint",
-    "title": "没涂蓝色颜料，蝴蝶的翅膀为什么蓝得发亮？",
+    "title": "闪蝶翻了一下翅膀，那片蓝色去哪了？",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-butterfly-color-without-blue-paint/read.md",
-    "public_sha256": "5b331eaf39d1e14dceb1862df0be97867fde6837917136ab27ad5e2cbaff4bfd",
+    "public_sha256": "63b531001113c15825a986319fba8f0668964c69237816ed79ae48d777226065",
     "images": 9,
     "status": "archived_article",
     "related_versions": []
@@ -699,11 +699,11 @@
   },
   {
     "id": "2026-10-10-pinecone-without-muscles",
-    "title": "掉在地上的松果，为什么还会「看天气」？",
+    "title": "泡湿了就合上，松果靠什么动？",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-pinecone-without-muscles/read.md",
-    "public_sha256": "4c01dbf492dacc29d432db0bae03d678c11f231b71c8b90dad99aa14f10954dd",
+    "public_sha256": "0709e8e1d0d1389fd3e869e329adfd398aa7eba4221bb062fe609de7859db61a",
     "images": 9,
     "status": "archived_article",
     "related_versions": []
@@ -820,11 +820,11 @@
   },
   {
     "id": "2026-10-10-voxel-faces-worth-drawing",
-    "title": "几百万块石头，为什么不必全画出来",
+    "title": "挖掉一块石头，怎么反而多了六张面？",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-voxel-faces-worth-drawing/read.md",
-    "public_sha256": "3bf5b6832fd862ad0047cf7f7ccb8c8007294d748e1363d413e7ef691f711169",
+    "public_sha256": "eb89ba97a8b86cddf1aea1bab5c50997b146086449a3948906039de8012bd03c",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -889,11 +889,11 @@
   },
   {
     "id": "2026-10-11-consistent-hashing-ring",
-    "title": "一致性哈希：数据为什么只搬一小段",
+    "title": "明明加了一台缓存，为什么后端反而更忙？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-consistent-hashing-ring/read.md",
-    "public_sha256": "64abb2cf2b21a05398868e6717cd47fa2833fc35ea1ca91b2c85c6ad1130c680",
+    "public_sha256": "41e97ec52fee781de9d00f0331f1ed6ac8eb36fede45241106d4a00f13c29741",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -911,22 +911,22 @@
   },
   {
     "id": "2026-10-11-crdt-merge-without-loss",
-    "title": "两部手机都离线时，谁的修改算数？CRDT 把争论藏进数据结构",
+    "title": "屏幕上又来了一个「3」，该不该再加三只鸟？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-crdt-merge-without-loss/read.md",
-    "public_sha256": "730f1d203e4b35931f6e37e308c7524a54d9b78bac3f1651cb0d3acc35fab09d",
+    "public_sha256": "b5272dcf199d6fb8e28916d295de505186bd96de80ee29aeb3d0af606d4cc220",
     "images": 6,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-11-dithering-spread-error",
-    "title": "抖动：只有黑白两色怎么看见灰",
+    "title": "一块灰色放不进黑白屏，就把它拆成黑白点",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-dithering-spread-error/read.md",
-    "public_sha256": "239a0708f469a523bbf2296e146f1b7227c0ea4b6129fc054d8f677d66456f45",
+    "public_sha256": "5393a8518a22edabd8eff94103ad7fadb3d3c550a40dd3f61fb805bfd92f9dd1",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -999,11 +999,11 @@
   },
   {
     "id": "2026-10-11-lsm-sorted-notebooks",
-    "title": "数据库为什么先记小本本，过一会儿才整理？走进 LSM 树",
+    "title": "积分已经删了，数据库为什么还要写一笔？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-lsm-sorted-notebooks/read.md",
-    "public_sha256": "5a8d4e62134bd6de34563d195804403d76f64354e459ff51b25cefe54f430f41",
+    "public_sha256": "a497d73c887445ecf5d571ee2cb9099d920bd29048bbf98c5403672e777cbad8",
     "images": 6,
     "status": "archived_article",
     "related_versions": []
@@ -1032,10 +1032,10 @@
   },
   {
     "id": "2026-10-11-maxflow-reverse-promises",
-    "title": "路明明已经堵死，最大流为什么还要画一条「倒着走」的边？",
+    "title": "一条走错的路线，怎样被最大流改成两条",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-maxflow-reverse-promises/read.md",
-    "public_sha256": "dd2115603231c282b4d09eaf1cc8b0d3645ae31d213e5bf24ebe5348b3f6e0a6",
+    "public_sha256": "6c7f4e4e8a867370890271c967da9e509f22086dfbf497559f241fbb52474989",
     "images": 16,
     "status": "archived_article",
     "related_versions": [],
@@ -1087,10 +1087,10 @@
   },
   {
     "id": "2026-10-11-reservoir-fair-stream",
-    "title": "数据还没来完，怎样公平地抽出两条？",
+    "title": "日志还在滚动，怎么只留两条又不偏向最新的？",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-reservoir-fair-stream/read.md",
-    "public_sha256": "d4c7e3623202f93b1363eda3a528fd624c5ac369451cb4e14cf86796a051d34f",
+    "public_sha256": "cff7f9c93768fd6036c31b9682f846af352343807f2b983d740269c2624eb6fe",
     "images": 17,
     "status": "archived_article",
     "related_versions": [],
