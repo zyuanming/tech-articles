@@ -30,3 +30,7 @@
 - http://ee380.stanford.edu/Abstracts/161102-speakerphoto.jpg
 - https://www.stanford.edu/terms
 - https://upload.wikimedia.org/wikipedia/commons/5/59/Ouster_face.png
+
+## 制作说明
+
+本文由 AI 辅助资料整理、写作与制图。五节点器材借用场景是教学构造，协议依据 Ongaro 与 Ousterhout 的论文。

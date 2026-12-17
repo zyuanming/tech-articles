@@ -18,3 +18,5 @@
 - https://commons.wikimedia.org/wiki/File:Sir_William_Rowan_Hamilton,_head-and-shoulders_portrait,_facing_slightly_right_LCCN90713420.jpg
 - https://www.engr.colostate.edu/ECE481A2/Readings/Rotation_Animation.pdf
 - https://creativecommons.org/publicdomain/mark/1.0/
+
+本文由 AI 辅助研究与撰写；演算、实验脚本与机制图为原创，已用原始书信和论文核对。未用 AI 生成人物或历史现场照片。

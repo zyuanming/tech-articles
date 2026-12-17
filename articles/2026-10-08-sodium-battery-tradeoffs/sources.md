@@ -21,3 +21,7 @@
 - https://www.catl.com/en/news/6861.html
 - https://www.pnnl.gov/available-technologies/nanomaterials-sodium-ion-batteries
 - https://www.pnnl.gov/publications/charge-storage-mechanism-performance-roadmap-toward-high-specific-energy-sodium-ion
+
+## 制作说明
+
+原稿使用 AI 辅助研究、写作和制图，未虚构采访或亲身体验；未进行电池性能实测。图片保留原稿的原创机制与口径示意。重写沿用原稿截至 2026 年 10 月 8 日的材料范围，不作后续交付状态更新。

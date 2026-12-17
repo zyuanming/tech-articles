@@ -58,11 +58,11 @@
   },
   {
     "id": "2026-10-08-sodium-battery-tradeoffs",
-    "title": "钠电池为什么先盯上寒冬与储能电站？",
+    "title": "一块钠电池，装进冬天的车和一座电站，算的是两笔账",
     "date": "2026-10-08",
     "collection": "features",
     "path": "articles/2026-10-08-sodium-battery-tradeoffs/read.md",
-    "public_sha256": "8c59c6af5ae6db4feaed55d0c980a33d13760f95bb27046aed4a953e58d42c97",
+    "public_sha256": "c5f34bd7cff9f36fc184cb3870777d384cb8216325c109309b82d2a6eac9c1f0",
     "images": 3,
     "status": "archived_article",
     "related_versions": []
@@ -278,11 +278,11 @@
   },
   {
     "id": "2026-10-09-hubble-corrective-vision",
-    "title": "一面不能换的坏镜子，怎样在太空里被“修好”？",
+    "title": "哈勃的主镜磨错了，宇航员为什么没换它？",
     "date": "2026-10-09",
     "collection": "visual-stories",
     "path": "articles/2026-10-09-hubble-corrective-vision/read.md",
-    "public_sha256": "74ba0cc175ce5cebae28d29e2cca713cc86af94a8910e0cf37fb12b9c290d30a",
+    "public_sha256": "b3c70a8196b3429e85d3779ccfca07255f27c651c8754363ac8542b381e35f1b",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
@@ -357,11 +357,11 @@
   },
   {
     "id": "2026-10-09-qr-repairing-information",
-    "title": "二维码被蹭掉一块，手机为什么还能读出来？",
+    "title": "二维码磨掉一块，手机补的是哪几笔？",
     "date": "2026-10-09",
     "collection": "visual-stories",
     "path": "articles/2026-10-09-qr-repairing-information/read.md",
-    "public_sha256": "f8e65c3ef8c6636c6a37aa6b369da32b00869492cb032260a71684bb26f64162",
+    "public_sha256": "9866e6bd0f5b15b88f34e3720f5c24427955bec8fb19a75924545c19ad4c8202",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -688,11 +688,11 @@
   },
   {
     "id": "2026-10-10-pencil-leaving-carbon-layers",
-    "title": "铅笔写下一个字时，到底把什么留在了纸上？",
+    "title": "铅笔写了一个「我」，橡皮把这个字带去了哪儿？",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-pencil-leaving-carbon-layers/read.md",
-    "public_sha256": "343f25d4d9ecb6a1df24201df39890d328c3e4514027d5965bdd8555f0b7fe28",
+    "public_sha256": "5d75c1c48bc5987458c40bc21ce6afdc21bda8b0a54b432b404edfe9a85bca46",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -710,22 +710,22 @@
   },
   {
     "id": "2026-10-10-quaternion-rotation",
-    "title": "旋转为什么要用四个数：从一座桥到虚拟相机",
+    "title": "相机没动，为什么记录旋转的四个数都变号了？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-quaternion-rotation/read.md",
-    "public_sha256": "c2695b4fba59dd9a48eb431a091023d9c5e3f26c49c2ba0c3e3556406feb07f5",
+    "public_sha256": "f7ea64a4d63f5f7a2b5671ce653b95f528ad64e3832dc43596f964dd95414ef5",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-10-raft-shared-log",
-    "title": "Raft：多数同意之后还藏着什么",
+    "title": "相机只剩一台，五台机器怎样共用一本借用账？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-raft-shared-log/read.md",
-    "public_sha256": "244fb058370e7e4a5c0bd0628c97a575ce48673162e054897de79a398a4e62b3",
+    "public_sha256": "ca0669a18ee5af93120f98bdd9cf0a9ba3abd23a6fed4173ef682eb6241ca770",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -787,11 +787,11 @@
   },
   {
     "id": "2026-10-10-triangles-to-pixels",
-    "title": "游戏里的一只箱子，怎样变成屏幕上的几千个像素？",
+    "title": "箱子的斜边刚好擦过这一格，该不该给它上色？",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-triangles-to-pixels/read.md",
-    "public_sha256": "53fad2fe451a0faf2e4589673589ee7492bc89b7aa41ac286e5b69a3157c744c",
+    "public_sha256": "89c36949048b7fcf2721d964fab1ee9aea923171ed49e2d5bc6925fcc74fcad2",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -1043,10 +1043,10 @@
   },
   {
     "id": "2026-10-11-mipmaps-prefiltered-textures",
-    "title": "Mipmap：地板为什么越远越闪",
+    "title": "游戏里的地板一走远就闪，换更清楚的贴图反而未必有用",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-mipmaps-prefiltered-textures/read.md",
-    "public_sha256": "118dde3a798ce7ccfbef663eb0078d9330283f4a2c26d56abf95894e8da644ee",
+    "public_sha256": "f6601f81682b1f241fc211db927f804d8d8833fd7a3d76bdb7493aeacda41e5b",
     "images": 21,
     "status": "archived_article",
     "related_versions": [],
@@ -1054,11 +1054,11 @@
   },
   {
     "id": "2026-10-11-mvcc-snapshots",
-    "title": "两个人同时改数据库，为什么还能各自读到完整快照？",
+    "title": "两个人都说「还有人值班」，名单上却空了",
     "date": "2026-10-11",
     "collection": "exploration-trio",
     "path": "articles/2026-10-11-mvcc-snapshots/read.md",
-    "public_sha256": "470b034df863b8365526f7bfae4f8e355e30929596ec62786e4096355fb997a8",
+    "public_sha256": "d53869b78dc9079abf0e69dd85c998d856f80392f62ab4f3634f15577de98f8a",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -1996,10 +1996,10 @@
   },
   {
     "id": "2026-10-15-linearizability-legal-history",
-    "title": "这些并发操作，能排成一条合法队伍吗？",
+    "title": "记分牌先报 1，又报 0：到底谁动过它？",
     "date": "2026-10-15",
     "path": "articles/2026-10-15-linearizability-legal-history/read.md",
-    "public_sha256": "fc5ce1db500fc0e157fe696a15ef336a8cd4d15ee03eea182ca985c9016bcfd7",
+    "public_sha256": "28b379ea79c05b56aeca7804d0f8f8e071d5c09b89a11600c1d538bde3fbc341",
     "images": 13,
     "status": "archived_article",
     "related_versions": [],

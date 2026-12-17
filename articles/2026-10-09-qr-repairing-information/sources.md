@@ -21,3 +21,7 @@
 - https://github.com/nayuki/QR-Code-generator/blob/master/python/qrcodegen.py
 - https://www.japan-acad.go.jp/japanese/about/site.html
 - https://www.mext.go.jp/b_menu/1351168.htm
+
+## 白块对照（本地解码）
+
+原始 hello-qr.png 为 1600×1120；二维码起点像素 (450,250)，一格 32×32 像素，坐标从左上起。保持外围留白不变，分别将模块索引 x/y [14,21) 和 [0,7) 的各 49 格设为白色，以 ZXing-C++ Python 绑定读取；前者仍返回 HELLO/H，后者在默认参数下无识别结果。未修改归档原图，也未验证相机、打印或一般产品成功率。另用同一解码器分别读出掩模图的两份 HELLO/H，以及容量对比图的四份同一纯文本，L/M/Q/H 分别为 25/29/29/33 格。
