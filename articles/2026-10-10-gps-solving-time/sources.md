@@ -24,7 +24,7 @@ Permission to use this data is contingent upon your acceptance of the terms of t
 
 - https://www.nist.gov/open/license
 - https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-your-location-using-gps
-- https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_(SPS
+- https://gssc.esa.int/navipedia/index.php/Code_Based_Positioning_(SPS)
 - https://www.gps.gov/gps-accuracy
 - https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test
 - https://images.nasa.gov/details/AFRC2024-0181-10

@@ -414,11 +414,11 @@
   },
   {
     "id": "2026-10-10-bones-moving-skin",
-    "title": "动画角色抬起一只手，成千上万个皮肤顶点为什么会跟着走？",
+    "title": "转一下前臂，游戏角色的袖管怎么瘪了",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-bones-moving-skin/read.md",
-    "public_sha256": "32f3b6c4fc5bfb694859814b3489671c547b8aa755061c785ff9bdfa363e888f",
+    "public_sha256": "ecc61341391e34db5b5905b7a61c0ee8e83de43544ee19d01f6c5a0490c07222",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -578,11 +578,11 @@
   },
   {
     "id": "2026-10-10-gps-solving-time",
-    "title": "手机怎样从几声「报时」，算出你站在地球哪里？",
+    "title": "地图上那个蓝点，还得顺手算一笔钟差",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-gps-solving-time/read.md",
-    "public_sha256": "b1bef1646da6755cb149aed359ae8b0c38747755487724849a67b98aab2668ba",
+    "public_sha256": "47f1822195047700024b63e6598440d28dd1a7c2a90efbd6ed30adba5d38e7cd",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -677,11 +677,11 @@
   },
   {
     "id": "2026-10-10-path-tracing-random-light",
-    "title": "用随机小路追问光：路径追踪怎样把噪点变成画面",
+    "title": "白纸上的那一点红，照出了一条看不见的路",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-path-tracing-random-light/read.md",
-    "public_sha256": "ea9e22619d190e73ce2f7f9fdee1962a0fe1ae59e099e57331d1a21fc0732ba5",
+    "public_sha256": "d44cc074d5c6441b6eca9e2552797e044fdcced3f15ecedf7839ccc746cee967",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -842,11 +842,11 @@
   },
   {
     "id": "2026-10-11-bloom-filter-maybe",
-    "title": "Bloom 过滤器：凭什么说「你肯定不在」",
+    "title": "图书馆门口那块只负责说「没有」的板子",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-bloom-filter-maybe/read.md",
-    "public_sha256": "f602dd09d8b7da5cd1a6da9715c999fca2a2163a97d421bda9b8ba72dd552464",
+    "public_sha256": "943329f1b0b8aef304a30a80394c2b79c7882c44326ccffc51584099bac68284",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -1120,22 +1120,22 @@
   },
   {
     "id": "2026-10-11-shadow-map-light-camera",
-    "title": "给光源装一台「相机」：阴影贴图怎样知道哪里照不到光",
+    "title": "把阴影的斑点调没了，箱子却浮了起来",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-shadow-map-light-camera/read.md",
-    "public_sha256": "f16eaf4451305ced55e7aa420cbd036b577c2daf946595696384ebc89c59a5e0",
+    "public_sha256": "3fae8ee46e2148084d6259c67a73a821102d37d957a7f29d7d03ea19fefbf179",
     "images": 21,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-11-sketchpad-constraints",
-    "title": "1963年，光笔怎样让线条记住关系",
+    "title": "光笔拖走一个点，Sketchpad 还记得哪条线不能歪",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-sketchpad-constraints/read.md",
-    "public_sha256": "dc0763017a19d8a3d404f8ef0a9e78b60f06fca7883e4b9b4a9cc2989a53058d",
+    "public_sha256": "15ec78a31b9df82c77b586061ae85bb44ffabfda14bc76bdce5c25597668c9d6",
     "images": 21,
     "status": "archived_article",
     "related_versions": []
@@ -1148,10 +1148,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "计算尺：不用电怎样算乘法",
+    "title": "两把尺滑一下，乘积就到了眼前",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-slide-rule-logarithmic-distance/read.md",
-    "public_sha256": "2b0aadf078e777453834a1a400327036fbbd01fec0ca6c48212632623e9e1b0a",
+    "public_sha256": "353ee1ad80ebc8d601406d8dd90a3301505b39d674643c6b796c8d71297b2bc4",
     "images": 25
   },
   {
@@ -1337,10 +1337,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "让轮子压在圆盘上，怎么就开始解微分方程？",
+    "title": "曲线没有刻在凸轮上",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-differential-analyzer-wheel-disc/read.md",
-    "public_sha256": "d4fcc4fdadf0669c2ed510af355a09210c0f32f8d60768e9b8bb097d46571e35",
+    "public_sha256": "5cf305130d423bb0a5fe85b49567bf42db10d105120a124c9aa37778a9dbca6e",
     "images": 26
   },
   {
@@ -1407,10 +1407,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "锁已经过期，旧程序醒来为什么还能写坏数据？让资源认得“第几任管理员”",
+    "title": "记分表跌回 110 的那一秒",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-leases-fencing-old-worker/read.md",
-    "public_sha256": "edb730b514dc1720ae71c35f4ca4a0186986b8f35450fb332142d331d9c3f2f2",
+    "public_sha256": "437ccf1df5e2460a41e8beaa60b5569cae1920e65f88229b1bdf6af526342a51",
     "images": 25
   },
   {
@@ -1547,10 +1547,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "都分到位置了，为什么还想偷偷换？稳定匹配先学会“暂时答应”",
+    "title": "六次敲门以后：一份配对名单怎样站得住",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-stable-matching-no-blocking-pair/read.md",
-    "public_sha256": "f7c790c3c9f22de089e4352d1a878f8f5781e91d3c76366a6a5944d9210f84fb",
+    "public_sha256": "f16f0dd1b647b15a89ece3f5003e26e8a08bee7993167d72553fa6bae9f9235e",
     "images": 24
   },
   {
