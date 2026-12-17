@@ -16,3 +16,9 @@
 - https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/main/src/turbojpeg.h
 - https://raw.githubusercontent.com/libjpeg-turbo/libjpeg-turbo/main/doc/usage.txt
 - https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#jpeg
+
+## 实验存档与制作说明
+
+当前公开目录保留三张图和正文实验参数，不含原始编码文件或复现脚本。对照图是原实验的存档，不是本次校订重跑所得。
+
+本文使用 AI 辅助资料研究、写作与制图脚本制作；没有虚构拍摄经历或亲身观察。
