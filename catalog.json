@@ -114,22 +114,22 @@
   },
   {
     "id": "2026-10-09-antikythera-gears-of-time",
-    "title": "沉船里有一台两千年前的计算机：它用齿轮，把时间推向未来",
+    "title": "一只青铜盒，怎样把日食标在日历上？",
     "date": "2026-10-09",
     "collection": "visual-stories",
     "path": "articles/2026-10-09-antikythera-gears-of-time/read.md",
-    "public_sha256": "a082b10107c3f01a17871adbba226322dbbd3162a8e4ca5fd2e1197128402c41",
+    "public_sha256": "b7b0aaece9609c0797f075a6c3ea9ba571be8201a832ddb11eb3d80b388407fe",
     "images": 13,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-09-argo-ocean-profiling-floats",
-    "title": "十天才露一次面，这些海洋机器人怎样给地球量体温？",
+    "title": "在海下一千米待九天，它上来只为发一条消息",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-argo-ocean-profiling-floats/read.md",
-    "public_sha256": "e07073317c50fc3c2a04deb9e8c4eb64c87ac5e62ef19cb94bd0c0dff4f1cab6",
+    "public_sha256": "2f960b4009a4eb0c0e0ddb64f2f7a8f09dbdf0353118a0dd20706eda1b9113bf",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -732,11 +732,11 @@
   },
   {
     "id": "2026-10-10-recursion-backtracking-maze",
-    "title": "迷宫里的回头路：递归和回溯为什么不是同一件事",
+    "title": "走到死路，程序凭什么记得回来试左边？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-recursion-backtracking-maze/read.md",
-    "public_sha256": "08c9429973928c0340400a9abc1d8a9175f2a2680767bcb42ddefb0ecc42fe14",
+    "public_sha256": "3bf372520d3c0fe8ce3128494b0620c77361035641b2da4d282fb53602bbd5d9",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -798,11 +798,11 @@
   },
   {
     "id": "2026-10-10-turing-machine-limits",
-    "title": "图灵机：一条纸带能算多远",
+    "title": "程序一直不结束，你能断定它永远不会停吗？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-turing-machine-limits/read.md",
-    "public_sha256": "0f0573af252fd18adbc8e51571a11be9d39d0b31b2c37f6a955358b39b847b92",
+    "public_sha256": "c255a50889e9b3877d11105332bbb4b2ecb25e092a66846f7b33f96859216ca0",
     "images": 9,
     "status": "archived_article",
     "related_versions": []
@@ -1309,10 +1309,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "可控性：一个油门怎样管两件事",
+    "title": "一只油门，怎么让小车到了一米还刚好停下？",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-controllability-reachable-states/read.md",
-    "public_sha256": "7af3cad2a5f64be45cf43a7365f32a4b60b0185c4edde9908f847388a0a40ed4",
+    "public_sha256": "f6664ede7804d8e91a71a2bcf5d25e7aaced3be469c6892216d9606bfb806add",
     "images": 26
   },
   {
@@ -1435,10 +1435,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "既想快点回家，又不想每一步动太猛，机器怎样做取舍？",
+    "title": "为什么两步走完，程序偏偏留着 0.8 格？",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-lqr-pay-for-motion/read.md",
-    "public_sha256": "99482480e39ca2e6b650c34b94bb7f17bd337656566b951b6ec9d03ef4e0fbaf",
+    "public_sha256": "e02ebf18f99c792f6f9bddff90d5b4f7796f7b3d78aaff8915b477b685734be4",
     "images": 26
   },
   {
@@ -2111,10 +2111,10 @@
   },
   {
     "id": "2026-10-17-monty-hall-switch-or-stay",
-    "title": "换，还是不换？",
+    "title": "三扇门只剩两扇，为什么还要换？",
     "date": "2026-10-17",
     "path": "articles/2026-10-17-monty-hall-switch-or-stay/read.md",
-    "public_sha256": "05a55b8d0af92a30612c579b68411c18a3a5c1f74eef9acd1733dc2e3cfe40bf",
+    "public_sha256": "810687de785624815ad8c3a5478078cf4cff98af1a40ee96659021c8ba4c94b3",
     "images": 17,
     "status": "archived_article",
     "related_versions": []
@@ -2311,10 +2311,10 @@
   },
   {
     "id": "2026-10-23-knuth-tex-line-breaking",
-    "title": "Knuth 为什么停下写书，去研究一行字在哪里结束？",
+    "title": "第一行排得满满当当，为什么整段反而更难看？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-knuth-tex-line-breaking/read.md",
-    "public_sha256": "7fdc7dd33cadd65ff1831ba58b0a1a088390c78474001d547db073d6ec2f317c",
+    "public_sha256": "408a5b66e1a83af22cbe8f873268e331e4a88764e2081ee4f50a92794519576e",
     "images": 11,
     "status": "archived_article",
     "related_versions": []
@@ -2551,10 +2551,10 @@
   },
   {
     "id": "2026-10-24-knuth-literate-programming",
-    "title": "先讲清楚，再拼成程序：Knuth 的文学化编程为什么需要两种顺序",
+    "title": "解释程序时，我不想从第一行讲起",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-knuth-literate-programming/read.md",
-    "public_sha256": "3b9772907753d6278d0383dcea2c135194ced512084d2710769f8f426b56c714",
+    "public_sha256": "531a15b0da91b1cd930537a908647145ae121e0a3842363a0428ed32166fac8e",
     "images": 13,
     "status": "archived_article",
     "related_versions": []
@@ -3191,10 +3191,10 @@
   },
   {
     "id": "2026-11-30-z-order-morton-curve",
-    "title": "64 格一条线：Z 序怎么把二维压成一维",
+    "title": "为什么地图上的第 31 格和第 32 格离得那么远？",
     "date": "2026-11-30",
     "path": "articles/2026-11-30-z-order-morton-curve/read.md",
-    "public_sha256": "3e1a3455628c26ece8025c3940b96cc788245d44f79e950484800e7fe8678c73",
+    "public_sha256": "32f4157254b08415da0db060e920ea380ec73fe3a73c2002f8be8822eef03f91",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
