@@ -401,11 +401,11 @@
   },
   {
     "id": "2026-10-10-bezier-car-curves",
-    "title": "汽车的曲线，怎样走进屏幕：四个点里的贝塞尔世界",
+    "title": "引擎盖拱多高？四个点比一句「再鼓一点」管用",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-bezier-car-curves/read.md",
-    "public_sha256": "0986e843640fce62fef8bdaedbb80964cb1f3aa6da05fcbb36423eb45d1541af",
+    "public_sha256": "61d52129e09085241a454b1882bf96b544bdc004f8077e1ba0f4f9d6fa0548cf",
     "images": 10,
     "status": "archived_article",
     "related_versions": [
@@ -471,11 +471,11 @@
   },
   {
     "id": "2026-10-10-dijkstra-astar-pathfinding",
-    "title": "从地图到 A*：电脑怎样知道哪条路值得先找",
+    "title": "已经找到一条到终点的路，为什么还不能停？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-dijkstra-astar-pathfinding/read.md",
-    "public_sha256": "c7a6c5eb472acdde5c258a97b152fc96473e8c1cf88b6e14a5575e85a0ac2f0e",
+    "public_sha256": "7e316971d9d35e9dff47edab1ea5aaec584e84309e5094535b87a39cdba5b02f",
     "images": 9,
     "status": "archived_article",
     "related_versions": [
@@ -508,11 +508,11 @@
   },
   {
     "id": "2026-10-10-fft-divide-frequencies",
-    "title": "同一个答案，为什么能少算那么多？从四个数走进 FFT",
+    "title": "用两个小结果，怎样合出四个 FFT 答案？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-fft-divide-frequencies/read.md",
-    "public_sha256": "2fb67161e22068d5b5c5cf436ee6f01149a789690f9952a389a10bc768749ab8",
+    "public_sha256": "7202032ea85b45b438059eee8c8e66e6b2537377e7927ad24b5e500c9cb7b534",
     "images": 10,
     "status": "archived_article",
     "related_versions": [
@@ -644,11 +644,11 @@
   },
   {
     "id": "2026-10-10-multiplayer-shared-time",
-    "title": "联机游戏里，你明明已经跑过门口，为什么突然被拉了回来？",
+    "title": "明明过了门，联机游戏怎么又把我拽了回来？",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-multiplayer-shared-time/read.md",
-    "public_sha256": "7d15b880cb47105d487951ad7c9f413a3de222564d127e3baecb14b4cd14bab3",
+    "public_sha256": "608f7233e136bfa23c932b6224e016a6210f4c9b66d4b376477610ee0571db9d",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -966,11 +966,11 @@
   },
   {
     "id": "2026-10-11-inverse-kinematics-reaching",
-    "title": "逆运动学：手知道去哪，关节怎么转",
+    "title": "手已经够到了门把，肘为什么还能往两边弯？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-inverse-kinematics-reaching/read.md",
-    "public_sha256": "c363602d865429c7b6669737baf1006ab02678e548651f4164cd02d0fd362cb2",
+    "public_sha256": "362212c2e2d4c2a46ab33b0da6f024d1bc3ceacc94283920e76e8841728d6a0f",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -1109,10 +1109,10 @@
   },
   {
     "id": "2026-10-11-sampling-ambiguous-world",
-    "title": "车轮明明向前转，录像为什么能让它倒着走？",
+    "title": "录像里车轮往回转，镜头漏看了什么？",
     "date": "2026-10-11",
     "path": "articles/2026-10-11-sampling-ambiguous-world/read.md",
-    "public_sha256": "ab5dbd12cb82db04d512cd30f2448a4463e683cb188736929c7187d04957377f",
+    "public_sha256": "5084372d4bc199bc24f7374f9c82c3c6f2eda04e0c60bc46e25a1412750fbbc7",
     "images": 16,
     "status": "archived_article",
     "related_versions": [],
@@ -1167,11 +1167,11 @@
   },
   {
     "id": "2026-10-11-tcp-congestion-feedback",
-    "title": "网线没有「还剩多少车道」的路牌，TCP 怎样决定发多快？",
+    "title": "确认包回来了，TCP 这回敢多发多少？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-tcp-congestion-feedback/read.md",
-    "public_sha256": "aa7cf11123228dbb75152de14ebce89fdfc79c5223159ba2c89b88db21157023",
+    "public_sha256": "ffa87346c6aa83a5520933db86f3e4c91f651328a5815007bdd55bc1937644ab",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -2061,10 +2061,10 @@
   },
   {
     "id": "2026-10-16-diff-edit-graph",
-    "title": "改了三行，电脑怎样在十万行里找出它们？",
+    "title": "文件只插了一行，为什么不能按行号比？",
     "date": "2026-10-16",
     "path": "articles/2026-10-16-diff-edit-graph/read.md",
-    "public_sha256": "a6173e11cde3389849789cc4ef03f6f865c4f63fa905cd9d6905890ef337bfda",
+    "public_sha256": "9a5217245851163d042a62fd693e28f927a829c5837f902a5264b48ae0f40933",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
@@ -2131,10 +2131,10 @@
   },
   {
     "id": "2026-10-17-raft-one-leader-at-a-time",
-    "title": "五台机器，怎么决定\"现在是什么\"？",
+    "title": "五台机器都记了账，到底哪一笔算数？",
     "date": "2026-10-17",
     "path": "articles/2026-10-17-raft-one-leader-at-a-time/read.md",
-    "public_sha256": "c1503378748d99770900831e3eb4c1fe2de83a8ae4192faa80fe2c240c6a84d1",
+    "public_sha256": "e6ccd940a64741d5594f429a79abb159b2cb62a87b0a8af6f4fa4605f78a67df",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
@@ -2221,10 +2221,10 @@
   },
   {
     "id": "2026-10-23-dining-philosophers-progress",
-    "title": "五个人都很守规矩，为什么谁也吃不上？",
+    "title": "五把叉都有人拿，可桌上没一个人吃饭",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-dining-philosophers-progress/read.md",
-    "public_sha256": "7a9eed4e6596f35f30a4a1428746b057219469861c1f6bb97a9321f4d31a9d9f",
+    "public_sha256": "86041d9a06842ff77ab65d1b2284fee8ace05d7d76640b03c004c653afef6813",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
