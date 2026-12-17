@@ -26,3 +26,6 @@
 - https://creativecommons.org/licenses/by-sa/3.0/
 - https://commons.wikimedia.org/wiki/File:Portrait_Leon_Foucault_1860.jpg
 - https://www.si.edu/termsofuse
+
+- 莱昂·傅科，[1851 年法国科学院报告，第 135–138 页](https://fr.wikisource.org/wiki/D%C3%A9monstration_physique_du_mouvement_de_rotation_de_la_Terre_au_moyen_du_pendule)：文中的两米线、烧断牵引线和两针尖不足一分钟不再对齐，来自地窖试验记录，并非后来先贤祠大摆的计时结果。
+- [巴黎先贤祠：傅科摆](https://www.paris-pantheon.fr/en/discover/foucault-s-pendulum)：67 米公开演示所用的装置。

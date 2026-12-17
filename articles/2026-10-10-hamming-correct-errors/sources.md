@@ -22,3 +22,5 @@
 - https://en.wikipedia.org/wiki/File:Richard_Hamming.jpg
 - https://live.staticflickr.com/7228/7235324892_bce45f1896_o.jpg
 - https://commons.wikimedia.org/wiki/File:Bell_Laboratories_at_New_Providence,_New_Jersey_(7235324892).jpg
+
+原稿使用 AI 辅助资料整理、写作与制图；本次正文改写也使用 AI 辅助编校。七位与八位为教学构造，测试仅覆盖正文所述位翻转。

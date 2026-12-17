@@ -22,3 +22,5 @@
 - https://commons.wikimedia.org/wiki/File:Grace_Hopper.tiff
 - https://www.history.navy.mil/content/history/nhhc/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-96000/NH-96919-KN.html
 - https://upload.wikimedia.org/wikipedia/commons/archive/3/37/20120604182257%21Grace_Hopper_and_UNIVAC.jpg
+
+制作说明：本文经 AI 辅助研究、撰写和制作原创教学示意；纸上语言及栈机器均为自设模型。

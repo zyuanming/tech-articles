@@ -4,7 +4,7 @@
 
 ## 图片署名与许可
 
-- 车轮近照：Smiley.toerist，CC BY-SA 4.0；完整轮对：Al*from*Lig，CC BY-SA 4.0；原样使用。
+- 车轮近照：Smiley.toerist，CC BY-SA 4.0；完整轮对：Al\*from\*Lig，CC BY-SA 4.0；原样使用。
 
 ### 第三方CC BY-SA素材范围
 

@@ -162,11 +162,11 @@
   },
   {
     "id": "2026-10-09-core-memory-woven-bits",
-    "title": "计算机的内存，曾经是一张穿满小铁环的网",
+    "title": "读完还得写回去：小磁环怎样替计算机记住一位",
     "date": "2026-10-09",
     "collection": "visual-stories",
     "path": "articles/2026-10-09-core-memory-woven-bits/read.md",
-    "public_sha256": "e80817c267167cb0af4aada8a8cd76ae684341f0fc9d1165aa67f960f3e1f15d",
+    "public_sha256": "8fc7e06f6f20979603f27818a84d774d4526892221bd6b1ee717f4424a38363b",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -238,7 +238,7 @@
     "date": "2026-10-09",
     "collection": "student-explorations",
     "path": "articles/2026-10-09-foucault-turning-earth/read.md",
-    "public_sha256": "9b93bb091cbf11983108c7a2e5b1c6f64973a4638ad822a5ecf505c14db0dc68",
+    "public_sha256": "6d34138fa26cad38826710c97fc53a0308e455f9733db5497f8ea6ddace39b4e",
     "images": 9,
     "status": "archived_article",
     "related_versions": []
@@ -379,11 +379,11 @@
   },
   {
     "id": "2026-10-09-rail-wheels-self-steering",
-    "title": "火车没有方向盘，两个绑在一起的轮子怎么拐弯？",
+    "title": "火车拐弯时，两只轮子明明转得一样快",
     "date": "2026-10-09",
     "collection": "student-explorations",
     "path": "articles/2026-10-09-rail-wheels-self-steering/read.md",
-    "public_sha256": "91a4be635bd031cb4e945d78ec080c1c745c253e2febef12c2a122b60e711d88",
+    "public_sha256": "a39674ec305b42ff34860000b1495a8769e23d76978d9e84f55a179374442aab",
     "images": 9,
     "status": "archived_article",
     "related_versions": []
@@ -425,11 +425,11 @@
   },
   {
     "id": "2026-10-10-btree-disk-pages",
-    "title": "为什么数据库的树长得又矮又宽？B 树把“少比较”改成了“少跑磁盘”",
+    "title": "四百万条记录，数据库为什么宁可多比较、也要少读一页？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-btree-disk-pages/read.md",
-    "public_sha256": "77996b58475f4af44fa94fea18f007ab05a53770178c3f7e20c1a46059414450",
+    "public_sha256": "361218b2b816f2038ef67dae36756d095ed472b4e3a18acecb514e14d0d513b4",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -447,11 +447,11 @@
   },
   {
     "id": "2026-10-10-cache-keeping-promises",
-    "title": "网页明明更新了，为什么你的浏览器还在认真显示旧版？",
+    "title": "别急着清缓存。先问问，那个蓝按钮是谁给的",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-cache-keeping-promises/read.md",
-    "public_sha256": "8c1515d27ddf938642cc934ff0060335b4b1a176e7c47ac8142355a62f6cf40e",
+    "public_sha256": "e394ca151846026d43a237a1afc88707720a6999b51c739598de6957c15bad9a",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -521,11 +521,11 @@
   },
   {
     "id": "2026-10-10-fiber-guiding-light",
-    "title": "光明明走直线，为什么一根弯弯的光纤能把它送到远方？",
+    "title": "光纤里送出去的是一束光，收回来的是一句「你好」",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-fiber-guiding-light/read.md",
-    "public_sha256": "e494057ee55628546c0d7ebcec0bd629b6fd424b85b474cb4f324075fd943717",
+    "public_sha256": "30a61856d9239613d25133e61a95b461c8a191bb4e7a012f7a9ad21891ef4ac5",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -545,11 +545,11 @@
   },
   {
     "id": "2026-10-10-floating-point-moving-ruler",
-    "title": "0.1＋0.2 为什么不等于 0.3？游戏里还会抖动",
+    "title": "角色明明往前走了一厘米，坐标为什么没变？",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-floating-point-moving-ruler/read.md",
-    "public_sha256": "f17f82d4a025708d3e486ce7d72e2b6f39a1e5aae42a486ea05dfd6d273e28ef",
+    "public_sha256": "81030a0234b6dd073133563ba941c6a52e5a17a989152d80876c8edaf203d810",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -589,11 +589,11 @@
   },
   {
     "id": "2026-10-10-hamming-correct-errors",
-    "title": "错了一位，Hamming 码怎么自己找回来",
+    "title": "七张纸牌翻错一张，三次检查就能找到它",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-hamming-correct-errors/read.md",
-    "public_sha256": "e67ff13240b26fd847840ebf97f01e525130cdc1ce1b81f70450a48c1bcd68c9",
+    "public_sha256": "a7cd37c72cc2f8c15c14f3a20aa2df878b94a1f8c96c0dcc87881335712d485d",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -611,11 +611,11 @@
   },
   {
     "id": "2026-10-10-hopper-compilers",
-    "title": "把指令写给谁看：从霍珀的子程序库到编译器",
+    "title": "两个 2 只有一个能改：从霍珀开始理解编译器",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-hopper-compilers/read.md",
-    "public_sha256": "acdf50e9bf34ee1d2ff14b078b4714d7a245810b9773e0cccc6ca976ba2fdc82",
+    "public_sha256": "0d7dfd1fb5a4b3fe5866b4c54250ff3d86ebdc732bd6e24265dc56b2115d54f0",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -655,11 +655,11 @@
   },
   {
     "id": "2026-10-10-noise-canceling-waves",
-    "title": "降噪耳机明明在发声，为什么你反而听得更安静？",
+    "title": "耳机开了降噪，为什么轰鸣小了，人声却没消失？",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-noise-canceling-waves/read.md",
-    "public_sha256": "e78843a5f69c53d671a27b8284b5af84cd2883f2fdb8472d0ae8425d8d6babac",
+    "public_sha256": "51dd0ea2cb2d2671c3f7fc6c04b5e5a1b10440fc374a4d3aa78c58534cb27335",
     "images": 9,
     "status": "archived_article",
     "related_versions": []

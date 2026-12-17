@@ -22,3 +22,5 @@
 - https://wwwbayer.in.tum.de/
 - https://archives.lib.purdue.edu/repositories/2/top_containers/6459
 - https://upload.wikimedia.org/wikipedia/commons/e/ef/IBM_2311_memory_unit.JPG
+
+制作说明：本文由 AI 辅助资料整理、写作与制图；页面容量、键序列与筹码练习都是教学模型，不属于设备性能实测。
