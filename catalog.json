@@ -556,11 +556,11 @@
   },
   {
     "id": "2026-10-10-garbage-collection-reachability",
-    "title": "谁还找得到这个对象？从 LISP 到垃圾回收的可达性",
+    "title": "背包关了，为什么那张图标还留在内存里",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-garbage-collection-reachability/read.md",
-    "public_sha256": "fe06c1f8d74bdf05830d6d570e9d8631666c13f0a5c9421e5efe17277efd8398",
+    "public_sha256": "8ac7b842705a28128169482a0fc955890d65ce605b3a7be6f82cec7d3e4fb7b9",
     "images": 8,
     "status": "archived_article",
     "related_versions": []
@@ -600,11 +600,11 @@
   },
   {
     "id": "2026-10-10-hash-table-finding-keys",
-    "title": "一百万个键，字典为什么能一次找到",
+    "title": "查的是 act，为什么先翻到 cat？",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-hash-table-finding-keys/read.md",
-    "public_sha256": "143e6fc8688bae2ff8ce5daa64de1eb54e197901d898ba8b971d20f2b16554a9",
+    "public_sha256": "eddf4bd50ed12d0b4a054b5753a3716382e6db959eea35d0ee3e5582fdecd811",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -809,11 +809,11 @@
   },
   {
     "id": "2026-10-10-undo-redo-time-machine",
-    "title": "按一下Ctrl＋Z，程序怎样把「过去」找回来？",
+    "title": "桥往回挪一个像素，这可不算撤销",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-undo-redo-time-machine/read.md",
-    "public_sha256": "6fe8dce4af51724f19e649896f4fcabc84166396929eb67408a0eda38a6f3757",
+    "public_sha256": "7fce161701833838de0c9b55caff03b9a0d42558414c476841a38e332b2157f6",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -831,11 +831,11 @@
   },
   {
     "id": "2026-10-10-webb-five-layer-sunshield",
-    "title": "五层比头发还薄的「毯子」，怎样让韦布望远镜冷下来？",
+    "title": "韦布要看见暗处，先得让自己别那么亮",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-webb-five-layer-sunshield/read.md",
-    "public_sha256": "f903568bd6dea0cde46dac96a5df5d329b797a47953ee03b2ed1bdabf5606c3b",
+    "public_sha256": "499433bf18560f49b471fb5b2f8d25256f372ea3f716e089d1df242fab5290bd",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -1691,10 +1691,10 @@
   },
   {
     "id": "2026-10-13-edsac-sound-memory",
-    "title": "计算机的记忆，曾经是一串在水银里奔跑的声音",
+    "title": "要读这个数，请等它跑到出口",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-edsac-sound-memory/read.md",
-    "public_sha256": "8f5eeb79fb732a0c6e5940042a0064d64d9fa90ddaaff3c2d1a4a25f1930f380",
+    "public_sha256": "cf741adf5ab08afc11664c3f68ac1f6d02640ac3a99a3e2f17fca30b7c2cd2ce",
     "images": 22,
     "status": "archived_article",
     "related_versions": [],
@@ -1742,10 +1742,10 @@
   },
   {
     "id": "2026-10-13-hrtf-two-ears-many-directions",
-    "title": "耳机只有左右两只喇叭，游戏里的声音为什么还有前后上下？",
+    "title": "只有两只耳机喇叭，怎么听出一声响从哪儿来？",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-hrtf-two-ears-many-directions/read.md",
-    "public_sha256": "62d5b70a35f8ff6e7be79ba2d6c0a843d8e466dd046ec01599e2614a2af44809",
+    "public_sha256": "8b0f09f8151ab73a567c5b875627ee71afa0fabd66ba897fbadf0fa34abbac1b",
     "images": 30,
     "status": "archived_article",
     "related_versions": [],
@@ -1770,10 +1770,10 @@
   },
   {
     "id": "2026-10-13-mapreduce-gather-same-words",
-    "title": "把词频统计分给一百台机器，最难的是哪一步？",
+    "title": "三台机器都数过了，五个 cat 去哪里会合？",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-mapreduce-gather-same-words/read.md",
-    "public_sha256": "f1eb2776636b7da2c9fdb3d2e3b511574f4333c16ed867371e6d9eb14f69ef51",
+    "public_sha256": "4a084894a6cd3ca5cb9c5625e880efa9f44f2003dff9e561d6c3379eba21e7a9",
     "images": 21,
     "status": "archived_article",
     "related_versions": [],
@@ -1812,10 +1812,10 @@
     "batch": "student-exploration-30-2026-10-13",
     "status": "archived_article",
     "related_versions": [],
-    "title": "删掉一半三角形，山峰为什么还能站住？QEM给形状做的误差账",
+    "title": "山要少一半面，先别朝山峰下刀",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-qem-save-shape/read.md",
-    "public_sha256": "a689d8d89fb0626dcba8edcebbdea40d44535a1182df0e23a94e299c314fa38f",
+    "public_sha256": "c25964cbb87cd25d6088bb95f90a4e04c6eaeded66b23b6d93bcbfb5daeeca6c",
     "images": 32
   },
   {
@@ -1840,10 +1840,10 @@
     "batch": "student-exploration-30-2026-10-13",
     "status": "archived_article",
     "related_versions": [],
-    "title": "只问八次，怎样把电压放进256个格子？逐次逼近ADC的猜数游戏",
+    "title": "比较器只肯说高低，旋钮怎么留下编号",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-sar-adc-eight-questions/read.md",
-    "public_sha256": "2d5acee7c4af6f43a121cb54740ca9ee8608da681dc9eab51785426ceb3b80eb",
+    "public_sha256": "879390a13f622996c396b8dccf90d9ca8a6ee34762fe5690e4ba3f0ec95200c5",
     "images": 27
   },
   {
@@ -1886,10 +1886,10 @@
   },
   {
     "id": "2026-10-14-jacquard-cards-weave",
-    "title": "打孔卡，怎样让织机织出花纹？",
+    "title": "纸上少了一小块，织机便抬起一根线",
     "date": "2026-10-14",
     "path": "articles/2026-10-14-jacquard-cards-weave/read.md",
-    "public_sha256": "a823a451935653638ba221d4adc4e9ded4f563d9683750e8a11d82177e90ee52",
+    "public_sha256": "26cd0aa124d7337d888199d90d2a1229e2721c35e9154a62c7c34f362be1c12c",
     "images": 17,
     "status": "archived_article",
     "related_versions": [],
