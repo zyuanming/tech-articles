@@ -256,11 +256,11 @@
   },
   {
     "id": "2026-10-09-hat-aperiodic-tiles",
-    "title": "能铺满整个平面，却铺不出周期花纹：这顶“帽子”到底怪在哪里？",
+    "title": "这种砖能铺满整个平面，却不能靠重复一个单元铺满",
     "date": "2026-10-09",
     "collection": "student-explorations",
     "path": "articles/2026-10-09-hat-aperiodic-tiles/read.md",
-    "public_sha256": "96a8feb633652c65ae9534ee6f06045e84603010049c05603dd29159f5ed9669",
+    "public_sha256": "bcda1377ef57a9f8afd3ccc9131411ced247a17c9b4de5db57dd6202ff816b19",
     "images": 11,
     "status": "archived_article",
     "related_versions": []
@@ -1076,11 +1076,11 @@
   },
   {
     "id": "2026-10-11-regex-finite-machines",
-    "title": "一行正则，为什么能让程序卡住？把符号拆成一台小机器",
+    "title": "读到第一个 b，正则匹配器该往哪边走？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-regex-finite-machines/read.md",
-    "public_sha256": "79f2418de0a93a09275a606e893bb5928ceab789e3d6fbbf4979786f01ec2087",
+    "public_sha256": "e1e6866965ea8fb9db9e8dd7ead5d3c029123cb3077b4441639351bf035f490d",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -1603,10 +1603,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "没有发动机，小球为什么越荡越高？Verlet 与模拟中的“假能量”",
+    "title": "小球没接电，却越荡越远：这笔能量是谁给的？",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-verlet-borrowed-energy/read.md",
-    "public_sha256": "a3108bd27392389c3961f3549b826e44f556c559be61bdb5823cd26320beda5f",
+    "public_sha256": "a0cbf02b2948a7b935a30c9fc4f23ce7e9d3e2ad9bd7ebb4a06328802c94544d",
     "images": 25
   },
   {
@@ -2051,10 +2051,10 @@
   },
   {
     "id": "2026-10-16-chess-engine-alpha-beta",
-    "title": "一盘棋有几十万种下法，电脑凭什么敢只看一小部分？",
+    "title": "四层棋就要看近百万个局面，电脑凭什么敢少看？",
     "date": "2026-10-16",
     "path": "articles/2026-10-16-chess-engine-alpha-beta/read.md",
-    "public_sha256": "c9003a9392d0f6125f72022e0ba046777ef0ad26488e968a0c8d7e252aa8cd0b",
+    "public_sha256": "35eba6f9b428f37f54882484ce2d81f0db7ad83a556256aa79878c267ad718bb",
     "images": 23,
     "status": "archived_article",
     "related_versions": []
@@ -2074,7 +2074,7 @@
     "title": "这台游戏机没有显存：画面是程序追着电子束，一行一行写出来的",
     "date": "2026-10-16",
     "path": "articles/2026-10-16-racing-the-beam-atari/read.md",
-    "public_sha256": "da04187f311dc79d0ecc9e86aabee195c87169e64ed15d559fad2cf05152bbc5",
+    "public_sha256": "478f13031b1d58cf814e5677471d713e995b7bdd3c04dfc0f1df13eb521c15e1",
     "images": 21,
     "status": "archived_article",
     "related_versions": []
@@ -2121,10 +2121,10 @@
   },
   {
     "id": "2026-10-17-pid-control-loop",
-    "title": "为什么炉子总是差那一点点？PID 控制器怎样学会自己找目标",
+    "title": "炉子设在 80 度，为什么少两度就是上不去？",
     "date": "2026-10-17",
     "path": "articles/2026-10-17-pid-control-loop/read.md",
-    "public_sha256": "ac74bb3b353cb68d0cd6fa80e3576baca673be43cc2777a86a29293672296b33",
+    "public_sha256": "773dc4595c98bc9c6389cab5972a639912290e327bdd9d0c3593c9b826bfdb5e",
     "images": 24,
     "status": "archived_article",
     "related_versions": []
@@ -2201,10 +2201,10 @@
   },
   {
     "id": "2026-10-23-conjugate-gradient-directions",
-    "title": "共轭梯度：每一步都下坡，为什么还要记住上一步的方向？",
+    "title": "明明每一步都选最陡的下坡，怎么老在山谷里折返？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-conjugate-gradient-directions/read.md",
-    "public_sha256": "0cb13b803ec4fe8aca9c7d1b1710180c50898b2ed8f848e5a957fc22eba50fb3",
+    "public_sha256": "ebda9948083e50f6ebbed94e3cc8157dbde7d0222e27420ba8f9607224990abe",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2231,10 +2231,10 @@
   },
   {
     "id": "2026-10-23-engelbart-nls-history",
-    "title": "不只是鼠标：1968年的NLS，怎样让两个人谈同一处知识",
+    "title": "你改的是哪一段？1968 年的 NLS 已经在问这个问题",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-engelbart-nls-history/read.md",
-    "public_sha256": "efe51e8853784f0f70f7fc9c25271b497d0710776585a06b6989149151e7b12e",
+    "public_sha256": "1e287ad38bdee6841959d285a55f037ced30ac5018d03ab47b2f507a59c69f04",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2271,10 +2271,10 @@
   },
   {
     "id": "2026-10-23-hopper-early-compilers",
-    "title": "Grace Hopper与早期编译：让电脑替人搬代码，究竟改变了什么？",
+    "title": "让电脑给程序搬家：霍珀的工具究竟替人做了什么？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-hopper-early-compilers/read.md",
-    "public_sha256": "4828602874e02d7e8612b98422de094e1ab3573f620bc6b9a87ba41a988e94e9",
+    "public_sha256": "4e4239ca5c6de87aa845784f101efe8914605537248b71f321320a91a31b8f7c",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2321,10 +2321,10 @@
   },
   {
     "id": "2026-10-23-liskov-clu-abstraction",
-    "title": "Liskov与CLU：换掉数据结构，为什么调用者可以一行不改？",
+    "title": "栈从数组换成链表，谁要跟着改代码？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-liskov-clu-abstraction/read.md",
-    "public_sha256": "d15a9fda7569988c959b05e4facb3bfb7bc29618cb285bb0077ef0041251d764",
+    "public_sha256": "2c40b381a4d7a630d0760442f9e3e10835adf8fcc35e9fee06d0d9d569c37167",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
