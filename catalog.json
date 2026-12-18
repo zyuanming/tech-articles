@@ -2741,10 +2741,10 @@
   },
   {
     "id": "2026-10-25-r1-aho-corasick-shared-search",
-    "title": "Aho–Corasick：一千个关键词只读一遍？",
+    "title": "一口气查一千个词，为什么不必把摘要读一千遍？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-aho-corasick-shared-search/read.md",
-    "public_sha256": "024d72e02b545d10d56dfcb3861a3e5e0ffe10fc992e7e39fba1df434f8c05b7",
+    "public_sha256": "cb759d032dbd97ec5ddd48c2186af8e94bb1acea1bc01efb11bb8d604c2838b2",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
@@ -2821,10 +2821,10 @@
   },
   {
     "id": "2026-10-25-r1-count-min-sketch-frequency",
-    "title": "Count-Min Sketch：只留一张小表，怎样估计一个键出现了几次？",
+    "title": "一张小表说 A 来了七次，可它明明只来了六次",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-count-min-sketch-frequency/read.md",
-    "public_sha256": "b1162759678da7a874a1ea6206b124b7a5b3a9af5c3ec697645e4f48604c3eb5",
+    "public_sha256": "aa26a24a653eee938d232f10eb9ad4d54223ef087897126b809a8a29a752a231",
     "images": 14,
     "status": "archived_article",
     "related_versions": []
@@ -2881,10 +2881,10 @@
   },
   {
     "id": "2026-10-25-r1-karger-random-contraction",
-    "title": "随机合并顶点，为什么能找到最小割？Karger 的随机收缩",
+    "title": "想找最便宜的分组，为什么反而先把两个点绑在一起？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-karger-random-contraction/read.md",
-    "public_sha256": "b8cb97d804c73734758d95ebafb51634888e8088013cd7858fbdc7219cc660a7",
+    "public_sha256": "e09535d1e5d7349054adac5d03654024786891968cb6026783f8882dd1be5fa5",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -2931,10 +2931,10 @@
   },
   {
     "id": "2026-10-25-r1-piezo-inkjet-pressure",
-    "title": "电压怎样变成一滴墨水？从压电腔体的压力波到喷嘴断滴",
+    "title": "墨水已经挤出喷嘴，为什么还不算喷出了一滴？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-piezo-inkjet-pressure/read.md",
-    "public_sha256": "b27cab7ac04057fff56c497900cba1f5a7d84171a95b612b2251ca108cf3119f",
+    "public_sha256": "0b977ad1846e5d762dcdea5538c5c8d5128c6a9ccc5316389484d4ec16b99f10",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2951,10 +2951,10 @@
   },
   {
     "id": "2026-10-25-r1-ritchie-c-declarations",
-    "title": "Ritchie 的 C 声明：为什么一对括号，能把“一排指针”变成“指向一排”？",
+    "title": "C 声明里多了一对括号，为什么指针加一就跨了一整行？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-ritchie-c-declarations/read.md",
-    "public_sha256": "29d2f382e205abd592d511a378789eff332ac1ed8af2ae61f128ed19dd9407b4",
+    "public_sha256": "191964e716725104a1fbea27e4178bd674379a7ba8ec5bd42ffb0ae9599ed68c",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -3011,10 +3011,10 @@
   },
   {
     "id": "2026-10-25-r1-token-bucket-bursts",
-    "title": "令牌桶：平均每秒两份，却能一次放行六份",
+    "title": "每秒只补两份额度，为什么能一下花掉六份？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-token-bucket-bursts/read.md",
-    "public_sha256": "ac7b75f2ef8e0b475e6eede16b952ce4a4218ef58f99a8e0de67af84d75b6070",
+    "public_sha256": "e54e00a9ad1a2ebcab01b74b4a82f20edb610bc2343fdcf7b7b6c8480a484d14",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -3291,30 +3291,30 @@
   },
   {
     "id": "2027-02-08-gaussian-pivoting",
-    "title": "一个 0.0001 的主元，把答案带偏了一倍",
+    "title": "同一道方程，换个顺序算，一个答案差了整整 1",
     "date": "2027-02-08",
     "path": "articles/2027-02-08-gaussian-pivoting/read.md",
-    "public_sha256": "a9383c9c2c86994a92da808ee2936a12139c409c78db8f26d231d80729b0e9f5",
+    "public_sha256": "17de62676548a339f81fc33cc6fa9f22503f5bd8127a2a90eae1a1f8e15e6d8f",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2027-02-15-linear-probing",
-    "title": "九成满的表，查不到要走 56 步",
+    "title": "九成满的哈希表，找到键走 6 步，找不到为什么要走 56 步？",
     "date": "2027-02-15",
     "path": "articles/2027-02-15-linear-probing/read.md",
-    "public_sha256": "7c3a825b1ee33177fbf688205983ad2275ad172f0d268e0dafc8186b42d1c0d8",
+    "public_sha256": "506a4b95519fd5f97dd76479e891d47ef6c02ce33ce5f7c225e916bdd1b242b8",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2027-02-22-fixed-timestep",
-    "title": "同样的跳跃，30 帧跳矮了 13 厘米",
+    "title": "同一个跳跃，为什么换块屏幕就够不着台阶？",
     "date": "2027-02-22",
     "path": "articles/2027-02-22-fixed-timestep/read.md",
-    "public_sha256": "3b426e06a9e66eb8ca0b9870b961fdea2fe0d811926a14774d5e9a33911d5f0c",
+    "public_sha256": "4dc1ec69369b4d91934f373f6fe39dfaaeb82cfb4ca98d4cea043e2962dae505",
     "images": 13,
     "status": "archived_article",
     "related_versions": []
@@ -3351,10 +3351,10 @@
   },
   {
     "id": "2027-03-22-runge-phenomenon",
-    "title": "多给几个点，为什么反而更歪",
+    "title": "每个点都对，多给几个点，曲线怎么反而歪了？",
     "date": "2027-03-22",
     "path": "articles/2027-03-22-runge-phenomenon/read.md",
-    "public_sha256": "a0aeda31f4569bbad45174c1fdca0627bd06bea677803dd4b4970edd73753215",
+    "public_sha256": "3f6a40698e3cd2584c507514413605c378f7184cc4f70151c40523c697e3a757",
     "images": 11,
     "status": "archived_article",
     "related_versions": []
