@@ -36,11 +36,11 @@
   },
   {
     "id": "2026-10-08-passkeys-trust-boundary",
-    "title": "通行密钥为什么不怕假登录页，却还得认真对待“找回账号”？",
+    "title": "换了手机，还能登录吗？通行密钥守住的是哪一道门",
     "date": "2026-10-08",
     "collection": "features",
     "path": "articles/2026-10-08-passkeys-trust-boundary/read.md",
-    "public_sha256": "d9774c81fa0ef4b56c4096e2b6fad2c1248d46876e705c9911fdc0cccba9ff12",
+    "public_sha256": "23dc28b5569cf00ada8675e6ad1bcb50bc28d9b08f32eec7f76c01ab23914c56",
     "images": 3,
     "status": "archived_article",
     "related_versions": []
@@ -69,11 +69,11 @@
   },
   {
     "id": "2026-10-08-undersea-cable-routes",
-    "title": "海底光缆断了，互联网为什么有时还能绕路？",
+    "title": "海底光缆断了，为什么有人离线，有人几乎没感觉？",
     "date": "2026-10-08",
     "collection": "features",
     "path": "articles/2026-10-08-undersea-cable-routes/read.md",
-    "public_sha256": "511c466905d3b923eb72903bba25afb9c110cb29a458caa8c98e15302d85e314",
+    "public_sha256": "33a21bde248f594717cd849030350ce3060387f93e14bbf80343b3a85f009f20",
     "images": 5,
     "status": "archived_article",
     "related_versions": []
@@ -184,11 +184,11 @@
   },
   {
     "id": "2026-10-09-dart-asteroid-deflection",
-    "title": "撞偏小行星，先拨快它的钟：DART 的一撞究竟改变了什么",
+    "title": "NASA 撞了一颗小行星，为什么望远镜还要继续等？",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-dart-asteroid-deflection/read.md",
-    "public_sha256": "e7ca0375e12cee041a5fe0f2dcad23fc681f24a796650695da90c3e58fd52efd",
+    "public_sha256": "2061a6fc6ae7aaf9a02ed8c04b22bcba0e6b5f54e01a044d0e14b50101053591",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -289,11 +289,11 @@
   },
   {
     "id": "2026-10-09-ingenuity-thin-air-flight",
-    "title": "火星空气这么稀薄，机智号为什么还能飞？",
+    "title": "火星直升机的第一张影子，和最后一片看不清的沙",
     "date": "2026-10-09",
     "collection": "student-explorations",
     "path": "articles/2026-10-09-ingenuity-thin-air-flight/read.md",
-    "public_sha256": "2f7858f64485b2ac233067deaa5be613cb4226533e907d0facb6efade60f5fe1",
+    "public_sha256": "339292287fe6f8da4c2643421a90c16ce9352cf6bd4fab20533c72d1979f6563",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
@@ -776,11 +776,11 @@
   },
   {
     "id": "2026-10-10-sonar-measuring-echoes",
-    "title": "不把海水抽干，我们怎样「看见」海底的山、沟和沉船？",
+    "title": "从一声回响到一张海底地图",
     "date": "2026-10-10",
     "collection": "student-explorations",
     "path": "articles/2026-10-10-sonar-measuring-echoes/read.md",
-    "public_sha256": "95d904ae54bfd9750f41c9628630c07f87763b6553fe27d6a165f639f055c9ee",
+    "public_sha256": "3d196f501cb290be3bb0a346238e2409d939b801e5710f58b3128a6c0f59735d",
     "images": 10,
     "status": "archived_article",
     "related_versions": []
@@ -1098,11 +1098,11 @@
   },
   {
     "id": "2026-10-11-rsa-modular-keys",
-    "title": "RSA：公开钥匙为什么仍能保密",
+    "title": "RSA：谁都能把 7 变成 13，怎么只有一把钥匙能把它变回来？",
     "date": "2026-10-11",
     "collection": "student-depth",
     "path": "articles/2026-10-11-rsa-modular-keys/read.md",
-    "public_sha256": "d137ded750eec08b233cf317995fa81659f1fff572b92aeaefeef09fd035e32d",
+    "public_sha256": "47740bf11cdc32df663e80d466cab87c0368bba1c3310b593cce07cb386588e1",
     "images": 9,
     "status": "archived_article",
     "related_versions": []
@@ -2101,11 +2101,11 @@
   },
   {
     "id": "2026-10-17-konigsberg-seven-bridges",
-    "title": "七座桥，为什么一座都走不通？",
+    "title": "七座桥都能走，但没法一次走完：欧拉只数了四个数",
     "date": "2026-10-17",
     "path": "articles/2026-10-17-konigsberg-seven-bridges/read.md",
-    "public_sha256": "4fe670c056745d89f37af4f6f7365ee36cee524273d42ac11d58c1d062cedd43",
-    "images": 15,
+    "public_sha256": "b19d2a48f102ce4cd7a14d803176f0c5fb63785eb764ddbb49608489469fa706",
+    "images": 12,
     "status": "archived_article",
     "related_versions": []
   },
@@ -2961,10 +2961,10 @@
   },
   {
     "id": "2026-10-25-r1-sagnac-rotation-light",
-    "title": "Sagnac 效应：两束光绕同一个圈，为什么能测出转动？",
+    "title": "两束光同路返回，为什么旋转的圆环让它们错开？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-sagnac-rotation-light/read.md",
-    "public_sha256": "5749d7f099f7ac2ee2c075c7ca2925fa174c87544416c8501bc09e2420eaf076",
+    "public_sha256": "567262016a74dcbf6a72933db33df92802b5fa9e6158ba62327b349cce9137f6",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
@@ -2981,10 +2981,10 @@
   },
   {
     "id": "2026-10-25-r1-star-tracker-pattern-identification",
-    "title": "一张没有星名的照片，怎样告诉飞船朝哪边？星敏感器的图案识别",
+    "title": "夜空照片上没有星名，相机怎么认出自己的朝向？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-star-tracker-pattern-identification/read.md",
-    "public_sha256": "3912d21d4d9bf1d7ea491ff1fecd04bd6257393eafab92b73d0ca0f656600a08",
+    "public_sha256": "b6a78a51fb186b5548a6602d9e72d6af0869c2d0ce4973683ed319295cfcdc5d",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
@@ -3041,11 +3041,11 @@
   },
   {
     "id": "2026-10-31-diffie-hellman-key-exchange",
-    "title": "Diffie–Hellman：公开线路上的共同钥匙",
+    "title": "Diffie–Hellman：线路上只传了 8 和 19，两头为什么都算出了 2？",
     "date": "2026-10-31",
     "path": "articles/2026-10-31-diffie-hellman-key-exchange/read.md",
-    "public_sha256": "d56a61a827c051bfd64b01f76f8a378a287a9958e686fbe7bcb5f0f2817cd472",
-    "images": 21,
+    "public_sha256": "4dc663a0517ab4bb920e82cf68d038dfc0ec83e52a89d3e8efb21955f63049c5",
+    "images": 19,
     "status": "archived_article",
     "related_versions": []
   },
