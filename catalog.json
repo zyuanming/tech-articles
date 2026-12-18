@@ -2911,10 +2911,10 @@
   },
   {
     "id": "2026-10-25-r1-normal-map-tangent-space",
-    "title": "法线贴图与切线空间：一张紫蓝色图片，怎样让平面显出凹凸？",
+    "title": "法线贴图：砖缝没有挖下去，为什么灯一动，亮边就换了一侧？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-normal-map-tangent-space/read.md",
-    "public_sha256": "34c11e239abeb2fa5f2b2ab31d681d5c28fc7beb5145b1697a33a37801619255",
+    "public_sha256": "532403dd3041932f90cb2f380791832ac7da7c91a0b798bba2ba32e319fff0fa",
     "images": 17,
     "status": "archived_article",
     "related_versions": []
@@ -2941,10 +2941,10 @@
   },
   {
     "id": "2026-10-25-r1-quickselect-kth-selection",
-    "title": "只想知道第六小，为什么要把所有数排好？Quickselect 的分区选择",
+    "title": "第六短的耗时是多少？Quickselect 不用把九项排完",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-quickselect-kth-selection/read.md",
-    "public_sha256": "76c7f118077f1db1e7317ecd9a39e6e9dbc346b8694cb67ee2a31112d686b276",
+    "public_sha256": "34fab17d98835113cdccaba4082b0c04d9052feaffe744b0585730e56de9c485",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2971,10 +2971,10 @@
   },
   {
     "id": "2026-10-25-r1-srgb-linear-light",
-    "title": "sRGB 与线性光：黑白各取一半，为什么有时是128，有时是188？",
+    "title": "缩小一张黑白棋盘，为什么算出的灰色不该是 128？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-srgb-linear-light/read.md",
-    "public_sha256": "c9187ddbd85c0247c50a0d1503132c28325e6b06058749ba298e5f0d99a94e38",
+    "public_sha256": "b995b9a2d577f45816754080a5cdbbace4cb155dc3c4f9a7d86f77ecae628e5e",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -3001,10 +3001,10 @@
   },
   {
     "id": "2026-10-25-r1-sturm-real-root-count",
-    "title": "Sturm 计数：曲线没变号，区间里却有根",
+    "title": "曲线碰了横轴又弹回来，怎么证明没有漏掉这个根？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-sturm-real-root-count/read.md",
-    "public_sha256": "b14e7a4217bcd54f0f5fb1a8d7f5466a8b755f23f83a5a10e3f8589572a3b376",
+    "public_sha256": "10de8b15953c3ecf408318c2eb9bb95d35e261ad8d060f90d75a2110f06f8b5e",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -3021,20 +3021,20 @@
   },
   {
     "id": "2026-10-25-r1-wirth-recursive-descent",
-    "title": "Wirth 的递归下降：一行算式怎样长成语法树",
+    "title": "计算器凭什么先算乘法？从一个没被读走的减号说起",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-wirth-recursive-descent/read.md",
-    "public_sha256": "883a782c4505df63508744b436e71f41d1b3be02270310dd32003e5a0741939c",
+    "public_sha256": "7951301b2bcc541d321d642f20d3fb6e880b8656a788f75c16af663fc9f90d93",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-25-r1-z-transform-recurrence",
-    "title": "Z 变换：上一拍的影响写成一次乘法",
+    "title": "输入已经归零，输出怎么还在变？Z 变换里的那一格记忆",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-z-transform-recurrence/read.md",
-    "public_sha256": "f7a85b958657043d953eb797bb94ba757e9b6bf996626fd22e7ae9b56190c242",
+    "public_sha256": "c504855cdabaca604bba250a05a9ddc5ba5aab31125b6c53b186541892eae5bd",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
@@ -3121,10 +3121,10 @@
   },
   {
     "id": "2026-11-09-elevator-governor",
-    "title": "115% 的触发点：电梯怎么知道自己太快了",
+    "title": "电梯超速时，为什么安全钳夹的是导轨",
     "date": "2026-11-09",
     "path": "articles/2026-11-09-elevator-governor/read.md",
-    "public_sha256": "2e76131de76e8459fd5f29a72c77909b5ad2996af94dd36f4cf5c55cf604e47e",
+    "public_sha256": "8218efdbd0aefb6d05ac3bf505ff49a63b998e3ccf611084e1dc06979537d323",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
@@ -3151,10 +3151,10 @@
   },
   {
     "id": "2026-11-09-shazam-audio-fingerprint",
-    "title": "指纹不是旋律：Shazam 凭什么认出同一首歌",
+    "title": "Shazam 找的不是旋律，是那 46 票都指向的同一秒",
     "date": "2026-11-09",
     "path": "articles/2026-11-09-shazam-audio-fingerprint/read.md",
-    "public_sha256": "c18d53c80e0d0f4e944b13c56492e6727771b718ee94d157b031c9a4a0edfcae",
+    "public_sha256": "42685094ca83b25310a9611e767b1c2dc3c143ebc53d56ab1eeb7d191dd5ebd1",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
@@ -3201,10 +3201,10 @@
   },
   {
     "id": "2026-12-07-dynamo-read-repair",
-    "title": "三个副本，一个落后：读修复与暗示移交",
+    "title": "写入成功以后，那台没收到的机器怎么办？",
     "date": "2026-12-07",
     "path": "articles/2026-12-07-dynamo-read-repair/read.md",
-    "public_sha256": "5c5813a3fa1fb862303c0b15e9a65a4bb40d7e7a2eb37c3beb17c4572fd6944c",
+    "public_sha256": "d61a75d29d1d4b10689ea77382f0de22888027ffb4a7023f82eed4306a2cbcb2",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
@@ -3221,10 +3221,10 @@
   },
   {
     "id": "2026-12-21-white-balance",
-    "title": "为什么白纸在照片里不是白的",
+    "title": "修白了桌上的纸，为什么菜又变蓝了？",
     "date": "2026-12-21",
     "path": "articles/2026-12-21-white-balance/read.md",
-    "public_sha256": "9c6e02024adc9936af0b24f2edc97cce2a14d0fe15ea26e72129f3c5086a6708",
+    "public_sha256": "dd98094b11f956c21480bf265cd6155f01f707d749b500e34c81de01e97d52d1",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
