@@ -2441,10 +2441,10 @@
   },
   {
     "id": "2026-10-24-ambient-occlusion-visibility",
-    "title": "没有画一盏灯，墙角为什么也会变暗？从八条射线理解环境光遮蔽",
+    "title": "没有灯，球脚下的暗部从哪儿来？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-ambient-occlusion-visibility/read.md",
-    "public_sha256": "212a20f33d6bb86ef8a980143caa89ab979eacf4d4139795d261f7fda84398b4",
+    "public_sha256": "13a4c5a6d8639095a95a8dcfe14c2ad2192d069b077be86e23484a4ae34dd43e",
     "images": 14,
     "status": "archived_article",
     "related_versions": []
@@ -2571,10 +2571,10 @@
   },
   {
     "id": "2026-10-24-lyapunov-energy-certificate",
-    "title": "不把每一步都算出来，怎样知道系统最终会稳住？",
+    "title": "小车越过原点，凭什么说它快停了？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-lyapunov-energy-certificate/read.md",
-    "public_sha256": "8025a91e9fc235a21b55ab3f70f140bb92a10b2559c8bfc02edc8c3607744e80",
+    "public_sha256": "e1bc7ba346d7c3b0b084745616be29da8f455918490938841b61a0309387b826",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2591,20 +2591,20 @@
   },
   {
     "id": "2026-10-24-premultiplied-alpha-edges",
-    "title": "明明已经透明，蓝色为什么还会漏出来？把图片边缘的 alpha 算清楚",
+    "title": "红点缩放后为什么冒出紫边？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-premultiplied-alpha-edges/read.md",
-    "public_sha256": "5b9a3c712f0d53a4c517d663bd6b8e0303840e7ca963c6fea539de6a0112d060",
+    "public_sha256": "16a9fed2d474a1a02bc3f449f9ca6993e8138040b16a0248880a76af443d4271",
     "images": 14,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-24-qr-orthogonal-fitting",
-    "title": "三份读数互相打架，怎样找出最合适的一条直线？把 QR 分解拆成一次投影",
+    "title": "三份读数都想留，直线该向谁让一步？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-qr-orthogonal-fitting/read.md",
-    "public_sha256": "23c5ca906591a5e7e65ccab9cf2e7b78f55dd6d1df1ef47a233988ba76e3cdc0",
+    "public_sha256": "d18974d0fb168aa9b6856164f286cfddd31bae88d7be5a890262d94b18b7bb80",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2631,10 +2631,10 @@
   },
   {
     "id": "2026-10-24-rtg-thermoelectric-temperature",
-    "title": "RTG 没有转轴，太空里的电从哪来？",
+    "title": "旅行者号没有涡轮，怎么把罐子里的热变成电？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-rtg-thermoelectric-temperature/read.md",
-    "public_sha256": "b69c9a02c761bc1ed9eada93ee0a0999bb7539c825893701993147e25bb0e7d6",
+    "public_sha256": "d589ee139dbc0abcaee7b2cee11c409ece12ba024913f2ffd2ff053d3d246cc8",
     "images": 11,
     "status": "archived_article",
     "related_versions": []
@@ -2761,10 +2761,10 @@
   },
   {
     "id": "2026-10-25-r1-buddy-allocator-coalescing",
-    "title": "Buddy 分配器：空闲内存明明挨着，为什么还不能合并？",
+    "title": "连着空了 32 字节，为什么连 17 字节都借不到？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-buddy-allocator-coalescing/read.md",
-    "public_sha256": "0c3e41bc872ab5cf99b8c66c69819881988f0c8f6db9cd268ee3716d2e85c2b4",
+    "public_sha256": "689dd331a5aaab0bfa28dc7b3a26e10d54c0ed4ee7894cc1c8b69ccc4c60b4ce",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2784,7 +2784,7 @@
     "title": "Catmull–Rom：怎样把几个点连成平滑曲线？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-catmull-rom-interpolation/read.md",
-    "public_sha256": "68d3497c8ceb4278ee2692e441f68809b82ebd39438721faad8b93d6310e2da5",
+    "public_sha256": "0fb74f771d25ccaff58dbc73046d41efa5f91229750b8b03094a5246e1f5f2ea",
     "images": 23,
     "status": "archived_article",
     "related_versions": []
@@ -2801,10 +2801,10 @@
   },
   {
     "id": "2026-10-25-r1-chinese-remainder-reconstruction",
-    "title": "中国剩余定理：只留下几次除法的余数，怎样把原数合回来？",
+    "title": "一台程序只记得三个余数，找回的为什么既是 23，也是 128？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-chinese-remainder-reconstruction/read.md",
-    "public_sha256": "d35f8217832c76c2061cfd3233075f4c3a4631680c7b05fc0246bc77bd0dccf9",
+    "public_sha256": "b592f8263e4c0da0f78c42d0584b4dedeb4230698713716a6458550456b67a99",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
@@ -2831,10 +2831,10 @@
   },
   {
     "id": "2026-10-25-r1-electrophoretic-display",
-    "title": "关掉电，字为什么还在？电泳墨水把一页画面留在颜料的位置里",
+    "title": "电子书翻页先黑一下，为什么断电以后字却还在？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-electrophoretic-display/read.md",
-    "public_sha256": "dae623a9d97988a8f99045cc520edf138b204f07003b34ef91b946ead2428654",
+    "public_sha256": "a0baca863e2070fb7333732675a4b03e651f4f6be3f6bb5c2c96790d0f484705",
     "images": 19,
     "status": "archived_article",
     "related_versions": []
@@ -2861,10 +2861,10 @@
   },
   {
     "id": "2026-10-25-r1-fresnel-stepped-lens",
-    "title": "把一块厚透镜切成一圈圈，为什么还能聚光？Fresnel 透镜保留的是面朝哪里",
+    "title": "透镜削薄了，光为什么还能拐到焦点附近？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-fresnel-stepped-lens/read.md",
-    "public_sha256": "f6c13699c9713cd4c43347255cd7b10b01a089ad29347de85d7d46e56c8e5429",
+    "public_sha256": "faa68f1f52ce8e9d6d1134971fb90c19427836b4dbf9ad83cd366ee1bc4f6b7f",
     "images": 21,
     "status": "archived_article",
     "related_versions": []
