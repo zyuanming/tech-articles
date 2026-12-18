@@ -2381,10 +2381,10 @@
   },
   {
     "id": "2026-10-23-robin-hood-probing",
-    "title": "Robin Hood 哈希：把住得近的键请走，为什么查找反而更稳？",
+    "title": "查找还没碰到空位，为什么已经知道键不在？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-robin-hood-probing/read.md",
-    "public_sha256": "c7efbb386085cb5fd699eb02e33dd6b533dadc3557b6ce56a5b2ec9514c46287",
+    "public_sha256": "f5f31762f62e1c9537b2c178cb48a2f25b94571154e28934a7890b8cb2bc8f66",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2421,20 +2421,20 @@
   },
   {
     "id": "2026-10-23-treap-random-priorities",
-    "title": "Treap：给搜索树一副骰子，为什么反而不容易长歪？",
+    "title": "七个编号排得整整齐齐，搜索树怎么长成了一根杆？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-treap-random-priorities/read.md",
-    "public_sha256": "f45c9de97dfc86c0214e51114984423d1a5eb51bbdcbe34af59b34af9fcfd15e",
+    "public_sha256": "5bc0f080484a80d3ca4cfc1985903e1faf7b71ff6f45e8f7e8374fa56b032a0d",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-23-vector-clock-causality",
-    "title": "三个数字，为什么比一个时间戳多知道这么多？",
+    "title": "B 转发过消息，C 就一定见过 A 的那次修改吗？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-vector-clock-causality/read.md",
-    "public_sha256": "019bb5bdbb5d563da67eb6cef4b3115cb4f1e10ecd1b4f1a73aba9c646229a00",
+    "public_sha256": "4c48e1919cb77b6239a6e930c16627a0a091a5c012f68c0b7df0e92b5eb6f65b",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2461,10 +2461,10 @@
   },
   {
     "id": "2026-10-24-bwt-reversible-clustering",
-    "title": "把字母排成一团，为什么还能原样还原？BWT 的可逆重排",
+    "title": "BANANA 的顺序丢了吗？试着从七个字母里找回来",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-bwt-reversible-clustering/read.md",
-    "public_sha256": "7914b7b411a03ebdc936eaba312ef557e238f123efbd74fb7db6e4b6863a0e5b",
+    "public_sha256": "f9038b04f7c0f10ee5cb774feba0700cd68300b4088a5524c659a350015469fe",
     "images": 13,
     "status": "archived_article",
     "related_versions": []
@@ -2481,10 +2481,10 @@
   },
   {
     "id": "2026-10-24-dancing-links-exact-cover",
-    "title": "排错一个方案，怎样把所有选择原样放回？Dancing Links",
+    "title": "试错的那一包拿掉以后，怎么把清单接回去？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-dancing-links-exact-cover/read.md",
-    "public_sha256": "1e3227ab98eaf8c4817799a05f8516b14c82e3b2b6ca9c24c55964f1d3dc4548",
+    "public_sha256": "4f1c84891375c84b0271578547cc05cb75f72db10c07a32e57e33d8c69d7c06a",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2511,20 +2511,20 @@
   },
   {
     "id": "2026-10-24-discrete-event-calendar",
-    "title": "电脑模拟十分钟，为什么不必一秒一秒等？离散事件模拟的日历",
+    "title": "打印机从第 1 分钟忙到第 4 分钟，模拟器为什么可以跳过去？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-discrete-event-calendar/read.md",
-    "public_sha256": "6925ac21e1da3723c6c9add7e53c9a3cb5b96c00cff5e3a4ddd0291e15c1187e",
+    "public_sha256": "0b6c73c378dca4e485f79c8a181bc639f611bb5218d5760ef0cb9a8ad9cd45c0",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-24-dual-contouring-sharp-corners",
-    "title": "从格子里长出模型，为什么拐角容易被削掉？Dual Contouring 多问了一个方向",
+    "title": "两个交点都找对了，墙角怎么还是少了一块？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-dual-contouring-sharp-corners/read.md",
-    "public_sha256": "0cfda833ca6e71561ff3fea26486f783f4bbce8153408d66b21bffc83c61e4ef",
+    "public_sha256": "933af7c16f2d2fe94a4e8e99bbf728dafa7de05c27b52b5e73e89a474efee9f1",
     "images": 14,
     "status": "archived_article",
     "related_versions": []
@@ -2621,10 +2621,10 @@
   },
   {
     "id": "2026-10-24-resolver-angle-sensing",
-    "title": "两路线圈怎样告诉电脑：这根轴转到了哪里？",
+    "title": "电机明明停着，测角线圈为什么还在振荡？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-resolver-angle-sensing/read.md",
-    "public_sha256": "a63002ec4ef884b319717bd6197af94d6e6092afec7c1b1d9253044635bd7a79",
+    "public_sha256": "a15c0e4debc03061680b3ab545c69420cff743a26a4c56b397d51c99c2d8fa51",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2661,20 +2661,20 @@
   },
   {
     "id": "2026-10-24-simpson-three-samples",
-    "title": "辛普森公式：中间那次为什么算四份？",
+    "title": "三次量水，中间那次凭什么算四份？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-simpson-three-samples/read.md",
-    "public_sha256": "5d387984ff2c843b0e9c5e58fa84f75f47a0294a53875c7bb21c795acf1641d9",
+    "public_sha256": "779ec6c07c07c7dde46332b0b0d3ca1d384c643f049d3c7f6979c2bf9a4df43a",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-24-skip-list-express-lanes",
-    "title": "有序链表加几层捷径，怎样少走路又容易插入？",
+    "title": "找 28 不必经过 15，给链表加条快车道会怎样？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-skip-list-express-lanes/read.md",
-    "public_sha256": "b4c4721fe4394641831469f50edaaec37f78f99ae70277260cf163f2887eb27b",
+    "public_sha256": "6d6b166b8aaaeb9f56949aa6491fe961e463984251607d6c283c45fd780c2401",
     "images": 13,
     "status": "archived_article",
     "related_versions": []
