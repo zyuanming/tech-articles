@@ -3051,20 +3051,20 @@
   },
   {
     "id": "2026-10-31-font-rasterization-pixels",
-    "title": "一个像素装不下一个笔画，于是有了抗锯齿",
+    "title": "11 像素的 O，为什么一笔要占四格？",
     "date": "2026-10-31",
     "path": "articles/2026-10-31-font-rasterization-pixels/read.md",
-    "public_sha256": "ba7320b2a993c82ce0a24abb35d25bcf16dd47badd373ddbf5c6df54328b09a7",
+    "public_sha256": "3c0c42ce8424bcdc54d72abb39e9dbb8bc2f4bd0e66dcebabcb232c1833485d6",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-31-paxos-quorum-consensus",
-    "title": "两个多数派必然重叠，所以没人事先知道谁说了算",
+    "title": "三台机器都说 X，为什么后来者不能改成 Y？",
     "date": "2026-10-31",
     "path": "articles/2026-10-31-paxos-quorum-consensus/read.md",
-    "public_sha256": "26246d99edd19ea5d8a87d7d4bef69aad568a8b9c68eea6eec13bfbe368d38dc",
+    "public_sha256": "6ffff517cb118c5ce6412c051a094b112552bf73173f6cfbc7d71f224eb8f26a",
     "images": 26,
     "status": "archived_article",
     "related_versions": []
@@ -3081,10 +3081,10 @@
   },
   {
     "id": "2026-11-02-fm-synthesis-dx7",
-    "title": "DX7 的音色不是滤出来的，是推出来的",
+    "title": "DX7 没有滤波器扫旋钮，铜管般的亮音从哪来？",
     "date": "2026-11-02",
     "path": "articles/2026-11-02-fm-synthesis-dx7/read.md",
-    "public_sha256": "a7c9297263bc05d5bae9c2ed1900912da45ceda43b84226d04660f3f761b5537",
+    "public_sha256": "a2c145b4a801fbf961321a6fcc737b144096f9847e0268af09f06a41f22aab78",
     "images": 19,
     "status": "archived_article",
     "related_versions": []
@@ -3101,20 +3101,20 @@
   },
   {
     "id": "2026-11-02-lz77-sliding-window",
-    "title": "回头看一眼就能省一半：LZ77 的滑动窗口",
+    "title": "不重发那七个字节：LZ77 怎样把一句话抄回来？",
     "date": "2026-11-02",
     "path": "articles/2026-11-02-lz77-sliding-window/read.md",
-    "public_sha256": "c37284c8d13476e63999958478618b0aaa1c5636e89690e2dba8a1f828336eae",
+    "public_sha256": "10a2c13ae8e6fab7534eff3aa74997db5c649c309491f5d512aaeaa7e40a81ee",
     "images": 19,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-11-09-differential-gears",
-    "title": "转弯时两个轮子差 0.7 圈，靠什么咽下去",
+    "title": "左转外轮快，右转换一边：两根半轴怎样分工？",
     "date": "2026-11-09",
     "path": "articles/2026-11-09-differential-gears/read.md",
-    "public_sha256": "1e2f9acf61b619872d54babb7f80ba6c92c36c0dc6554227a1dd165d319faea5",
+    "public_sha256": "3b3a05837048023df79f71bfe1ff346a957a33c3fd4db44e36bfdec0206b2f34",
     "images": 17,
     "status": "archived_article",
     "related_versions": []
@@ -3131,20 +3131,20 @@
   },
   {
     "id": "2026-11-09-quartz-watch-32768",
-    "title": "为什么手表的晶振正好是 32768 赫兹",
+    "title": "手表为什么先数 32768 下，才让秒针动一下？",
     "date": "2026-11-09",
     "path": "articles/2026-11-09-quartz-watch-32768/read.md",
-    "public_sha256": "64f37b2f2d18889ff4e3d5d8e368ac27350cff310c9df2ccc544d8c1e30e228d",
+    "public_sha256": "41fa570b93aa5253eea283533d0673b6f545fdda53de9e5c954786b6af02bbc1",
     "images": 19,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-11-09-riaa-equalization",
-    "title": "先砍 19 dB，再加回来",
+    "title": "一圈黑胶里，低音为什么得先变窄？",
     "date": "2026-11-09",
     "path": "articles/2026-11-09-riaa-equalization/read.md",
-    "public_sha256": "5cda48f4f74adae946096c3538c59498009fbafd63c4fe528455d8ad0800e340",
+    "public_sha256": "45e99357fc7e042e38e3cf00f2a05bfc33c375bcf67ef76a0c7c8089d93fae6a",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
@@ -3161,20 +3161,20 @@
   },
   {
     "id": "2026-11-16-delta-sigma-one-bit",
-    "title": "一位 DAC：把声音存进密度里",
+    "title": "只有 +1 和 −1，怎么放出 0.3？",
     "date": "2026-11-16",
     "path": "articles/2026-11-16-delta-sigma-one-bit/read.md",
-    "public_sha256": "545ca20e15e9c3c8353be15ac7b245e02515ccb5a464293bfe8e1bf447d029f0",
+    "public_sha256": "9bc985835a6299933c38a33f468328b2c9f9ddf6371fc2d8adfa6cdf237140dd",
     "images": 19,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-11-16-quake-fast-inverse-sqrt",
-    "title": "魔数 0x5f3759df：把浮点当整数看",
+    "title": "把 4.0 当整数减一减，怎么会冒出 0.4831？",
     "date": "2026-11-16",
     "path": "articles/2026-11-16-quake-fast-inverse-sqrt/read.md",
-    "public_sha256": "dec920d8b25ac5dcb9d387a7d2f8c257997721122e8e0690a7ba42ec4c906c65",
+    "public_sha256": "138ddf70fcf487e714b443e4d93c9bfb52e59071a0f459282e08a31eadd101e4",
     "images": 21,
     "status": "archived_article",
     "related_versions": []
@@ -3211,10 +3211,10 @@
   },
   {
     "id": "2026-12-14-q15-fixed-point",
-    "title": "一个 16 位小数能装下多少误差",
+    "title": "输入早就归零了，滤波器为什么还剩十格？",
     "date": "2026-12-14",
     "path": "articles/2026-12-14-q15-fixed-point/read.md",
-    "public_sha256": "48cf6013e89db842d412e9c1547395f9f1f28423404920024bda4b905ad8c071",
+    "public_sha256": "a025b57da7bd13d4912196471ec847afd719e39dfe61018a6ea6a317d9527cc2",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
