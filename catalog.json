@@ -13,11 +13,11 @@
   },
   {
     "id": "2026-10-08-icecube-nobel-2026",
-    "title": "今年的诺贝尔物理学奖，为什么把我们带到南极冰下？",
+    "title": "诺贝尔奖颁给了一座冰下天文台的开拓者：它究竟在看什么？",
     "date": "2026-10-08",
     "collection": "features",
     "path": "articles/2026-10-08-icecube-nobel-2026/read.md",
-    "public_sha256": "86882b7c4eae256902f11e2791e82e0b90b708077a76127a42770ff565a7f179",
+    "public_sha256": "41f7aa44a3697d806b92c22fe294d55b94bc29fe0b754cf0e1ff73b20bef4ac7",
     "images": 3,
     "status": "archived_article",
     "related_versions": [],
@@ -91,11 +91,11 @@
   },
   {
     "id": "2026-10-08-web-open-choice",
-    "title": "万维网的起点：别让知识跟着同事一起离开",
+    "title": "同事离开了，文件还在：万维网最初想解决什么？",
     "date": "2026-10-08",
     "collection": "features",
     "path": "articles/2026-10-08-web-open-choice/read.md",
-    "public_sha256": "fba6f8b5fd520bdd18a5aa56863218a691b5a817db89ffc47154168540227e44",
+    "public_sha256": "96e71618631fc2b49f8633cf408e0940840a9070138892e088a087ac33fbebdc",
     "images": 1,
     "status": "archived_article",
     "related_versions": [],
@@ -368,11 +368,11 @@
   },
   {
     "id": "2026-10-09-quantum-randomness-beacon",
-    "title": "抽签前，连造机器的人也不知道答案：一座量子随机数工厂",
+    "title": "抽签名单都出来了，你怎么知道它真是刚抽的？",
     "date": "2026-10-09",
     "collection": "features",
     "path": "articles/2026-10-09-quantum-randomness-beacon/read.md",
-    "public_sha256": "bfb3267887312942239bcfa0b41e0e8735195cd650fdc400df848f4091660d74",
+    "public_sha256": "199b396a0ee0721b84fb368d6cc1dc8f3289f8f33ddfc83b536894dc7c76ebb0",
     "images": 5,
     "status": "archived_article",
     "related_versions": []
@@ -1449,10 +1449,10 @@
     "batch": "student-exploration-30",
     "status": "archived_article",
     "related_versions": [],
-    "title": "计划了三步，为什么只走一步？MPC 怎样给未来留一条退路",
+    "title": "小车还能加速，为什么控制器不让？从三拍计划看懂 MPC",
     "date": "2026-10-12",
     "path": "articles/2026-10-12-mpc-plan-then-replan/read.md",
-    "public_sha256": "0cc32fd70b8e69c3c967dc42a35eff6b2407d93ae3b4e5d6e0be32f826946e90",
+    "public_sha256": "03f10cc007bcd7b39553270d61dbb1effc69fec9bbd250cb88d641875a8a044f",
     "images": 24
   },
   {
@@ -1704,10 +1704,10 @@
   },
   {
     "id": "2026-10-13-elf-symbol-relocation",
-    "title": "代码分开编译，函数地址最后是谁填上的？",
+    "title": "函数还没搬进来，编译器怎么先写一条调用？",
     "date": "2026-10-13",
     "path": "articles/2026-10-13-elf-symbol-relocation/read.md",
-    "public_sha256": "76b6e485177785463b9e3a41a2f2c013cc4ed7e63b7326d22a93e78a012d98d1",
+    "public_sha256": "cdb48d3f730e0328cced5f9d232f2a6cb420ea4e91f0798aa5c16ced0e3c07d1",
     "images": 18,
     "status": "archived_article",
     "related_versions": [],
@@ -1974,10 +1974,10 @@
   },
   {
     "id": "2026-10-15-abstract-interpretation-array-bounds",
-    "title": "不运行程序，怎样证明数组下标不会越界？",
+    "title": "第九个格子没有建出来，检查器怎么知道你不会走进去？",
     "date": "2026-10-15",
     "path": "articles/2026-10-15-abstract-interpretation-array-bounds/read.md",
-    "public_sha256": "2853461f10f2cad31e65b50337a9cef586a1df6030a22f9766a34ac429f3440a",
+    "public_sha256": "902fff713c13fec8745b1ecf7d76e52a78282db3d383d6eb3a08096d75bfdc01",
     "images": 14,
     "status": "archived_article",
     "related_versions": [],
@@ -2451,10 +2451,10 @@
   },
   {
     "id": "2026-10-24-bang-bang-braking-switch",
-    "title": "油门踩到底，什么时候该换成刹车？一次最短时间控制的手算",
+    "title": "4 米处得停稳：小车什么时候该换成刹车？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-bang-bang-braking-switch/read.md",
-    "public_sha256": "19efbf273243d1dd9a903a51a422e63ff04a5e1b90976e60ed1fb3156a4de6a9",
+    "public_sha256": "2b9bb212c87b572393e7b6b316a6d7abc25d471cde8d4c1fd4dddfd698b63ebc",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2611,10 +2611,10 @@
   },
   {
     "id": "2026-10-24-reaction-diffusion-patterns",
-    "title": "反应扩散：均匀的起点怎么长出斑纹？",
+    "title": "方格只认识四个邻居，怎么合伙画出一座迷宫？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-reaction-diffusion-patterns/read.md",
-    "public_sha256": "ff03e7fdeea484aef7196a32aaf1cd0f8ed01ccb7fd1ae10316fcb05177ec6db",
+    "public_sha256": "f15749857b429dbcd0f39a514fb9b613d0857c62fe59b800e0dbb5247ca4bd90",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
@@ -2751,10 +2751,10 @@
   },
   {
     "id": "2026-10-25-r1-babbage-finite-differences",
-    "title": "Babbage 差分机：数表怎样只用加法算出来？",
+    "title": "巴贝奇的差分机：算出 73 之后，下一行只做加法",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-babbage-finite-differences/read.md",
-    "public_sha256": "0586dd4ce3de6bc34e7cb44d00240e77d086255bf4e6c856d93a29c9509d048e",
+    "public_sha256": "e30f4ba31c4949241af662f15d5906dab31b94c82cbb94287827d3b8f518677a",
     "images": 11,
     "status": "archived_article",
     "related_versions": []
@@ -3231,10 +3231,10 @@
   },
   {
     "id": "2026-12-28-usb-c-power-delivery",
-    "title": "两根线怎么谈出 240 W",
+    "title": "USB-C 插上以后，谁同意把电压升上去？",
     "date": "2026-12-28",
     "path": "articles/2026-12-28-usb-c-power-delivery/read.md",
-    "public_sha256": "98e8f59b6065bb21140300e2bbc4961566b4f3c9df7f2d5f8ebcb3c5611b561e",
+    "public_sha256": "1d40faf2bfcc166ee644e818e35ae7fb965362ff3d9a35e9b82df7b60d161b4d",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
