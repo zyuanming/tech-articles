@@ -497,11 +497,11 @@
   },
   {
     "id": "2026-10-10-fast-bullets-thin-walls",
-    "title": "0.02 秒一步，子弹为什么会穿过一堵墙？",
+    "title": "游戏小球怎么跑到墙后去了？碰撞发生在两次检查之间",
     "date": "2026-10-10",
     "collection": "computing-explorations",
     "path": "articles/2026-10-10-fast-bullets-thin-walls/read.md",
-    "public_sha256": "27f378c037d71de4aa892180b35765601574ed212ca6e52dc027683884a826e5",
+    "public_sha256": "a8fb2636117964ba6c5b7ed1e2af4b663e98c22e9f89c3b47343dcc79e1f01cd",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -2471,11 +2471,11 @@
   },
   {
     "id": "2026-10-24-capability-authority-paths",
-    "title": "一个文件名，怎么借走了服务的权限？从“混淆代理人”理解能力安全",
+    "title": "缩一张照片，为什么转换器不该拿到账本的钥匙？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-capability-authority-paths/read.md",
-    "public_sha256": "cb3673b3a63cefcc75404b554ed4d803f8cd4c6da65ab2e8c8c60ff2ce8b11ba",
-    "images": 12,
+    "public_sha256": "8c1572b217781caaff511bd9c0e3b955cf6fc32da1c09fabb1bf4008fa89dd1b",
+    "images": 11,
     "status": "archived_article",
     "related_versions": []
   },
@@ -2681,10 +2681,10 @@
   },
   {
     "id": "2026-10-24-sonar-delay-beamforming",
-    "title": "声呐怎样“朝一个方向听”：把四条录音错开，再对齐",
+    "title": "测深船没有转头，为什么能分清回声来自哪一边？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-sonar-delay-beamforming/read.md",
-    "public_sha256": "6bb8e05143c046ea12ca7a3bf818fff64c5b5400dc6b7bdba1a041d88ca95f99",
+    "public_sha256": "79d56299c6d2c2fe23cc733b567cad4a480ee01a167d06362b09258c736d19b7",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2701,11 +2701,11 @@
   },
   {
     "id": "2026-10-24-thompson-trusting-compiler",
-    "title": "Thompson：源码干净，程序为什么还会变？",
+    "title": "源码没问题，怎么知道手里这份编译器真是它编出来的？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-thompson-trusting-compiler/read.md",
-    "public_sha256": "92aaba6a7afa7e29e810cddb08794189f8b6a32d5462be08927458445c0f3631",
-    "images": 13,
+    "public_sha256": "3d78c03a4d25db35d6d69a3c4bd1624e1a7fd9c3ba79a5b6e7797afd3553e36f",
+    "images": 11,
     "status": "archived_article",
     "related_versions": []
   },
@@ -3091,11 +3091,11 @@
   },
   {
     "id": "2026-11-02-frequency-hopping-lamarr",
-    "title": "88 个频点：一张纸卷怎样让干扰机追不上",
+    "title": "海蒂·拉玛和乔治·安泰尔：为什么一张钢琴纸卷会出现在无线电史里？",
     "date": "2026-11-02",
     "path": "articles/2026-11-02-frequency-hopping-lamarr/read.md",
-    "public_sha256": "86928314c790fd8c216d05e21be82953bd64dc6aea253bc8fb27fc831e2c467e",
-    "images": 19,
+    "public_sha256": "719f03d38935fc896172c802d6194ab6b439fda486005fa8e40f4a4222d42c00",
+    "images": 3,
     "status": "archived_article",
     "related_versions": []
   },
@@ -3181,11 +3181,11 @@
   },
   {
     "id": "2026-11-23-crc32-error-detection",
-    "title": "CRC-32：32 位为什么刚好够用",
+    "title": "Hello! 变成 eHllo!，网卡为什么有机会看出来？",
     "date": "2026-11-23",
     "path": "articles/2026-11-23-crc32-error-detection/read.md",
-    "public_sha256": "2df698166e7e9f6f0c721a4f85ba9d2d999c6d0c10f03bee1fb23d75bc83f608",
-    "images": 20,
+    "public_sha256": "92ecdf03cae2485472d0ba0b4d9248ae92cdf084252f2365ee5c2b9c6ac0a4ef",
+    "images": 17,
     "status": "archived_article",
     "related_versions": []
   },
@@ -3241,11 +3241,11 @@
   },
   {
     "id": "2027-01-04-branch-prediction",
-    "title": "一条 if 值多少拍",
+    "title": "循环快结束时，CPU 为什么总容易猜错？",
     "date": "2027-01-04",
     "path": "articles/2027-01-04-branch-prediction/read.md",
-    "public_sha256": "36b5c99bc1b942ef15c4d6abc81b77d356f2d202c89e8ccbd5ff248efd9f0894",
-    "images": 19,
+    "public_sha256": "65705e0b5748eae2307a232881388bc918bf17ba119b739cf24e0ff30b3a2317",
+    "images": 18,
     "status": "archived_article",
     "related_versions": []
   },
@@ -3281,11 +3281,11 @@
   },
   {
     "id": "2027-02-01-regex-backtracking",
-    "title": "一条正则，怎么把 CPU 吃光",
+    "title": "为什么正则越想证明「不匹配」，反而越可能拖住自己？",
     "date": "2027-02-01",
     "path": "articles/2027-02-01-regex-backtracking/read.md",
-    "public_sha256": "f292848634348769b416cfcba42fc52ad8d4c391c2a39fdd99cda4f0e7241797",
-    "images": 19,
+    "public_sha256": "acaf1784d65e2c200dd2a8f0ee958f10769da3912ec2b2b40b4a398ebe043466",
+    "images": 8,
     "status": "archived_article",
     "related_versions": []
   },
