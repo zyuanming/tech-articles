@@ -22,3 +22,11 @@
 - https://science.nasa.gov/resource/voyagers-radioisotope-thermoelectric-generator-rtg-2/
 - https://www.nasa.gov/nasa-brand-center/images-and-media/
 - https://www.jpl.nasa.gov/jpl-image-use-policy/
+- https://science.nasa.gov/blogs/voyager/2026/10/29/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/ （确认九月初完成节电切换）
+- https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/ （恢复工程数据回传；该公告时科学数据仍未回传）
+
+## 核查与编辑记录
+
+初稿的资料核查日期为 2026 年 10 月 8 日。改写补入 NASA 同年 10 月 29 日和 12 月 10 日两次公告；图中的仪器配置仍对应 4 至 8 月的公开记录，不是实时回传状态。
+
+初稿的资料研究、写作和图表制作使用了 AI 辅助，由文章作者承担解释责任；本文不代表 NASA 的审阅或立场。

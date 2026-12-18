@@ -84,7 +84,7 @@
     "date": "2026-10-08",
     "collection": "features",
     "path": "articles/2026-10-08-voyager-power-budget/read.md",
-    "public_sha256": "4d44ee30b062ded7ef93ec64e484f0cfaf7975e11500446684d132fba0bdacb3",
+    "public_sha256": "57c64ab09358d0e700ba3249c41c1ad96f4fc20bcd81420588f1a13fd73f5fb8",
     "images": 4,
     "status": "archived_article",
     "related_versions": []
@@ -2301,10 +2301,10 @@
   },
   {
     "id": "2026-10-23-karatsuba-three-products",
-    "title": "乘法拆小以后，为什么反而少算了一次？",
+    "title": "1234×5678 不必做四次小乘法",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-karatsuba-three-products/read.md",
-    "public_sha256": "e69699cb54762c3977b79dd5b71b2afedfd430590cc5c89ce4eaf69e8bdc0ffb",
+    "public_sha256": "f4853f6b90aa6a05bac760b68a6a2b56799e4e49fe734e49af08cba99018a4de",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2331,30 +2331,30 @@
   },
   {
     "id": "2026-10-23-newton-root-finding",
-    "title": "切线明明指向答案，牛顿法为什么还会绕圈？",
+    "title": "两个数来回跳：牛顿法为什么找不到根？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-newton-root-finding/read.md",
-    "public_sha256": "d002c2052235c7a68e87b06d59faf5cdad09f5958cf2efabbe2196d8d77cc6bb",
+    "public_sha256": "bd5af3098daa8ce34d90fe07b838b7a566d6b949d2db2ab684bc59cb3065340b",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-23-perspective-depth-buffer",
-    "title": "一块屏幕位置，为什么只记一个深度？从遮挡到 Z-fighting",
+    "title": "两张三角形互相挡着，显卡该先画哪一张？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-perspective-depth-buffer/read.md",
-    "public_sha256": "0767a927fbe8fb2b676d91dd7d33c8758d4bb53705540632fc11c70894d876dc",
+    "public_sha256": "0b7aa3c79d110508add6e44669c26132b31dda3aee9da82e29209765919adce9",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-23-poisson-disk-sampling",
-    "title": "泊松圆盘采样：随机撒点，怎样不挤成一团？",
+    "title": "随机种 49 棵树，为什么有一边总挤成一团？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-poisson-disk-sampling/read.md",
-    "public_sha256": "a80c3e41903ea7663f1bce56cd72a2a101ee1615881be0a6204990ebde6475b2",
+    "public_sha256": "0fadaf7b883b985ae9788ff78c18344d9dd31c13a324852dfd01d4ec72f1c89c",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2391,20 +2391,20 @@
   },
   {
     "id": "2026-10-23-seam-carving-paths",
-    "title": "把图片缩窄，却不把所有东西一起压扁：沿着一条像素缝，走进动态规划",
+    "title": "横图塞不下，能不能只删两个人之间的空地？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-seam-carving-paths/read.md",
-    "public_sha256": "4b0ff37c37b3d0e83153538a3a759c7c84df2628dff249f3599f705ef599f1dd",
+    "public_sha256": "cfb759a479d9cf018768e4238d37c12251514b24249e0f707b0622391e09ffeb",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-23-svd-low-rank",
-    "title": "一张矩阵，怎样拆成一层层有用的结构？从方格到奇异值分解",
+    "title": "保住 94% 的平方量，怎么还是看丢了小亮块？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-svd-low-rank/read.md",
-    "public_sha256": "c86c142af541885a03f0e97e2f3e8cb88177a7bf9f2a081b94708cdf8d0bd492",
+    "public_sha256": "9edb593dfffa5f74030d7cb17fe4b8b8cc4baf6a3e9776ffd8e623c5ce9acef9",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2541,10 +2541,10 @@
   },
   {
     "id": "2026-10-24-interval-arithmetic-enclosures",
-    "title": "算不出一个准数，能不能保证答案没有跑出这两条边？",
+    "title": "长宽都没量准，一块板的面积还能怎么算？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-interval-arithmetic-enclosures/read.md",
-    "public_sha256": "2a5671920be49e824b125e262175f70f53aa4b8f5fd94f370df96cc510c49c80",
+    "public_sha256": "3d014fbb66ead2afba928e481d343ddcac689bdddcd709fcd08cd67a74c2046e",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2581,10 +2581,10 @@
   },
   {
     "id": "2026-10-24-majority-vote-cancellation",
-    "title": "只记一个名字，怎样找出过半的那一个？",
+    "title": "最后只剩三张 A，怎么知道原来是谁过半？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-majority-vote-cancellation/read.md",
-    "public_sha256": "e300a162ed6a1d32b1f1bc317470a1a4e32a0b32372f6faac7133c852fa8f641",
+    "public_sha256": "ffe39380613c912e7aebf2ec623f726128002dc89b38bc7556badf5f94df761b",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2711,20 +2711,20 @@
   },
   {
     "id": "2026-10-24-webb-segments-phase-alignment",
-    "title": "韦布望远镜：十八块镜子怎样调成一面？",
+    "title": "韦布只瞄准一颗星，最初为什么看见十八颗？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-webb-segments-phase-alignment/read.md",
-    "public_sha256": "be14f7d96deed3c5b5e5952ab0e011c002518e2c6c2e49151e1e2ca1009feca4",
+    "public_sha256": "1639278ad90c69b2591b9b8f54d362010653cf2a33bb575eeca2e888e7cda6d0",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-24-wilkes-microprogram-control",
-    "title": "Wilkes：一条加法指令谁来拨开关？",
+    "title": "一条 ADD 指令，计算机为什么要读两张表？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-wilkes-microprogram-control/read.md",
-    "public_sha256": "7a6df7b815a773ea12c43604c6efc8b2032ce2bbc214292954b94ac217b105a7",
+    "public_sha256": "25da3e7df734d039f0515398f0f1847e2e9e4453d17de753ef7ceb68759637dc",
     "images": 13,
     "status": "archived_article",
     "related_versions": []

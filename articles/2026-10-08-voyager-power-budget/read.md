@@ -56,3 +56,5 @@
 - [Suzanne Dodd 的 2022 年访谈](https://www.nasa.gov/podcasts/small-steps-giant-leaps/small-steps-giant-leaps-episode-98-voyager/)、[RTG 工作原理资料](https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/power-radioisotope-thermoelectric-generators/)。
 - 旅行者号概念图：NASA/JPL-Caltech，见 8 月 4 日公告。RTG 照片：NASA/JPL-Caltech，见[硬件图片页](https://science.nasa.gov/resource/voyagers-radioisotope-thermoelectric-generator-rtg-2/)。Courtesy NASA/JPL-Caltech；按 [NASA 媒体使用指南](https://www.nasa.gov/nasa-brand-center/images-and-media/)与 [JPL 图片使用政策](https://www.jpl.nasa.gov/jpl-image-use-policy/)用于新闻与知识说明，不表示 NASA、JPL 或 Caltech 对本文的认可。
 - 电力关系图和仪器对照图为本文绘制；关系图没有使用遥测数据。
+
+[资料核查与图片许可](sources.md)
