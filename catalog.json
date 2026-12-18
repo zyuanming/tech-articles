@@ -300,11 +300,11 @@
   },
   {
     "id": "2026-10-09-life-rules-growing-machines",
-    "title": "四条规则，怎么在方格纸上造出一台计算机？",
+    "title": "康威生命游戏：没有一步写着「往前走」，五个格子怎么自己过了街？",
     "date": "2026-10-09",
     "collection": "visual-stories",
     "path": "articles/2026-10-09-life-rules-growing-machines/read.md",
-    "public_sha256": "8587c794fd7bdcf78486cde9dd602c53b24d0441e250f13eee69366f3acc0338",
+    "public_sha256": "2965cf7abe19c7ab824cbcadd6deb17722e3802287a952224cc33d1743e231e0",
     "images": 16,
     "status": "archived_article",
     "related_versions": [
@@ -633,11 +633,11 @@
   },
   {
     "id": "2026-10-10-merkle-git-history",
-    "title": "Merkle 树：一个短编号牵动整部 Git 历史",
+    "title": "README 改了一个字，为什么 Git 连提交编号也换了？",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-merkle-git-history/read.md",
-    "public_sha256": "f795a71ca901b21f7c9e24164bcd96455f95ca6e8deae4b84102b0b1127fff60",
+    "public_sha256": "52e806bdb6d295323802ff1406518750274b6ba9db91b89ad20226e34f34f396",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
@@ -2191,10 +2191,10 @@
   },
   {
     "id": "2026-10-23-ccd-inverse-kinematics",
-    "title": "手够不到那个点，为什么不让关节一个个试？",
+    "title": "动画里的手明明够得到星星，为什么一个关节都不肯动？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-ccd-inverse-kinematics/read.md",
-    "public_sha256": "d3d7edbc3c81f6b3f6753e68806076e99ebdaafbf2f2445eb9c8ebb57f66a1ca",
+    "public_sha256": "95cc4ea4f5ceb0399106296831b328f9faafd474e621a62c2320dbc40786c332",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2251,10 +2251,10 @@
   },
   {
     "id": "2026-10-23-fencing-stale-writers",
-    "title": "旧领导者醒了，为什么不能让它继续写？租约与栅栏令牌",
+    "title": "旧消息晚到一步，把 20 改回了 10：租约为什么没拦住？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-fencing-stale-writers/read.md",
-    "public_sha256": "e7a2ea694761960895d55a3c4f6da01952584096a956ea9cc9239ab21087d87c",
+    "public_sha256": "b98f1f1fb1619e6afcc8facf4dfbc49a96360241cb322779c777581c2dfae6d5",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2361,10 +2361,10 @@
   },
   {
     "id": "2026-10-23-quaternion-rotation-steps",
-    "title": "四元数旋转：相机抬到头顶，为什么两个旋钮突然像同一个？",
+    "title": "镜头抬到正上方，为什么两个旋钮只管得了同一件事？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-quaternion-rotation-steps/read.md",
-    "public_sha256": "1c934113ab18d9d1db5ebc7960a42e698f9fe278ead01ec08da41a98ad870a25",
+    "public_sha256": "2c162761b7188bfa1f50e7dfb10510e1c04a40328f52b5d669ca86dd497255d1",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
@@ -2641,10 +2641,10 @@
   },
   {
     "id": "2026-10-24-seqlock-consistent-copy",
-    "title": "序列锁：两个正确的数为什么拼错了？",
+    "title": "x 和 y 都读对了，为什么这份坐标不能用？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-seqlock-consistent-copy/read.md",
-    "public_sha256": "d356f7a9e9d91b76dd3645056ac6a0f174cf9823ee08592939f17c2d74620cb1",
+    "public_sha256": "a5a737309d0c6ec0be658d9df9b13639a8b11a9ea8888b56bb83ff122caf6bf3",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2731,10 +2731,10 @@
   },
   {
     "id": "2026-10-24-work-stealing-deques",
-    "title": "任务窃取：CPU 闲下来为什么去偷活？",
+    "title": "乙已经做完了，为什么还要一直等甲？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-work-stealing-deques/read.md",
-    "public_sha256": "bd802122260ac3c59387ed596226fffb0c8cd36a42d020b7110244160a1be9e9",
+    "public_sha256": "d4986346824f0bea0e31cddc28537c771320e83fc67053bddee288c151afbea2",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2791,10 +2791,10 @@
   },
   {
     "id": "2026-10-25-r1-chebyshev-equiripple",
-    "title": "Chebyshev 等波纹：误差为何一上一下？",
+    "title": "想把最坏误差再压低一点，为什么三次式做不到？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-chebyshev-equiripple/read.md",
-    "public_sha256": "8620a5c36ed73863fbd40251504914cfa5f689521ba68247e3e1ebb60a614303",
+    "public_sha256": "9801973650da29ad92091cdacf1971e9d67fd2b9128ca91fd6442ed2947da72d",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
@@ -2901,10 +2901,10 @@
   },
   {
     "id": "2026-10-25-r1-multiple-importance-sampling",
-    "title": "多重重要性采样：两种抽样办法各有盲区，怎样合起来减少噪点？",
+    "title": "同样抽 32 个光照样本，为什么换一种抽法就少了亮点？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-multiple-importance-sampling/read.md",
-    "public_sha256": "54e7b8b7838ae13b3d350a57fe6fe247745f29333be965374179889072ed2d9e",
+    "public_sha256": "659eccf25361e708f0b6a67dd2daaccd6d36c201515afdadce0f03340c7e1aab",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
@@ -2991,10 +2991,10 @@
   },
   {
     "id": "2026-10-25-r1-stencil-shadow-volumes",
-    "title": "模板阴影体：不画一块黑贴纸，怎样用“进入和退出”找出阴影？",
+    "title": "盒子的阴影，为什么相机一走进去就算反了？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-stencil-shadow-volumes/read.md",
-    "public_sha256": "3576c1ab12287d7bf04611da1ba423fa64548371201dc891d9cc80abaae10d37",
+    "public_sha256": "87d2056d494b1891c91f71ad6bb32a8fded3767de59214fe1f4b9489c92d4537",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
