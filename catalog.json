@@ -195,11 +195,11 @@
   },
   {
     "id": "2026-10-09-doom-bsp-visibility",
-    "title": "《Doom》怎样少画一堵墙：把空间切成一棵树",
+    "title": "《Doom》拐角后的墙，为什么可以连看都不看？",
     "date": "2026-10-09",
     "collection": "explainers",
     "path": "articles/2026-10-09-doom-bsp-visibility/read.md",
-    "public_sha256": "cd334c5020338a5eaae911ee424c7b280ddf41b6d93e27317849f12f0b4cf31c",
+    "public_sha256": "8b551d03942d41e623c633ab58c0a7bf3d00e2a9cfe7db8afeb8ec70bf911902",
     "images": 7,
     "status": "archived_article",
     "related_versions": [
@@ -484,11 +484,11 @@
   },
   {
     "id": "2026-10-10-doom-bsp-world",
-    "title": "Doom 怎样组织世界：先把地图切开，再决定看哪里",
+    "title": "《Doom》的地图怎么切？拿一张方格纸建一棵 BSP 树",
     "date": "2026-10-10",
     "collection": "technology-history-explorations",
     "path": "articles/2026-10-10-doom-bsp-world/read.md",
-    "public_sha256": "0e351f174bc9525c4579fd8eae83c739eaa5f1339b8b216f928c7d0eb1f0755d",
+    "public_sha256": "125ca4f969e14cc3a3e1f46c3f0b5c5e8fddabf726ae41dc7ec707029183ab16",
     "images": 8,
     "status": "archived_article",
     "related_versions": [
@@ -2144,7 +2144,7 @@
     "title": "明明又是 A，为什么这次比较不算数？把 ABA 问题放慢到六步",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-aba-reused-address/read.md",
-    "public_sha256": "8cf64019310579196056bd87e63c3e7258e973a3f4479593f00886d3bba3b06f",
+    "public_sha256": "b9dd3aca832265b82fd5248b241884f22a6632d25b4385c815bf82d3a8fc58c3",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2261,10 +2261,10 @@
   },
   {
     "id": "2026-10-23-hazard-pointer-reclamation",
-    "title": "节点已经删掉，为什么还不能free？用一台小状态机拆开Hazard Pointers",
+    "title": "节点已经删掉，为什么还不能 free？把 Hazard Pointers 拆成五步",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-hazard-pointer-reclamation/read.md",
-    "public_sha256": "db0bc535506e2ff46fec17d5e7c5f1331a81b557042c40ebd9a9cb13b4dd5258",
+    "public_sha256": "baa6fc31771e81cae4e2ae66cbd1a5f2aa3f035a6a0a0b309fb3e4bf23b85b52",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2501,10 +2501,10 @@
   },
   {
     "id": "2026-10-24-dijkstra-weakest-precondition",
-    "title": "想让程序最后得到对的结果，最开始必须满足什么？跟 Dijkstra 倒着想一次",
+    "title": "程序要交出至少 11，输入最低能是多少？跟 Dijkstra 从末尾算起",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-dijkstra-weakest-precondition/read.md",
-    "public_sha256": "e37462cbdf0c0db9959148fa671fc62699672cf325da6f72b23df944745348a4",
+    "public_sha256": "469bde37bb54899093e89921d5a23451eed72fbbf3a186edad804fb6cf7857a2",
     "images": 13,
     "status": "archived_article",
     "related_versions": []
@@ -2694,7 +2694,7 @@
     "title": "终止检测：都说闲了，任务为什么没结束？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-termination-dependency-tree/read.md",
-    "public_sha256": "c4aed72b2d1ad71d06976a35911e0ce177ff0d339b812f1a04215990252b769c",
+    "public_sha256": "b46db1a8b9e754c483a50403ba120f7822521632681aa0d350728e3c55165168",
     "images": 12,
     "status": "archived_article",
     "related_versions": []
@@ -2774,7 +2774,7 @@
     "title": "拜占庭口信：有人说谎，还能达成一致吗？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-byzantine-oral-messages/read.md",
-    "public_sha256": "d379e3d23613f1f4f1696c02d3245bdd5c1fc0a7248732b4c69e896e47448301",
+    "public_sha256": "59c5621b2167255770a137a71f4b2a231f907dea6edc9239fc7c6e67ddc04a68",
     "images": 17,
     "status": "archived_article",
     "related_versions": []
@@ -2841,10 +2841,10 @@
   },
   {
     "id": "2026-10-25-r1-epoll-readiness-draining",
-    "title": "epoll 已经说“可读”，为什么程序还会等住？从六个字节看懂就绪与排空",
+    "title": "epoll 提醒你可读，可没答应再提醒一次",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-epoll-readiness-draining/read.md",
-    "public_sha256": "3f33351b5e78fc7e2bb85423995ea7b57b59ccdb25a6528631dd16ca41d29d9a",
+    "public_sha256": "0a24bdf1730223cd8184b9f702ec99a0249e38e73b74e97344fb25f0252bd1de",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
@@ -2924,7 +2924,7 @@
     "title": "PID 积分饱和：加热已经到顶，为什么降了目标还不肯停？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-pid-integrator-windup/read.md",
-    "public_sha256": "aa961b5f7825248b9b445b55a532c3b04d8f4589485101c2855c7be4827a95ae",
+    "public_sha256": "e6f845c54ced9abfa1a025e102d57c27dd0b97fe5a703966219dd21b93586365",
     "images": 25,
     "status": "archived_article",
     "related_versions": []
@@ -3071,10 +3071,10 @@
   },
   {
     "id": "2026-11-02-ethernet-collision-backoff",
-    "title": "一根线上几台机器，怎么决定谁先说",
+    "title": "打印机和几十台电脑共用一根线，谁先开口？",
     "date": "2026-11-02",
     "path": "articles/2026-11-02-ethernet-collision-backoff/read.md",
-    "public_sha256": "4fb7cca8774fe38d7ff3046c247245ecdbff6acafebd05a6b4fc318799d6b864",
+    "public_sha256": "785af81b6ccc58014d24e9a7552a38ebbeff89e24a75cdb577a58c37a430dfa4",
     "images": 22,
     "status": "archived_article",
     "related_versions": []
