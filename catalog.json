@@ -2284,17 +2284,17 @@
     "title": "只改一行，为什么又构建一遍？把增量构建拆成可检查的计算",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-incremental-build-dependencies/read.md",
-    "public_sha256": "f2657cfcb1e26231e5c1de1cd45ec979bb2658bc83cb77fb803320c98ffca07e",
+    "public_sha256": "bfd047d6ed33db1ecb71a6fbeba14ca22b266ef6d34e42036eb0d742ada6f821",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
   },
   {
     "id": "2026-10-23-iterative-deepening-search",
-    "title": "迭代加深搜索：为什么宁愿重走几遍，也不把路全记下来？",
+    "title": "出口明明离起点两步，为什么要从头找三遍？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-iterative-deepening-search/read.md",
-    "public_sha256": "7510869656424fc590cc7fd43feff65b44ff2e38fcd23e0c201d730a819ff9c6",
+    "public_sha256": "fdefa2cc10e354b079a73b78be154f3c664b981d0c2bbcf9a05a09e3e86ed84e",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2371,10 +2371,10 @@
   },
   {
     "id": "2026-10-23-raster-edge-functions",
-    "title": "三角形里究竟哪些像素？从三个边测试到“这条边归谁”",
+    "title": "一个方块切成两片，对角线上的像素算谁的？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-raster-edge-functions/read.md",
-    "public_sha256": "bdfb5fb2afefc7c4ede5a59ca65e9beff55d777239ba9fec802011da6079fdfe",
+    "public_sha256": "b39d2760a9467c23ea783256ab312fb2e2cacf0a4ae3cbcefba979fa2b014e14",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2411,10 +2411,10 @@
   },
   {
     "id": "2026-10-23-sweep-line-events",
-    "title": "扫描线：一万个时间段，怎样找到最拥挤的那一刻？",
+    "title": "两个人同一分钟进出，屋里到底有几个人？",
     "date": "2026-10-23",
     "path": "articles/2026-10-23-sweep-line-events/read.md",
-    "public_sha256": "cecb8039cc28636f5c22df6bc84bce6c97baed943cd017a47befd48a5b79ce4d",
+    "public_sha256": "3c868ca325c42110336c51e5651825824107f5ce935317bb53abe18fc919ab64",
     "images": 16,
     "status": "archived_article",
     "related_versions": []
@@ -2491,10 +2491,10 @@
   },
   {
     "id": "2026-10-24-dda-voxel-traversal",
-    "title": "鼠标指向哪块石头？让射线沿着格子边界走，为什么不会跳过去",
+    "title": "准星瞄着石头，程序为什么要追着格线走？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-dda-voxel-traversal/read.md",
-    "public_sha256": "47193483ff55658e4e249e76740bf35016c0c41382f0cb6569c7c537c28c3cba",
+    "public_sha256": "d47d57ae5c30471275d800795e22ba5f06cdf64ebb38410c7aefc8347250623d",
     "images": 14,
     "status": "archived_article",
     "related_versions": []
@@ -2531,10 +2531,10 @@
   },
   {
     "id": "2026-10-24-hyperloglog-distinct-count",
-    "title": "不记住每个人，怎样估计到底来了多少人？",
+    "title": "来了一百万次，到底有多少个不同访客？",
     "date": "2026-10-24",
     "path": "articles/2026-10-24-hyperloglog-distinct-count/read.md",
-    "public_sha256": "d8ac1e1ab295c56bef20d9c0580d2f08059ea177ae1ccf059969b89cda3487fd",
+    "public_sha256": "9864241813c1159b0e623dd394165b56e2a8cfac5f6d9fbc21aeae30c925a61a",
     "images": 14,
     "status": "archived_article",
     "related_versions": []
@@ -2811,10 +2811,10 @@
   },
   {
     "id": "2026-10-25-r1-cobs-zero-byte-framing",
-    "title": "数据里也有 00，怎样用 00 给包划边界？把 COBS 逐字节走一遍",
+    "title": "读数里有四个零，为什么还能用零给数据包收尾？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-cobs-zero-byte-framing/read.md",
-    "public_sha256": "1b89b1cd335179ae348eeca64513c32c9c843fb50d23be09902c2fd046d5bd5a",
+    "public_sha256": "b8edac6b7d3d9217c189a83a0d6e83c0b98754f2711292a962d3d63cdf1c3226",
     "images": 18,
     "status": "archived_article",
     "related_versions": []
@@ -2851,10 +2851,10 @@
   },
   {
     "id": "2026-10-25-r1-external-merge-sort",
-    "title": "外部归并排序：文件比内存大，怎样一块一块排成全局有序？",
+    "title": "文件装不进内存，最后一条记录怎么排到第一？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-external-merge-sort/read.md",
-    "public_sha256": "296475e43543bd5107cb9be2634b9fdd33ee8314ecb90325d4c09cbf64e225c9",
+    "public_sha256": "e18bc1b3b2de4f82e38a9198274196dc4f05ba6f351ccd0621c9741977ae1123",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
@@ -2871,10 +2871,10 @@
   },
   {
     "id": "2026-10-25-r1-hoare-csp-rendezvous",
-    "title": "发送已经开始，为什么还没完成？从 Hoare CSP 看两个进程怎样会合",
+    "title": "两边都在发，为什么谁也收不到？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-hoare-csp-rendezvous/read.md",
-    "public_sha256": "596c52cf34eb7d594ac47b3309973c4d33f3cd181d9cc05134d972b188b853fc",
+    "public_sha256": "5e3b7f5cbf6711ab0f6684a0a56635ad802b094ac2512d837095c140cdd2fc2f",
     "images": 11,
     "status": "archived_article",
     "related_versions": []
@@ -2891,10 +2891,10 @@
   },
   {
     "id": "2026-10-25-r1-mccarthy-lisp-evaluator",
-    "title": "一张表怎样成为程序？沿着 McCarthy 的 Lisp 求值器走完一次递归",
+    "title": "括号里的表，怎么一步一步算成了 a？",
     "date": "2026-10-25",
     "path": "articles/2026-10-25-r1-mccarthy-lisp-evaluator/read.md",
-    "public_sha256": "2d83bc1b4ee806199c27757bf82eaf8598293d4a2ec74967d8a9864c9bfeb23e",
+    "public_sha256": "076ed3e573b77aa173207e683751d240079f023e20e5ed750b9a851268c9031d",
     "images": 15,
     "status": "archived_article",
     "related_versions": []
