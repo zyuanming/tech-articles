@@ -1,4 +1,4 @@
-# 一毫米高低，钟能读出多少差别？
+# 为什么高度相差一毫米，原子钟走时也会不同？
 
 看照片圆窗里那一点蓝光。2022年，JILA团队读出同一团毫米大小的锶原子上部和下部的频率差。较高的区域走得略快。没有人把两只台钟垫高一点来比，也没有看到蓝光里的指针转快；是原子对激光的响应，给出了各处的走时信息。[1](https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale)[2](https://www.nature.com/articles/s41586-021-04349-7)[2·2](https://arxiv.org/abs/2109.12238)
 
