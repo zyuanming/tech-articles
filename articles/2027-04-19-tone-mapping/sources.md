@@ -40,32 +40,32 @@
 
 - 「每档曝光占多少码值」是把 4000 个采样点送进曲线、数 `srgb_encode` 之后取整的结果。采样密度会影响具体数值（采样越多越接近真值），代码里的 4000 是固定值，换掉会有小改动。
 - 「最长的一段重复」同理，用 8192 个采样点扫 0 到 8。`longest_run` 的绝对值依赖采样密度，只有同一批数据内部互相比较才有意义——文章里所有比较都在同一批采样下。
-- 条带的「宽窄」在真实屏幕上还受抖动（dithering）影响。真实管线常在量化时加一点噪声把硬台阶打散；本稿直接取整，无抖动；图 7 是这个单通道模型的结果，不是实际屏幕的最坏情况。归档代码的最长段计数不包括每段首点；补查后确认 ACES 拟合的 1661 是右端 255 的重复数，不是暗部。
+- 条带的「宽窄」在真实屏幕上还受抖动（dithering）影响。真实管线常在量化时加一点噪声把硬台阶打散；本稿直接取整，无抖动；图 7 是这个单通道模型的结果，不是实际屏幕的最坏情况。归档代码的最长段计数不包括每段首点；ACES 拟合的 1661 是右端 255 的重复数，不是暗部。修订图 7 已更正。
 
 ## 十一张图逐张
 
 | 文件 | 画的是什么 | 数据来源 |
 | --- | --- | --- |
 | `assets/00-window-comparison.png` | 同一合成线性窗景，上图直接截断，下图 Reinhard；两图均按同一 sRGB 编码量化，非真实照片、非 HDR 屏幕实测 | `examples/build_opening_comparison.py`（固定种子 17，调用 `tone.py`；窗外值为 1–16） |
-| `assets/01-curves.png` | 横轴标到 64，曲线实际采样 0.001 到约 4.33，灰虚线是 y = x，蓝圈标中灰 0.18 | `results.json` 的 `table` 与曲线定义 |
+| `assets/01-curves.png` | 横轴与曲线采样均从 0.001 到 64，灰线是 y = x，蓝圈标中灰 0.18 | `results.json` 的 `table` 与曲线定义 |
 | `assets/02-swatches.png` | 八个输入值（0.05…16）在四条曲线下的实际 sRGB 颜色 | `table` 里的线性值 + `srgb_encode` |
 | `assets/03-codes-per-stop.png` | 七档曝光各占多少码值，三条曲线分组对照 | `octaves` |
 | `assets/04-slope.png` | 对数斜率随输入变化，灰线是 1（对比度原样） | `loglog_slope`，步长 1e−4 |
 | `assets/05-shoulder.png` | 1 到 16 倍亮度段，竖线标白点 8 | 曲线直接计算 |
-| `assets/06-toe.png` | 输入 0 到 0.2，与 y = x 对照；拟合只在靠近黑点时低于等值线，后段超出框顶 | 曲线直接计算 |
-| `assets/07-banding.png` | 0 到 8 的渐变经过四条曲线后的实际颜色条 | `srgb_encode` 逐列着色；`ramps` 记录重复数，图注误把最长 255 段称为暗部 |
+| `assets/06-toe.png` | 输入 0 到 0.2，与 y = x 对照；拟合只在靠近黑点时低于等值线，后段超过等值线，图轴扩展至 0.32 | 曲线直接计算 |
+| `assets/07-banding.png` | 0 到 8 的渐变经过四条曲线后的实际颜色条 | `srgb_encode` 逐列着色；`ramps` 记录重复数，最长 255 段位于高光端，修订图注已更正 |
 | `assets/08-decide.png` | 按情形选做法的对照表 | `ramps`、`midgray`、文献（局部算子那一行） |
 | `assets/09-takeaways.png` | 三句话 | 上文结论 |
 | `cover.png` | 封面：同一段渐变在截断与 Reinhard 下的对比条 | `srgb_encode` + 两条曲线 |
 
-十一张都是原创绘制（开篇用 Pillow/NumPy 生成，原十张由 figkit 生成，无第三方素材），不涉及外部版权。封面用 CC BY 4.0，与正文一致。
+十一张都是原创绘制（开篇用 Pillow/NumPy 生成，原十张由 figkit 生成，修订时更正其中八张，保留图号，无第三方素材），不涉及外部版权。封面用 CC BY 4.0，与正文一致。
 
 ## 代码与复现
 
 ```
 cd examples
 python3 run_model.py     # 写 results.json，打印 14 条自验
-python3 build_figures.py # 只读 results.json，写原 10 张 PNG + figure-metadata.json
+python3 build_figures.py # 只读 results.json，写原 10 张 PNG + figure-metadata.json（含已修正图）
 python3 build_opening_comparison.py # Pillow、NumPy、Noto Sans CJK，写开篇对比图
 ```
 

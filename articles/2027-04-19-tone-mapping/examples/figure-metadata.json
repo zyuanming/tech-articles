@@ -11,7 +11,7 @@
  {
   "path": "assets/01-curves.png",
   "width": 1062,
-  "height": 1230,
+  "height": 1241,
   "min_label_px": 38,
   "effective_min_at_354px": 12.67,
   "purpose": "四条色调映射曲线的整体形状",
@@ -20,7 +20,7 @@
  {
   "path": "assets/02-swatches.png",
   "width": 1062,
-  "height": 1068,
+  "height": 1024,
   "min_label_px": 38,
   "effective_min_at_354px": 12.67,
   "purpose": "同一组输入在四条曲线下的显示颜色",
@@ -38,7 +38,7 @@
  {
   "path": "assets/04-slope.png",
   "width": 1062,
-  "height": 1374,
+  "height": 1278,
   "min_label_px": 38,
   "effective_min_at_354px": 12.67,
   "purpose": "对数斜率（局部对比度）随输入变化",
@@ -47,7 +47,7 @@
  {
   "path": "assets/05-shoulder.png",
   "width": 1062,
-  "height": 1248,
+  "height": 1204,
   "min_label_px": 38,
   "effective_min_at_354px": 12.67,
   "purpose": "高光段：白点选择决定的截断位置",
@@ -56,16 +56,16 @@
  {
   "path": "assets/06-toe.png",
   "width": 1062,
-  "height": 1100,
+  "height": 1165,
   "min_label_px": 38,
   "effective_min_at_354px": 12.67,
-  "purpose": "暗部：ACES 拟合整体压暗",
+  "purpose": "极近黑点的斜率与随后超过等值线",
   "identity": "原创教学示意"
  },
  {
   "path": "assets/07-banding.png",
   "width": 1062,
-  "height": 1092,
+  "height": 1050,
   "min_label_px": 38,
   "effective_min_at_354px": 12.67,
   "purpose": "连续渐变经过四条曲线后的实际色带",
@@ -74,7 +74,7 @@
  {
   "path": "assets/08-decide.png",
   "width": 1062,
-  "height": 900,
+  "height": 912,
   "min_label_px": 38,
   "effective_min_at_354px": 12.67,
   "purpose": "按情形选色调映射做法",
@@ -83,7 +83,7 @@
  {
   "path": "assets/09-takeaways.png",
   "width": 1062,
-  "height": 552,
+  "height": 512,
   "min_label_px": 40,
   "effective_min_at_354px": 13.33,
   "purpose": "三句话",

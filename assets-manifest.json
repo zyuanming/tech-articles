@@ -33056,13 +33056,13 @@
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/01-curves.png",
-    "bytes": 134664,
-    "sha256": "ef6f0b835cf9e515623cf9e5e3a362a73fe28a63b5658827bf55fd97acd37946"
+    "bytes": 117402,
+    "sha256": "e773da22ddf6efedde608516a45a170b750c199876f8232a9398ce1e36997002"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/02-swatches.png",
-    "bytes": 142964,
-    "sha256": "7aac07801df60e71e4be50030bf4344a928954958ea403f60fcfaff28e631a29"
+    "bytes": 124731,
+    "sha256": "307c12ceab438fbb8df9b8f6c924c1ece772a31c999455b23db86e39c6d0cc2e"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/03-codes-per-stop.png",
@@ -33071,33 +33071,33 @@
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/04-slope.png",
-    "bytes": 165706,
-    "sha256": "4d2650b0cc30075404ab75779496d4a1c02d12d532de510fbbf607bd0809134d"
+    "bytes": 145541,
+    "sha256": "6269867077a2d10bf6d89a00ef3be1a4ce3d7dabb452863f7527019a11fb719b"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/05-shoulder.png",
-    "bytes": 154805,
-    "sha256": "723745b447c56269f711f14426f10f6fb6923d89e7dfaf5343aaa757292806b2"
+    "bytes": 130312,
+    "sha256": "dc01ea09f2b004bd412f2ee5b0271e6592dcc7d06e64b51f6a804626bb6217e4"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/06-toe.png",
-    "bytes": 147686,
-    "sha256": "df96b1b1c26746a02e1b45c31332e885ec8bac9b0cc6c4d0dd82f437dce04efe"
+    "bytes": 137582,
+    "sha256": "91ff9661cca5dc0e8a0fb028ea99620ad72bf8ce24293fd6b2085b8c818903dd"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/07-banding.png",
-    "bytes": 163098,
-    "sha256": "c50c1988fca325209471379466e5dbc93965f34dcd4fd292fa4984d629178849"
+    "bytes": 142898,
+    "sha256": "d4bed4cf03543099ebcb9d0ff47206cc394256624fa484c5f56d3600939c3c8d"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/08-decide.png",
-    "bytes": 185291,
-    "sha256": "ada3742152c1d9f3f8805e9019635f976d757afb0225f4eb4f25015058c614b2"
+    "bytes": 172516,
+    "sha256": "090fe5d2c74653994d0a00536fafa8a333edf95b9bf63361a0b57b3f822fc605"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/assets/09-takeaways.png",
-    "bytes": 85275,
-    "sha256": "614e1775cee8ac9a5344626b070a32e9a03884ee1245b582d4d47c537435aea0"
+    "bytes": 91558,
+    "sha256": "de4d313f72cd12c5bdb90d29cdf1eb952a3f1bcd4f834dfc3bfea1c1e0845f89"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/cover.png",
@@ -33106,8 +33106,8 @@
   },
   {
     "path": "articles/2027-04-19-tone-mapping/examples/build_figures.py",
-    "bytes": 20228,
-    "sha256": "1dff3ac70445c4bbfc7bff90e9b99110b030741e4d9c066ba466e03d8c81e4c7"
+    "bytes": 19970,
+    "sha256": "f196cf1d27131ebaee8d8b3c372c94fa04f726af6226d5a53db8d4580969bece"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/examples/build_opening_comparison.py",
@@ -33121,8 +33121,8 @@
   },
   {
     "path": "articles/2027-04-19-tone-mapping/examples/figure-metadata.json",
-    "bytes": 2517,
-    "sha256": "30aa8d8c23f74f9c0d1670048c6c8f9c9df736cd0b23658dc6208d273699b301"
+    "bytes": 2530,
+    "sha256": "bec58148c001ae33bb2d4d2b736da873ed37c32f589faa1981aab08110f2362e"
   },
   {
     "path": "articles/2027-04-19-tone-mapping/examples/results.json",
