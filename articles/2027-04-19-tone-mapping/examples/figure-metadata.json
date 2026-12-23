@@ -1,5 +1,14 @@
 [
  {
+  "path": "assets/00-window-comparison.png",
+  "width": 840,
+  "height": 790,
+  "min_label_px": 32,
+  "effective_min_at_354px": 13.49,
+  "purpose": "同一合成窗景直接截断与 Reinhard 映射的视觉差异",
+  "identity": "原创二维灰度教学示意（非照片、非 HDR 显示实测）"
+ },
+ {
   "path": "assets/01-curves.png",
   "width": 1062,
   "height": 1230,

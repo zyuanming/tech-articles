@@ -42,10 +42,11 @@
 - 「最长的一段重复」同理，用 8192 个采样点扫 0 到 8。`longest_run` 的绝对值依赖采样密度，只有同一批数据内部互相比较才有意义——文章里所有比较都在同一批采样下。
 - 条带的「宽窄」在真实屏幕上还受抖动（dithering）影响。真实管线常在量化时加一点噪声把硬台阶打散；本稿直接取整，无抖动；图 7 是这个单通道模型的结果，不是实际屏幕的最坏情况。归档代码的最长段计数不包括每段首点；补查后确认 ACES 拟合的 1661 是右端 255 的重复数，不是暗部。
 
-## 十张图逐张
+## 十一张图逐张
 
 | 文件 | 画的是什么 | 数据来源 |
 | --- | --- | --- |
+| `assets/00-window-comparison.png` | 同一合成线性窗景，上图直接截断，下图 Reinhard；两图均按同一 sRGB 编码量化，非真实照片、非 HDR 屏幕实测 | `examples/build_opening_comparison.py`（固定种子 17，调用 `tone.py`；窗外值为 1–16） |
 | `assets/01-curves.png` | 横轴标到 64，曲线实际采样 0.001 到约 4.33，灰虚线是 y = x，蓝圈标中灰 0.18 | `results.json` 的 `table` 与曲线定义 |
 | `assets/02-swatches.png` | 八个输入值（0.05…16）在四条曲线下的实际 sRGB 颜色 | `table` 里的线性值 + `srgb_encode` |
 | `assets/03-codes-per-stop.png` | 七档曝光各占多少码值，三条曲线分组对照 | `octaves` |
@@ -57,21 +58,22 @@
 | `assets/09-takeaways.png` | 三句话 | 上文结论 |
 | `cover.png` | 封面：同一段渐变在截断与 Reinhard 下的对比条 | `srgb_encode` + 两条曲线 |
 
-十张都是原创绘制（figkit 生成，无第三方素材），不涉及外部版权。封面用 CC BY 4.0，与正文一致。
+十一张都是原创绘制（开篇用 Pillow/NumPy 生成，原十张由 figkit 生成，无第三方素材），不涉及外部版权。封面用 CC BY 4.0，与正文一致。
 
 ## 代码与复现
 
 ```
 cd examples
 python3 run_model.py     # 写 results.json，打印 14 条自验
-python3 build_figures.py # 只读 results.json，写 10 张 PNG + figure-metadata.json
+python3 build_figures.py # 只读 results.json，写原 10 张 PNG + figure-metadata.json
+python3 build_opening_comparison.py # Pillow、NumPy、Noto Sans CJK，写开篇对比图
 ```
 
 `tone.py` 是唯一的数学实现，约 100 行：`srgb_decode` / `srgb_encode` / `code8` / `clamp01` / `reinhard` / `reinhard_white` / `aces_fit` / `loglog_slope` / `codes_in_range` / `ramp_stats`。`figkit.py` 是画图工具，MIT，与正文无关。
 
 ## 没做的事
 
-1. **没有用真实 HDR 图片跑过。** 本稿全部是 1 维（单个像素的亮度）计算，没有读入任何图片、没有做空间处理。所谓「条带」是数出来的，不是在照片上量出来的。
+1. **没有用真实 HDR 图片跑过。** 原九张教学图按一维亮度计算；新增开篇图将相同公式逐像素应用于合成的二维灰度窗景，未读入真实照片，也没有跑空间局部算子。所谓「条带」是数出来的，不是在照片上量出来的。
 2. **没有实现完整的 ACES RRT + ODT。** 只有那条有理拟合。
 3. **没有做局部算子的实验。** 正文仅说明 Durand–Dorsey 局部方法的分层思路，不做照片或光晕测试。
 4. **没有做抖动。** 图 7 是此无抖动模型的示意，不是实测。
