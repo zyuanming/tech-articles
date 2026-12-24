@@ -28,6 +28,31 @@ def decode_images(page):
 def settle_paint(page):
  page.evaluate("async () => { await document.fonts.ready; await new Promise(requestAnimationFrame); await new Promise(requestAnimationFrame); }")
 
+def assert_hdr_opening(page):
+ """The HDR comparison must be visible before the first explanatory paragraph."""
+ figure=page.locator('.article img[src$="00-window-comparison.png"]')
+ assert figure.count()==1, 'HDR opening comparison is absent or duplicated'
+ result=figure.evaluate("""async img => {
+   await img.decode();
+   const article=img.closest(".article");
+   const title=article.querySelector("h1");
+   const prose=[...article.querySelectorAll("p")].find(p =>
+       p.textContent.trim().startsWith("先看窗外。"));
+   const caption=[...article.querySelectorAll("p")].find(p =>
+       p.textContent.includes("同一个模拟窗景的两种 SDR 输出") &&
+       p.textContent.includes("非真实 HDR 照片"));
+   if(!title || !prose || !caption) return {anchors:false};
+   const before=(a,b)=>!!(a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING);
+   const a=title.getBoundingClientRect(), i=img.getBoundingClientRect(),
+         c=caption.getBoundingClientRect(), p=prose.getBoundingClientRect();
+   return {anchors:true, decoded:img.complete && img.naturalWidth>0 && img.naturalHeight>0,
+      order:before(title,img) && before(img,caption) && before(caption,prose),
+      vertical:a.bottom<=i.top && i.bottom<=c.top && c.bottom<=p.top,
+      visible:i.width>0 && i.height>0 && getComputedStyle(img).visibility==="visible"};
+ }""")
+ assert result.get('anchors') and result.get('decoded') and result.get('order') and result.get('vertical') and result.get('visible'), ('HDR comparison must precede first explanation',result)
+ return result
+
 def figure_screenshot(page, label):
  figure=page.locator('img').nth(8)
  figure.evaluate("img => img.scrollIntoView({block:'center',behavior:'instant'})")
@@ -76,6 +101,35 @@ try:
    assert page.locator('img').count()==16
    decode_images(page)
    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
+   if label=='mobile':
+    hdr=next(a for a in catalog if a['id']=='2027-04-19-tone-mapping')
+    response=diagnostics.goto(url+'/'+hdr['path'].replace('.md','.html'),wait_until='networkidle')
+    assert response and response.ok,hdr['id']
+    assert page.locator('h1').inner_text()==hdr['title']
+    decode_images(page)
+    assert page.locator('.article img').count()==hdr['images']
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth')
+    settle_paint(page)
+    hdr_opening=assert_hdr_opening(page)
+    page.locator('.article').locator('h1').scroll_into_view_if_needed()
+    settle_paint(page)
+    page.screenshot(path=str(ART/'mobile-hdr-opening.png'),full_page=False)
+    # Negative control: move the same image block after the explanation.
+    # Count and bytes remain exactly the same; the specific order gate must fail.
+    page.evaluate("""() => {
+      const image=document.querySelector('.article img[src$="00-window-comparison.png"]');
+      const prose=[...document.querySelectorAll('.article p')].find(p=>p.textContent.trim().startsWith('先看窗外。'));
+      prose.after(image.closest('p'));
+    }""")
+    assert page.locator('.article img').count()==hdr['images']
+    try:
+     assert_hdr_opening(page)
+    except AssertionError:
+     hdr_opening['same_count_wrong_order_rejected']=True
+    else:
+     raise AssertionError('HDR order negative control unexpectedly passed')
+   else:
+    hdr_opening=None
    exploration=[]
    expected_exploration=exploration_articles(catalog)
    for item in expected_exploration:
@@ -146,7 +200,7 @@ try:
     exploration.append({'id':item['id'],'images':item['images'],'decoded':'PASS','overflow':'PASS','local_links':'PASS','source_figure_pages':appendix_results,'unembedded_original_images':{'count':len(extras),'paths':extras,'exact_bytes_and_decode':'PASS','layout_identity':'QA_ONLY_NOT_PUBLISHED_PAGE'}})
    assert [a['id'] for a in exploration]==[a['id'] for a in expected_exploration]
    assert not errors,errors
-   results.append({'viewport':label,'width':width,'height':height,'status':'PASS','search':'PASS','date_filter':'PASS','back_reload':'PASS','mvcc_images':{'expected':expected_mvcc_images,'status':'PASS'},'figure_pixels_stddev':figure_variation,'raft_16_images':'PASS','page_errors':errors,'new_exploration_articles':exploration,'base_url':url})
+   results.append({'viewport':label,'width':width,'height':height,'status':'PASS','search':'PASS','date_filter':'PASS','back_reload':'PASS','mvcc_images':{'expected':expected_mvcc_images,'status':'PASS'},'figure_pixels_stddev':figure_variation,'raft_16_images':'PASS','hdr_opening':hdr_opening,'page_errors':errors,'new_exploration_articles':exploration,'base_url':url})
    page.close()
   browser.close()
 finally:
