@@ -1,0 +1,49 @@
+[
+  {
+    "path": "assets/images/ambiguity.png",
+    "width": 960,
+    "height": 1050,
+    "identity": "原创计算实验或光路教学示意",
+    "min_font_px": 35
+  },
+  {
+    "path": "assets/images/candidate-match.png",
+    "width": 960,
+    "height": 1060,
+    "identity": "原创计算实验或光路教学示意",
+    "min_font_px": 35
+  },
+  {
+    "path": "assets/images/light-path.png",
+    "width": 960,
+    "height": 800,
+    "identity": "原创计算实验或光路教学示意",
+    "min_font_px": 35
+  },
+  {
+    "path": "assets/images/maussensor.jpg",
+    "width": 960,
+    "height": 734,
+    "identity": "真实照片（仅缩放压缩）"
+  },
+  {
+    "path": "assets/images/optical-mouse.jpg",
+    "width": 947,
+    "height": 1120,
+    "identity": "真实照片（仅缩放压缩）"
+  },
+  {
+    "path": "assets/images/search-score.png",
+    "width": 960,
+    "height": 900,
+    "identity": "原创计算实验或光路教学示意",
+    "min_font_px": 35
+  },
+  {
+    "path": "assets/images/two-frames.png",
+    "width": 960,
+    "height": 1060,
+    "identity": "原创计算实验或光路教学示意",
+    "min_font_px": 35
+  }
+]

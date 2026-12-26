@@ -3300,6 +3300,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-02-optical-mouse-tracking",
+    "title": "光学鼠标没有滚珠，是怎么知道自己向哪边移动的？",
+    "date": "2027-01-02",
+    "path": "articles/2027-01-02-optical-mouse-tracking/read.md",
+    "public_sha256": "c433264346e99b2a3ccc291fbdc23bf429d9d9876d5e33227a887165984f1441",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-04-branch-prediction",
     "title": "CPU 为什么在循环结束时可能猜错下一次分支？",
     "date": "2027-01-04",

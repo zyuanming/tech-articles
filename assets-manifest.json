@@ -31660,6 +31660,76 @@
     "sha256": "45184e9b8335dce972372fad7f03412ecea71274b0875c5cb34ca84229f55660"
   },
   {
+    "path": "articles/2027-01-02-optical-mouse-tracking/assets/images/ambiguity.png",
+    "bytes": 60098,
+    "sha256": "5d54ce8af67de95f79e2946d13597a4b5596d787e873b772fffa7025ee5f9f55"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/assets/images/candidate-match.png",
+    "bytes": 54596,
+    "sha256": "9c5609612dfc184abfaaa34a19df2752da035e60e804c00966108c3f90b2d4d7"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/assets/images/light-path.png",
+    "bytes": 62288,
+    "sha256": "8b15e80f645d0906a8a10ae3be5a9e176baccef8e862e3ccfca41474fbc43947"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/assets/images/maussensor.jpg",
+    "bytes": 373924,
+    "sha256": "59faf15e81335a20b4f6d41ddb02affc63495b48a8c298716133074a9e68dbb1"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/assets/images/optical-mouse.jpg",
+    "bytes": 412525,
+    "sha256": "c188f3d57791d7ecadd628103b99fbf198c200a36a71f833c0dc30653476b8f3"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/assets/images/search-score.png",
+    "bytes": 60155,
+    "sha256": "dc544064e1e7a372740a3fd04a5774bc28be758da26126521f321df1afcd326f"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/assets/images/two-frames.png",
+    "bytes": 77934,
+    "sha256": "6ff35e9f5acf4f1854c6dfc7690a52fc6fc2845b505c069fe96b11a52df1f7a8"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/experiment.py",
+    "bytes": 1749,
+    "sha256": "cde4f2d77c939b8fc1b43eda81669c14e83d46fb2cc7f0fd97a11bb0fe6da77f"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/figure-metadata.json",
+    "bytes": 1155,
+    "sha256": "a2d03fadb86e479f20c5d1fbce1ea07ccc5c52df416121d36109bbd8477e93c6"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/measurements.json",
+    "bytes": 4561,
+    "sha256": "2b765efe999586e9c95b582e55f53f5050079be79d2cdb834bf0c55a93d7cdc7"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/measurements.npz",
+    "bytes": 4477,
+    "sha256": "86e60c7298458bdbb4b5b312477a629147edec0bae11c1a36b1876a052ba1a7e"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/originals/photos/maussensor.jpg",
+    "bytes": 1030292,
+    "sha256": "9f83900eb1818cfc015fb3041016a6581901a1c39cd4ff244420f3e5e7089cac"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/originals/photos/optical-mouse.jpg",
+    "bytes": 1416097,
+    "sha256": "d8c686ca28807b615d818226a45521e567df38576e53b01748291c47f3133ebb"
+  },
+  {
+    "path": "articles/2027-01-02-optical-mouse-tracking/render.py",
+    "bytes": 5025,
+    "sha256": "5fe6aa17b120f7935e541e34afaaa13d1baeefd3a0fd05975b069e8aad1fdaa3"
+  },
+  {
     "path": "articles/2027-01-04-branch-prediction/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
