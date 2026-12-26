@@ -31345,6 +31345,41 @@
     "sha256": "30e608fa2a7f62ed2636cafdf382177168fdfe1e4559442a1b17b582862c44b9"
   },
   {
+    "path": "articles/2026-12-28-vector-amortized-growth/assets/images/capacity.png",
+    "bytes": 75160,
+    "sha256": "1e1fc2f8facb70c5cb2000420b904674b73949230ca72b1067fe44592693aed1"
+  },
+  {
+    "path": "articles/2026-12-28-vector-amortized-growth/assets/images/move.png",
+    "bytes": 50440,
+    "sha256": "51972f2f2818eb56835055b383ffac81b72a54dfc86e112af36c6a7ce6ce3b7a"
+  },
+  {
+    "path": "articles/2026-12-28-vector-amortized-growth/assets/images/moves.png",
+    "bytes": 54049,
+    "sha256": "11036785193a0e935dd159de0822a12dc20bef765ac1f0c9728cb98297fdf3d7"
+  },
+  {
+    "path": "articles/2026-12-28-vector-amortized-growth/figure-metadata.json",
+    "bytes": 479,
+    "sha256": "dbb6290531dcc24cb6accd4223620840bd1cb09b48b147e8bb610301648c5a71"
+  },
+  {
+    "path": "articles/2026-12-28-vector-amortized-growth/measurements.csv",
+    "bytes": 808,
+    "sha256": "feebe429a9a42444383bd796adffc15f82b685696d900a3558789ba4384f551b"
+  },
+  {
+    "path": "articles/2026-12-28-vector-amortized-growth/probe.cpp",
+    "bytes": 894,
+    "sha256": "d040063ec1e383a872689efac9c2d686526e8fd040ad7ad5fa57cd94b83fcb87"
+  },
+  {
+    "path": "articles/2026-12-28-vector-amortized-growth/render.py",
+    "bytes": 3070,
+    "sha256": "2517daa8e8c4f26a6b75f8dc1debc7df6f6b48e74ff1c87bf98c369e4a3a0c6f"
+  },
+  {
     "path": "articles/2027-01-04-branch-prediction/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
