@@ -3251,10 +3251,10 @@
   },
   {
     "id": "2026-12-28-vector-amortized-growth",
-    "title": "动态数组扩容要搬走旧元素，为什么这 32 次追加只搬了 31 次？",
+    "title": "向动态数组追加 32 个元素，为什么旧元素总共只需搬迁 31 次？",
     "date": "2026-12-28",
     "path": "articles/2026-12-28-vector-amortized-growth/read.md",
-    "public_sha256": "dc1fa8447ae83b61821087852d788086fc17db2dc1cc1061745637c433e2df97",
+    "public_sha256": "178085365fce1efeab40f8e5f5fefe7a5b4166308bc722fd556a084537200697",
     "images": 6,
     "status": "archived_article",
     "related_versions": []
@@ -3274,7 +3274,7 @@
     "title": "沿多边形边界记下几个顶点，怎么算出它的面积？",
     "date": "2026-12-30",
     "path": "articles/2026-12-30-polygon-shoelace/read.md",
-    "public_sha256": "87245490f42ce86872253c36510ffbb37ce7ac5890818e1340fdf3eb83e61550",
+    "public_sha256": "47cdf3805bd40000f25ec216d6de6bf796f570016c52819c6fff89ba8a07e88c",
     "images": 7,
     "status": "archived_article",
     "related_versions": []
