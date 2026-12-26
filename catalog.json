@@ -3440,6 +3440,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-14-isometric-tile-picking",
+    "title": "斜着铺的菱形游戏地图，怎样算出鼠标点中了哪块地砖？",
+    "date": "2027-01-14",
+    "path": "articles/2027-01-14-isometric-tile-picking/read.md",
+    "public_sha256": "e582b4d89b3bdde91b53886b076eb66a0bc1922c42b7d5fbd7610998a2870b11",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-18-consistent-hashing",
     "title": "缓存从十台扩到十一台，为什么大量键会被重新分配？一致性哈希",
     "date": "2027-01-18",

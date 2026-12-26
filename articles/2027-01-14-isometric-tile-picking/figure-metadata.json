@@ -1,0 +1,51 @@
+[
+  {
+    "path": "assets/images/axes.png",
+    "width": 960,
+    "height": 920,
+    "min_font_px": 36,
+    "identity": "原创坐标几何可视化与原生实验数据图，非游戏或GPU截图"
+  },
+  {
+    "path": "assets/images/bbox.png",
+    "width": 960,
+    "height": 860,
+    "min_font_px": 36,
+    "identity": "原创坐标几何可视化与原生实验数据图，非游戏或GPU截图"
+  },
+  {
+    "path": "assets/images/engine.png",
+    "width": 960,
+    "height": 920,
+    "min_font_px": 36,
+    "identity": "原创坐标几何可视化与原生实验数据图，非游戏或GPU截图"
+  },
+  {
+    "path": "assets/images/forward.png",
+    "width": 960,
+    "height": 810,
+    "min_font_px": 36,
+    "identity": "原创坐标几何可视化与原生实验数据图，非游戏或GPU截图"
+  },
+  {
+    "path": "assets/images/inverse.png",
+    "width": 960,
+    "height": 920,
+    "min_font_px": 36,
+    "identity": "原创坐标几何可视化与原生实验数据图，非游戏或GPU截图"
+  },
+  {
+    "path": "assets/images/map.png",
+    "width": 960,
+    "height": 830,
+    "min_font_px": 36,
+    "identity": "原创坐标几何可视化与原生实验数据图，非游戏或GPU截图"
+  },
+  {
+    "path": "assets/images/transform.png",
+    "width": 960,
+    "height": 1090,
+    "min_font_px": 36,
+    "identity": "原创坐标几何可视化与原生实验数据图，非游戏或GPU截图"
+  }
+]

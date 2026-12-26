@@ -32765,6 +32765,76 @@
     "sha256": "8685f13296874eb67809e199dc865ed93d7c2b393b3a97f3e2ef23451b20d2ad"
   },
   {
+    "path": "articles/2027-01-14-isometric-tile-picking/assets/images/axes.png",
+    "bytes": 51554,
+    "sha256": "5e4d9ea41d29872fc589048afb160355b83e59600643ded5a7b60c2342297a22"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/assets/images/bbox.png",
+    "bytes": 52287,
+    "sha256": "bc84799f1c8eef34c29c856eba41e373151c7ad93c08387d0915d0f4da18b2ac"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/assets/images/engine.png",
+    "bytes": 86432,
+    "sha256": "90419e05dcb8dd5dd8ef4715744c15415579db42b032101b2877eb7611f8b080"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/assets/images/forward.png",
+    "bytes": 53246,
+    "sha256": "3a63ca662cb227e6788d6a5952f6d7f7cec09cca55ff1f0293310bc8d3e969fd"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/assets/images/inverse.png",
+    "bytes": 89482,
+    "sha256": "4ac542c7011a688dd42887db90cf5e28d377eb88a248e0e7492857cccd043b74"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/assets/images/map.png",
+    "bytes": 61249,
+    "sha256": "756b5edf4e66c4603dc7c71010537aebe8b2b391b186bb500e4bd769cf523334"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/assets/images/transform.png",
+    "bytes": 85652,
+    "sha256": "8c042b7e3ef97348de16986a7339b36b82f9975a90b5ef496ff044488af018d6"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/experiment.py",
+    "bytes": 1185,
+    "sha256": "1374abd076fa9cf8c6c51ef2dcc2ae5bb366d33ad601bd32599922041933e108"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/figure-metadata.json",
+    "bytes": 1423,
+    "sha256": "104255e55cf06f44191b1bbe3bf2e783f0be471b9e39eb5d786d096ca1d5a55a"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/godot-results.json",
+    "bytes": 25641,
+    "sha256": "92431f1c9e33c87a9b886385a971e31fa5e3a51527eb25fd74a9340e18100e9a"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/measurements.json",
+    "bytes": 1379,
+    "sha256": "b044aebad24a3f052688067375be1357bc6f44fc7095e2e95f101407b290663f"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/probe.gd",
+    "bytes": 1858,
+    "sha256": "2179bda4ce4595704244cdcd24ca86e7772f5e39025d6bf9fdf0d4a47afb376a"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/project.godot",
+    "bytes": 139,
+    "sha256": "295adf427fe18ccf8ad738f6bd58a6c18941b3e2e6ccdeb18fd9622c01ca22c8"
+  },
+  {
+    "path": "articles/2027-01-14-isometric-tile-picking/render.py",
+    "bytes": 6753,
+    "sha256": "60cc4919dbc3ff43292b963c9ed9da75b30173a32fa76e2bce338661bec1e2ff"
+  },
+  {
     "path": "articles/2027-01-18-consistent-hashing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

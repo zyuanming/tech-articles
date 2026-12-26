@@ -1,0 +1,102 @@
+{
+  "engine": "4.8-stable (official)",
+  "size": [
+    128,
+    64
+  ],
+  "origin": [
+    64.0,
+    32.0
+  ],
+  "layout": "TILE_LAYOUT_DIAMOND_DOWN",
+  "checked_centers": 121,
+  "checked_points": 484,
+  "examples": [
+    {
+      "cell": [
+        2,
+        1
+      ],
+      "local": [
+        143.0,
+        130.0
+      ],
+      "continuous": [
+        2.1484375,
+        0.9140625
+      ],
+      "simple_box_contains_2_1": true
+    },
+    {
+      "cell": [
+        3,
+        1
+      ],
+      "local": [
+        181.0,
+        150.0
+      ],
+      "continuous": [
+        2.7578125,
+        0.9296875
+      ],
+      "simple_box_contains_2_1": true
+    },
+    {
+      "cell": [
+        -1,
+        0
+      ],
+      "local": [
+        -7.0,
+        2.0
+      ],
+      "continuous": [
+        -1.0234375,
+        0.0859375
+      ],
+      "simple_box_contains_2_1": false
+    },
+    {
+      "cell": [
+        2,
+        1
+      ],
+      "local": [
+        128.0,
+        128.0
+      ],
+      "continuous": [
+        2.0,
+        1.0
+      ],
+      "simple_box_contains_2_1": true
+    }
+  ],
+  "transform": {
+    "correct": [
+      2,
+      1
+    ],
+    "global": [
+      486.0,
+      360.0
+    ],
+    "local": [
+      143.0,
+      130.0
+    ],
+    "position": [
+      200.0,
+      100.0
+    ],
+    "scale": [
+      2.0,
+      2.0
+    ],
+    "wrong": [
+      8,
+      2
+    ]
+  }
+}
