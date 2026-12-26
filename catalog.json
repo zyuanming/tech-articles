@@ -3340,6 +3340,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-05-hollerith-census-tabulator",
+    "title": "1890 年美国人口普查，怎样用打孔卡片让机器统计人数？",
+    "date": "2027-01-05",
+    "path": "articles/2027-01-05-hollerith-census-tabulator/read.md",
+    "public_sha256": "ccc250fc6242018cdbe30f94cbbcf215da01164903e07df6c8ccc7f00132dadc",
+    "images": 9,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-11-bvh-ray-tracing",
     "title": "包围盒怎么分才能更快？光线追踪中的 BVH 构建策略",
     "date": "2027-01-11",

@@ -32005,6 +32005,96 @@
     "sha256": "96e3687b0ceb0e5c4dbbb524f9072e4fd6baf161c691bddca78a0010a9378eff"
   },
   {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/card-1895.jpg",
+    "bytes": 40723,
+    "sha256": "a189dbc0fb0e0249ef6294541aee3b9d8c728e41e7b309bf0bbf297bbd3ad8d2"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/card-encoding.png",
+    "bytes": 107116,
+    "sha256": "800ce47c7d4e8cdf383843213f9cde488090ddab0670dff1bdeb98243e9d5b13"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/census-1890.jpg",
+    "bytes": 101307,
+    "sha256": "e33f6e77786992198ed17e17984a361c671809303c9d8206e52da83586e66435"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/clerk-1908.jpg",
+    "bytes": 23719,
+    "sha256": "d32391247985a5ad6d244b983c2a5c4023dcde9f3947ed7648c323b4b06ca628"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/competition.png",
+    "bytes": 93943,
+    "sha256": "34b4696e7a08955f29346045be94d34c65dc291b46bea157ec584ae989d0bb09"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/cross-count.png",
+    "bytes": 102740,
+    "sha256": "346b75a889c1ed944d6345786e319bc5d2ecb63f955424cd5bdff2bf7332ac79"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/hollerith.jpg",
+    "bytes": 292288,
+    "sha256": "d46944f63c3a80ed9f8a76ce753cfcc8eb90f58a9d7cd5c34d4658bf04eec067"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/museum-replica.jpg",
+    "bytes": 421616,
+    "sha256": "a0e2668ba1161ca1372bbdd8f21cc4ea03d9e28db51aa360b96678c89171e0d0"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/assets/images/read-hole.png",
+    "bytes": 75192,
+    "sha256": "0758e8d3360995a969ebebb3beed4dcf450597d50dffbd05a3c0136de627a079"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/experiment.py",
+    "bytes": 737,
+    "sha256": "adc7c0f79bc453996048c8ef5cb1fb5708d51b26f7bb1b04f927643820eac3c2"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/figure-metadata.json",
+    "bytes": 1719,
+    "sha256": "7f0585861b3f655d0fcc4bef1be215e464c776f54d3687f74f035c7df11908d4"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/measurements.json",
+    "bytes": 898,
+    "sha256": "bf435d271b77a3ec9d1e0f8e583209bb6253df73d3f8710d8b45960b141bbdd8"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/originals/photos/card-1895.jpg",
+    "bytes": 40723,
+    "sha256": "a189dbc0fb0e0249ef6294541aee3b9d8c728e41e7b309bf0bbf297bbd3ad8d2"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/originals/photos/census-1890.jpg",
+    "bytes": 101307,
+    "sha256": "e33f6e77786992198ed17e17984a361c671809303c9d8206e52da83586e66435"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/originals/photos/clerk-1908.jpg",
+    "bytes": 23719,
+    "sha256": "d32391247985a5ad6d244b983c2a5c4023dcde9f3947ed7648c323b4b06ca628"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/originals/photos/hollerith.jpg",
+    "bytes": 820451,
+    "sha256": "e2ea13990cfa0f08673dc909310cedd3e841563ca7c40ea9edb75f0f08aca46a"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/originals/photos/museum-replica.jpg",
+    "bytes": 506838,
+    "sha256": "c02c55dce78877586ac3b38ffcecdc89fd009b7110fc8f3ff92f36f0789e9a21"
+  },
+  {
+    "path": "articles/2027-01-05-hollerith-census-tabulator/render.py",
+    "bytes": 5013,
+    "sha256": "47f0abd314489a385ebcc93f3405386189e6496ae5204d665a2e11bf918cab25"
+  },
+  {
     "path": "articles/2027-01-11-bvh-ray-tracing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
