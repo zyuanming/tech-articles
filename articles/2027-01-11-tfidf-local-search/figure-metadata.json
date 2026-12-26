@@ -1,0 +1,58 @@
+[
+  {
+    "path": "assets/images/controls.png",
+    "width": 960,
+    "height": 1300,
+    "min_font_px": 36,
+    "identity": "真实 scikit-learn 实验输入/输出的原创教学可视化，非线上产品实拍"
+  },
+  {
+    "path": "assets/images/corpus.png",
+    "width": 960,
+    "height": 850,
+    "min_font_px": 36,
+    "identity": "真实 scikit-learn 实验输入/输出的原创教学可视化，非线上产品实拍"
+  },
+  {
+    "path": "assets/images/counts.png",
+    "width": 960,
+    "height": 1000,
+    "min_font_px": 36,
+    "identity": "真实 scikit-learn 实验输入/输出的原创教学可视化，非线上产品实拍"
+  },
+  {
+    "path": "assets/images/df.png",
+    "width": 960,
+    "height": 750,
+    "min_font_px": 36,
+    "identity": "真实 scikit-learn 实验输入/输出的原创教学可视化，非线上产品实拍"
+  },
+  {
+    "path": "assets/images/idf.png",
+    "width": 960,
+    "height": 820,
+    "min_font_px": 36,
+    "identity": "真实 scikit-learn 实验输入/输出的原创教学可视化，非线上产品实拍"
+  },
+  {
+    "path": "assets/images/ranking.png",
+    "width": 960,
+    "height": 1300,
+    "min_font_px": 36,
+    "identity": "真实 scikit-learn 实验输入/输出的原创教学可视化，非线上产品实拍"
+  },
+  {
+    "path": "assets/images/tf-cosine.png",
+    "width": 960,
+    "height": 820,
+    "min_font_px": 36,
+    "identity": "真实 scikit-learn 实验输入/输出的原创教学可视化，非线上产品实拍"
+  },
+  {
+    "path": "assets/images/weighted.png",
+    "width": 960,
+    "height": 1270,
+    "min_font_px": 36,
+    "identity": "真实 scikit-learn 实验输入/输出的原创教学可视化，非线上产品实拍"
+  }
+]

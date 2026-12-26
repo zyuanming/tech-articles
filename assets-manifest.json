@@ -32585,6 +32585,66 @@
     "sha256": "6366aef0b8af3e66a15fcbe73c5d08adfed0db58b72592b51731d66e014020e7"
   },
   {
+    "path": "articles/2027-01-11-tfidf-local-search/assets/images/controls.png",
+    "bytes": 66285,
+    "sha256": "f4c961cc1a55a85e82d733bb7b2981237ae7afe743a1ca8ab13c880a2dde6ee8"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/assets/images/corpus.png",
+    "bytes": 68007,
+    "sha256": "81f79a7d9c049bebc6b20010ba36659f859461b79b3ca963be387876e54eec87"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/assets/images/counts.png",
+    "bytes": 60047,
+    "sha256": "58d26fab87565799ead5caddcb9dedbd06fecc8d947394f668ed7253e60855ce"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/assets/images/df.png",
+    "bytes": 52064,
+    "sha256": "4270e2b765902ee9ebefb9ee6186e2ecf8ba432aca2628aef6aa6914798d1a61"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/assets/images/idf.png",
+    "bytes": 59499,
+    "sha256": "a7c719eb51427086c1c38cbe97b27ca4b44e6b723ad3a2facc036db42d8d550d"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/assets/images/ranking.png",
+    "bytes": 80276,
+    "sha256": "59847920f22373644ee8e9335039b499c9ff1903d19e6b3ca2e042b637a1a0d0"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/assets/images/tf-cosine.png",
+    "bytes": 65281,
+    "sha256": "b06ffba9dfbf33c34831d9802ea364c07238cb2a00e6deda4594c5cc55024644"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/assets/images/weighted.png",
+    "bytes": 132310,
+    "sha256": "df347386682cf538e4495a1396a99ab79e384495480bde3f9bd2e1e690a74789"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/experiment.py",
+    "bytes": 2219,
+    "sha256": "02e66d224e183773f6c6d862dfdd089f2e15b6ee567dca6a96944d597eef5083"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/figure-metadata.json",
+    "bytes": 1728,
+    "sha256": "27c086b76e6f26f02227f28c73df9836d91d5d9aa5b6d1690cd98c4f654a0e88"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/measurements.json",
+    "bytes": 4467,
+    "sha256": "a3b6c7cf7d8dd4aafd886e3b2084901306adc4bee510a050468b3954ee8cd992"
+  },
+  {
+    "path": "articles/2027-01-11-tfidf-local-search/render.py",
+    "bytes": 5693,
+    "sha256": "31561061eba47f58c7f5870a922768e4561b61c40431b91893eb88d623140b54"
+  },
+  {
     "path": "articles/2027-01-18-consistent-hashing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

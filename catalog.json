@@ -3410,6 +3410,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-11-tfidf-local-search",
+    "title": "搜索笔记时，为什么“错位”出现一次，能胜过“渲染”出现三次？",
+    "date": "2027-01-11",
+    "path": "articles/2027-01-11-tfidf-local-search/read.md",
+    "public_sha256": "a3764d7494ac449b1e32174ae6d13d39e8d89c7d16d0597b1f1a5284af363697",
+    "images": 8,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-18-consistent-hashing",
     "title": "缓存从十台扩到十一台，为什么大量键会被重新分配？一致性哈希",
     "date": "2027-01-18",
