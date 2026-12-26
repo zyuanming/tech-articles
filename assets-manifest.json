@@ -31600,6 +31600,66 @@
     "sha256": "b0c589dc8f4cf85cb2e41fec7cbfb3eaa52b8c28030cd016e4b29eaae6b4b1dc"
   },
   {
+    "path": "articles/2027-01-01-separable-gaussian-blur/assets/images/gaussian-weights.png",
+    "bytes": 43189,
+    "sha256": "af48d0521092e8ffdc026aba58e1d490723c38a5b4fb39107f7907a63436e907"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/assets/images/operation-count.png",
+    "bytes": 54448,
+    "sha256": "a918229c3beb92dfb04d0c63cbbf1b011c5cb0db7d820acb937a0b712ff0abbe"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/assets/images/outer-product.png",
+    "bytes": 48839,
+    "sha256": "d085ae8c5bee496530eb79c26e604fbe9bd36d89acaf3212bf43b28957a22527"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/assets/images/quantization.png",
+    "bytes": 87813,
+    "sha256": "bb7e3e43285e55787a696478d549e211742cf09aa211610a601d69b652ace2f3"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/assets/images/rotated-kernel.png",
+    "bytes": 56470,
+    "sha256": "fd194cde2f240eb161713c64b8f03f7141836979d4920bfdee6b64ea5d6ab380"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/assets/images/same-result.png",
+    "bytes": 80726,
+    "sha256": "dfe54316da631dbe4ec18373e51a7bac182021cbad78a78cf333d316f0205cbe"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/assets/images/two-passes.png",
+    "bytes": 98509,
+    "sha256": "a9ad549174972b89f610d75ce37e4652c9aa3ccfa067be96210683e360054b20"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/experiment.py",
+    "bytes": 2462,
+    "sha256": "1f2be237080bc56ba37a77c6f64977acc2c6d837076e78b7494f662b555c3c7e"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/figure-metadata.json",
+    "bytes": 1134,
+    "sha256": "20fa092a837720a81e4e11bb8a50b97186a9f86a5a6c942e34c92670acd20948"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/measurements.json",
+    "bytes": 475,
+    "sha256": "9aefd94271eeb68c115431f06c68d7c8bb0e336336e4e8fc932520378599aa3b"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/measurements.npz",
+    "bytes": 559166,
+    "sha256": "2a794e95e7bb0a4731fe2b073115b6af1944eeb7473db3248d31175775d7ce69"
+  },
+  {
+    "path": "articles/2027-01-01-separable-gaussian-blur/render.py",
+    "bytes": 4773,
+    "sha256": "45184e9b8335dce972372fad7f03412ecea71274b0875c5cb34ca84229f55660"
+  },
+  {
     "path": "articles/2027-01-04-branch-prediction/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

@@ -1,0 +1,51 @@
+[
+  {
+    "path": "assets/images/gaussian-weights.png",
+    "width": 960,
+    "height": 1040,
+    "min_font_px": 35,
+    "identity": "原创数值实验可视化"
+  },
+  {
+    "path": "assets/images/operation-count.png",
+    "width": 960,
+    "height": 850,
+    "min_font_px": 35,
+    "identity": "原创数学教学示意"
+  },
+  {
+    "path": "assets/images/outer-product.png",
+    "width": 960,
+    "height": 815,
+    "min_font_px": 35,
+    "identity": "原创数学教学示意"
+  },
+  {
+    "path": "assets/images/quantization.png",
+    "width": 960,
+    "height": 880,
+    "min_font_px": 35,
+    "identity": "原创数值实验可视化"
+  },
+  {
+    "path": "assets/images/rotated-kernel.png",
+    "width": 960,
+    "height": 760,
+    "min_font_px": 35,
+    "identity": "原创数值实验可视化"
+  },
+  {
+    "path": "assets/images/same-result.png",
+    "width": 960,
+    "height": 1040,
+    "min_font_px": 35,
+    "identity": "原创数值实验可视化"
+  },
+  {
+    "path": "assets/images/two-passes.png",
+    "width": 960,
+    "height": 1550,
+    "min_font_px": 35,
+    "identity": "原创数值实验可视化"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "sigma": 4.0,
+  "radius": 12,
+  "shape": [
+    220,
+    320
+  ],
+  "input": "original grayscale raster test card",
+  "boundary": "nearest",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "direct_vs_sep_max_float_abs": 5.115907697472721e-13,
+  "rounded_direct_vs_sep_different_pixels": 0,
+  "early_round_different_pixels": 2265,
+  "early_round_max_byte_abs": 1,
+  "direct_weights_per_pixel": 625,
+  "separable_weights_per_pixel": 50,
+  "rotated_minor": 0.003961460590122883
+}

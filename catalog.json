@@ -3290,6 +3290,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-01-separable-gaussian-blur",
+    "title": "高斯模糊为什么可以拆成横向和纵向两次计算？",
+    "date": "2027-01-01",
+    "path": "articles/2027-01-01-separable-gaussian-blur/read.md",
+    "public_sha256": "e69e7ff4f3672102d17b60a395f7b271925b74e58668e7d44fac106c1f9238f6",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-04-branch-prediction",
     "title": "CPU 为什么在循环结束时可能猜错下一次分支？",
     "date": "2027-01-04",
