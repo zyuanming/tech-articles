@@ -1,0 +1,58 @@
+[
+  {
+    "path": "assets/images/actual-result.png",
+    "width": 960,
+    "height": 850,
+    "min_font_px": 36,
+    "identity": "原创实际数值实验可视化"
+  },
+  {
+    "path": "assets/images/batch-axis.png",
+    "width": 960,
+    "height": 800,
+    "min_font_px": 36,
+    "identity": "原创实际数值实验可视化"
+  },
+  {
+    "path": "assets/images/bounded-weight.png",
+    "width": 960,
+    "height": 800,
+    "min_font_px": 36,
+    "identity": "原创实际数值实验可视化"
+  },
+  {
+    "path": "assets/images/log-probability.png",
+    "width": 960,
+    "height": 820,
+    "min_font_px": 36,
+    "identity": "原创实际数值实验可视化"
+  },
+  {
+    "path": "assets/images/normal-softmax.png",
+    "width": 960,
+    "height": 910,
+    "min_font_px": 36,
+    "identity": "原创实际数值实验可视化"
+  },
+  {
+    "path": "assets/images/overflow.png",
+    "width": 960,
+    "height": 1030,
+    "min_font_px": 36,
+    "identity": "原创实际数值实验可视化"
+  },
+  {
+    "path": "assets/images/precision-lost.png",
+    "width": 960,
+    "height": 770,
+    "min_font_px": 36,
+    "identity": "原创实际数值实验可视化"
+  },
+  {
+    "path": "assets/images/shift.png",
+    "width": 960,
+    "height": 720,
+    "min_font_px": 36,
+    "identity": "原创实际数值实验可视化"
+  }
+]

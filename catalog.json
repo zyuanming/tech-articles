@@ -3350,6 +3350,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-06-stable-softmax",
+    "title": "三个有限的分类分数，为什么 Softmax 会算出 NaN？",
+    "date": "2027-01-06",
+    "path": "articles/2027-01-06-stable-softmax/read.md",
+    "public_sha256": "89e4316e49bc2c47185c8d8d96e0ad434194b4f68037132458f28d35b024498d",
+    "images": 8,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-11-bvh-ray-tracing",
     "title": "包围盒怎么分才能更快？光线追踪中的 BVH 构建策略",
     "date": "2027-01-11",

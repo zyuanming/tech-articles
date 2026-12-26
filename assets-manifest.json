@@ -32095,6 +32095,66 @@
     "sha256": "47f0abd314489a385ebcc93f3405386189e6496ae5204d665a2e11bf918cab25"
   },
   {
+    "path": "articles/2027-01-06-stable-softmax/assets/images/actual-result.png",
+    "bytes": 67016,
+    "sha256": "e1ccdc5e38e93521e71c2c86cfd023ea5f600219b4ab2a482633e913a1ab2987"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/assets/images/batch-axis.png",
+    "bytes": 91813,
+    "sha256": "c1b48f8ac0176e94798bf8c80f13e48902df024c2e1ffcd1418efdaf19dcc07b"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/assets/images/bounded-weight.png",
+    "bytes": 66867,
+    "sha256": "8cbc024699a0ce4e357a877b86c90d8402a90544fd2d36a543ddf6046a7b31b5"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/assets/images/log-probability.png",
+    "bytes": 73505,
+    "sha256": "0fde28e451adf561ca84a5759de3d484b83ff39428016090216eed2b24bf190f"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/assets/images/normal-softmax.png",
+    "bytes": 67282,
+    "sha256": "fa8e76c4eac78fd015165c55d52797a953115b253b5f210743d7920254d9d435"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/assets/images/overflow.png",
+    "bytes": 111244,
+    "sha256": "90e7c2110ddf249ed0e479a726193560c6ff3cedb615409b1841d38507b07d7d"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/assets/images/precision-lost.png",
+    "bytes": 61547,
+    "sha256": "def9ae50d786fc9963de39d82ef0c8357a4959843feecd70c94febb7c3633666"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/assets/images/shift.png",
+    "bytes": 51377,
+    "sha256": "c2ebca327302799075b159467d1d239dcb577b75f4d00bcfc5926c5eec39012e"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/experiment.py",
+    "bytes": 2737,
+    "sha256": "f55b4fb59836d27f341cfeddcf416bf4fe2d6e8851e0cf335d40c7389dd0c046"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/figure-metadata.json",
+    "bytes": 1337,
+    "sha256": "3b17df0be4e73eb4dd14cf562efd2f175cac0edcde435d5491625bc63e6a4ec3"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/measurements.json",
+    "bytes": 4987,
+    "sha256": "bd78384e01e489b35242b353464f75a658572f60add39f94e28a557d070d3eb4"
+  },
+  {
+    "path": "articles/2027-01-06-stable-softmax/render.py",
+    "bytes": 5467,
+    "sha256": "fbe6ade845026cf835791665fa21dd2eb887038563db6befc432e02190788e93"
+  },
+  {
     "path": "articles/2027-01-11-bvh-ray-tracing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
