@@ -3360,6 +3360,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-07-texture-atlas-bleeding",
+    "title": "游戏的纹理图集里，为什么一个图标边缘会冒出旁边图标的颜色？",
+    "date": "2027-01-07",
+    "path": "articles/2027-01-07-texture-atlas-bleeding/read.md",
+    "public_sha256": "8aa1728b4b835378c3a0c7f09ad4e68680dd3d1fa0368be39ab6eae7d3d804f0",
+    "images": 8,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-11-bvh-ray-tracing",
     "title": "包围盒怎么分才能更快？光线追踪中的 BVH 构建策略",
     "date": "2027-01-11",

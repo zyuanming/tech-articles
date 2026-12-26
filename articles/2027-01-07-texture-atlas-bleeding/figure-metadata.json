@@ -1,0 +1,58 @@
+[
+  {
+    "path": "assets/images/actual-artifact.png",
+    "width": 960,
+    "height": 1000,
+    "min_font_px": 35,
+    "identity": "原创实际纹理采样/示意数据可视化"
+  },
+  {
+    "path": "assets/images/atlas-layout.png",
+    "width": 960,
+    "height": 1140,
+    "min_font_px": 35,
+    "identity": "原创实际纹理采样/示意数据可视化"
+  },
+  {
+    "path": "assets/images/coarse-mip.png",
+    "width": 960,
+    "height": 840,
+    "min_font_px": 35,
+    "identity": "原创实际纹理采样/示意数据可视化"
+  },
+  {
+    "path": "assets/images/edge-sampling.png",
+    "width": 960,
+    "height": 900,
+    "min_font_px": 35,
+    "identity": "原创实际纹理采样/示意数据可视化"
+  },
+  {
+    "path": "assets/images/mip-bake.png",
+    "width": 960,
+    "height": 850,
+    "min_font_px": 35,
+    "identity": "原创实际纹理采样/示意数据可视化"
+  },
+  {
+    "path": "assets/images/neighbor-control.png",
+    "width": 960,
+    "height": 990,
+    "min_font_px": 35,
+    "identity": "原创实际纹理采样/示意数据可视化"
+  },
+  {
+    "path": "assets/images/padding-control.png",
+    "width": 960,
+    "height": 860,
+    "min_font_px": 35,
+    "identity": "原创实际纹理采样/示意数据可视化"
+  },
+  {
+    "path": "assets/images/whole-clamp.png",
+    "width": 960,
+    "height": 700,
+    "min_font_px": 35,
+    "identity": "原创实际纹理采样/示意数据可视化"
+  }
+]

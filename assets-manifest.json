@@ -32155,6 +32155,71 @@
     "sha256": "fbe6ade845026cf835791665fa21dd2eb887038563db6befc432e02190788e93"
   },
   {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/assets/images/actual-artifact.png",
+    "bytes": 85137,
+    "sha256": "fd76e053d577e5865d440ed12dda7238993bccdb41e7d277d6b81b22e6d6e68b"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/assets/images/atlas-layout.png",
+    "bytes": 60385,
+    "sha256": "f75e015b63d1991999e1f113cde2c0c64c9904051b3dd724020fe5a3cef1a6ee"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/assets/images/coarse-mip.png",
+    "bytes": 68606,
+    "sha256": "383a033e1c9645b6740b222d56152d269ed3e06bb85af8339381b19af3ffa3b1"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/assets/images/edge-sampling.png",
+    "bytes": 48383,
+    "sha256": "96cd6fb58d56502a0867b0d7042c64f99f588f5d71827a5b5ea838c6e80dafad"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/assets/images/mip-bake.png",
+    "bytes": 68710,
+    "sha256": "844cb9a5852c038e7689e4de9f6d1e5270580ee5ea726f9aff600c979746a97d"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/assets/images/neighbor-control.png",
+    "bytes": 103723,
+    "sha256": "2b153178e464583222aebe0f0c19d8ff54908824aebf332886af7c395d11c2e7"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/assets/images/padding-control.png",
+    "bytes": 50963,
+    "sha256": "1244daf1b61754c3f36af0c004e016bb4fa1b8ff0cab3f9eeb233edb204d25be"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/assets/images/whole-clamp.png",
+    "bytes": 71780,
+    "sha256": "735fea0096ad853f759b2401860f57e2c800238397a2188e49ccd68cd0f110ce"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/experiment.py",
+    "bytes": 3641,
+    "sha256": "74ed0623bf3aab38cf0b76e0825503ac35987bd3208665278273fb4edb5a9f86"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/figure-metadata.json",
+    "bytes": 1449,
+    "sha256": "c1d7db8328e29842fae3d1ade56dac74681c5b5c0c32eece31d7a960108377af"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/measurements.json",
+    "bytes": 1871,
+    "sha256": "a8c90823b90d00ec616a344254c5bccecab280af3bdd147fb4f86b77873e3c11"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/measurements.npz",
+    "bytes": 174376,
+    "sha256": "7b8f93c3d2663dbb45d1bd1e9f248cfd8082da6cfc9f8f6b90fc1d931383ba54"
+  },
+  {
+    "path": "articles/2027-01-07-texture-atlas-bleeding/render.py",
+    "bytes": 5972,
+    "sha256": "20f23e59969f4c4e5c98ac21b584662a0149d57cf12b764b15de046d74e17f27"
+  },
+  {
     "path": "articles/2027-01-11-bvh-ray-tracing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
