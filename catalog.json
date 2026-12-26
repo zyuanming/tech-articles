@@ -3430,6 +3430,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-13-monotonic-countdown",
+    "title": "系统时间回拨 6 秒，为什么 10 秒倒计时可能要等 16 秒？",
+    "date": "2027-01-13",
+    "path": "articles/2027-01-13-monotonic-countdown/read.md",
+    "public_sha256": "7f69818146e1f1ac73a1a6679b7f721773b5fcc0fba1d1f758e658a5bf6dafd1",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-18-consistent-hashing",
     "title": "缓存从十台扩到十一台，为什么大量键会被重新分配？一致性哈希",
     "date": "2027-01-18",

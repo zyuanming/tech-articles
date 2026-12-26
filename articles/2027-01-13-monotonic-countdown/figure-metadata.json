@@ -1,0 +1,51 @@
+[
+  {
+    "path": "assets/images/actual.png",
+    "width": 960,
+    "height": 820,
+    "min_font_px": 36,
+    "identity": "真实系统采样数据图"
+  },
+  {
+    "path": "assets/images/back.png",
+    "width": 960,
+    "height": 980,
+    "min_font_px": 36,
+    "identity": "实际运行的确定性注入数据图，不是实机回拨/挂起"
+  },
+  {
+    "path": "assets/images/callbacks.png",
+    "width": 960,
+    "height": 1100,
+    "min_font_px": 36,
+    "identity": "实际运行的确定性注入数据图，不是实机回拨/挂起"
+  },
+  {
+    "path": "assets/images/clock-info.png",
+    "width": 960,
+    "height": 950,
+    "min_font_px": 36,
+    "identity": "真实系统采样数据图"
+  },
+  {
+    "path": "assets/images/forward.png",
+    "width": 960,
+    "height": 980,
+    "min_font_px": 36,
+    "identity": "实际运行的确定性注入数据图，不是实机回拨/挂起"
+  },
+  {
+    "path": "assets/images/jump.png",
+    "width": 960,
+    "height": 900,
+    "min_font_px": 36,
+    "identity": "实际运行的确定性注入数据图，不是实机回拨/挂起"
+  },
+  {
+    "path": "assets/images/suspend.png",
+    "width": 960,
+    "height": 1090,
+    "min_font_px": 36,
+    "identity": "实际运行的确定性注入数据图，不是实机回拨/挂起"
+  }
+]

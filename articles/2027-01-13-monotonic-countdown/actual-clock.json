@@ -1,0 +1,51 @@
+{
+  "python": "3.12.16",
+  "system": "Linux",
+  "clock_info": {
+    "time": {
+      "implementation": "clock_gettime(CLOCK_REALTIME)",
+      "monotonic": false,
+      "adjustable": true,
+      "resolution": 1e-09
+    },
+    "monotonic": {
+      "implementation": "clock_gettime(CLOCK_MONOTONIC)",
+      "monotonic": true,
+      "adjustable": false,
+      "resolution": 1e-09
+    }
+  },
+  "requested_sleep_seconds": 0.1,
+  "samples": [
+    {
+      "i": 0,
+      "wall_elapsed_ns": 5540,
+      "mono_elapsed_ns": 4643,
+      "boot_elapsed_ns": 2729
+    },
+    {
+      "i": 1,
+      "wall_elapsed_ns": 100287825,
+      "mono_elapsed_ns": 100288817,
+      "boot_elapsed_ns": 100293635
+    },
+    {
+      "i": 2,
+      "wall_elapsed_ns": 201771255,
+      "mono_elapsed_ns": 201772353,
+      "boot_elapsed_ns": 201776971
+    },
+    {
+      "i": 3,
+      "wall_elapsed_ns": 301925946,
+      "mono_elapsed_ns": 301926734,
+      "boot_elapsed_ns": 301930952
+    },
+    {
+      "i": 4,
+      "wall_elapsed_ns": 402967144,
+      "mono_elapsed_ns": 402968510,
+      "boot_elapsed_ns": 402973360
+    }
+  ]
+}

@@ -32705,6 +32705,66 @@
     "sha256": "0c22421d56d2c740ad917418b0cc5147d1423c9f540b20691ef9c7321628caac"
   },
   {
+    "path": "articles/2027-01-13-monotonic-countdown/actual-clock.json",
+    "bytes": 1095,
+    "sha256": "48413515e4ed96a56aafdbc3091522642817b31248426e58c04b76fb3704ed8f"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/assets/images/actual.png",
+    "bytes": 84952,
+    "sha256": "83f7b480292f0949bbde25c23b9cabff71b6d4cc11f62cdbb1a88ed8299edf2d"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/assets/images/back.png",
+    "bytes": 66527,
+    "sha256": "531d955571b7bfdfcdb1af7a9fe35ccf2a5f035ab6c78f7095ff953f52e7a2e6"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/assets/images/callbacks.png",
+    "bytes": 80091,
+    "sha256": "323a758504de34ee77a4a1c30ae639f78bd486c6e4b35d62232a537954cded1b"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/assets/images/clock-info.png",
+    "bytes": 91807,
+    "sha256": "67137ad4b1b78858c12b51e6a691cccedd6a0cd64ad6938b8e3dc9fa93f2998f"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/assets/images/forward.png",
+    "bytes": 64907,
+    "sha256": "73851e1b3a906bb8edc5a9418d0ff8515ae4b762096174c61ea078fbd4f3ac18"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/assets/images/jump.png",
+    "bytes": 85508,
+    "sha256": "0c9a8964ec1d5e494f86be4d5123fe0d819970e3d2714f22e25d3ba987f3b9df"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/assets/images/suspend.png",
+    "bytes": 78108,
+    "sha256": "ed7822ce4afe98f5459e2872a3e0d057b132b091647219fd25641ed30984c5b0"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/experiment.py",
+    "bytes": 2543,
+    "sha256": "cb060d10b3fa46f1c4bfbfd49665d0885f1f35a804e649de7e3f1b6f5ae058de"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/figure-metadata.json",
+    "bytes": 1295,
+    "sha256": "cf05ad4ae37908d68bc93b1db5fafb8b956176bda65d759039d8c642a6d0d25a"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/render.py",
+    "bytes": 5670,
+    "sha256": "b40a03eeaa7082cf3a71355d3f836146a8e1572afe238a2c853f8dc7b06b08ef"
+  },
+  {
+    "path": "articles/2027-01-13-monotonic-countdown/simulations.json",
+    "bytes": 3833,
+    "sha256": "8685f13296874eb67809e199dc865ed93d7c2b393b3a97f3e2ef23451b20d2ad"
+  },
+  {
     "path": "articles/2027-01-18-consistent-hashing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
