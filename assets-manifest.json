@@ -31165,6 +31165,36 @@
     "sha256": "26a22c0c1715e90bdd4dce92dc5f77ceb96dc36cd349523d351693553e1f624c"
   },
   {
+    "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/comparison.png",
+    "bytes": 104087,
+    "sha256": "74d26278c22ff889d228a5e22e6a5c2fef09afa3dbcd6153f30803f9a7da7ef1"
+  },
+  {
+    "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/textures.png",
+    "bytes": 59196,
+    "sha256": "1e2b63a23072b56b7e2f870b5e5d0cf1b569cc5f6c69c07ebe708c61fcd511b7"
+  },
+  {
+    "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/thresholds.png",
+    "bytes": 60866,
+    "sha256": "67655bdd8dff024119e313f7c329459305b9afaeedacc8f100cc976c6de996a6"
+  },
+  {
+    "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/zero-crossing.png",
+    "bytes": 42223,
+    "sha256": "d42190031d05df8b7d37c3d94492474a5a71f85f546f81b96ca8de2dec43f506"
+  },
+  {
+    "path": "articles/2026-12-27-sdf-texture-magnification/figure-metadata.json",
+    "bytes": 656,
+    "sha256": "9ec714d80115eaf324b7b054b5e5cbc4580039ddf43b96c909a09230c5c2800b"
+  },
+  {
+    "path": "articles/2026-12-27-sdf-texture-magnification/render.py",
+    "bytes": 3560,
+    "sha256": "bd6db6684b370099edba43955ead4374ff450be5c13396a8c5e0c66be5203328"
+  },
+  {
     "path": "articles/2026-12-28-usb-c-power-delivery/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

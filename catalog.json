@@ -3230,6 +3230,16 @@
     "related_versions": []
   },
   {
+    "id": "2026-12-27-sdf-texture-magnification",
+    "title": "同样大小的纹理，为什么距离场能让放大的图标保持清晰？",
+    "date": "2026-12-27",
+    "path": "articles/2026-12-27-sdf-texture-magnification/read.md",
+    "public_sha256": "870a0563f765f24670eb2886fd94f08088a6aa934f94caf7fa7eaa5809b39741",
+    "images": 4,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2026-12-28-usb-c-power-delivery",
     "title": "USB-C 插上后，充电器怎样知道应该输出多少伏？",
     "date": "2026-12-28",

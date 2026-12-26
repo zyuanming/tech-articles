@@ -1,0 +1,30 @@
+[
+  {
+    "path": "assets/images/comparison.png",
+    "width": 960,
+    "height": 960,
+    "min_font_px": 35,
+    "identity": "原创程序数值实验/示意"
+  },
+  {
+    "path": "assets/images/textures.png",
+    "width": 960,
+    "height": 790,
+    "min_font_px": 35,
+    "identity": "原创程序数值实验/示意"
+  },
+  {
+    "path": "assets/images/thresholds.png",
+    "width": 960,
+    "height": 620,
+    "min_font_px": 35,
+    "identity": "原创程序数值实验/示意"
+  },
+  {
+    "path": "assets/images/zero-crossing.png",
+    "width": 960,
+    "height": 660,
+    "min_font_px": 35,
+    "identity": "原创程序数值实验/示意"
+  }
+]
