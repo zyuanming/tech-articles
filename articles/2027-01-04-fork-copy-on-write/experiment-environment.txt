@@ -1,0 +1,4 @@
+Linux kernel 6.18.64
+cc (Debian 14.2.0-19) 14.2.0
+Native page size measured by sysconf: 4096 bytes.
+Main experiment: private, anonymous, pre-touched 16 MiB mapping; two PROT_NONE guard pages; MADV_NOHUGEPAGE; per-process own smaps exact region.

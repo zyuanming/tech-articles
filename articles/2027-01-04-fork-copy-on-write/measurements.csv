@@ -1,0 +1,7 @@
+stage,size_kib,rss_kib,pss_kib,shared_clean_kib,shared_dirty_kib,private_clean_kib,private_dirty_kib,kernel_page_kib,mmu_page_kib,anon_huge_kib,first_byte,mid_byte
+parent_before_fork,16384,16384,16384,0,0,0,16384,4,4,0,42,42
+parent_after_fork,16384,16384,8192,0,16384,0,0,4,4,0,42,42
+child_before_write,16384,16384,8192,0,16384,0,0,4,4,0,42,42
+child_after_write,16384,16384,12288,0,8192,0,8192,4,4,0,77,42
+parent_after_child_write,16384,16384,12288,0,8192,0,8192,4,4,0,42,42
+parent_after_child_exit,16384,16384,16384,0,0,0,16384,4,4,0,42,42

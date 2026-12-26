@@ -1,0 +1,5 @@
+mapping,stage,first_byte
+MAP_PRIVATE,child_after_write,77
+MAP_PRIVATE,parent_after_child_exit,42
+MAP_SHARED,child_after_write,77
+MAP_SHARED,parent_after_child_exit,77

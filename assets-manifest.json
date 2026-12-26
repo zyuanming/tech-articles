@@ -31930,6 +31930,81 @@
     "sha256": "b4c71d472f576d32d99c1b2735cbacf2530258755414aa10a0d1a0738f83987c"
   },
   {
+    "path": "articles/2027-01-04-fork-copy-on-write/assets/images/actual-pss.png",
+    "bytes": 64542,
+    "sha256": "773ff1b61d5455f850bdfa33c8f2fcf2ae1a9eb6e93df45a501f8d88c4d5a9ad"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/assets/images/cow-page.png",
+    "bytes": 70756,
+    "sha256": "b8c310d606452445a9668f0a24cb6ffd3c5e045972c25dc4a986fc6dc7d78072"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/assets/images/page-granularity.png",
+    "bytes": 54177,
+    "sha256": "ec1edaa60fbaec58b98d2dc542daca1ca540625cb3af819ce2ebff2f1553d0f6"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/assets/images/pss-accounting.png",
+    "bytes": 93474,
+    "sha256": "b9c19ba921ac894aa333d75722e0380e07372adbf07eaecc68ef3281c090dbbb"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/assets/images/real-values.png",
+    "bytes": 63195,
+    "sha256": "7a27001610e864de73b000a6aee4a437e3ba49d742bff018c196e05f77b54c3d"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/assets/images/shared-control.png",
+    "bytes": 67989,
+    "sha256": "76adf24fe9592943bf43e2d268912c1ec56a73726c60f461b46d4e93e4b2ef89"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/assets/images/shared-mappings.png",
+    "bytes": 64824,
+    "sha256": "8a4afc7d2d458d1aa7fdd73e8568b917cc057aa6954e4d500007f1a80392f454"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/experiment-environment.txt",
+    "bytes": 245,
+    "sha256": "ae8e8478cf24f61968c8e745692a103f93ea52e310c780afb8fbd76888392eb5"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/figure-metadata.json",
+    "bytes": 1324,
+    "sha256": "7210ea7eb944bb8b854d9bb77670ca0c600ca5c00191117c61241876858f9d0d"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/measurements.csv",
+    "bytes": 541,
+    "sha256": "69feed8262d9c41a81b56b84089fe8446e5f762bf3e3f9311f4ce3b67ced44b2"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/probe.c",
+    "bytes": 2886,
+    "sha256": "42bb1e4546f254f5b87e2b49db8ec62c93c0068163c9c253e10d6a2f1c33efc7"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/render.py",
+    "bytes": 5661,
+    "sha256": "5a062da40d6374cce6ca171c0810ec9cb1aa8a05c414d6bad0f24ddaf874c63a"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/reproduce.sh",
+    "bytes": 269,
+    "sha256": "f2488c30ce3f5660f08e50abbbb81002c870153b05c3927afbcd85cc3009985f"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/shared-control.c",
+    "bytes": 781,
+    "sha256": "2b995a8a230fdf6e29ef0e5cfd7d2a2346f074b1139c2f46cb63a93022c5fed5"
+  },
+  {
+    "path": "articles/2027-01-04-fork-copy-on-write/shared-control.csv",
+    "bytes": 167,
+    "sha256": "96e3687b0ceb0e5c4dbbb524f9072e4fd6baf161c691bddca78a0010a9378eff"
+  },
+  {
     "path": "articles/2027-01-11-bvh-ray-tracing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

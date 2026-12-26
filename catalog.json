@@ -3330,6 +3330,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-04-fork-copy-on-write",
+    "title": "fork 复制了一个进程，为什么 16 MiB 的数据没有立刻占用两份内存？",
+    "date": "2027-01-04",
+    "path": "articles/2027-01-04-fork-copy-on-write/read.md",
+    "public_sha256": "475e2587b3d71e8380bc7cd056cfde7e588693200f1de2cb771c93b5e727bcef",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-11-bvh-ray-tracing",
     "title": "包围盒怎么分才能更快？光线追踪中的 BVH 构建策略",
     "date": "2027-01-11",
