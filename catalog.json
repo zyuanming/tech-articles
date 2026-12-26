@@ -3390,6 +3390,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-10-williams-kilburn-tube",
+    "title": "像老式电视一样的显像管，怎么成了 1948 年计算机的内存？",
+    "date": "2027-01-10",
+    "path": "articles/2027-01-10-williams-kilburn-tube/read.md",
+    "public_sha256": "73860d05c8cb6e7b69e743598fa94840a153fd5ce4e10a137876423ef71cd79e",
+    "images": 8,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-11-bvh-ray-tracing",
     "title": "包围盒怎么分才能更快？光线追踪中的 BVH 构建策略",
     "date": "2027-01-11",

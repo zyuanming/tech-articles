@@ -32380,6 +32380,71 @@
     "sha256": "65d7a0870960f11b851b638c335e761a7aff7dff223e6d8d5a5879168fda1488"
   },
   {
+    "path": "articles/2027-01-10-williams-kilburn-tube/assets/images/array.png",
+    "bytes": 44978,
+    "sha256": "8b48a185bb525a29b22a411d8a88040ac26b9bc3e8cf9e451131e7f66948e6cb"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/assets/images/baby.jpg",
+    "bytes": 196761,
+    "sha256": "12496473619897da8cc5c4541841fef160db99e05fc8764c557e2ab184100ee3"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/assets/images/display.jpg",
+    "bytes": 254775,
+    "sha256": "44d916c9a22fe0886bff9cc618800b35d9f989b0c513ebcd32072023efd84181"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/assets/images/read-restore.png",
+    "bytes": 75266,
+    "sha256": "be729d48facb3b0d0be1f294ff01b57710027b08aaad1eb70a7d30b219ea4441"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/assets/images/refresh.png",
+    "bytes": 96158,
+    "sha256": "c88b987582462d9dffbb32705b092513f0fefa3f5f2111bfae39c04eb3eb30fb"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/assets/images/structure.png",
+    "bytes": 42388,
+    "sha256": "916f48274223a0898fb22cbaaf74e2f716202143bfa61acf80b6085e927befb0"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/assets/images/tube.jpg",
+    "bytes": 17575,
+    "sha256": "dc6c120cc559d928e240bf42978f518063a417fd775c5b428772fd9e49a4fbbd"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/assets/images/write.png",
+    "bytes": 50084,
+    "sha256": "5fc5235c42a636f7a849c7affd84d956a871fcc0d61562150f9dd79ee85a4c2a"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/figure-metadata.json",
+    "bytes": 1343,
+    "sha256": "8ce50f573e80aaa3d0964ce359722d5b989bf98660b381d0f9ab664dbce79486"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/originals/photos/CRT_memory.jpg",
+    "bytes": 254775,
+    "sha256": "44d916c9a22fe0886bff9cc618800b35d9f989b0c513ebcd32072023efd84181"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/originals/photos/The-baby-replica-mosi-manchester-gt-britain-1.jpg",
+    "bytes": 196761,
+    "sha256": "12496473619897da8cc5c4541841fef160db99e05fc8764c557e2ab184100ee3"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/originals/photos/Williams-tube.jpg",
+    "bytes": 17575,
+    "sha256": "dc6c120cc559d928e240bf42978f518063a417fd775c5b428772fd9e49a4fbbd"
+  },
+  {
+    "path": "articles/2027-01-10-williams-kilburn-tube/render.py",
+    "bytes": 5217,
+    "sha256": "ac72c597004c5df2ecfe61375ef1c2634ba950bd7b2456ee11fa19e344e7dade"
+  },
+  {
     "path": "articles/2027-01-11-bvh-ray-tracing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
