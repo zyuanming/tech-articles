@@ -1,0 +1,58 @@
+[
+  {
+    "path": "assets/images/causal.png",
+    "width": 960,
+    "height": 1080,
+    "min_font_px": 36,
+    "identity": "假设因果关系教学图，非实际推断"
+  },
+  {
+    "path": "assets/images/contributions.png",
+    "width": 960,
+    "height": 900,
+    "min_font_px": 36,
+    "identity": "原创实际人工案例计算数据图"
+  },
+  {
+    "path": "assets/images/counts.png",
+    "width": 960,
+    "height": 850,
+    "min_font_px": 36,
+    "identity": "原创实际人工案例计算数据图"
+  },
+  {
+    "path": "assets/images/mix.png",
+    "width": 960,
+    "height": 770,
+    "min_font_px": 36,
+    "identity": "原创实际人工案例计算数据图"
+  },
+  {
+    "path": "assets/images/reversal.png",
+    "width": 960,
+    "height": 1050,
+    "min_font_px": 36,
+    "identity": "原创实际人工案例计算数据图"
+  },
+  {
+    "path": "assets/images/standardization.png",
+    "width": 960,
+    "height": 840,
+    "min_font_px": 36,
+    "identity": "原创实际人工案例计算数据图"
+  },
+  {
+    "path": "assets/images/target.png",
+    "width": 960,
+    "height": 900,
+    "min_font_px": 36,
+    "identity": "原创实际人工案例计算数据图"
+  },
+  {
+    "path": "assets/images/weighted.png",
+    "width": 960,
+    "height": 960,
+    "min_font_px": 36,
+    "identity": "原创实际人工案例计算数据图"
+  }
+]

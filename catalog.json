@@ -3450,6 +3450,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-15-simpson-product-metrics",
+    "title": "B 版本在新老用户中的转化率都更高，为什么汇总后反而输给 A？",
+    "date": "2027-01-15",
+    "path": "articles/2027-01-15-simpson-product-metrics/read.md",
+    "public_sha256": "327e8e52b918881866c3ec30d22560132c83d299c55be871207179c39f8f0360",
+    "images": 8,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-18-consistent-hashing",
     "title": "缓存从十台扩到十一台，为什么大量键会被重新分配？一致性哈希",
     "date": "2027-01-18",

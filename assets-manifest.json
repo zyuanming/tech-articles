@@ -32835,6 +32835,66 @@
     "sha256": "60cc4919dbc3ff43292b963c9ed9da75b30173a32fa76e2bce338661bec1e2ff"
   },
   {
+    "path": "articles/2027-01-15-simpson-product-metrics/assets/images/causal.png",
+    "bytes": 71975,
+    "sha256": "5c72c1b61e1eede5b9b7823194e6bcd90670c9cfd409fd81fbd0789c0786745f"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/assets/images/contributions.png",
+    "bytes": 57659,
+    "sha256": "e354ce388509c5af7667250bd37e53521912cfbbdc7700f080826ecd1e8e7ba6"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/assets/images/counts.png",
+    "bytes": 67068,
+    "sha256": "3338443abc0a3a228de770425aa604eab68efb7af97c16f6eb7d9744fa92f098"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/assets/images/mix.png",
+    "bytes": 36315,
+    "sha256": "a3eb757601c5a4fc6cf3a768365ed329ae2e7236c7d1c502efbba192c89cca73"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/assets/images/reversal.png",
+    "bytes": 55199,
+    "sha256": "25b8ac26acbb3c7087ed4ba7bc9e8106547d109e6bac0c74d443127d3571efd5"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/assets/images/standardization.png",
+    "bytes": 55954,
+    "sha256": "d24ad0b6dabaa017098d6cc212e037488a3c0126e0a4f8f31b802ceea6e932ec"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/assets/images/target.png",
+    "bytes": 55138,
+    "sha256": "0cf414328be9c0c35809114df403f92f315d12c984b009e217261e8d4f07758e"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/assets/images/weighted.png",
+    "bytes": 76996,
+    "sha256": "3dcb44826617b638fd67df9998d376a9d440d317bed74ff4908520f4e93f8a5c"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/experiment.py",
+    "bytes": 1598,
+    "sha256": "fc466f88bce1e73a68954f72a7291df46938a57a7df3fabd1b8cc12523a693c9"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/figure-metadata.json",
+    "bytes": 1364,
+    "sha256": "549b63edee5967e9e23352a3527b1d90ddb8a24ae873f1687f654a0b7220c815"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/measurements.json",
+    "bytes": 8219,
+    "sha256": "7206c6e013f99d767dbec43c534a82e148e415463f1064eaa4e503e385233088"
+  },
+  {
+    "path": "articles/2027-01-15-simpson-product-metrics/render.py",
+    "bytes": 6702,
+    "sha256": "30c39b24474c8d17e9939c5e49accd9ae3b41248c92ac98d472dd263bd6b642a"
+  },
+  {
     "path": "articles/2027-01-18-consistent-hashing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
