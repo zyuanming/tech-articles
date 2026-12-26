@@ -31170,9 +31170,24 @@
     "sha256": "74d26278c22ff889d228a5e22e6a5c2fef09afa3dbcd6153f30803f9a7da7ef1"
   },
   {
+    "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/coverage-error.png",
+    "bytes": 51999,
+    "sha256": "5ad4828c45a31134c5748bbe6e02b9cba7c17f3daf9f2af03258d2216c7a18a4"
+  },
+  {
+    "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/font-example.png",
+    "bytes": 155525,
+    "sha256": "53bc98a7c2cac0191fc159e280f41e997c964b96028efca1a514593d3526e220"
+  },
+  {
     "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/textures.png",
     "bytes": 59196,
     "sha256": "1e2b63a23072b56b7e2f870b5e5d0cf1b569cc5f6c69c07ebe708c61fcd511b7"
+  },
+  {
+    "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/thin-stroke.png",
+    "bytes": 54719,
+    "sha256": "084edbe8dc2184a443e69ab03de1ff351e528b23f747f250f42a33e77817431e"
   },
   {
     "path": "articles/2026-12-27-sdf-texture-magnification/assets/images/thresholds.png",
@@ -31185,9 +31200,14 @@
     "sha256": "d42190031d05df8b7d37c3d94492474a5a71f85f546f81b96ca8de2dec43f506"
   },
   {
+    "path": "articles/2026-12-27-sdf-texture-magnification/extra_figures.py",
+    "bytes": 3769,
+    "sha256": "c188a0b8240a667fa63c5a189d405595bcaa4e978289337472fce948e5f75626"
+  },
+  {
     "path": "articles/2026-12-27-sdf-texture-magnification/figure-metadata.json",
-    "bytes": 656,
-    "sha256": "9ec714d80115eaf324b7b054b5e5cbc4580039ddf43b96c909a09230c5c2800b"
+    "bytes": 1153,
+    "sha256": "4e5e1fdd0384048f1ef94534c126c49caf29c7eac1abe4a17f56ed67bec259ee"
   },
   {
     "path": "articles/2026-12-27-sdf-texture-magnification/render.py",

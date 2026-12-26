@@ -26,5 +26,26 @@
     "height": 660,
     "min_font_px": 35,
     "identity": "原创程序数值实验/示意"
+  },
+  {
+    "path": "assets/images/coverage-error.png",
+    "width": 960,
+    "height": 700,
+    "min_font_px": 35,
+    "identity": "原创程序数值实验/示意"
+  },
+  {
+    "path": "assets/images/font-example.png",
+    "width": 960,
+    "height": 1020,
+    "min_font_px": 35,
+    "identity": "原创程序数值实验/示意"
+  },
+  {
+    "path": "assets/images/thin-stroke.png",
+    "width": 960,
+    "height": 700,
+    "min_font_px": 35,
+    "identity": "原创程序数值实验/示意"
   }
 ]
