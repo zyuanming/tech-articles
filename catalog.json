@@ -3370,6 +3370,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-08-byte-bpe-tokenizer",
+    "title": "同一句话，为什么两个分词器会切出不同数量的 Token？",
+    "date": "2027-01-08",
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/read.md",
+    "public_sha256": "75adafd33d79dcad8e0d5041f752bbfce9aefeeaf38e9189a0341912d0397ae5",
+    "images": 8,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-11-bvh-ray-tracing",
     "title": "包围盒怎么分才能更快？光线追踪中的 BVH 构建策略",
     "date": "2027-01-11",

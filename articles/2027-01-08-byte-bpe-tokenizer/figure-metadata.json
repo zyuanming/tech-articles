@@ -1,0 +1,58 @@
+[
+  {
+    "path": "assets/images/encode-decode.png",
+    "width": 960,
+    "height": 935,
+    "min_font_px": 35,
+    "identity": "原创实际BPE训练与编码结果可视化"
+  },
+  {
+    "path": "assets/images/merge-rounds.png",
+    "width": 960,
+    "height": 1040,
+    "min_font_px": 35,
+    "identity": "原创实际BPE训练与编码结果可视化"
+  },
+  {
+    "path": "assets/images/new-word.png",
+    "width": 960,
+    "height": 790,
+    "min_font_px": 35,
+    "identity": "原创实际BPE训练与编码结果可视化"
+  },
+  {
+    "path": "assets/images/pair-count.png",
+    "width": 960,
+    "height": 920,
+    "min_font_px": 35,
+    "identity": "原创实际BPE训练与编码结果可视化"
+  },
+  {
+    "path": "assets/images/same-input.png",
+    "width": 960,
+    "height": 1040,
+    "min_font_px": 35,
+    "identity": "原创实际BPE训练与编码结果可视化"
+  },
+  {
+    "path": "assets/images/same-size-tradeoff.png",
+    "width": 960,
+    "height": 860,
+    "min_font_px": 35,
+    "identity": "原创实际BPE训练与编码结果可视化"
+  },
+  {
+    "path": "assets/images/unseen-emoji.png",
+    "width": 960,
+    "height": 790,
+    "min_font_px": 35,
+    "identity": "原创实际BPE训练与编码结果可视化"
+  },
+  {
+    "path": "assets/images/utf8-bytes.png",
+    "width": 960,
+    "height": 820,
+    "min_font_px": 35,
+    "identity": "原创实际BPE训练与编码结果可视化"
+  }
+]

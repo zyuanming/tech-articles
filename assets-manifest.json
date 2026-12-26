@@ -32220,6 +32220,86 @@
     "sha256": "20f23e59969f4c4e5c98ac21b584662a0149d57cf12b764b15de046d74e17f27"
   },
   {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/assets/images/encode-decode.png",
+    "bytes": 85291,
+    "sha256": "59cf404417002c9c3a1a50e3775166521735f860d325e29069d53e9c2d61ed1d"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/assets/images/merge-rounds.png",
+    "bytes": 77562,
+    "sha256": "9ad8f338fd6259559fc509b4d10e7f2f3aa657f800e6dd5fedba1b3dec247bd2"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/assets/images/new-word.png",
+    "bytes": 63281,
+    "sha256": "b9d6e2b09bcbe4ab34c24840bf34db03b8be286f21fabc0ac98290d03c92d465"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/assets/images/pair-count.png",
+    "bytes": 55342,
+    "sha256": "012565aed9611cfc6a4bc20372a7b38dac02e887d73d46f7751778229cc56636"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/assets/images/same-input.png",
+    "bytes": 97567,
+    "sha256": "6b7544f2998533ae8a1975047a8ba99878c8927f48884c79cc132b9b0e0d2a09"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/assets/images/same-size-tradeoff.png",
+    "bytes": 62407,
+    "sha256": "f2c1577224da39059297e67e078de9beb8dbe1f1f05abb85e4b6c8842ee68fd5"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/assets/images/unseen-emoji.png",
+    "bytes": 72880,
+    "sha256": "08d430c8f3179e11a380df54063cb233a548a7a98afd2499c5ed383713933474"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/assets/images/utf8-bytes.png",
+    "bytes": 68992,
+    "sha256": "84f5b24b99d36b8b44976fecee57e652ddb518a07ccd487782d58c0a1cfd8896"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/chinese-tokenizer.json",
+    "bytes": 5720,
+    "sha256": "105766b6d5c364d3fcc307d36cfe1bf1e45a2aab001dabd5aafd7a9c3f5f0974"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/english-tokenizer.json",
+    "bytes": 5604,
+    "sha256": "a2e59c9cbf8e75770a7cfe2b9e321c8513e62d6616b314d2859fa4c453b2942e"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/experiment.py",
+    "bytes": 3909,
+    "sha256": "4b34c308558841d3d4d1a5e8bf0245b6b7e9593022a59d8384dd687d733a27fe"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/figure-metadata.json",
+    "bytes": 1434,
+    "sha256": "98b52da8429af35f5b57aeef7edefeec9a68e20356d91601dcf09c19d7212117"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/measurements.json",
+    "bytes": 17809,
+    "sha256": "1b5c71370fd7e6655b5d9e3836e4e1ad177e30b8375c27cae05c5f43689f4143"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/render.py",
+    "bytes": 6045,
+    "sha256": "6f20104cf149304982c3a40a56fc90189b95435edaf2d4819f92c4e5a5816543"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/requirements.txt",
+    "bytes": 19,
+    "sha256": "bf478defa9bfd59c1f18410e7fe15283998b6b642cd2f86e57cfccffdb438880"
+  },
+  {
+    "path": "articles/2027-01-08-byte-bpe-tokenizer/toy-tokenizer.json",
+    "bytes": 5053,
+    "sha256": "7f107b7aba94950e2c9ed2e48f1a9900a74d2912f57b2fd50a3f53313c51a887"
+  },
+  {
     "path": "articles/2027-01-11-bvh-ray-tracing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
