@@ -1,0 +1,9 @@
+# 来源、图像权利与范围
+
+- M. Schadt, W. Helfrich, *Voltage-Dependent Optical Activity of a Twisted Nematic Liquid Crystal*, Applied Physics Letters 18(4), 127–128 (1971-02-15), [DOI/期刊摘要](https://doi.org/10.1063/1.1653593)。[出版社直接摘要页面](https://pubs.aip.org/aip/apl/article-abstract/18/4/127/528416/VOLTAGE-DEPENDENT-OPTICAL-ACTIVITY-OF-A-TWISTED?redirectedFrom=fulltext)。公开可读摘要支撑发表日期、电压控制偏振旋转和较低电压；没有把摘要冒称全文，也未复制原论文图。
+- [OpenStax University Physics Volume 3, 1.7 Polarization](https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization)，支持电场投影、马吕斯定律、偏振片中间加片及TN显示器经典原理；本文图重新原创，没重用教材原图。
+- [US3781085A](https://patents.google.com/patent/US3781085A/en)，历史技术资料描述正交偏振片和扭转液晶的透过原理。未对发明优先权作结论。
+- 首图真实五张照片，作者 Fffred~commonswiki，原始上传 2006-08-14，自行拍摄并发布 public domain（不能法定放弃版权的地区也无条件授权使用）：[第1张](https://commons.wikimedia.org/wiki/File:Polariseur1.JPG)、[第2张](https://commons.wikimedia.org/wiki/File:Polariseur2.JPG)、[第3张](https://commons.wikimedia.org/wiki/File:Polariseur3.JPG)、[第4张](https://commons.wikimedia.org/wiki/File:Polariseur4.JPG)、[第5张](https://commons.wikimedia.org/wiki/File:Polariseur5.JPG)。保留五张 JPEG 原件于 originals/photos，组合图 real-polarizer.png 按编号排版、未修改原照片颜色，仅同一画布拼接。原件尺寸本身很小，未用AI伪造高分辨率；原材料未标示角度曝光，不能定量比较。
+- [LCDneg.jpg](https://commons.wikimedia.org/wiki/File:LCDneg.jpg)，摄者 Gerd Kortemeyer (Korte)，原始上传日期 2008-05-03，公有领域；2,696 × 1,797 原件。原图说明偏振片取出并旋转，不能据此判定特定液晶结构。
+- [Sony.liquid.crystal.display.jpg](https://commons.wikimedia.org/wiki/File:Sony.liquid.crystal.display.jpg)，摄者 Bautsch，2015-02-16，[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)，600 × 600 原文件，显示真实彩色 LCD 放大像素结构，拍摄装置不详；不能据此辨识内部 TN/IPS/VA 类型。
+- 四幅原创教学示意：projection.png、malus.png、third-polarizer.png、tn.png；使用 `render.py` 生成。透过强度由理想马吕斯定律计算，0/45/90 度的理论值为 100/50/0%；中间增加 45 度偏振片的光强为过第一片后参考光强的 25%。TN 图展示理想端点，不是实物照片、材料仿真或完整剖面图。Pillow 13.0.0 / Noto Sans CJK。正文、原创教学图 CC BY 4.0；第三方原图保持原权利。AI 辅助研究、撰写与绘图，写作者核验上述证据。

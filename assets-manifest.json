@@ -31420,6 +31420,76 @@
     "sha256": "2517daa8e8c4f26a6b75f8dc1debc7df6f6b48e74ff1c87bf98c369e4a3a0c6f"
   },
   {
+    "path": "articles/2026-12-29-lcd-polarization/assets/images/malus.png",
+    "bytes": 42141,
+    "sha256": "3022b83ec2dfe04ae62ae2de0bd89de7afbb06b85e94378419e19a666583b228"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/assets/images/projection.png",
+    "bytes": 65515,
+    "sha256": "948a9c523d340d3cbecdda10c12468a2060292b445253ee096fc39e46e13902c"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/assets/images/real-polarizer.png",
+    "bytes": 176857,
+    "sha256": "901f6ee88f6f0c992dfd5650496009641b07759f9cf36d6b9aa9a5bd325b860d"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/assets/images/third-polarizer.png",
+    "bytes": 54932,
+    "sha256": "20f733b3cc747fec2e4d3e6c06bf44f21cef94c0a24f251d6ed37045dace650b"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/assets/images/tn.png",
+    "bytes": 89288,
+    "sha256": "9de3b08b5adfe654e390fe31ecb739c91b151bf2d4235c3051f747c45b0b9a65"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/figure-metadata.json",
+    "bytes": 1924,
+    "sha256": "e242850408908e9bb4842d2907ee5a11773b81b4e7ca85c6c410d09763d91398"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/originals/photos/LCDneg.jpg",
+    "bytes": 2177115,
+    "sha256": "9434f9eee210bddd49ca1d443ae0790bdb994cb32d1bf470d2c54790c1536567"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/originals/photos/Polariseur1.JPG",
+    "bytes": 5608,
+    "sha256": "3302f7fe152257c52b5ac41f1ec3f4d3f5425f97b26ddff63fa491986c92c292"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/originals/photos/Polariseur2.JPG",
+    "bytes": 5586,
+    "sha256": "84a20a3910801faeb95811fe6ef46ccd8825966fd63e7e4ada2e0b9e67f8f7d4"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/originals/photos/Polariseur3.JPG",
+    "bytes": 5239,
+    "sha256": "c10aaddd7b0c2a7c6e98a214dd61043e7979e3159755307c62441e5faeeb868a"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/originals/photos/Polariseur4.JPG",
+    "bytes": 5118,
+    "sha256": "46643c313072458dfff8c8ed5533e2bd860777478c891177d82fce46c57c165d"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/originals/photos/Polariseur5.JPG",
+    "bytes": 4791,
+    "sha256": "edfeac79068dd8223e5a78c376861a48b4cd283a338d1f534c40bd721a402e85"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/originals/photos/Sony.liquid.crystal.display.jpg",
+    "bytes": 256109,
+    "sha256": "eeecc657b0ece4fef43bf45dc1169bcbcf41999fce371c29359d939042e43066"
+  },
+  {
+    "path": "articles/2026-12-29-lcd-polarization/render.py",
+    "bytes": 4661,
+    "sha256": "da23985d5b2584c641ed9bb8cd4b741befe3a22ce6fa1125a2bf47fda7317766"
+  },
+  {
     "path": "articles/2027-01-04-branch-prediction/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
