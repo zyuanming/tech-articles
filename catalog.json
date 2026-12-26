@@ -3420,6 +3420,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-12-flood-fill-connectivity",
+    "title": "菱形看起来已经封闭了，为什么油漆桶还能漏到外面？",
+    "date": "2027-01-12",
+    "path": "articles/2027-01-12-flood-fill-connectivity/read.md",
+    "public_sha256": "dc4a2f8cfc20111503ca0260a0ad8c73497d8dce230f13de23d21dfbe6ed59f9",
+    "images": 8,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-18-consistent-hashing",
     "title": "缓存从十台扩到十一台，为什么大量键会被重新分配？一致性哈希",
     "date": "2027-01-18",

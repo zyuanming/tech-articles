@@ -32645,6 +32645,66 @@
     "sha256": "31561061eba47f58c7f5870a922768e4561b61c40431b91893eb88d623140b54"
   },
   {
+    "path": "articles/2027-01-12-flood-fill-connectivity/assets/images/account.png",
+    "bytes": 34005,
+    "sha256": "95f7f35994793e2672a0681fb67e3a330bfaaa36b72a47f844377a637f9a0cfd"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/assets/images/corner.png",
+    "bytes": 58138,
+    "sha256": "c2fd2be7d7f0668a95b6bd7d70b471aee8b9bc0730b37bad168ac40d274dbd37"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/assets/images/gap.png",
+    "bytes": 56987,
+    "sha256": "117b1b7162bd5bff65a1b5a21a7059ee1488fb27d8d3a576a59c439c5d83ed0d"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/assets/images/neighbors.png",
+    "bytes": 34044,
+    "sha256": "dd8a007b647d1d788f3c0515cfd6a9ed59fa8139f13f107abf38752fcd64b0b4"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/assets/images/results.png",
+    "bytes": 36768,
+    "sha256": "44de972eb2ee73daf3965a5543d64a169e35f798a82fc89090544439cb8f9bb8"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/assets/images/thick.png",
+    "bytes": 42023,
+    "sha256": "da5b81765a6d2f571303b2c33e477a58b990938008ad3b1c127fb501e79e0c19"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/assets/images/tolerance.png",
+    "bytes": 71959,
+    "sha256": "c1de091dee1312007f07dbf08e0e42ea2d6652f6d9f056f75ef93a84d5479dcc"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/assets/images/waves.png",
+    "bytes": 48325,
+    "sha256": "b70cc1dfd4a65fa722274b3e2486e0c7fffb87f0d5a988be311480f3cc19a84e"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/experiment.py",
+    "bytes": 2226,
+    "sha256": "79ac1635d2eda2b5cf8e4feae82ca87e7348cc36083d397497363ceae0ab5ec8"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/figure-metadata.json",
+    "bytes": 1569,
+    "sha256": "91a3d4656dacb1d312b8403c3ee16bd83705fcbe63a650d9b90b847a31f42a1c"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/measurements.json",
+    "bytes": 23361,
+    "sha256": "cf159fc675a6d751ba6dbb6f1c65882ba6d984970bbb98eefb68dceab8dcd03c"
+  },
+  {
+    "path": "articles/2027-01-12-flood-fill-connectivity/render.py",
+    "bytes": 6330,
+    "sha256": "0c22421d56d2c740ad917418b0cc5147d1423c9f540b20691ef9c7321628caac"
+  },
+  {
     "path": "articles/2027-01-18-consistent-hashing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
