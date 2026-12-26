@@ -1,0 +1,1 @@
+{"cases":[{"actual":[240,100],"requested":[240,100]},{"actual":[32,100],"requested":[24,100]},{"actual":[32,100],"requested":[32,100]},{"actual":[33,33],"requested":[33,33]}],"engine":"4.8-stable (official)","min_size":[32,32],"mode":"headless dummy renderer; no pixel capture"}

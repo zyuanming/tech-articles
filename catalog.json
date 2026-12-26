@@ -3380,6 +3380,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-09-nine-slice-ui",
+    "title": "游戏对话框拉得很大，为什么四个圆角还可以保持原样？",
+    "date": "2027-01-09",
+    "path": "articles/2027-01-09-nine-slice-ui/read.md",
+    "public_sha256": "10c1a3a549a0e90d8278e54749e1e675e22d03e4cbceac8514ebdb52d7471c0d",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-11-bvh-ray-tracing",
     "title": "包围盒怎么分才能更快？光线追踪中的 BVH 构建策略",
     "date": "2027-01-11",

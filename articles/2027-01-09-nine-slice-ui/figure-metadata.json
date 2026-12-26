@@ -1,0 +1,51 @@
+[
+  {
+    "path": "assets/images/corner-pixels.png",
+    "width": 960,
+    "height": 840,
+    "min_font_px": 36,
+    "identity": "原生Godot布局测量/原创软件面板像素实测可视化"
+  },
+  {
+    "path": "assets/images/minimum-size.png",
+    "width": 960,
+    "height": 1050,
+    "min_font_px": 36,
+    "identity": "原生Godot布局测量/原创软件面板像素实测可视化"
+  },
+  {
+    "path": "assets/images/multiple-panels.png",
+    "width": 960,
+    "height": 1200,
+    "min_font_px": 36,
+    "identity": "原生Godot布局测量/原创软件面板像素实测可视化"
+  },
+  {
+    "path": "assets/images/opening-panel.png",
+    "width": 960,
+    "height": 1320,
+    "min_font_px": 36,
+    "identity": "原生Godot布局测量/原创软件面板像素实测可视化"
+  },
+  {
+    "path": "assets/images/source-grid.png",
+    "width": 960,
+    "height": 1010,
+    "min_font_px": 36,
+    "identity": "原生Godot布局测量/原创软件面板像素实测可视化"
+  },
+  {
+    "path": "assets/images/stretch-vs-tile.png",
+    "width": 960,
+    "height": 1120,
+    "min_font_px": 36,
+    "identity": "原生Godot布局测量/原创软件面板像素实测可视化"
+  },
+  {
+    "path": "assets/images/target-grid.png",
+    "width": 960,
+    "height": 780,
+    "min_font_px": 36,
+    "identity": "原生Godot布局测量/原创软件面板像素实测可视化"
+  }
+]

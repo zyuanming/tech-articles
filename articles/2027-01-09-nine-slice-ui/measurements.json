@@ -1,0 +1,113 @@
+{
+  "source_size": [
+    64,
+    48
+  ],
+  "margins": [
+    16,
+    16,
+    16,
+    16
+  ],
+  "source_middle": [
+    32,
+    16
+  ],
+  "cases": [
+    {
+      "name": "wide",
+      "size": [
+        240,
+        100
+      ],
+      "nine_slice_middle": [
+        208,
+        68
+      ],
+      "corner_pixels_each": 256,
+      "nine_slice_corner_diff": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "whole_stretch_corner_diff": [
+        222,
+        222,
+        222,
+        222
+      ]
+    },
+    {
+      "name": "small",
+      "size": [
+        96,
+        64
+      ],
+      "nine_slice_middle": [
+        64,
+        32
+      ],
+      "corner_pixels_each": 256,
+      "nine_slice_corner_diff": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "whole_stretch_corner_diff": [
+        195,
+        195,
+        195,
+        195
+      ]
+    },
+    {
+      "name": "tall",
+      "size": [
+        130,
+        180
+      ],
+      "nine_slice_middle": [
+        98,
+        148
+      ],
+      "corner_pixels_each": 256,
+      "nine_slice_corner_diff": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "whole_stretch_corner_diff": [
+        222,
+        222,
+        222,
+        222
+      ]
+    }
+  ],
+  "min_controls": [
+    {
+      "size": [
+        24,
+        100
+      ],
+      "status": "rejected"
+    },
+    {
+      "size": [
+        32,
+        100
+      ],
+      "status": "rejected"
+    },
+    {
+      "size": [
+        33,
+        33
+      ],
+      "status": "accepted"
+    }
+  ]
+}

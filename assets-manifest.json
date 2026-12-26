@@ -32300,6 +32300,86 @@
     "sha256": "7f107b7aba94950e2c9ed2e48f1a9900a74d2912f57b2fd50a3f53313c51a887"
   },
   {
+    "path": "articles/2027-01-09-nine-slice-ui/assets/images/corner-pixels.png",
+    "bytes": 73110,
+    "sha256": "7bb1016df08fb65a8c70b6a72b5fbdeb4264ca0324041f4fdd93ac3f963c4025"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/assets/images/minimum-size.png",
+    "bytes": 96905,
+    "sha256": "4571041c35e602a804af78bb531bbaa1eda8209db73999ea6b3ad606e5090cee"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/assets/images/multiple-panels.png",
+    "bytes": 45703,
+    "sha256": "33a8ab35618ef686e5bd90c8f6f862656a5580986a9d7aa84ca97267461d114a"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/assets/images/opening-panel.png",
+    "bytes": 73151,
+    "sha256": "20741c5c24b873f3f9affd9b2d1e20896344a625dcbb4d64e9b9382d48d69a62"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/assets/images/source-grid.png",
+    "bytes": 60798,
+    "sha256": "3499cad02a1f0e4fd1f4012ffd190939ffac33ab9135a6b9c05b6781a605db0d"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/assets/images/stretch-vs-tile.png",
+    "bytes": 64969,
+    "sha256": "4c082b90bebcc1c771f9020e5cb44bc84309030622cc9bee74bed75b26861023"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/assets/images/target-grid.png",
+    "bytes": 57600,
+    "sha256": "69c2461085944e9f6f45ce29d789045c0cabbb57f4783a243d812b37b1105ebe"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/experiment.py",
+    "bytes": 3015,
+    "sha256": "ac7206bc3c87e6f6698ab0a0973be3f32e49f784614ed594c1c32f234d77b430"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/figure-metadata.json",
+    "bytes": 1393,
+    "sha256": "777c7119593b6ad477073a0dbc5583b203d1688e3ff1c8112b4530d5e5bebf18"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/godot-measurements.json",
+    "bytes": 279,
+    "sha256": "721c389803caf650483a40178d1c28cb92435b933c67edfcf5f49733877d80d0"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/godot-probe.gd",
+    "bytes": 950,
+    "sha256": "516b164d160426dc21031b2cd462c1af1e4d656b440cdc5fc3750db9b97f585e"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/measurements.json",
+    "bytes": 1525,
+    "sha256": "29cab9fc5f52d64ea34b13484c807f7040bf6e394ebec24a093e7077afb6f087"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/measurements.npz",
+    "bytes": 22236,
+    "sha256": "575999027d2b8c40a196daea030d0dec4d47176c92004ea68ebb59c7f8f9180b"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/panel-source.png",
+    "bytes": 495,
+    "sha256": "6e6c9016ac1446c45dd8715918a2314706be3488b389f939322e90b65edfdb6c"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/render.py",
+    "bytes": 5119,
+    "sha256": "ae78e25a38d45c803b0fe588febfdcde0affe34bfb6d53defb690234507dc97f"
+  },
+  {
+    "path": "articles/2027-01-09-nine-slice-ui/run-godot-probe.sh",
+    "bytes": 516,
+    "sha256": "65d7a0870960f11b851b638c335e761a7aff7dff223e6d8d5a5879168fda1488"
+  },
+  {
     "path": "articles/2027-01-11-bvh-ray-tracing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
