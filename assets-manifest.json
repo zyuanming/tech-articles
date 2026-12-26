@@ -31540,6 +31540,66 @@
     "sha256": "e9947f2485e5421e0f251fc3c9c0597a89c7991a7993c5b2454910e565f642df"
   },
   {
+    "path": "articles/2026-12-31-git-bisect-regression/assets/images/actual-diff.png",
+    "bytes": 47003,
+    "sha256": "b69b9be81975cd46095320d448b63aaf1df03c9d754710111eff7546e450a9ac"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/assets/images/actual-run.png",
+    "bytes": 77355,
+    "sha256": "dd62e660425fef43516499b6635280fa08cb6313c96da17758407e5b3c6d4354"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/assets/images/bug.png",
+    "bytes": 43877,
+    "sha256": "f5c5bbdbd484192c1cff6e07ac19a2598f0582c601dae7f43ecef85d0521b605"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/assets/images/exit-codes.png",
+    "bytes": 42013,
+    "sha256": "6c40434ee5863d78297047b8e7e229ee8eda83f831c49efae3c6dc5fd1a965b0"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/assets/images/nonmonotonic.png",
+    "bytes": 64500,
+    "sha256": "0a834734b9080ac8c941a14196c1ddbc408d4f478af8901976ddd75e3ce76582"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/assets/images/rounds-1.png",
+    "bytes": 85967,
+    "sha256": "31533507dbab42bb2cb8a1b6a4653fa208200107e836a3d1fb9551daf9400881"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/assets/images/rounds-2.png",
+    "bytes": 60258,
+    "sha256": "3e65564f80c810de399582b30dc2958d667f87672f4508075039b2c078e33b7d"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/bisect-log.txt",
+    "bytes": 1106,
+    "sha256": "9691bbb07501a9fe7107d04314b3236067ab65828b133abe2dc668b03072c375"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/experiment.py",
+    "bytes": 3735,
+    "sha256": "292af0570bc247d84956abf5f42b229f24332e96f8f1d7d6612db11a0d8f9c3c"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/figure-metadata.json",
+    "bytes": 1084,
+    "sha256": "6d6178d844de461ca8634f7a065e8332731554738e465916f3078ec7e54da307"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/measurements.json",
+    "bytes": 2609,
+    "sha256": "7b2f2c9faabb2ea3aea2227b1b386e7b30819a70526e90f2610bb9974173715c"
+  },
+  {
+    "path": "articles/2026-12-31-git-bisect-regression/render.py",
+    "bytes": 4314,
+    "sha256": "b0c589dc8f4cf85cb2e41fec7cbfb3eaa52b8c28030cd016e4b29eaae6b4b1dc"
+  },
+  {
     "path": "articles/2027-01-04-branch-prediction/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

@@ -1,0 +1,51 @@
+[
+  {
+    "path": "assets/images/actual-diff.png",
+    "width": 960,
+    "height": 620,
+    "min_font_px": 34,
+    "identity": "原创真实实验输出排版"
+  },
+  {
+    "path": "assets/images/actual-run.png",
+    "width": 960,
+    "height": 850,
+    "min_font_px": 34,
+    "identity": "原创真实实验输出排版"
+  },
+  {
+    "path": "assets/images/bug.png",
+    "width": 960,
+    "height": 600,
+    "min_font_px": 34,
+    "identity": "原创教学可视化"
+  },
+  {
+    "path": "assets/images/exit-codes.png",
+    "width": 960,
+    "height": 620,
+    "min_font_px": 34,
+    "identity": "原创教学可视化"
+  },
+  {
+    "path": "assets/images/nonmonotonic.png",
+    "width": 960,
+    "height": 590,
+    "min_font_px": 34,
+    "identity": "原创教学可视化"
+  },
+  {
+    "path": "assets/images/rounds-1.png",
+    "width": 960,
+    "height": 920,
+    "min_font_px": 33,
+    "identity": "原创教学可视化"
+  },
+  {
+    "path": "assets/images/rounds-2.png",
+    "width": 960,
+    "height": 690,
+    "min_font_px": 33,
+    "identity": "原创教学可视化"
+  }
+]

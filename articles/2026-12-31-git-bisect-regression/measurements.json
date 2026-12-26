@@ -1,0 +1,117 @@
+{
+  "git_version": "git version 2.56.1",
+  "commits": [
+    {
+      "version": 1,
+      "sha": "2207a29287dfa555de28a97e3694082c8a37967d"
+    },
+    {
+      "version": 2,
+      "sha": "4e167e28feb399bb8b041eee1d1e1d8e2c1361fc"
+    },
+    {
+      "version": 3,
+      "sha": "0935e0cf868ecfb047bf77e37ab6c69175f1c5f9"
+    },
+    {
+      "version": 4,
+      "sha": "0926c89788daf02ae3e2850a4f42a62c7d3f31de"
+    },
+    {
+      "version": 5,
+      "sha": "b7deefee573174ecf07fb464e523d3d4dee8ebd8"
+    },
+    {
+      "version": 6,
+      "sha": "fa377bed0fd8a8b44c59e76937a71792f03a2772"
+    },
+    {
+      "version": 7,
+      "sha": "c0e1033092b0b780066dbdf66e0b1c6aa60b7127"
+    },
+    {
+      "version": 8,
+      "sha": "714913bffc484f47059ef75ac641800cb99236e9"
+    },
+    {
+      "version": 9,
+      "sha": "39b8be11993f516f76e510852f044b498a072fef"
+    },
+    {
+      "version": 10,
+      "sha": "e5eea4f49882067902e6858fb9e4a3fce1af9565"
+    },
+    {
+      "version": 11,
+      "sha": "83126bb07c04a841881c24910e3e5435508f0ff9"
+    },
+    {
+      "version": 12,
+      "sha": "adecc554610aaec2b04f3f29c2cb69a955805b3e"
+    },
+    {
+      "version": 13,
+      "sha": "3a1a99f381f61c8a84d8eff52c11ec7a49855866"
+    },
+    {
+      "version": 14,
+      "sha": "dfa1174214ac0d26bf1ccb5097951dcb9795bc2e"
+    },
+    {
+      "version": 15,
+      "sha": "6ec529eb5afbc9712e1cc2c9266a6da77d05af14"
+    },
+    {
+      "version": 16,
+      "sha": "f19f57f2e04ccac8a378204db7b3b26c55aae62a"
+    }
+  ],
+  "good": "TEST v01: inside(4, 4) = False",
+  "bad": "TEST v16: inside(4, 4) = True",
+  "probe_controls": [
+    {
+      "case": "good_endpoint",
+      "exit_code": 0
+    },
+    {
+      "case": "bad_endpoint",
+      "exit_code": 1
+    },
+    {
+      "case": "missing_file",
+      "exit_code": 125
+    },
+    {
+      "case": "missing_function",
+      "exit_code": 125
+    },
+    {
+      "case": "wrong_type",
+      "exit_code": 125
+    }
+  ],
+  "tests": [
+    {
+      "version": 8,
+      "bad": false,
+      "line": "TEST v08: inside(4, 4) = False"
+    },
+    {
+      "version": 12,
+      "bad": true,
+      "line": "TEST v12: inside(4, 4) = True"
+    },
+    {
+      "version": 10,
+      "bad": false,
+      "line": "TEST v10: inside(4, 4) = False"
+    },
+    {
+      "version": 11,
+      "bad": true,
+      "line": "TEST v11: inside(4, 4) = True"
+    }
+  ],
+  "found": "83126bb07c04a841881c24910e3e5435508f0ff9",
+  "diff": "diff --git a/grid.py b/grid.py\nindex af0d4ab..110e5b5 100644\n--- a/grid.py\n+++ b/grid.py\n@@ -1,2 +1,2 @@\n def inside(x, width):\n-    return 0 <= x < width\n+    return 0 <= x <= width\n"
+}

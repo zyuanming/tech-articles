@@ -1,0 +1,27 @@
+Bisecting: 7 revisions left to test after this (roughly 3 steps)
+[714913bffc484f47059ef75ac641800cb99236e9] v08 demo revision
+running 'python3' 'check.py'
+TEST v08: inside(4, 4) = False
+Bisecting: 3 revisions left to test after this (roughly 2 steps)
+[adecc554610aaec2b04f3f29c2cb69a955805b3e] v12 demo revision
+running 'python3' 'check.py'
+TEST v12: inside(4, 4) = True
+Bisecting: 1 revision left to test after this (roughly 1 step)
+[e5eea4f49882067902e6858fb9e4a3fce1af9565] v10 demo revision
+running 'python3' 'check.py'
+TEST v10: inside(4, 4) = False
+Bisecting: 0 revisions left to test after this (roughly 0 steps)
+[83126bb07c04a841881c24910e3e5435508f0ff9] v11 change clipping condition
+running 'python3' 'check.py'
+TEST v11: inside(4, 4) = True
+83126bb07c04a841881c24910e3e5435508f0ff9 is the first 'bad' commit
+commit 83126bb07c04a841881c24910e3e5435508f0ff9
+Author: Demo Author <demo@example.invalid>
+Date:   Thu Jan 1 00:00:00 2026 +0000
+
+    v11 change clipping condition
+
+ grid.py     | 2 +-
+ version.txt | 2 +-
+ 2 files changed, 2 insertions(+), 2 deletions(-)
+bisect found first 'bad' commit

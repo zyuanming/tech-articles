@@ -3280,6 +3280,16 @@
     "related_versions": []
   },
   {
+    "id": "2026-12-31-git-bisect-regression",
+    "title": "16 个提交中定位回归：Git bisect 为什么只多测了 4 个版本？",
+    "date": "2026-12-31",
+    "path": "articles/2026-12-31-git-bisect-regression/read.md",
+    "public_sha256": "4c743e29ae45c0f55b86144f83b8451ac3f6a0912723d91869e602842f725e7e",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-04-branch-prediction",
     "title": "CPU 为什么在循环结束时可能猜错下一次分支？",
     "date": "2027-01-04",
