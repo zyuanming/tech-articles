@@ -3270,6 +3270,16 @@
     "related_versions": []
   },
   {
+    "id": "2026-12-30-polygon-shoelace",
+    "title": "沿多边形边界记下几个顶点，怎么算出它的面积？",
+    "date": "2026-12-30",
+    "path": "articles/2026-12-30-polygon-shoelace/read.md",
+    "public_sha256": "87245490f42ce86872253c36510ffbb37ce7ac5890818e1340fdf3eb83e61550",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-04-branch-prediction",
     "title": "CPU 为什么在循环结束时可能猜错下一次分支？",
     "date": "2027-01-04",

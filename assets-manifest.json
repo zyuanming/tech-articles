@@ -31490,6 +31490,56 @@
     "sha256": "da23985d5b2584c641ed9bb8cd4b741befe3a22ce6fa1125a2bf47fda7317766"
   },
   {
+    "path": "articles/2026-12-30-polygon-shoelace/assets/images/bowtie.png",
+    "bytes": 35395,
+    "sha256": "8165a717e172ad58af84b0663d9447a568a85e65f2d0285495800e36b317c40e"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/assets/images/cancellation.png",
+    "bytes": 49772,
+    "sha256": "76e90f5156343e41bb8f33932b11a4a43c89bc89f909f6f82394978f9a23fb0f"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/assets/images/orientation.png",
+    "bytes": 39179,
+    "sha256": "bba00ffbd8ad4a2ed6d2faaed755271bd4a8db0ed5b9bef95f0e67c10924b8a9"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/assets/images/polygon.png",
+    "bytes": 45154,
+    "sha256": "06a4a146ce67154d68ac04dff1e516d9aac5102e6e82bfb31dcfceec0e00f668"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/assets/images/raster.png",
+    "bytes": 49046,
+    "sha256": "9a72eedf576c5d9c8d76dd01f340e2039676b0dc2a614d248c2c66d3878fc340"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/assets/images/shoelace-table.png",
+    "bytes": 57152,
+    "sha256": "a9352a9ddeea0ee79fd08e7fbe62b703b9f8ec4adebedaff41309cd42d9caa4b"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/assets/images/trapezoids.png",
+    "bytes": 51511,
+    "sha256": "3a39ed847e8d97a01e3a20f24667b502f12ff238cff7a8f06d53ba08022e4fd5"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/figure-metadata.json",
+    "bytes": 1183,
+    "sha256": "6fd026b60921780d84329984402abdce1231dd552b7acb775341f8e939510ae5"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/measurements.json",
+    "bytes": 396,
+    "sha256": "79931dfd8bf1043706f576a3e16bb9bf3879c42744a10d31e18f63794cdffebb"
+  },
+  {
+    "path": "articles/2026-12-30-polygon-shoelace/render.py",
+    "bytes": 6234,
+    "sha256": "e9947f2485e5421e0f251fc3c9c0597a89c7991a7993c5b2454910e565f642df"
+  },
+  {
     "path": "articles/2027-01-04-branch-prediction/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
