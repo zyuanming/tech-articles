@@ -19,5 +19,26 @@
     "height": 680,
     "min_font_px": 32,
     "identity": "原创程序实测/教学示意"
+  },
+  {
+    "path": "assets/images/address.png",
+    "width": 960,
+    "height": 730,
+    "min_font_px": 34,
+    "identity": "原创程序真实计数图/示意"
+  },
+  {
+    "path": "assets/images/per-event.png",
+    "width": 960,
+    "height": 800,
+    "min_font_px": 34,
+    "identity": "原创程序真实计数图/示意"
+  },
+  {
+    "path": "assets/images/reserved-unused.png",
+    "width": 960,
+    "height": 810,
+    "min_font_px": 34,
+    "identity": "原创程序真实计数图/示意"
   }
 ]

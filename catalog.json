@@ -3254,8 +3254,8 @@
     "title": "动态数组扩容要搬走旧元素，为什么这 32 次追加只搬了 31 次？",
     "date": "2026-12-28",
     "path": "articles/2026-12-28-vector-amortized-growth/read.md",
-    "public_sha256": "574789002c0367f50db9718fe57404115df0a6844f95e424d843fa2f51a2f527",
-    "images": 3,
+    "public_sha256": "dc1fa8447ae83b61821087852d788086fc17db2dc1cc1061745637c433e2df97",
+    "images": 6,
     "status": "archived_article",
     "related_versions": []
   },

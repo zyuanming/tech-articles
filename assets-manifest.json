@@ -31365,6 +31365,11 @@
     "sha256": "30e608fa2a7f62ed2636cafdf382177168fdfe1e4559442a1b17b582862c44b9"
   },
   {
+    "path": "articles/2026-12-28-vector-amortized-growth/assets/images/address.png",
+    "bytes": 59879,
+    "sha256": "15c36953ef49682d227d63f2e81ed8f56e8d8f2fb2d02af7b908db83eb972d3d"
+  },
+  {
     "path": "articles/2026-12-28-vector-amortized-growth/assets/images/capacity.png",
     "bytes": 75160,
     "sha256": "1e1fc2f8facb70c5cb2000420b904674b73949230ca72b1067fe44592693aed1"
@@ -31380,9 +31385,24 @@
     "sha256": "11036785193a0e935dd159de0822a12dc20bef765ac1f0c9728cb98297fdf3d7"
   },
   {
+    "path": "articles/2026-12-28-vector-amortized-growth/assets/images/per-event.png",
+    "bytes": 58361,
+    "sha256": "8fa6255a897c358c13e2a780d1e6c8b1bf678591a890996dcde7ad43164e11d1"
+  },
+  {
+    "path": "articles/2026-12-28-vector-amortized-growth/assets/images/reserved-unused.png",
+    "bytes": 52471,
+    "sha256": "27ab19661c32f704d65621c4b195af1b1eda3b13ac625c3669f56e704db656e0"
+  },
+  {
+    "path": "articles/2026-12-28-vector-amortized-growth/extra_figures.py",
+    "bytes": 2750,
+    "sha256": "317c56286c1da942eb04d318a594af4e8794f54f1b6d23642dd0b11e9b499cd5"
+  },
+  {
     "path": "articles/2026-12-28-vector-amortized-growth/figure-metadata.json",
-    "bytes": 479,
-    "sha256": "dbb6290531dcc24cb6accd4223620840bd1cb09b48b147e8bb610301648c5a71"
+    "bytes": 978,
+    "sha256": "c6f6147e2c8ae11b890c1115e03f82bf2128095967b6857a18eeefe95df85a79"
   },
   {
     "path": "articles/2026-12-28-vector-amortized-growth/measurements.csv",
