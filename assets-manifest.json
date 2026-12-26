@@ -31730,6 +31730,61 @@
     "sha256": "5fe6aa17b120f7935e541e34afaaa13d1baeefd3a0fd05975b069e8aad1fdaa3"
   },
   {
+    "path": "articles/2027-01-03-binary-exponentiation/assets/images/actual-count.png",
+    "bytes": 88622,
+    "sha256": "fe9c85a3e5eda6566926fe0a4cf704497dfed9b35150ec3d07d1d96ba1e80723"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/assets/images/actual-small-steps.png",
+    "bytes": 70181,
+    "sha256": "c49bd9db73c1998e99a515c3b87adf316bc57ff5db22ab90df15a2393a0946a6"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/assets/images/binary-thirteen.png",
+    "bytes": 43252,
+    "sha256": "1220c23fb4376af732a39376a8e2df6314e152cad667252ebef68bef6cfb61ef"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/assets/images/doubling-power.png",
+    "bytes": 49190,
+    "sha256": "d8e901c9f73ff9bd759787116ea032688ad65924ac0f64fe8d6a94ac605a8c3f"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/assets/images/growth-counts.png",
+    "bytes": 78588,
+    "sha256": "d2e53c0fef4aeba2a92246b2ed4cc313047299fb8efe79688130fcb3454fb82d"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/assets/images/million-bits.png",
+    "bytes": 62587,
+    "sha256": "f0c818e4b1fad78fe31a8118436291ae45ce576d04d873fd88b14ca8cf140f7f"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/assets/images/modular-reduction.png",
+    "bytes": 71364,
+    "sha256": "652fd6d87ae5e07c0266bd19a15d172ac4b48d56189898fd475844c7b684cbb3"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/experiment.py",
+    "bytes": 2057,
+    "sha256": "efb92448a37ead636c5875abe2f438df27530bcef000aa10fbcfaa472f2665aa"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/figure-metadata.json",
+    "bytes": 1218,
+    "sha256": "44aea742b7f4049c8f3c0e97a46e0d6960994934e9c0028f5fb8b28669692390"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/measurements.json",
+    "bytes": 5741,
+    "sha256": "22f67d7cb216d7d29488acb66c3c147f874a2607abe2e1fc80a52d5f722bbc03"
+  },
+  {
+    "path": "articles/2027-01-03-binary-exponentiation/render.py",
+    "bytes": 4838,
+    "sha256": "d659c518ddf345df4b2e0ff35c7e22ee4e9295b396895528e329e343b7843a5c"
+  },
+  {
     "path": "articles/2027-01-04-branch-prediction/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

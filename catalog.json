@@ -3310,6 +3310,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-03-binary-exponentiation",
+    "title": "求 7 的一百万次方除以 97 的余数，为什么只用 26 次乘法？",
+    "date": "2027-01-03",
+    "path": "articles/2027-01-03-binary-exponentiation/read.md",
+    "public_sha256": "f70f806ed617dcdca72428364a26fa7ce1bc2f240a69a86d1554f74a475d6e17",
+    "images": 7,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-04-branch-prediction",
     "title": "CPU 为什么在循环结束时可能猜错下一次分支？",
     "date": "2027-01-04",

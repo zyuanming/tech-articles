@@ -1,0 +1,319 @@
+{
+  "base": 7,
+  "mod": 97,
+  "small": {
+    "n": 13,
+    "remainder": 38,
+    "squares": 3,
+    "products": 3,
+    "total": 6,
+    "steps": [
+      {
+        "i": 0,
+        "exponent": 1,
+        "bit": 1,
+        "power": 7,
+        "result_before": 1,
+        "result_after": 7,
+        "next_power": 49
+      },
+      {
+        "i": 1,
+        "exponent": 2,
+        "bit": 0,
+        "power": 49,
+        "result_before": 7,
+        "result_after": 7,
+        "next_power": 73
+      },
+      {
+        "i": 2,
+        "exponent": 4,
+        "bit": 1,
+        "power": 73,
+        "result_before": 7,
+        "result_after": 26,
+        "next_power": 91
+      },
+      {
+        "i": 3,
+        "exponent": 8,
+        "bit": 1,
+        "power": 91,
+        "result_before": 26,
+        "result_after": 38,
+        "next_power": null
+      }
+    ]
+  },
+  "big": {
+    "n": 1000000,
+    "remainder": 61,
+    "squares": 19,
+    "products": 7,
+    "total": 26,
+    "steps": [
+      {
+        "i": 0,
+        "exponent": 1,
+        "bit": 0,
+        "power": 7,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 49
+      },
+      {
+        "i": 1,
+        "exponent": 2,
+        "bit": 0,
+        "power": 49,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 73
+      },
+      {
+        "i": 2,
+        "exponent": 4,
+        "bit": 0,
+        "power": 73,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 91
+      },
+      {
+        "i": 3,
+        "exponent": 8,
+        "bit": 0,
+        "power": 91,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 36
+      },
+      {
+        "i": 4,
+        "exponent": 16,
+        "bit": 0,
+        "power": 36,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 35
+      },
+      {
+        "i": 5,
+        "exponent": 32,
+        "bit": 0,
+        "power": 35,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 61
+      },
+      {
+        "i": 6,
+        "exponent": 64,
+        "bit": 1,
+        "power": 61,
+        "result_before": 1,
+        "result_after": 61,
+        "next_power": 35
+      },
+      {
+        "i": 7,
+        "exponent": 128,
+        "bit": 0,
+        "power": 35,
+        "result_before": 61,
+        "result_after": 61,
+        "next_power": 61
+      },
+      {
+        "i": 8,
+        "exponent": 256,
+        "bit": 0,
+        "power": 61,
+        "result_before": 61,
+        "result_after": 61,
+        "next_power": 35
+      },
+      {
+        "i": 9,
+        "exponent": 512,
+        "bit": 1,
+        "power": 35,
+        "result_before": 61,
+        "result_after": 1,
+        "next_power": 61
+      },
+      {
+        "i": 10,
+        "exponent": 1024,
+        "bit": 0,
+        "power": 61,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 35
+      },
+      {
+        "i": 11,
+        "exponent": 2048,
+        "bit": 0,
+        "power": 35,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 61
+      },
+      {
+        "i": 12,
+        "exponent": 4096,
+        "bit": 0,
+        "power": 61,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 35
+      },
+      {
+        "i": 13,
+        "exponent": 8192,
+        "bit": 0,
+        "power": 35,
+        "result_before": 1,
+        "result_after": 1,
+        "next_power": 61
+      },
+      {
+        "i": 14,
+        "exponent": 16384,
+        "bit": 1,
+        "power": 61,
+        "result_before": 1,
+        "result_after": 61,
+        "next_power": 35
+      },
+      {
+        "i": 15,
+        "exponent": 32768,
+        "bit": 0,
+        "power": 35,
+        "result_before": 61,
+        "result_after": 61,
+        "next_power": 61
+      },
+      {
+        "i": 16,
+        "exponent": 65536,
+        "bit": 1,
+        "power": 61,
+        "result_before": 61,
+        "result_after": 35,
+        "next_power": 35
+      },
+      {
+        "i": 17,
+        "exponent": 131072,
+        "bit": 1,
+        "power": 35,
+        "result_before": 35,
+        "result_after": 61,
+        "next_power": 61
+      },
+      {
+        "i": 18,
+        "exponent": 262144,
+        "bit": 1,
+        "power": 61,
+        "result_before": 61,
+        "result_after": 35,
+        "next_power": 35
+      },
+      {
+        "i": 19,
+        "exponent": 524288,
+        "bit": 1,
+        "power": 35,
+        "result_before": 35,
+        "result_after": 61,
+        "next_power": null
+      }
+    ]
+  },
+  "naive": {
+    "remainder": 61,
+    "multiplications": 1000000
+  },
+  "control": [
+    {
+      "base": 0,
+      "n": 0,
+      "mod": 3,
+      "remainder": 1
+    },
+    {
+      "base": 0,
+      "n": 3,
+      "mod": 7,
+      "remainder": 0
+    },
+    {
+      "base": 7,
+      "n": 1,
+      "mod": 97,
+      "remainder": 7
+    },
+    {
+      "base": -3,
+      "n": 17,
+      "mod": 14,
+      "remainder": 9
+    },
+    {
+      "base": 7,
+      "n": 20,
+      "mod": 1,
+      "remainder": 0
+    },
+    {
+      "base": 7,
+      "n": 13,
+      "mod": 97,
+      "remainder": 38
+    }
+  ],
+  "counts": [
+    {
+      "n": 1,
+      "naive": 1,
+      "squaring": 1
+    },
+    {
+      "n": 10,
+      "naive": 10,
+      "squaring": 5
+    },
+    {
+      "n": 100,
+      "naive": 100,
+      "squaring": 9
+    },
+    {
+      "n": 1000,
+      "naive": 1000,
+      "squaring": 15
+    },
+    {
+      "n": 10000,
+      "naive": 10000,
+      "squaring": 18
+    },
+    {
+      "n": 100000,
+      "naive": 100000,
+      "squaring": 22
+    },
+    {
+      "n": 1000000,
+      "naive": 1000000,
+      "squaring": 26
+    }
+  ],
+  "decimal_digits": 845099,
+  "exact_integer_digit_bounds_verified": true
+}
