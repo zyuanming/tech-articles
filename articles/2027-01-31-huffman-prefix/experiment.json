@@ -1,0 +1,65 @@
+{
+  "message": "ABCDEBABADAABAAEABACAACDBCBCBEBAEABACADA",
+  "frequencies": {
+    "A": 16,
+    "B": 10,
+    "C": 6,
+    "D": 4,
+    "E": 4
+  },
+  "codes": {
+    "A": "0",
+    "B": "10",
+    "C": "110",
+    "D": "1110",
+    "E": "1111"
+  },
+  "merge_steps": [
+    [
+      "D",
+      4,
+      "E",
+      4,
+      8
+    ],
+    [
+      "C",
+      6,
+      "DE",
+      8,
+      14
+    ],
+    [
+      "B",
+      10,
+      "CDE",
+      14,
+      24
+    ],
+    [
+      "A",
+      16,
+      "BCDE",
+      24,
+      40
+    ]
+  ],
+  "demo": "ABCDE",
+  "demo_bits": "01011011101111",
+  "bitstream": "01011011101111100100111000100011110100110001101110101101011010111110011110100110011100",
+  "valid_bits": 86,
+  "padding": 2,
+  "packed_hex": "5bbe4e23d31bad6be7a670",
+  "decoded_roundtrip": "ABCDEBABADAABAAEABACAACDBCBCBEBAEABACADA",
+  "fixed_bits": 120,
+  "optimal_exhaustive": 86,
+  "eq_codes": {
+    "C": "00",
+    "D": "01",
+    "E": "10",
+    "A": "110",
+    "B": "111"
+  },
+  "eq_cost": 96,
+  "seed": 31
+}

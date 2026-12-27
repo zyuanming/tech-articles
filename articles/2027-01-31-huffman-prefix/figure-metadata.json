@@ -1,0 +1,107 @@
+[
+  {
+    "path": "assets/01-demo.png",
+    "width": 850,
+    "height": 470,
+    "min_font_px": 36,
+    "role": "真实ABCDE的14位连续编码与正确解码"
+  },
+  {
+    "path": "assets/02-fixed.png",
+    "width": 850,
+    "height": 570,
+    "min_font_px": 36,
+    "role": "5种符号固定3比特编码及三个闲置码"
+  },
+  {
+    "path": "assets/03-ambiguity.png",
+    "width": 850,
+    "height": 570,
+    "min_font_px": 36,
+    "role": "非前缀码的两种合法切分"
+  },
+  {
+    "path": "assets/04-prefix.png",
+    "width": 850,
+    "height": 550,
+    "min_font_px": 36,
+    "role": "前缀树仅叶节点放符号，走到叶便可读出"
+  },
+  {
+    "path": "assets/05-frequency.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "实际40字母的频数分布"
+  },
+  {
+    "path": "assets/06-merge1.png",
+    "width": 850,
+    "height": 590,
+    "min_font_px": 36,
+    "role": "Huffman第一步取两个4"
+  },
+  {
+    "path": "assets/07-merge2.png",
+    "width": 850,
+    "height": 590,
+    "min_font_px": 36,
+    "role": "第二步6+8=14"
+  },
+  {
+    "path": "assets/08-merge3.png",
+    "width": 850,
+    "height": 590,
+    "min_font_px": 36,
+    "role": "第三步10+14=24及最后16+24=40"
+  },
+  {
+    "path": "assets/09-tree.png",
+    "width": 850,
+    "height": 1030,
+    "min_font_px": 36,
+    "role": "完整五叶Huffman树与每个叶的码字"
+  },
+  {
+    "path": "assets/10-codebook.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "实际符号码、频率与平均码长"
+  },
+  {
+    "path": "assets/11-encode.png",
+    "width": 850,
+    "height": 460,
+    "min_font_px": 36,
+    "role": "实际编码ABCDE，色块标注码字边界，无附加分隔符"
+  },
+  {
+    "path": "assets/12-decode.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "码字110逐位走树与叶节点输出"
+  },
+  {
+    "path": "assets/13-cost.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "固定120比特和Huffman86比特有效负载对照"
+  },
+  {
+    "path": "assets/14-packed.png",
+    "width": 850,
+    "height": 865,
+    "min_font_px": 36,
+    "role": "演示实际11字节存储位图及2补零，非文件格式"
+  },
+  {
+    "path": "assets/15-distribution.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "频率均匀与倾斜分布的实际最优码长成本对照"
+  }
+]

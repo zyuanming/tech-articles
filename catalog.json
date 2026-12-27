@@ -3630,6 +3630,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-31-huffman-prefix",
+    "title": "长短不一的二进制编码，为什么连在一起也不需要分隔符？",
+    "date": "2027-01-31",
+    "path": "articles/2027-01-31-huffman-prefix/read.md",
+    "public_sha256": "3519ebf9169daef179963f1c71f59353a97af6527fdc8390565e1e2836b2aa37",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-01-regex-backtracking",
     "title": "正则匹配为什么有时越难找到结果，消耗的时间越长？",
     "date": "2027-02-01",

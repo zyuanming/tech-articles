@@ -34730,6 +34730,101 @@
     "sha256": "06c41807c3dde83955f2373ae0d4354810695fbd467b38e84d8bba55b39a7541"
   },
   {
+    "path": "articles/2027-01-31-huffman-prefix/assets/01-demo.png",
+    "bytes": 23868,
+    "sha256": "6f8def7feb9dcdfa07610cc9b40aec3129f19dcf862a42b5761226e329dd527f"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/02-fixed.png",
+    "bytes": 32453,
+    "sha256": "b23840f67af441886cc970e2723cc205e617515894e20b3f8bbf1438be0a0479"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/03-ambiguity.png",
+    "bytes": 36210,
+    "sha256": "7b491fe7d13d2397d599b80061dc71d3e847106c752c35b9fe4c2a6a9084d593"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/04-prefix.png",
+    "bytes": 24650,
+    "sha256": "ec1fdc123d94865b2718745b7eb64100374d35f9fbfde15a4c48eea62db65a31"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/05-frequency.png",
+    "bytes": 34605,
+    "sha256": "4ff74907796642d375ebf3f1ed45e51b99c468b436aabd23fff302edfcb55a56"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/06-merge1.png",
+    "bytes": 31327,
+    "sha256": "e38f3f1a8ffeeedc204fc04d59b0046d53d9fde7d4ff9647fae17db00a0c9cdb"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/07-merge2.png",
+    "bytes": 30355,
+    "sha256": "98a92566e9e3ee9b69f33403408817505f62d22db493eeb9472776ba8233a56d"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/08-merge3.png",
+    "bytes": 33192,
+    "sha256": "7a1c20683788f74e699f76b039d6ef1f4a431698e44a22d62f26b9c8a184f782"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/09-tree.png",
+    "bytes": 47353,
+    "sha256": "3a2dc8c58ad8a02136beb4618ac0f2e0c778c42381c14966a41d8af0c0216c88"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/10-codebook.png",
+    "bytes": 50111,
+    "sha256": "843fc7620994fd07f634b499015c1b023c8bf33c8141360fb016cca0faf78af7"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/11-encode.png",
+    "bytes": 35095,
+    "sha256": "0087f894fc6fe27562a837a531ea876ba8d53c8358e3957ac055132cd0154b15"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/12-decode.png",
+    "bytes": 45795,
+    "sha256": "73911114fa19cc444289f6aadafd854fc6f63e9e33894c9cb46e6a620b4f60dc"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/13-cost.png",
+    "bytes": 37962,
+    "sha256": "4f0b61df504d9d061e931e4abfe9d1d27e961865efee2ff4baf341e1dd56fee4"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/14-packed.png",
+    "bytes": 44130,
+    "sha256": "c5bcb74853f868bd08e120ab3f67a6590ab4804a914312c6073091c760ab0d86"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/assets/15-distribution.png",
+    "bytes": 52332,
+    "sha256": "6c5a8c574e1a907fedc9ccf6180b43824c01d129ae83b07ebdf943bb5c477099"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/experiment.json",
+    "bytes": 1000,
+    "sha256": "b319c0637592fd630fd4285e52d034752cd850e4a91630c4a4971bca679e1844"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/figure-metadata.json",
+    "bytes": 2452,
+    "sha256": "1a4a3f98743ab77f3554ccce2f02d0b6f434e43b49be212be0d494155dab667c"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/payload.bin",
+    "bytes": 11,
+    "sha256": "df0cbc34d99c3cd8af06d6116b6fd194512720b71d45375b07d1689c6bdbdaa2"
+  },
+  {
+    "path": "articles/2027-01-31-huffman-prefix/render.py",
+    "bytes": 10466,
+    "sha256": "6eac0c4f7856f691082778380d20466e03adf832239fe6379c71fe06160b2ffe"
+  },
+  {
     "path": "articles/2027-02-01-regex-backtracking/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
