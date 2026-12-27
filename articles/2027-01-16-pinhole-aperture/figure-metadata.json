@@ -1,0 +1,119 @@
+[
+  {
+    "path": "assets/01-comparison.png",
+    "width": 850,
+    "height": 1210,
+    "min_font_px": 36,
+    "role": "开头同输入三种孔径的可见结果"
+  },
+  {
+    "path": "assets/02-inversion.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "两条直线说明倒像及中心投影"
+  },
+  {
+    "path": "assets/03-geometric.png",
+    "width": 850,
+    "height": 760,
+    "min_font_px": 36,
+    "role": "有限孔径的几何光斑随孔径变宽"
+  },
+  {
+    "path": "assets/04-area.png",
+    "width": 850,
+    "height": 530,
+    "min_font_px": 36,
+    "role": "同照度下通光面积的平方关系"
+  },
+  {
+    "path": "assets/05-wavefront.png",
+    "width": 850,
+    "height": 570,
+    "min_font_px": 36,
+    "role": "波前扩展概念示意，不是真实波动仿真"
+  },
+  {
+    "path": "assets/06-airy.png",
+    "width": 850,
+    "height": 625,
+    "min_font_px": 36,
+    "role": "远场 Airy 圆环及第一暗环位置，左侧显示增强"
+  },
+  {
+    "path": "assets/07-fresnel-points.png",
+    "width": 850,
+    "height": 1010,
+    "min_font_px": 36,
+    "role": "同样尺度、不同孔径的实际数值传播点扩散图"
+  },
+  {
+    "path": "assets/08-line-profile.png",
+    "width": 850,
+    "height": 745,
+    "min_font_px": 36,
+    "role": "同一细条纹横截面保留起伏的实算曲线"
+  },
+  {
+    "path": "assets/09-sweep.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "对18个孔径实算，观察指定条纹亮暗差随孔径改变"
+  },
+  {
+    "path": "assets/10-wavelength.png",
+    "width": 850,
+    "height": 550,
+    "min_font_px": 36,
+    "role": "波长变化的远场第一暗环半径，非实测色斑"
+  },
+  {
+    "path": "assets/11-distance.png",
+    "width": 850,
+    "height": 600,
+    "min_font_px": 36,
+    "role": "移动像面改变像高；几何模型"
+  },
+  {
+    "path": "originals/photos/Dormitorio_estenopeico_1.jpg",
+    "width": 2417,
+    "height": 3021,
+    "role": "开放许可真实照片，原件未改",
+    "min_font_px": null,
+    "sha256": "14b4e6a94efdbdfc5b70659f01894623fddd68f533dd32d5423c8b2b09daa164"
+  },
+  {
+    "path": "originals/photos/Matchbox_pinhole_camera.jpg",
+    "width": 1536,
+    "height": 1536,
+    "role": "开放许可真实照片，原件未改",
+    "min_font_px": null,
+    "sha256": "0de9c39f55f948a6608a26113280e7d985d9d0d2199415a0636cd787c55fdb7c"
+  },
+  {
+    "path": "originals/photos/Pinhole.jpg",
+    "width": 800,
+    "height": 533,
+    "role": "开放许可真实照片，原件未改",
+    "min_font_px": null,
+    "sha256": "159a7bde947a9ad5debc7e85de830e81283a3ef23e20a1be51208e1c8d7335f8"
+  },
+  {
+    "path": "originals/photos/PinholeCameraImage.jpg",
+    "width": 640,
+    "height": 480,
+    "role": "开放许可真实照片，原件未改",
+    "min_font_px": null,
+    "sha256": "acb525924ca53586864dd91943eda96382647d5841c3a797c1bb6442e887b656"
+  },
+  {
+    "path": "originals/photos/Polaroid_pinhole_camera_-_top_-_Flickr_-_Robbie1.jpg",
+    "width": 2048,
+    "height": 1536,
+    "role": "开放许可真实照片，原件未改",
+    "min_font_px": null,
+    "sha256": "6384f283c9be36750919dbef0489b1f226d0ca6dad61299c78bd482f7618097e"
+  }
+]

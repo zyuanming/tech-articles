@@ -32895,6 +32895,101 @@
     "sha256": "30c39b24474c8d17e9939c5e49accd9ae3b41248c92ac98d472dd263bd6b642a"
   },
   {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/01-comparison.png",
+    "bytes": 90594,
+    "sha256": "b35795731405ac042a39458e80422b039ab0c0eab4d828385ed7fe35d1730a2c"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/02-inversion.png",
+    "bytes": 19253,
+    "sha256": "5ceefa2ad49ab73f2848f16c27ef2cb4e80afe3e65862cbc84915c6296853c4b"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/03-geometric.png",
+    "bytes": 35577,
+    "sha256": "618fd29a9efc8e5521802d61475a64821caedd1f06a16ba1f608bc5be842316c"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/04-area.png",
+    "bytes": 24382,
+    "sha256": "2b40b88698b6ba746cf764947865abd7a9a0a99fd7adc4c06bff5a9c9380d384"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/05-wavefront.png",
+    "bytes": 22866,
+    "sha256": "ce92ca50755967049441fe87c84e98be6b554f573733d04663ffc05fedf2ef65"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/06-airy.png",
+    "bytes": 77922,
+    "sha256": "619869114adfa395a953dff15f3faf7593de9e77fed2b9feb421cf78741789a4"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/07-fresnel-points.png",
+    "bytes": 77536,
+    "sha256": "ddfa51ad459e56fe19622cc7f1b4f2ec57a40f297d339f3dada9fd09f779340c"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/08-line-profile.png",
+    "bytes": 38626,
+    "sha256": "f5f18f6db1563598f22e4e5f12cae4a75b28e1e22510b18b79d1906d3ae53db4"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/09-sweep.png",
+    "bytes": 29793,
+    "sha256": "0b609e8da69d81a6063d4d5c3333da67b81827c36ca3c34371dcd047b8e58764"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/10-wavelength.png",
+    "bytes": 33323,
+    "sha256": "a67b0bba26beadcc50d2e67b824ac9e8de90c56c6104eb34795e58dda64aa25c"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/assets/11-distance.png",
+    "bytes": 24797,
+    "sha256": "dcec779e66ea29284c24f2e9f488ce1f110c5a51a209f294147020fcd628abab"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/experiment.json",
+    "bytes": 1141,
+    "sha256": "2000a53ad5de3204173a05d0cd24c0fd4228c1fbefa5b9529c888e4385f737b7"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/figure-metadata.json",
+    "bytes": 3244,
+    "sha256": "1636a55f7caee4e629bcd9cbaab2ae4541a0606496a38f6e977c9c6d5fc446b0"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/originals/photos/Dormitorio_estenopeico_1.jpg",
+    "bytes": 1797562,
+    "sha256": "14b4e6a94efdbdfc5b70659f01894623fddd68f533dd32d5423c8b2b09daa164"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/originals/photos/Matchbox_pinhole_camera.jpg",
+    "bytes": 612559,
+    "sha256": "0de9c39f55f948a6608a26113280e7d985d9d0d2199415a0636cd787c55fdb7c"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/originals/photos/Pinhole.jpg",
+    "bytes": 291912,
+    "sha256": "159a7bde947a9ad5debc7e85de830e81283a3ef23e20a1be51208e1c8d7335f8"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/originals/photos/PinholeCameraImage.jpg",
+    "bytes": 15559,
+    "sha256": "acb525924ca53586864dd91943eda96382647d5841c3a797c1bb6442e887b656"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/originals/photos/Polaroid_pinhole_camera_-_top_-_Flickr_-_Robbie1.jpg",
+    "bytes": 361530,
+    "sha256": "6384f283c9be36750919dbef0489b1f226d0ca6dad61299c78bd482f7618097e"
+  },
+  {
+    "path": "articles/2027-01-16-pinhole-aperture/render.py",
+    "bytes": 10420,
+    "sha256": "e2ebd8395ec7a94cdfbe49f1fc786154bf3ebf7eb7f62fbdb449fc4264346fe3"
+  },
+  {
     "path": "articles/2027-01-18-consistent-hashing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

@@ -3460,6 +3460,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-16-pinhole-aperture",
+    "title": "针孔相机的孔越小，照片为什么反而会糊？",
+    "date": "2027-01-16",
+    "path": "articles/2027-01-16-pinhole-aperture/read.md",
+    "public_sha256": "3358bac03f6351432fe65f8b04ca9318c2413f604723c7c899179cc9464b503b",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-18-consistent-hashing",
     "title": "缓存从十台扩到十一台，为什么大量键会被重新分配？一致性哈希",
     "date": "2027-01-18",
