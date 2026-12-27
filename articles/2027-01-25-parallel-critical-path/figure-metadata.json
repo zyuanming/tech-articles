@@ -1,0 +1,107 @@
+[
+  {
+    "path": "assets/01-time.png",
+    "width": 850,
+    "height": 505,
+    "min_font_px": 36,
+    "role": "理想固定任务时长下1路14/4路8秒"
+  },
+  {
+    "path": "assets/02-deps.png",
+    "width": 850,
+    "height": 730,
+    "min_font_px": 36,
+    "role": "真实模型依赖边、任务时长"
+  },
+  {
+    "path": "assets/03-indegree.png",
+    "width": 850,
+    "height": 640,
+    "min_font_px": 36,
+    "role": "所有任务初始未完成前置数"
+  },
+  {
+    "path": "assets/04-ready.png",
+    "width": 850,
+    "height": 730,
+    "min_font_px": 36,
+    "role": "初始就绪任务 A/B 与未满足状态"
+  },
+  {
+    "path": "assets/05-release.png",
+    "width": 850,
+    "height": 730,
+    "min_font_px": 36,
+    "role": "抽象Kahn完成A事件释放C/D，B尚未完成"
+  },
+  {
+    "path": "assets/06-valid-orders.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "两条不同的实际合法拓扑序"
+  },
+  {
+    "path": "assets/07-cycle.png",
+    "width": 850,
+    "height": 540,
+    "min_font_px": 36,
+    "role": "两节点依赖环示意；不是所有节点都无进展"
+  },
+  {
+    "path": "assets/08-critical.png",
+    "width": 850,
+    "height": 730,
+    "min_font_px": 36,
+    "role": "最长有依赖路径的8秒下界"
+  },
+  {
+    "path": "assets/09-one.png",
+    "width": 850,
+    "height": 410,
+    "min_font_px": 36,
+    "role": "单工作位排程，全部任务不重叠"
+  },
+  {
+    "path": "assets/10-two.png",
+    "width": 850,
+    "height": 510,
+    "min_font_px": 36,
+    "role": "实际算法模拟两工作位的可行8秒排程"
+  },
+  {
+    "path": "assets/11-four.png",
+    "width": 850,
+    "height": 715,
+    "min_font_px": 36,
+    "role": "四工作位模型，空闲槽和8秒终点"
+  },
+  {
+    "path": "assets/12-bound.png",
+    "width": 850,
+    "height": 860,
+    "min_font_px": 36,
+    "role": "两类理论下界，增加工作位最终只受关键路径限制"
+  },
+  {
+    "path": "assets/13-make-trace.png",
+    "width": 850,
+    "height": 930,
+    "min_font_px": 36,
+    "role": "实际Make -j4第一次试验中每任务起止时间，非工人分配"
+  },
+  {
+    "path": "assets/14-real-time.png",
+    "width": 850,
+    "height": 675,
+    "min_font_px": 36,
+    "role": "真实GNU Make三次中位，每任务睡眠缩放且计入开销"
+  },
+  {
+    "path": "assets/15-split.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "原C拆成2+2独立并行的全新模拟排程"
+  }
+]

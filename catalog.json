@@ -3570,6 +3570,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-25-parallel-critical-path",
+    "title": "6 个任务合计 14 秒，为什么 4 路并行也至少需要 8 秒？",
+    "date": "2027-01-25",
+    "path": "articles/2027-01-25-parallel-critical-path/read.md",
+    "public_sha256": "01001f6b4d621396720042acc094b0e352a495e2913186e1909c91bdd3561224",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-01-regex-backtracking",
     "title": "正则匹配为什么有时越难找到结果，消耗的时间越长？",
     "date": "2027-02-01",
