@@ -33700,6 +33700,101 @@
     "sha256": "243e1fccf1fa66d29cebdb2c4cbb4c5af6a6c777925cb9a1c84598f3755a2ebe"
   },
   {
+    "path": "articles/2027-01-23-mercator-area/assets/01-mercator.png",
+    "bytes": 48439,
+    "sha256": "da58a16834d31ab9bae7754e5a23f29ee37db187244acc5a05964aa4fe85dbc6"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/02-equal-area.png",
+    "bytes": 40467,
+    "sha256": "8af2d48d47772abf8607606092bf8e63149f0f189e7515a67fadbaa3be1f8a8d"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/03-silhouettes.png",
+    "bytes": 33104,
+    "sha256": "25a599945fbcd7b2062baea77d6a677596799f6a4edff93d6e8ed821daccfbe4"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/04-latitude.png",
+    "bytes": 31535,
+    "sha256": "597eaf5b5b74b6c73ccd45cb0e5165782dc96ac7b3eaa9142919b3f84a0649fd"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/05-arc-length.png",
+    "bytes": 33516,
+    "sha256": "7586558d04c72090a7d95d6831f074cad7773ce7bf72685b8616f066dff539ce"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/06-horizontal.png",
+    "bytes": 30302,
+    "sha256": "a62cf445a79224e446e89c8f7fef150eeed0259ba0d730b76226289f127a5af1"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/07-local-square.png",
+    "bytes": 36934,
+    "sha256": "eab5920d9d70363b1080bf724ee08d3410c9c27ae5905ceda47b04568f1fb448"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/08-local-circle.png",
+    "bytes": 37812,
+    "sha256": "e48b97a3752bcf9e9bb85b3187f1d2a975d38d173ed7236ccf878aa661b5c57a"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/09-area-factor.png",
+    "bytes": 34243,
+    "sha256": "8fbee99f3cf6829960a3829429930c945cb97fc9e214b4e1a4f8ea2a5b449a8a"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/10-lat-grids.png",
+    "bytes": 52071,
+    "sha256": "bbfd7826846a93e5a06cc7da81a572bc0645557ca9c88fa4cf42fead0d660c6c"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/11-pole-limit.png",
+    "bytes": 39292,
+    "sha256": "53bdf3f14535e4946bd224e1b4ca46a669ad3887aacdba0b9d4978db9d396f7d"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/12-routes.png",
+    "bytes": 41713,
+    "sha256": "500d0b514b18ac00f723afdf110dd10809c85eae6f8530e9913c14d4bf6dfed6"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/assets/13-equal-shape.png",
+    "bytes": 33869,
+    "sha256": "803c493cd2d578ce3263d9cb691350dd9fd51eff32482981d71e5ffbe4ae21ec"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/experiment.json",
+    "bytes": 990,
+    "sha256": "4b007c212a4309718691dfe6880f589866d61f74521cf46d5d01c162d2520acf"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/figure-metadata.json",
+    "bytes": 3179,
+    "sha256": "ec54f7b6c296a209eb7ea4a1c3e1864dcdca8fb859db7f711e0e37aede4375bb"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/originals/data/countries.geojson",
+    "bytes": 838726,
+    "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/originals/photos/map1569.jpg",
+    "bytes": 5237152,
+    "sha256": "d82310b54085b0d708a49b1a84431db16b8a3937b64317f4700ab3d5d6640662"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/originals/photos/portrait.jpg",
+    "bytes": 339767,
+    "sha256": "3fcbe6337b23180a31e4738a2996b30fafca00c4c6234352461f172533cc953d"
+  },
+  {
+    "path": "articles/2027-01-23-mercator-area/render.py",
+    "bytes": 11306,
+    "sha256": "d1c1af73453bed079dbc78219dda46663256ff5106cf60eaa90d95048874e8ab"
+  },
+  {
     "path": "articles/2027-01-25-crdt-merge/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

@@ -1,0 +1,113 @@
+[
+  {
+    "path": "assets/01-mercator.png",
+    "width": 850,
+    "height": 1017,
+    "min_font_px": 36,
+    "role": "同一公版地理数据投影的真实程序地图；仅强调格陵兰非洲"
+  },
+  {
+    "path": "assets/02-equal-area.png",
+    "width": 850,
+    "height": 753,
+    "min_font_px": 36,
+    "role": "同一公版地理数据投影的真实程序地图；仅强调格陵兰非洲"
+  },
+  {
+    "path": "assets/03-silhouettes.png",
+    "width": 850,
+    "height": 785,
+    "min_font_px": 36,
+    "role": "相同等面积投影比例、平移后两个实际数据轮廓"
+  },
+  {
+    "path": "assets/04-latitude.png",
+    "width": 850,
+    "height": 700,
+    "min_font_px": 36,
+    "role": "球体在赤道与60°处纬圈半径变短的剖面"
+  },
+  {
+    "path": "assets/05-arc-length.png",
+    "width": 850,
+    "height": 525,
+    "min_font_px": 36,
+    "role": "球面模型10°经差在0°/60°真实纬线弧长"
+  },
+  {
+    "path": "assets/06-horizontal.png",
+    "width": 850,
+    "height": 500,
+    "min_font_px": 36,
+    "role": "墨卡托的x只由经度决定，同经差地图长度相同"
+  },
+  {
+    "path": "assets/07-local-square.png",
+    "width": 850,
+    "height": 720,
+    "min_font_px": 36,
+    "role": "局部保角必须等比横纵放大；60°的2倍例子"
+  },
+  {
+    "path": "assets/08-local-circle.png",
+    "width": 850,
+    "height": 625,
+    "min_font_px": 36,
+    "role": "局部同面积地面小圆的Mercator线性形状/比例"
+  },
+  {
+    "path": "assets/09-area-factor.png",
+    "width": 850,
+    "height": 690,
+    "min_font_px": 36,
+    "role": "Mercator局部面积倍率sec²，0/30/60/75°"
+  },
+  {
+    "path": "assets/10-lat-grids.png",
+    "width": 850,
+    "height": 800,
+    "min_font_px": 36,
+    "role": "同纬线间隔在两投影上的纵向坐标变化，各面板归一"
+  },
+  {
+    "path": "assets/11-pole-limit.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "Mercator归一化y随纬度增长，极限发散"
+  },
+  {
+    "path": "assets/12-routes.png",
+    "width": 850,
+    "height": 700,
+    "min_font_px": 36,
+    "role": "同球面端点的恒向线直线与大圆弧，实际求距离"
+  },
+  {
+    "path": "assets/13-equal-shape.png",
+    "width": 850,
+    "height": 555,
+    "min_font_px": 36,
+    "role": "同一地面微圆在两投影的局部比例比较，等面积椭圆"
+  },
+  {
+    "path": "originals/photos/map1569.jpg",
+    "width": 4557,
+    "height": 3014,
+    "role": "1569地图，法国国家图书馆藏本扫描合成图",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercator_1569_composite.jpg",
+    "author": "Gerardus Mercator",
+    "license": "Public Domain",
+    "sha256": "d82310b54085b0d708a49b1a84431db16b8a3937b64317f4700ab3d5d6640662"
+  },
+  {
+    "path": "originals/photos/portrait.jpg",
+    "width": 779,
+    "height": 1032,
+    "role": "1574刻版墨卡托肖像",
+    "source": "https://commons.wikimedia.org/wiki/File:Gerardo_Mercatore_-_Gerardus_Mercator.jpg",
+    "author": "Frans Hogenberg",
+    "license": "Public Domain",
+    "sha256": "3fcbe6337b23180a31e4738a2996b30fafca00c4c6234352461f172533cc953d"
+  }
+]

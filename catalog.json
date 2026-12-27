@@ -3540,6 +3540,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-23-mercator-area",
+    "title": "为什么墨卡托地图上的格陵兰看起来和非洲一样大？",
+    "date": "2027-01-23",
+    "path": "articles/2027-01-23-mercator-area/read.md",
+    "public_sha256": "6651a7bea77c07bfef1581186a8f6e001e2b564ce76ee9f6237a3311fe681a3c",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-25-crdt-merge",
     "title": "两台设备同时修改购物车，CRDT 怎样决定合并后的内容？",
     "date": "2027-01-25",
