@@ -3660,6 +3660,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-02-sqlite-pinned-reader",
+    "title": "一个读事务明明没有写数据，为什么 SQLite 的 WAL 文件却越来越大？",
+    "date": "2027-02-02",
+    "path": "articles/2027-02-02-sqlite-pinned-reader/read.md",
+    "public_sha256": "4688405e4d1b640912da2224b917a12da7bc68f4eb384074705fea0dafe452d5",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-08-gaussian-pivoting",
     "title": "同一个方程组，换个消元顺序为什么会得到截然不同的数值结果？",
     "date": "2027-02-08",

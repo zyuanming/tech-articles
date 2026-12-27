@@ -1,0 +1,598 @@
+{
+  "sqlite": "3.55.0",
+  "python": "3.12.16",
+  "pinned_from_zero": {
+    "pin_after": 0,
+    "auto": false,
+    "initial": {
+      "db": 8192,
+      "wal": 0,
+      "shm": 32768
+    },
+    "db_sha": [
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "a5bded405902a4947204512465e84e2373e77866f131cda8232003468c3dfedd"
+    ],
+    "trace": [
+      {
+        "commit": 1,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 1,
+        "reader": 0
+      },
+      {
+        "commit": 2,
+        "sizes": {
+          "db": 8192,
+          "wal": 8272,
+          "shm": 32768
+        },
+        "writer": 2,
+        "reader": 0
+      },
+      {
+        "commit": 3,
+        "sizes": {
+          "db": 8192,
+          "wal": 12392,
+          "shm": 32768
+        },
+        "writer": 3,
+        "reader": 0
+      },
+      {
+        "commit": 4,
+        "sizes": {
+          "db": 8192,
+          "wal": 16512,
+          "shm": 32768
+        },
+        "writer": 4,
+        "reader": 0
+      },
+      {
+        "commit": 5,
+        "sizes": {
+          "db": 8192,
+          "wal": 20632,
+          "shm": 32768
+        },
+        "writer": 5,
+        "reader": 0
+      },
+      {
+        "commit": 6,
+        "sizes": {
+          "db": 8192,
+          "wal": 24752,
+          "shm": 32768
+        },
+        "writer": 6,
+        "reader": 0
+      }
+    ],
+    "header": {
+      "magic": "377f0682",
+      "format": 3007000,
+      "page_size": 4096,
+      "header_bytes": 32
+    },
+    "frames": [
+      {
+        "index": 1,
+        "offset": 32,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 2,
+        "offset": 4152,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 3,
+        "offset": 8272,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 4,
+        "offset": 12392,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 5,
+        "offset": 16512,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 6,
+        "offset": 20632,
+        "page": 2,
+        "commit_db_pages": 2
+      }
+    ],
+    "fresh_value": 6,
+    "passive": [
+      0,
+      6,
+      0
+    ],
+    "after_passive": {
+      "db": 8192,
+      "wal": 24752,
+      "shm": 32768
+    },
+    "old_again": 0,
+    "reader_cursor_closed_then_in_transaction": true,
+    "reader_after_commit": false,
+    "after_release": [
+      0,
+      6,
+      6
+    ],
+    "after_release_size": {
+      "db": 8192,
+      "wal": 24752,
+      "shm": 32768
+    },
+    "updated": 6,
+    "truncated": [
+      0,
+      0,
+      0
+    ],
+    "after_truncate": {
+      "db": 8192,
+      "wal": 0,
+      "shm": 32768
+    }
+  },
+  "pinned_from_two": {
+    "pin_after": 2,
+    "auto": false,
+    "initial": {
+      "db": 8192,
+      "wal": 0,
+      "shm": 32768
+    },
+    "db_sha": [
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "a5bded405902a4947204512465e84e2373e77866f131cda8232003468c3dfedd"
+    ],
+    "trace": [
+      {
+        "commit": 1,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 1,
+        "reader": null
+      },
+      {
+        "commit": 2,
+        "sizes": {
+          "db": 8192,
+          "wal": 8272,
+          "shm": 32768
+        },
+        "writer": 2,
+        "reader": 2
+      },
+      {
+        "commit": 3,
+        "sizes": {
+          "db": 8192,
+          "wal": 12392,
+          "shm": 32768
+        },
+        "writer": 3,
+        "reader": 2
+      },
+      {
+        "commit": 4,
+        "sizes": {
+          "db": 8192,
+          "wal": 16512,
+          "shm": 32768
+        },
+        "writer": 4,
+        "reader": 2
+      },
+      {
+        "commit": 5,
+        "sizes": {
+          "db": 8192,
+          "wal": 20632,
+          "shm": 32768
+        },
+        "writer": 5,
+        "reader": 2
+      },
+      {
+        "commit": 6,
+        "sizes": {
+          "db": 8192,
+          "wal": 24752,
+          "shm": 32768
+        },
+        "writer": 6,
+        "reader": 2
+      }
+    ],
+    "header": {
+      "magic": "377f0682",
+      "format": 3007000,
+      "page_size": 4096,
+      "header_bytes": 32
+    },
+    "frames": [
+      {
+        "index": 1,
+        "offset": 32,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 2,
+        "offset": 4152,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 3,
+        "offset": 8272,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 4,
+        "offset": 12392,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 5,
+        "offset": 16512,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 6,
+        "offset": 20632,
+        "page": 2,
+        "commit_db_pages": 2
+      }
+    ],
+    "fresh_value": 6,
+    "passive": [
+      0,
+      6,
+      2
+    ],
+    "after_passive": {
+      "db": 8192,
+      "wal": 24752,
+      "shm": 32768
+    },
+    "old_again": 2,
+    "reader_cursor_closed_then_in_transaction": true,
+    "reader_after_commit": false,
+    "after_release": [
+      0,
+      6,
+      6
+    ],
+    "after_release_size": {
+      "db": 8192,
+      "wal": 24752,
+      "shm": 32768
+    },
+    "updated": 6,
+    "truncated": [
+      0,
+      0,
+      0
+    ],
+    "after_truncate": {
+      "db": 8192,
+      "wal": 0,
+      "shm": 32768
+    }
+  },
+  "auto_no_reader": {
+    "pin_after": null,
+    "auto": true,
+    "initial": {
+      "db": 8192,
+      "wal": 0,
+      "shm": 32768
+    },
+    "db_sha": [
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "a5bded405902a4947204512465e84e2373e77866f131cda8232003468c3dfedd",
+      "a5bded405902a4947204512465e84e2373e77866f131cda8232003468c3dfedd",
+      "a5bded405902a4947204512465e84e2373e77866f131cda8232003468c3dfedd"
+    ],
+    "trace": [
+      {
+        "commit": 1,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 1,
+        "reader": null
+      },
+      {
+        "commit": 2,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 2,
+        "reader": null
+      },
+      {
+        "commit": 3,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 3,
+        "reader": null
+      },
+      {
+        "commit": 4,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 4,
+        "reader": null
+      },
+      {
+        "commit": 5,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 5,
+        "reader": null
+      },
+      {
+        "commit": 6,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 6,
+        "reader": null
+      }
+    ],
+    "header": {
+      "magic": "377f0682",
+      "format": 3007000,
+      "page_size": 4096,
+      "header_bytes": 32
+    },
+    "frames": [
+      {
+        "index": 1,
+        "offset": 32,
+        "page": 2,
+        "commit_db_pages": 2
+      }
+    ],
+    "fresh_value": 6,
+    "passive": [
+      0,
+      1,
+      1
+    ],
+    "after_passive": {
+      "db": 8192,
+      "wal": 4152,
+      "shm": 32768
+    },
+    "old_again": null,
+    "reader_cursor_closed_then_in_transaction": null,
+    "reader_after_commit": null,
+    "after_release": [
+      0,
+      1,
+      1
+    ],
+    "after_release_size": {
+      "db": 8192,
+      "wal": 4152,
+      "shm": 32768
+    },
+    "updated": 6,
+    "truncated": [
+      0,
+      0,
+      0
+    ],
+    "after_truncate": {
+      "db": 8192,
+      "wal": 0,
+      "shm": 32768
+    }
+  },
+  "auto_pinned": {
+    "pin_after": 0,
+    "auto": true,
+    "initial": {
+      "db": 8192,
+      "wal": 0,
+      "shm": 32768
+    },
+    "db_sha": [
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "fae72f4b4209ae5b1fa3d6ceef2aa821edaaac51f6ce63fc02cb9198b3f8dc5c",
+      "a5bded405902a4947204512465e84e2373e77866f131cda8232003468c3dfedd"
+    ],
+    "trace": [
+      {
+        "commit": 1,
+        "sizes": {
+          "db": 8192,
+          "wal": 4152,
+          "shm": 32768
+        },
+        "writer": 1,
+        "reader": 0
+      },
+      {
+        "commit": 2,
+        "sizes": {
+          "db": 8192,
+          "wal": 8272,
+          "shm": 32768
+        },
+        "writer": 2,
+        "reader": 0
+      },
+      {
+        "commit": 3,
+        "sizes": {
+          "db": 8192,
+          "wal": 12392,
+          "shm": 32768
+        },
+        "writer": 3,
+        "reader": 0
+      },
+      {
+        "commit": 4,
+        "sizes": {
+          "db": 8192,
+          "wal": 16512,
+          "shm": 32768
+        },
+        "writer": 4,
+        "reader": 0
+      },
+      {
+        "commit": 5,
+        "sizes": {
+          "db": 8192,
+          "wal": 20632,
+          "shm": 32768
+        },
+        "writer": 5,
+        "reader": 0
+      },
+      {
+        "commit": 6,
+        "sizes": {
+          "db": 8192,
+          "wal": 24752,
+          "shm": 32768
+        },
+        "writer": 6,
+        "reader": 0
+      }
+    ],
+    "header": {
+      "magic": "377f0682",
+      "format": 3007000,
+      "page_size": 4096,
+      "header_bytes": 32
+    },
+    "frames": [
+      {
+        "index": 1,
+        "offset": 32,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 2,
+        "offset": 4152,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 3,
+        "offset": 8272,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 4,
+        "offset": 12392,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 5,
+        "offset": 16512,
+        "page": 2,
+        "commit_db_pages": 2
+      },
+      {
+        "index": 6,
+        "offset": 20632,
+        "page": 2,
+        "commit_db_pages": 2
+      }
+    ],
+    "fresh_value": 6,
+    "passive": [
+      0,
+      6,
+      0
+    ],
+    "after_passive": {
+      "db": 8192,
+      "wal": 24752,
+      "shm": 32768
+    },
+    "old_again": 0,
+    "reader_cursor_closed_then_in_transaction": true,
+    "reader_after_commit": false,
+    "after_release": [
+      0,
+      6,
+      6
+    ],
+    "after_release_size": {
+      "db": 8192,
+      "wal": 24752,
+      "shm": 32768
+    },
+    "updated": 6,
+    "truncated": [
+      0,
+      0,
+      0
+    ],
+    "after_truncate": {
+      "db": 8192,
+      "wal": 0,
+      "shm": 32768
+    }
+  }
+}

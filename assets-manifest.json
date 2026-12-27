@@ -35090,6 +35090,106 @@
     "sha256": "5e42baf9a36ab8ca1e22395487402c75265f54085d14be2cb73f3b910407f976"
   },
   {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/01-growth.png",
+    "bytes": 59608,
+    "sha256": "7329bac9c9f2cd45221fc5b9385b81fd2a75fb3ff9cab472bb137297700b60ed"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/02-files.png",
+    "bytes": 49475,
+    "sha256": "7b1461de7bc85ddded0395c638b0218559a7e31d424bc23f92954779cf7b0bd8"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/03-timeline.png",
+    "bytes": 58948,
+    "sha256": "94a1a7a7c8c19f703bba92f748c774890ba698d8ffdef47198023f72e1b6b62b"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/04-read-values.png",
+    "bytes": 51740,
+    "sha256": "4a7a66125430b149c7ca25fd9ac35100242a5dbb0859cd04167af16c6a818e91"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/05-format.png",
+    "bytes": 48097,
+    "sha256": "e4cb840836697d6e73402c993571a0571d94e81d9c1850209628a8bfdb484466"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/06-frame-table.png",
+    "bytes": 55990,
+    "sha256": "13150304d99109bed62e9999a8484d7651d3a1315e2eb7d48710c1be473b2a8b"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/07-end-mark.png",
+    "bytes": 59059,
+    "sha256": "aceebc635d2fd7e60dbf8bc22d0210b7428101732d68feed666d73bc33322b68"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/08-passive.png",
+    "bytes": 40700,
+    "sha256": "dfb52721b4a0041f783aa56fe5664f43c9e10b3bd7ebc5576f91b3cf3e6bfa01"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/09-checkpoint-limit.png",
+    "bytes": 50169,
+    "sha256": "dbd6e3676eb1c9b4b28112bcde8040c1bc385eb35235332506ecd9d60e191086"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/10-mainhash.png",
+    "bytes": 81306,
+    "sha256": "0e69e55220470bb7173a23b42f45736767720219d1bad3ce189d7102ba3d668e"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/11-after-release.png",
+    "bytes": 31767,
+    "sha256": "57e07aa52950cc0066186ff0a98ab9caaf6ac34b285fee521f1ea2ee97c0a8de"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/12-size.png",
+    "bytes": 45123,
+    "sha256": "cc2573ea75d1d88642d1ee980a0ac9f264ccedb2beb8b0c279a6fd1941eca976"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/13-midreader.png",
+    "bytes": 52241,
+    "sha256": "1badc56ef6449f448c1dac49ce575e9ec0fb575bcc11dc9ae28150e68315129d"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/14-auto.png",
+    "bytes": 57217,
+    "sha256": "364121d7e9bf90f8f6fd2fb1dc54f09c4cf0535aa2edea24997b8074dafdcb2b"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/assets/15-gap.png",
+    "bytes": 57026,
+    "sha256": "ee2624b0aff52673f736f28db5120e2d10ce8444ef93b37479d1859e518ec136"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/experiment.json",
+    "bytes": 11190,
+    "sha256": "81a51246f6fa6fa61028ea98ae760b498158b151a6408439b773e03c141b0177"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/experiment.py",
+    "bytes": 4095,
+    "sha256": "24d01affa889814f897e768ed9e9cbe50d95a61001d5d25eaf00c6f1a08aa63e"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/figure-metadata.json",
+    "bytes": 2876,
+    "sha256": "f2d6ca8e9ea75c8dadb9c529a9a6116dedb63d1c32190481550a0efeb1fd4446"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/observed-wal.bin",
+    "bytes": 24752,
+    "sha256": "b82c8f1e1ef5c39acbfcb9d0a6fdd31c279265cd5abf4de07b0b4e9752aada79"
+  },
+  {
+    "path": "articles/2027-02-02-sqlite-pinned-reader/render.py",
+    "bytes": 8960,
+    "sha256": "2e9757948f471d5dfb2b3614797350ab1611e6836f27bb1091efaaa0458f668c"
+  },
+  {
     "path": "articles/2027-02-08-gaussian-pivoting/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

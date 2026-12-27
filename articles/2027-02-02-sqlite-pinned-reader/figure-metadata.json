@@ -1,0 +1,107 @@
+[
+  {
+    "path": "assets/01-growth.png",
+    "width": 850,
+    "height": 720,
+    "min_font_px": 36,
+    "role": "实际SQLite六次独立更新的WAL字节数增长，读事务不变"
+  },
+  {
+    "path": "assets/02-files.png",
+    "width": 850,
+    "height": 580,
+    "min_font_px": 36,
+    "role": "第六次提交后实际主库WAL SHM逻辑文件长度"
+  },
+  {
+    "path": "assets/03-timeline.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "真实两个独立连接，R事务跨过全部六次W独立提交"
+  },
+  {
+    "path": "assets/04-read-values.png",
+    "width": 850,
+    "height": 550,
+    "min_font_px": 36,
+    "role": "三个连接的实际查询值，旧0、写6、新6"
+  },
+  {
+    "path": "assets/05-format.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "SQLite官方格式与实际页大小，文件头32帧头24页4096"
+  },
+  {
+    "path": "assets/06-frame-table.png",
+    "width": 850,
+    "height": 720,
+    "min_font_px": 36,
+    "role": "实际二进制按大端解析帧索引偏移页号commit数据库页数"
+  },
+  {
+    "path": "assets/07-end-mark.png",
+    "width": 850,
+    "height": 590,
+    "min_font_px": 36,
+    "role": "读R end mark格0，后续WAL页版本均超界；其他新读可读6"
+  },
+  {
+    "path": "assets/08-passive.png",
+    "width": 850,
+    "height": 600,
+    "min_font_px": 36,
+    "role": "SQLite实际PRAGMA wal_checkpoint(PASSIVE)返回0,6,0"
+  },
+  {
+    "path": "assets/09-checkpoint-limit.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "概念反例：旧版本只在主库，不能写回超出旧read mark的页"
+  },
+  {
+    "path": "assets/10-mainhash.png",
+    "width": 850,
+    "height": 665,
+    "min_font_px": 36,
+    "role": "实际主库字节SHA：初始、写后、受阻CP相同，解除读后变化"
+  },
+  {
+    "path": "assets/11-after-release.png",
+    "width": 850,
+    "height": 570,
+    "min_font_px": 36,
+    "role": "结束R后检查点覆盖全部6帧，主库持有最终页版本，不代表六个物理写入"
+  },
+  {
+    "path": "assets/12-size.png",
+    "width": 850,
+    "height": 570,
+    "min_font_px": 36,
+    "role": "实际逻辑文件大小：受限24752、完整CP24752、TRUNCATE0"
+  },
+  {
+    "path": "assets/13-midreader.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "第二组实际实验，end mark2、PASSIVE回填2，R维持2"
+  },
+  {
+    "path": "assets/14-auto.png",
+    "width": 850,
+    "height": 710,
+    "min_font_px": 36,
+    "role": "两组自动CP阈值1的对照：无reader全部4152，pinned随写入增长至24752"
+  },
+  {
+    "path": "assets/15-gap.png",
+    "width": 850,
+    "height": 680,
+    "min_font_px": 36,
+    "role": "真实Python显式事务SELECT fetchall与cursor.close后仍有事务，COMMIT才结束"
+  }
+]
