@@ -1,0 +1,120 @@
+[
+  {
+    "path": "assets/01-hole-structure.png",
+    "width": 850,
+    "height": 560,
+    "min_font_px": 36,
+    "role": "单列五个数据孔位与单独的导孔，逻辑行编号示意"
+  },
+  {
+    "path": "assets/02-combinations.png",
+    "width": 850,
+    "height": 585,
+    "min_font_px": 36,
+    "role": "孔位二元选择与指数增长的组合数"
+  },
+  {
+    "path": "assets/03-same-code.png",
+    "width": 850,
+    "height": 625,
+    "min_font_px": 36,
+    "role": "真实ITA2子集Q与1共用数据组合"
+  },
+  {
+    "path": "assets/04-state.png",
+    "width": 850,
+    "height": 530,
+    "min_font_px": 36,
+    "role": "两个档位及FIGS/LTRS状态转换"
+  },
+  {
+    "path": "assets/05-room-tape.png",
+    "width": 850,
+    "height": 1130,
+    "min_font_px": 36,
+    "role": "实际编码十组码元，逻辑孔位与读序"
+  },
+  {
+    "path": "assets/06-receiver.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "接收端逐段状态、数据解释、输出文本"
+  },
+  {
+    "path": "assets/07-missing-shift.png",
+    "width": 850,
+    "height": 625,
+    "min_font_px": 36,
+    "role": "删去最后一个LTRS码的实际解码反例"
+  },
+  {
+    "path": "assets/08-overhead.png",
+    "width": 850,
+    "height": 700,
+    "min_font_px": 36,
+    "role": "两种顺序的实际换档开销对比，包含初始化"
+  },
+  {
+    "path": "assets/09-serial-frame.png",
+    "width": 850,
+    "height": 460,
+    "min_font_px": 36,
+    "role": "串行开始/数据/停止边界概念，Q的五个数据单位顺序正确"
+  },
+  {
+    "path": "assets/10-five-eight.png",
+    "width": 850,
+    "height": 545,
+    "min_font_px": 36,
+    "role": "5/8数据位的理论组合容量比较，不等于可印字符数"
+  },
+  {
+    "path": "originals/photos/chadless.jpg",
+    "width": 1462,
+    "height": 252,
+    "min_font_px": null,
+    "role": "真实设备/历史原图或扫描，原文件未改",
+    "sha256": "e5d51520458c5b4a30d7fd11d824320030fd806806a4ced41094118a1e3336ab"
+  },
+  {
+    "path": "originals/photos/east-german.jpg",
+    "width": 2939,
+    "height": 2204,
+    "min_font_px": null,
+    "role": "真实设备/历史原图或扫描，原文件未改",
+    "sha256": "b77d53d45f4cf14fb639d6d0b8c5ccf8230d392f1a58d6aa1d8af2b77c835ed5"
+  },
+  {
+    "path": "originals/photos/five-and-eight.jpg",
+    "width": 3484,
+    "height": 2323,
+    "min_font_px": null,
+    "role": "真实设备/历史原图或扫描，原文件未改",
+    "sha256": "75486f8380a0767105f3e291fe56c8d09807ea79fcc9c1657d070f5db1fe3e8a"
+  },
+  {
+    "path": "originals/photos/ita2-tape.jpg",
+    "width": 1280,
+    "height": 960,
+    "min_font_px": null,
+    "role": "真实设备/历史原图或扫描，原文件未改",
+    "sha256": "43bafbf2b1c194a100547803e601a554a4b10336cb9db8497b298a894b0b78c7"
+  },
+  {
+    "path": "originals/photos/murray-1922.jpg",
+    "width": 812,
+    "height": 188,
+    "min_font_px": null,
+    "role": "真实设备/历史原图或扫描，原文件未改",
+    "sha256": "1de91522ada1d349b664b31e9073bb2c20a44970605d654359062f4d3659f6e1"
+  },
+  {
+    "path": "originals/photos/t100s.jpg",
+    "width": 971,
+    "height": 728,
+    "min_font_px": null,
+    "role": "真实设备/历史原图或扫描，原文件未改",
+    "sha256": "80b0cd0d6b4fa75f6c70c51ddfdfb6b4021db9d373bcca8e9869da616699f31b"
+  }
+]

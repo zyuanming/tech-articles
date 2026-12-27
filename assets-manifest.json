@@ -33230,6 +33230,101 @@
     "sha256": "58fa14a507f7b6e2011b58842e42f9ff9dc1939f68fa407fb2485c99767a1f82"
   },
   {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/01-hole-structure.png",
+    "bytes": 26920,
+    "sha256": "ae59a2969abf99080a078f47c28ad081d847e336052644dbae1cd977ca6267eb"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/02-combinations.png",
+    "bytes": 39195,
+    "sha256": "b6c9ff55f51e84e78c1c1afb7faef560ea1e775928df16e68bf5a5b65d3f08a5"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/03-same-code.png",
+    "bytes": 33125,
+    "sha256": "5e53c72dad01fdf619dc26e67453e415a6195b041888d8ca093da88d63563ee1"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/04-state.png",
+    "bytes": 37196,
+    "sha256": "863737c11606c2b720b35fab9c9e06e4c334b28f3b3f348fa04713459a38bc00"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/05-room-tape.png",
+    "bytes": 42666,
+    "sha256": "3e70997072ff267984efca1f1447c43659d2853de993516e5eb27350b35821fb"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/06-receiver.png",
+    "bytes": 40692,
+    "sha256": "ff3e72a20521a136aaf6a771ad346cce3ad275cdf2cd187b89c4e44924f66373"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/07-missing-shift.png",
+    "bytes": 51500,
+    "sha256": "fd4e7996a5cb519a28a4c6bc88eecdd977d5d0980a22360a327d477d8ea0aeb3"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/08-overhead.png",
+    "bytes": 47125,
+    "sha256": "ba51bc66ddaa51735b078b2dda5573262ab6b80a27e0d7fc7be53f81f3b97ad3"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/09-serial-frame.png",
+    "bytes": 34186,
+    "sha256": "bd62f96f6dc3c1730b40b07192fa713bdb044c2288609d7094c1de51cf68ae32"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/assets/10-five-eight.png",
+    "bytes": 34397,
+    "sha256": "900bc00979cd89105fa2bc329dcdbdf203799c0b3c2990cef16899a97f1bf541"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/experiment.json",
+    "bytes": 1328,
+    "sha256": "a1cb35f8c002316f494ae9fd4af1cbbf7f483ba47d9f7ab633fcbb9e612d9aa8"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/figure-metadata.json",
+    "bytes": 3379,
+    "sha256": "ceec5d9e6070eb1761b270c9d1e96a02746549930f326571956daf843b3d7f9b"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/originals/photos/chadless.jpg",
+    "bytes": 80780,
+    "sha256": "e5d51520458c5b4a30d7fd11d824320030fd806806a4ced41094118a1e3336ab"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/originals/photos/east-german.jpg",
+    "bytes": 1226119,
+    "sha256": "b77d53d45f4cf14fb639d6d0b8c5ccf8230d392f1a58d6aa1d8af2b77c835ed5"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/originals/photos/five-and-eight.jpg",
+    "bytes": 177322,
+    "sha256": "75486f8380a0767105f3e291fe56c8d09807ea79fcc9c1657d070f5db1fe3e8a"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/originals/photos/ita2-tape.jpg",
+    "bytes": 271049,
+    "sha256": "43bafbf2b1c194a100547803e601a554a4b10336cb9db8497b298a894b0b78c7"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/originals/photos/murray-1922.jpg",
+    "bytes": 31473,
+    "sha256": "1de91522ada1d349b664b31e9073bb2c20a44970605d654359062f4d3659f6e1"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/originals/photos/t100s.jpg",
+    "bytes": 130176,
+    "sha256": "80b0cd0d6b4fa75f6c70c51ddfdfb6b4021db9d373bcca8e9869da616699f31b"
+  },
+  {
+    "path": "articles/2027-01-18-ita2-paper-tape/render.py",
+    "bytes": 8532,
+    "sha256": "f9f0f37179d6b18cc1c7fae3aefb97d121ef6f3d483e4907d34408727dba9263"
+  },
+  {
     "path": "articles/2027-01-25-crdt-merge/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

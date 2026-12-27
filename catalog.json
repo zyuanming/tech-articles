@@ -3490,6 +3490,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-18-ita2-paper-tape",
+    "title": "电传打字机的纸带只有五个数据孔位，怎样装下字母、数字和标点？",
+    "date": "2027-01-18",
+    "path": "articles/2027-01-18-ita2-paper-tape/read.md",
+    "public_sha256": "c50f11b20dff9672b1a52e79b3d56f0a9eb4737759e09a8e87cf4d3c2e621308",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-25-crdt-merge",
     "title": "两台设备同时修改购物车，CRDT 怎样决定合并后的内容？",
     "date": "2027-01-25",
