@@ -3500,6 +3500,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-19-randu-planes",
+    "title": "RANDU 生成的三维点，为什么只能落在 15 个平面上？",
+    "date": "2027-01-19",
+    "path": "articles/2027-01-19-randu-planes/read.md",
+    "public_sha256": "e0fbe015d8ea0e8f3e573dc44b8e9904e3bd7da2db5f2da394f71cbbda667504",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-25-crdt-merge",
     "title": "两台设备同时修改购物车，CRDT 怎样决定合并后的内容？",
     "date": "2027-01-25",

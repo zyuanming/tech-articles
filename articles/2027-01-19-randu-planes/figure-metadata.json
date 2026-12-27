@@ -1,0 +1,123 @@
+[
+  {
+    "path": "assets/01-edge-projection.png",
+    "width": 850,
+    "height": 1150,
+    "min_font_px": 36,
+    "role": "同五千点用相同法向坐标投影；实际呈15个离散层与连续对照"
+  },
+  {
+    "path": "assets/02-small-cycle.png",
+    "width": 850,
+    "height": 585,
+    "min_font_px": 36,
+    "role": "小型乘余迭代实际四周期"
+  },
+  {
+    "path": "assets/03-shift-math.png",
+    "width": 850,
+    "height": 570,
+    "min_font_px": 36,
+    "role": "整数数学上的移位分解，不断言真实机器具体性能"
+  },
+  {
+    "path": "assets/04-sequence.png",
+    "width": 850,
+    "height": 560,
+    "min_font_px": 36,
+    "role": "首24个实际归一化输出点的时间顺序"
+  },
+  {
+    "path": "assets/05-histogram.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "两组各15000个单值20箱计数相近"
+  },
+  {
+    "path": "assets/06-pairs.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "同一三元组样本取前两维的散点对照"
+  },
+  {
+    "path": "assets/07-group-triples.png",
+    "width": 850,
+    "height": 515,
+    "min_font_px": 36,
+    "role": "连续非重叠三元组实际归一化值映射xyz"
+  },
+  {
+    "path": "assets/08-oblique.png",
+    "width": 850,
+    "height": 745,
+    "min_font_px": 36,
+    "role": "实际三维点云常规斜视投影未必能看出明显缝"
+  },
+  {
+    "path": "assets/09-algebra.png",
+    "width": 850,
+    "height": 600,
+    "min_font_px": 36,
+    "role": "乘数平方展开得到可被模数整除的确切恒等式"
+  },
+  {
+    "path": "assets/10-exact-triple.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "从实际输出找一组三元组代入验证整倍数"
+  },
+  {
+    "path": "assets/11-bounds.png",
+    "width": 850,
+    "height": 520,
+    "min_font_px": 36,
+    "role": "严格开区间中的15个整数层级"
+  },
+  {
+    "path": "assets/12-plane-counts.png",
+    "width": 850,
+    "height": 620,
+    "min_font_px": 36,
+    "role": "15个整数层上实际计数"
+  },
+  {
+    "path": "assets/13-low-bits.png",
+    "width": 850,
+    "height": 480,
+    "min_font_px": 36,
+    "role": "RANDU低两位实际仅交替3和1"
+  },
+  {
+    "path": "assets/14-indicator.png",
+    "width": 850,
+    "height": 580,
+    "min_font_px": 36,
+    "role": "数值函数近整数条件的实际样本均值与独立理论值"
+  },
+  {
+    "path": "assets/15-shuffled.png",
+    "width": 850,
+    "height": 600,
+    "min_font_px": 36,
+    "role": "同一组输出仅重排的三元组对照，不作为修复建议"
+  },
+  {
+    "path": "originals/photos/panel.jpg",
+    "width": 2112,
+    "height": 1600,
+    "min_font_px": null,
+    "role": "开放许可IBM System/360历史设备实物照片原件，非本次实测",
+    "sha256": "774fc52c2e36a0ac82950bedb264ae223f10e65459aa6c338f24f01568fae7d9"
+  },
+  {
+    "path": "originals/photos/system360.jpg",
+    "width": 1836,
+    "height": 3264,
+    "min_font_px": null,
+    "role": "开放许可IBM System/360历史设备实物照片原件，非本次实测",
+    "sha256": "13474faa79ef662f6857ab6566bd157a4af8fec97149d56c1b934e40e70ab02d"
+  }
+]

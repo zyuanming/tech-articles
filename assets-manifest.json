@@ -33325,6 +33325,106 @@
     "sha256": "f9f0f37179d6b18cc1c7fae3aefb97d121ef6f3d483e4907d34408727dba9263"
   },
   {
+    "path": "articles/2027-01-19-randu-planes/assets/01-edge-projection.png",
+    "bytes": 59350,
+    "sha256": "77baebd429c10274aa56c049bed6d5bdb6db018b12c5a921f790bb1bf162be10"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/02-small-cycle.png",
+    "bytes": 36181,
+    "sha256": "8db4a4061d691129dc80a540b4b5c9d1e6d5abff5e0a9ca8ea4072891aab46c2"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/03-shift-math.png",
+    "bytes": 46652,
+    "sha256": "e5fab081315d7c3065006053a41702ddeafd866c3f8d66f97c7386d99d10d086"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/04-sequence.png",
+    "bytes": 26937,
+    "sha256": "39b338b967681ad7df189aa825af44409fd401307c703180ad3e7b54fd1e25c8"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/05-histogram.png",
+    "bytes": 37433,
+    "sha256": "6b5f6d0b466d425e516a626cec14a2b3647fffcab66d74b14f83965f9e50ca22"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/06-pairs.png",
+    "bytes": 68646,
+    "sha256": "7712b00b91b4c90b67245254b43e5978a8a1145157ae92b25fee5b80bba72b61"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/07-group-triples.png",
+    "bytes": 47797,
+    "sha256": "38a1db643b95d5b95c90267021f7135785dab507f6387a1d9c982bb7fc517737"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/08-oblique.png",
+    "bytes": 43738,
+    "sha256": "1bd20b550d538e75f5132fd15ca9f5cef2689869965b00b1fe519927f69cff87"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/09-algebra.png",
+    "bytes": 48161,
+    "sha256": "aa796197fea5b21ecdc56e6482a1789c46edbd86fdc2ac6f8a5ab2f20e603fc6"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/10-exact-triple.png",
+    "bytes": 37517,
+    "sha256": "9a89e04c36e46665e81cb7136b6d04958666c69e5fb44d3ca16207e9818e793c"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/11-bounds.png",
+    "bytes": 33856,
+    "sha256": "7e7a01394ae246104ea73b96389e544c4530a988eb5b9819c4d04b6d277286fb"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/12-plane-counts.png",
+    "bytes": 33565,
+    "sha256": "2d8a071d8bde07ac6e645c3e40ef31f8d69235dab43d21bcc3dee52dd5d70c89"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/13-low-bits.png",
+    "bytes": 28751,
+    "sha256": "eca39159216bbfa74350fe98d6afe9ed1aae9ad94f8a7b9a418ace51980abb88"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/14-indicator.png",
+    "bytes": 40306,
+    "sha256": "b01e11064c32f7701fda44d60529c53712196ab4581f3c2f9ce112e2fb878f72"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/assets/15-shuffled.png",
+    "bytes": 42924,
+    "sha256": "a36934907198aa06acf9e0e27d27b2acb5a92185e386ea5b14cfa89097a356d2"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/experiment.json",
+    "bytes": 1356,
+    "sha256": "f02664bff76fd83d48492fceb2e347911810ffae464851c8e4505dc3959309ea"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/figure-metadata.json",
+    "bytes": 3202,
+    "sha256": "e51b7bad93bb0fb4cf62a76055bdf120f7bafb21b3ad236ba582d6c7a0a11104"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/originals/photos/panel.jpg",
+    "bytes": 1303918,
+    "sha256": "774fc52c2e36a0ac82950bedb264ae223f10e65459aa6c338f24f01568fae7d9"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/originals/photos/system360.jpg",
+    "bytes": 1851993,
+    "sha256": "13474faa79ef662f6857ab6566bd157a4af8fec97149d56c1b934e40e70ab02d"
+  },
+  {
+    "path": "articles/2027-01-19-randu-planes/render.py",
+    "bytes": 10647,
+    "sha256": "c7596c4f01197366fbb816d290ccc34efdcf39ab1aeca724b46df33a71b3699e"
+  },
+  {
     "path": "articles/2027-01-25-crdt-merge/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
