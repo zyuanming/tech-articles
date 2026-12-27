@@ -1,0 +1,116 @@
+{
+  "rows": 240,
+  "width": 360,
+  "row_start_span_s": 0.02,
+  "row_interval_s": 8.368200836820084e-05,
+  "speed_px_s": 5000.0,
+  "exposure_s": 0.001,
+  "centers": {
+    "0": 82.5,
+    "60": 107.60460251046025,
+    "120": 132.7092050209205,
+    "180": 157.81380753138075,
+    "239": 182.5
+  },
+  "row_shift_px": 100.0,
+  "fast_scan_shift_px": 25.0,
+  "blur_span_px": [
+    5.0,
+    50.0
+  ],
+  "rotation_delta_deg": [
+    36.0,
+    144.0
+  ],
+  "flash_s": 0.012,
+  "flash_exposure_s": 0.004,
+  "flash_hit_rows": [
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143
+  ],
+  "samples": 41,
+  "arrays": {
+    "bar_global": {
+      "float64_sha256": "936e14665e80bddfeb2ff9f88cca423110cf096a5f92a30775d0be05d842d451",
+      "sum": 5760.0
+    },
+    "bar_rolling": {
+      "float64_sha256": "4e2fd5a6f6344d3818b6915e31b8192f09952091cc4782c4b5fc51ce2d12da52",
+      "sum": 5760.0
+    },
+    "bar_long_exposure": {
+      "float64_sha256": "e8976189ceea98bbd5b5c8273e9b831050cec42f403bb68d02e2e43ceb6a894d",
+      "sum": 5759.951219512195
+    },
+    "bar_fast_scan": {
+      "float64_sha256": "d65deaa549521b8bfead0d18888863dcf08855afc1e03a8520e5a32a0a1e1979",
+      "sum": 5760.0
+    },
+    "bar_reverse": {
+      "float64_sha256": "929deda548b3cd09d54efa4f9082224459c1071986f3c77e920aaf512a7cda1d",
+      "sum": 5760.0
+    },
+    "rotor_global": {
+      "float64_sha256": "a0509bf4cb38031f9df2ee181bdb59815195ebf873ff820c6267346b5cde11b3",
+      "sum": 4783.414634146342
+    },
+    "rotor_rolling": {
+      "float64_sha256": "d315e77342db2d7e6ad327bd5967efd0ecaadfa6ed84d24efe8897384b8648ac",
+      "sum": 4922.121951219512
+    },
+    "rotor_slow": {
+      "float64_sha256": "5602f6e55a38353a490c25a1c165ef586c8c35970a32bec31ddd292fb41387b8",
+      "sum": 4762.634146341463
+    },
+    "flash_rolling": {
+      "float64_sha256": "6f9114a6825386fb31648feabc03ae92b1cfb14e9b9261f5bf34200a661a6369",
+      "sum": 17280.0
+    }
+  }
+}

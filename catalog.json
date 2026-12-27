@@ -3590,6 +3590,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-27-rolling-shutter",
+    "title": "为什么手机拍转动的螺旋桨，叶片会弯成奇怪的形状？",
+    "date": "2027-01-27",
+    "path": "articles/2027-01-27-rolling-shutter/read.md",
+    "public_sha256": "7a4cd1656bac7bc4b182f6c545c88454d2cb2097a1b368a267f30ef71b417b7b",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-01-regex-backtracking",
     "title": "正则匹配为什么有时越难找到结果，消耗的时间越长？",
     "date": "2027-02-01",

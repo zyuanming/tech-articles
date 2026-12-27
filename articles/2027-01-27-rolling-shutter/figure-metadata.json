@@ -1,0 +1,119 @@
+[
+  {
+    "path": "assets/01-moving-bar.png",
+    "width": 850,
+    "height": 555,
+    "min_font_px": 36,
+    "role": "同速度同曝光，实际global与rolling模型"
+  },
+  {
+    "path": "assets/02-timing.png",
+    "width": 850,
+    "height": 795,
+    "min_font_px": 36,
+    "role": "选择顶中底三行的曝光起始不同但曝光时长一致；全局同起始"
+  },
+  {
+    "path": "assets/03-row-centers.png",
+    "width": 850,
+    "height": 745,
+    "min_font_px": 36,
+    "role": "用精确行时间和运动速度计算五行位置，首末差100px"
+  },
+  {
+    "path": "assets/04-exposure.png",
+    "width": 850,
+    "height": 555,
+    "min_font_px": 36,
+    "role": "保持扫描起始差20ms与速度5000px/s，曝光导致不同模糊"
+  },
+  {
+    "path": "assets/05-readout.png",
+    "width": 850,
+    "height": 555,
+    "min_font_px": 36,
+    "role": "相同运动和曝光，T变化导致首末行100/25px位移"
+  },
+  {
+    "path": "assets/06-reverse.png",
+    "width": 850,
+    "height": 555,
+    "min_font_px": 36,
+    "role": "同一横向移动，反转逐行扫描后斜率反号"
+  },
+  {
+    "path": "assets/07-rotor.png",
+    "width": 850,
+    "height": 555,
+    "min_font_px": 36,
+    "role": "同一理想三叶旋转体的全局及逐行曝光实算"
+  },
+  {
+    "path": "assets/08-row-samples.png",
+    "width": 850,
+    "height": 645,
+    "min_font_px": 36,
+    "role": "三行准确曝光中点的完整旋转对象快照与选中行"
+  },
+  {
+    "path": "assets/09-speed.png",
+    "width": 850,
+    "height": 555,
+    "min_font_px": 36,
+    "role": "仅改变角速度，首末行角度差36/144度"
+  },
+  {
+    "path": "assets/10-flash-timing.png",
+    "width": 850,
+    "height": 745,
+    "min_font_px": 36,
+    "role": "4ms各行曝光窗口与12ms瞬间闪光的时间关系"
+  },
+  {
+    "path": "assets/11-flash.png",
+    "width": 850,
+    "height": 555,
+    "min_font_px": 36,
+    "role": "同一个瞬时闪光，全局全亮，卷帘仅48行"
+  },
+  {
+    "path": "originals/photos/fan.jpg",
+    "width": 4000,
+    "height": 2250,
+    "role": "2020手机拍吊扇的卷帘快门变形例",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolling_shutter.jpg",
+    "author": "Arjot",
+    "license": "CC BY-SA 4.0",
+    "sha256": "e5d25ed2e3999ef2f0b99c607474fb2e7526e8512a9deaabe8137c1049ef0953"
+  },
+  {
+    "path": "originals/photos/propeller.jpg",
+    "width": 1536,
+    "height": 2048,
+    "role": "2011手机照片螺旋桨弯曲；EXIF 1/1335 s",
+    "source": "https://commons.wikimedia.org/wiki/File:Turboprop_Rolling_Shutter.jpg",
+    "author": "Richmilliron",
+    "license": "CC BY-SA 3.0",
+    "sha256": "0d2815bcaba5e32f0f332974c80873fe96d14e191c27fbf12e1e1d55d406ba06"
+  },
+  {
+    "path": "originals/photos/fence.jpg",
+    "width": 3264,
+    "height": 2448,
+    "role": "2018车窗近景栅栏倾斜，距离较远景物变化不明显",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolling_Shutter_Effect_at_Afton_Down,_21_August_2018.jpg",
+    "author": "BrayLockBoy",
+    "license": "CC BY-SA 4.0",
+    "sha256": "121a0b3b47f8dec11e90ad8caf3bdac3f13df36d863eccd55f98cb34bfa5cc17"
+  },
+  {
+    "path": "originals/photos/lightning.jpg",
+    "width": 2048,
+    "height": 1536,
+    "role": "闪电影像横向亮度断层，2006年EXIF",
+    "source": "https://commons.wikimedia.org/wiki/File:Lightning_rolling_shutter.jpg",
+    "author": "Kalleboo",
+    "license": "CC BY-SA 3.0",
+    "sha256": "40c4610e6cc3c14b52d3b602cec98d41cffdecc08185a24b443923dbbbeecb88"
+  }
+]

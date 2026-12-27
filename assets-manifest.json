@@ -34365,6 +34365,96 @@
     "sha256": "f476a00478605befd07099644e734f8a1c800f1255b8c2d240c9bd8492ec82de"
   },
   {
+    "path": "articles/2027-01-27-rolling-shutter/assets/01-moving-bar.png",
+    "bytes": 43860,
+    "sha256": "aaa8b5f5650a073fe4e6d2b28e5bc6379edb2478209a726d46a1b8555f495bdb"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/02-timing.png",
+    "bytes": 47375,
+    "sha256": "6772e19042ff4f499d1cafedf478feab66938df7178f18fb1a1e026834d447e4"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/03-row-centers.png",
+    "bytes": 60778,
+    "sha256": "17919c2748db7d5847e1fdedb3f7d8db5fd2310d3a61c9f8a33dcbca2c4be388"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/04-exposure.png",
+    "bytes": 47096,
+    "sha256": "b6d25fc526d70ef426437f1237ee04c891eb7f029a41f2d90cae4a4c114ddb76"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/05-readout.png",
+    "bytes": 40652,
+    "sha256": "1d48bb7e570d7f5250478a03267afa4efd7c37d01e9573bc19cedca27e3e89bb"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/06-reverse.png",
+    "bytes": 37560,
+    "sha256": "6867dd540460b4d7b95f12149cdb77363a9c1002735b1228473cda09af3844da"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/07-rotor.png",
+    "bytes": 46244,
+    "sha256": "d2f46d7eb08c82e3065e7ab61bd30fc5dc0b7664c4ad30f3c60b1a420a26ed87"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/08-row-samples.png",
+    "bytes": 60920,
+    "sha256": "d8038a0ce62b7236d4e3e267c70674192c5b015afd489e35237e5381d2b9ae69"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/09-speed.png",
+    "bytes": 38247,
+    "sha256": "7d61a46dd2ea76c0183f682589a61c0aa116df95e5dcd8000faecdb687c4a7cb"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/10-flash-timing.png",
+    "bytes": 40010,
+    "sha256": "e4cafbb4901042ab2162408f93f903046559d40ace53c6e585bd61360e1181cb"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/assets/11-flash.png",
+    "bytes": 40118,
+    "sha256": "9d9d54154bfe67485f8dc86c68b99aec3f3005d9a669881d364db1ec2bcad294"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/experiment.json",
+    "bytes": 2298,
+    "sha256": "7b881a8a983139acba20bca6c75d6f21f9843b9afbe20f8ee7a89ce3273c61aa"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/figure-metadata.json",
+    "bytes": 3550,
+    "sha256": "57f1925f5210a3f88658f63e8e626acdc9f517ce7f66ecef84a5a02d0f334e26"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/originals/photos/fan.jpg",
+    "bytes": 3271269,
+    "sha256": "e5d25ed2e3999ef2f0b99c607474fb2e7526e8512a9deaabe8137c1049ef0953"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/originals/photos/fence.jpg",
+    "bytes": 2120075,
+    "sha256": "121a0b3b47f8dec11e90ad8caf3bdac3f13df36d863eccd55f98cb34bfa5cc17"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/originals/photos/lightning.jpg",
+    "bytes": 486345,
+    "sha256": "40c4610e6cc3c14b52d3b602cec98d41cffdecc08185a24b443923dbbbeecb88"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/originals/photos/propeller.jpg",
+    "bytes": 1083783,
+    "sha256": "0d2815bcaba5e32f0f332974c80873fe96d14e191c27fbf12e1e1d55d406ba06"
+  },
+  {
+    "path": "articles/2027-01-27-rolling-shutter/render.py",
+    "bytes": 8688,
+    "sha256": "781d01d8fa7551be31328f5da03734deb6c9e603a316bc1d8ebb71c1a1a86f76"
+  },
+  {
     "path": "articles/2027-02-01-regex-backtracking/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
