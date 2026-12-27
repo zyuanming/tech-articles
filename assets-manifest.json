@@ -33610,6 +33610,96 @@
     "sha256": "3e09538cc918e16b7ffe0178d40e5cb8bada55391017ceba098d49b1e6c76213"
   },
   {
+    "path": "articles/2027-01-22-moire-pattern/assets/01-grating.png",
+    "bytes": 37699,
+    "sha256": "a1d7a3645d31883862e975d65a99b582ff4b14ba0863c9e08c02499be0a18e00"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/02-alignment.png",
+    "bytes": 35289,
+    "sha256": "87c7cccee1e050e804fe45c532839bcc5dd239ae2f03aa31278e887f7ce7735f"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/03-beat-period.png",
+    "bytes": 25430,
+    "sha256": "db8832074ecd540eb0831183054ee26881eb508f51a914cc532a2500a29b4194"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/04-frequency.png",
+    "bytes": 49520,
+    "sha256": "04bdd31a170d9b283d2b2de1a8358b3330d168ec21e8e538a34170958da3c181"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/05-angle.png",
+    "bytes": 232688,
+    "sha256": "2ad4c0cbad57ed4d169cd2e44874ef76661d4a2b67359503614c06a8f1afa199"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/06-difference-vector.png",
+    "bytes": 39543,
+    "sha256": "3bb96201476b49844755ec86fe473781f5280573f0a998ec6e658642a93e29e9"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/07-grid.png",
+    "bytes": 236018,
+    "sha256": "2233b5db5f7c665077eb8d6606a8cc7081584940d4c05cd851246f5fc6477639"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/08-sampling.png",
+    "bytes": 39352,
+    "sha256": "e1252ab231a1dcacd7fde7f42e9096adedf8e4ec0c45fc4965f485bbc429da1d"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/09-alias.png",
+    "bytes": 43019,
+    "sha256": "35e44ef3bed8df591f13ed531027ab4e21bfea59c34c11fd0bff57fbaa2d7a12"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/10-point.png",
+    "bytes": 17865,
+    "sha256": "3b1e1b82ea89fccd7065f36be4adbd32654fcd2fd0736007a917377c875b289a"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/11-box.png",
+    "bytes": 28805,
+    "sha256": "56c3a926a661c8e90b433c84ec0a0ed0c6f2b516f5dbf44c1a2d297903b8447d"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/assets/12-denser.png",
+    "bytes": 43378,
+    "sha256": "b190e7ec77db256328b132371126b0c133c4a8cb41079357b1b1766f800416a7"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/experiment.json",
+    "bytes": 7786,
+    "sha256": "123548283efeb2573887e0e9591b936d93fb66df175d719b47a2f3ffacbc45e4"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/figure-metadata.json",
+    "bytes": 3338,
+    "sha256": "49450199d4d3cdb631d3549f551aedb7f2cbf7c5eee2b4b534a6e940511e6f2e"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/originals/photos/cage.jpg",
+    "bytes": 2871221,
+    "sha256": "379b7eb9a6ae3f0fc08305c6d6c76b185e285b55bb4a897e04091d169e40e9be"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/originals/photos/graphene.jpg",
+    "bytes": 1096559,
+    "sha256": "518c2692545f755d87fd17b8fb1b1a7e924a14e50ee25d86a0261e9d239573f3"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/originals/photos/kimono.jpg",
+    "bytes": 1203793,
+    "sha256": "d953e11a72e28c899b9ffb69ad9319919a0ae93af06278bbc1e8a87fc23ad7be"
+  },
+  {
+    "path": "articles/2027-01-22-moire-pattern/render.py",
+    "bytes": 8690,
+    "sha256": "243e1fccf1fa66d29cebdb2c4cbb4c5af6a6c777925cb9a1c84598f3755a2ebe"
+  },
+  {
     "path": "articles/2027-01-25-crdt-merge/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

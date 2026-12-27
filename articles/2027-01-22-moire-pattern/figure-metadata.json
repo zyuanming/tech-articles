@@ -1,0 +1,116 @@
+[
+  {
+    "path": "assets/01-grating.png",
+    "width": 850,
+    "height": 700,
+    "min_font_px": 36,
+    "role": "同一像素尺度真实数组，单层对照与相乘后的低频纹"
+  },
+  {
+    "path": "assets/02-alignment.png",
+    "width": 850,
+    "height": 540,
+    "min_font_px": 36,
+    "role": "12/13整数栅距逐根对齐，从初始错位到156周期"
+  },
+  {
+    "path": "assets/03-beat-period.png",
+    "width": 850,
+    "height": 550,
+    "min_font_px": 36,
+    "role": "实算乘积，差频周期长度标注"
+  },
+  {
+    "path": "assets/04-frequency.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "乘积包含低频差项；与仅留低频/DC对照"
+  },
+  {
+    "path": "assets/05-angle.png",
+    "width": 850,
+    "height": 1360,
+    "min_font_px": 36,
+    "role": "同间距不同角度对比，粗纹的法向周期"
+  },
+  {
+    "path": "assets/06-difference-vector.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "向量相减解释同间距转角产生低空间频率"
+  },
+  {
+    "path": "assets/07-grid.png",
+    "width": 850,
+    "height": 600,
+    "min_font_px": 36,
+    "role": "两张正交正弦栅格实际模拟转角5度的二维大网格"
+  },
+  {
+    "path": "assets/08-sampling.png",
+    "width": 850,
+    "height": 620,
+    "min_font_px": 36,
+    "role": "0.95周期/输出像素的连续信号与整数点采样"
+  },
+  {
+    "path": "assets/09-alias.png",
+    "width": 850,
+    "height": 600,
+    "min_font_px": 36,
+    "role": "不同连续频率的整数采样逐点一致，低频混叠"
+  },
+  {
+    "path": "assets/10-point.png",
+    "width": 850,
+    "height": 505,
+    "min_font_px": 36,
+    "role": "64格点采样的量化模拟图，混叠周期20"
+  },
+  {
+    "path": "assets/11-box.png",
+    "width": 850,
+    "height": 505,
+    "min_font_px": 36,
+    "role": "连续信号宽1像素积分，矩形低通减轻但不消除混叠"
+  },
+  {
+    "path": "assets/12-denser.png",
+    "width": 850,
+    "height": 700,
+    "min_font_px": 36,
+    "role": "相同64像素空间范围，采样64/128点；加倍采样超过奈奎斯特"
+  },
+  {
+    "path": "originals/photos/cage.jpg",
+    "width": 1944,
+    "height": 1296,
+    "role": "旧金山动物园笼网摩尔纹原图",
+    "source": "https://commons.wikimedia.org/wiki/File:Moiré_fringes_IMG_3712.jpg",
+    "author": "Brocken Inaglory",
+    "license": "CC BY-SA 3.0",
+    "sha256": "379b7eb9a6ae3f0fc08305c6d6c76b185e285b55bb4a897e04091d169e40e9be"
+  },
+  {
+    "path": "originals/photos/kimono.jpg",
+    "width": 1456,
+    "height": 1941,
+    "role": "明治时期夏季单衣，两层薄纱叠加，真实博物馆照片",
+    "source": "https://commons.wikimedia.org/wiki/File:MET_DP261418.jpg",
+    "author": "Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sha256": "d953e11a72e28c899b9ffb69ad9319919a0ae93af06278bbc1e8a87fc23ad7be"
+  },
+  {
+    "path": "originals/photos/graphene.jpg",
+    "width": 907,
+    "height": 900,
+    "role": "错转石墨烯点阵示意图，不是显微照片",
+    "source": "https://commons.wikimedia.org/wiki/File:Atomic_scale_moire_patterns_%285940480205%29.jpg",
+    "author": "NIST",
+    "license": "Public Domain USGov",
+    "sha256": "518c2692545f755d87fd17b8fb1b1a7e924a14e50ee25d86a0261e9d239573f3"
+  }
+]

@@ -3530,6 +3530,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-22-moire-pattern",
+    "title": "两层细纱网叠起来，为什么会出现原本没有的粗花纹？",
+    "date": "2027-01-22",
+    "path": "articles/2027-01-22-moire-pattern/read.md",
+    "public_sha256": "b55392dbe67cf8d20f69b93e6b23dedb2e992da7839497a05b74365b66d92086",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-25-crdt-merge",
     "title": "两台设备同时修改购物车，CRDT 怎样决定合并后的内容？",
     "date": "2027-01-25",

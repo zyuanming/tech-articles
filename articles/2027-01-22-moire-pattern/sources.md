@@ -1,0 +1,8 @@
+# 来源、实验、权利
+
+- MIT [Foundations of Computer Vision: Image Sampling and Aliasing](https://visionbook.mit.edu/sampling_and_aliasing.html)，连续信号采样、超过两倍最高频率的条件、半透明周期图案叠加的摩尔纹；[下采样与上采样](https://visionbook.mit.edu/upsamplig_downsampling_2.html)，采样前降低带宽。本文自行生成所有12幅图，不复制教材图片。
+- NIST [Seeing Moiré in Graphene](https://www.nist.gov/news-events/news/2010/04/seeing-moire-graphene)、原研究 [Structural analysis of multilayer graphene via atomic moiré interferometry](https://www.nist.gov/publications/structural-analysis-multilayer-graphene-atomic-moire-interferometry)，二维倒格矢的拍频与STM/应变、多层双周期。图为NIST点阵示意而非STM；[实际研究项目页](https://www.nist.gov/programs-projects/structure-defects-and-scattering-graphene) Fig.2(b) 提供实际STM示例链接，本文未复制。
+- [Brocken Inaglory 笼网照片](https://commons.wikimedia.org/wiki/File:Moir%C3%A9_fringes_IMG_3712.jpg)，2007，CC BY-SA3.0，原图未修改；照片的具体相机曝光/光学条件不明。
+- [The Metropolitan Museum of Art, Summer Kimono (Hito-e) with Heron and Reeds](https://www.metmuseum.org/art/collection/search/73145)，藏品2006.73.1，[Commons原图资料](https://commons.wikimedia.org/wiki/File:MET_DP261418.jpg)注明前后薄纱视觉叠加、纹样不固有且穿着时不出现，CC0 1.0。
+- [NIST原子点阵图](https://www.nist.gov/image/nanotechnologymeasurementsatomicscalemoirepatternsjpg)，[Commons原图许可](https://commons.wikimedia.org/wiki/File:Atomic_scale_moire_patterns_%285940480205%29.jpg)，NIST美国政府作品公有领域，原图未修改。三图hash和尺寸见figure-metadata.json。
+- Python/NumPy实际运行render.py；等间距旋转简化正弦格栅，图像相乘模拟透光率，无真实相机/纱网/显微测量。12/13差频1/156；旋角3°/8°按向量差求法向周期。连续信号 .5+.5cos(2π×.95x)，整数采样64点，等效 .05；像素宽1积分所得振幅比 sinc(.95)，并非理想低通。密采样128点（间隔.5），只针对该单一正弦和理想模型。experiment.json提供数值。正文原创CC BY 4.0，不改变第三方权利。AI辅助检索、文本、图表，数值实际执行。
