@@ -3670,6 +3670,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-03-water-glass-lens",
+    "title": "玻璃杯里加了水，为什么后面的斜条纹会倒向另一边？",
+    "date": "2027-02-03",
+    "path": "articles/2027-02-03-water-glass-lens/read.md",
+    "public_sha256": "838edc09a59e0f047ce15f154b9924c86191d4784704126e8d63503ed844d616",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-08-gaussian-pivoting",
     "title": "同一个方程组，换个消元顺序为什么会得到截然不同的数值结果？",
     "date": "2027-02-08",

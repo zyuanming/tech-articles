@@ -1,0 +1,116 @@
+[
+  {
+    "path": "assets/01-snell.png",
+    "width": 850,
+    "height": 570,
+    "min_font_px": 36,
+    "role": "45度入射，水中约32.0度，斯涅尔折射示意"
+  },
+  {
+    "path": "assets/02-parallel-plate.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "理想无壁平行水层，无全反射时出射与入射同方向但横移"
+  },
+  {
+    "path": "assets/03-cylinder.png",
+    "width": 850,
+    "height": 810,
+    "min_font_px": 36,
+    "role": "圆柱水体正面与俯视截面，横向曲率和竖向无曲率"
+  },
+  {
+    "path": "assets/04-normals.png",
+    "width": 850,
+    "height": 550,
+    "min_font_px": 36,
+    "role": "圆柱横截面上的六条局部法线；与平板曲面差别"
+  },
+  {
+    "path": "assets/05-rays.png",
+    "width": 850,
+    "height": 640,
+    "min_font_px": 36,
+    "role": "平行光束按两次Snell折射实际追迹，出射靠近光轴后分开"
+  },
+  {
+    "path": "assets/06-focus.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "从0.01R至0.9R的入射高度与实际交点x，非单一理想焦点"
+  },
+  {
+    "path": "assets/07-far-rays.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "逆向从眼追迹到纸x=-6R；对应实际正向光路在水柱左方交叉"
+  },
+  {
+    "path": "assets/08-near-rays.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "逆向从眼到纸x=-1.5R；颜色在纸上的次序与入射视线一致"
+  },
+  {
+    "path": "assets/09-mapping.png",
+    "width": 850,
+    "height": 670,
+    "min_font_px": 36,
+    "role": "实际数值反向追迹：无水正、近纸正、远纸负，边缘非线性"
+  },
+  {
+    "path": "assets/10-far-stripes.png",
+    "width": 850,
+    "height": 755,
+    "min_font_px": 36,
+    "role": "真实水平采样映射重建远纸斜条纹，同一图案逆转"
+  },
+  {
+    "path": "assets/11-near-stripes.png",
+    "width": 850,
+    "height": 755,
+    "min_font_px": 36,
+    "role": "相同场景仅更改纸距到1.5R；仍保留水平顺序"
+  },
+  {
+    "path": "assets/12-zero.png",
+    "width": 850,
+    "height": 690,
+    "min_font_px": 36,
+    "role": "真实近轴映射斜率随纸距从正变负；非精确实杯阈值"
+  },
+  {
+    "path": "originals/photos/glass.jpg",
+    "width": 1664,
+    "height": 2500,
+    "role": "实际圆水杯条纹方向变化",
+    "source": "https://commons.wikimedia.org/wiki/File:R-DSC00449-WMC.jpg",
+    "author": "JrPol",
+    "license": "CC BY-SA 4.0",
+    "sha256": "2d7532adf9e7be8327a14351120fe04ffc7db72607b7f67212ede84a46c0efb5"
+  },
+  {
+    "path": "originals/photos/spoon.jpg",
+    "width": 4928,
+    "height": 3264,
+    "role": "勺子在透明液体杯中的折射照片",
+    "source": "https://commons.wikimedia.org/wiki/File:Just_a_refraction.jpg",
+    "author": "Federico Poni",
+    "license": "CC BY 4.0",
+    "sha256": "a697b4a67d4a2b3c347e3ebf737aa374489cd20bb6361cdd88c31b4746e4f72e"
+  },
+  {
+    "path": "originals/photos/drop.jpg",
+    "width": 1128,
+    "height": 940,
+    "role": "水滴内颜色倒转实际照片",
+    "source": "https://commons.wikimedia.org/wiki/File:Refrac%C8%9Bia_printr-o_picatur%C4%83_de_ap%C4%83.jpg",
+    "author": "Just In AR",
+    "license": "CC0 1.0",
+    "sha256": "de8e7018e5f51be05ae7f3d1a08741db28dd5f60d7cc29ba6b09cc738ebc0d77"
+  }
+]

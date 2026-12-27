@@ -35190,6 +35190,96 @@
     "sha256": "2e9757948f471d5dfb2b3614797350ab1611e6836f27bb1091efaaa0458f668c"
   },
   {
+    "path": "articles/2027-02-03-water-glass-lens/assets/01-snell.png",
+    "bytes": 38798,
+    "sha256": "c6e3693251df0e726e3053e1ed36156712fd81d512300a1382105d84f3a4ef65"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/02-parallel-plate.png",
+    "bytes": 34176,
+    "sha256": "89553763b5e1bfd1e77d1fd28bbaa3eb1a0bb4db73ac39f06679444a566f44a2"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/03-cylinder.png",
+    "bytes": 43429,
+    "sha256": "4f56c21a2b80271c38dafb22ab964cbc0070495a3c5e63be62ef8445af9f7ba3"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/04-normals.png",
+    "bytes": 27644,
+    "sha256": "61bd14a0faa5ae4ed3ca836df47b8b4138dd125bdf75133a65923a9d49da2140"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/05-rays.png",
+    "bytes": 35227,
+    "sha256": "e642bae946362d11d66b13dde14ad88d95ebf8445a89c11625cd6e030cdebba3"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/06-focus.png",
+    "bytes": 42066,
+    "sha256": "e2b2437ce2f7e3121f685a816badf584c6a1cef2867b07fd86ef512ca2ba2902"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/07-far-rays.png",
+    "bytes": 39349,
+    "sha256": "6c0f21d8b783fd59d5e56cf65abe8eaf0798b7ff4e90e5bdc6f67adaaf3db7d2"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/08-near-rays.png",
+    "bytes": 43135,
+    "sha256": "276a3de002ad15daa37cd65ac5f5a28ac97d1fa67cb0c7d2d847a3448119c73f"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/09-mapping.png",
+    "bytes": 51794,
+    "sha256": "c75a0de44604fe8def17fb4d9683c766b876e44cf04c06b120a08501ded03328"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/10-far-stripes.png",
+    "bytes": 53663,
+    "sha256": "eec053f48df037f5605ce08abe0a5fee45ae799d74b3c9878e963058aa2779a9"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/11-near-stripes.png",
+    "bytes": 52222,
+    "sha256": "0aa7ad5f9d8527799bad49aeb4abb59864fd079422f673a328d2dc32c0afeda3"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/assets/12-zero.png",
+    "bytes": 47032,
+    "sha256": "e9016226ac01f28c61995770751b3b4e65634f187d1b5eac48d2e71e037e0139"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/experiment.json",
+    "bytes": 30403,
+    "sha256": "483e4537df956883222cce7914900bb497b5a74ff62a4349d96d97012011db60"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/figure-metadata.json",
+    "bytes": 3388,
+    "sha256": "d321d9e61762620be4c7968076ba9c675843320da4863835198582be83e8e9ab"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/originals/photos/drop.jpg",
+    "bytes": 108927,
+    "sha256": "de8e7018e5f51be05ae7f3d1a08741db28dd5f60d7cc29ba6b09cc738ebc0d77"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/originals/photos/glass.jpg",
+    "bytes": 3257955,
+    "sha256": "2d7532adf9e7be8327a14351120fe04ffc7db72607b7f67212ede84a46c0efb5"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/originals/photos/spoon.jpg",
+    "bytes": 2716328,
+    "sha256": "a697b4a67d4a2b3c347e3ebf737aa374489cd20bb6361cdd88c31b4746e4f72e"
+  },
+  {
+    "path": "articles/2027-02-03-water-glass-lens/render.py",
+    "bytes": 11277,
+    "sha256": "c4d12b6218efca6a14e1146049e611775e530cd208533f371e929a12a3a3bc0d"
+  },
+  {
     "path": "articles/2027-02-08-gaussian-pivoting/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
