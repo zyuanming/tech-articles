@@ -1,0 +1,119 @@
+[
+  {
+    "path": "assets/01-reflectance.png",
+    "width": 850,
+    "height": 720,
+    "min_font_px": 36,
+    "role": "理想CMY墨吸收不同RGB波段示意，真实油墨有连续光谱"
+  },
+  {
+    "path": "assets/02-overlap.png",
+    "width": 850,
+    "height": 680,
+    "min_font_px": 36,
+    "role": "理想CMY互相重叠的三原色与黑白，K单独提供黑墨"
+  },
+  {
+    "path": "assets/03-area.png",
+    "width": 850,
+    "height": 600,
+    "min_font_px": 36,
+    "role": "实际周期20像素中心生长阈值，覆盖20/50/80%"
+  },
+  {
+    "path": "assets/04-average.png",
+    "width": 850,
+    "height": 700,
+    "min_font_px": 36,
+    "role": "真实黑白网点数组线性面积平均0.8/0.5/0.2，再转sRGB显示"
+  },
+  {
+    "path": "assets/05-original.png",
+    "width": 850,
+    "height": 690,
+    "min_font_px": 36,
+    "role": "实际720×480原创图形插画与渐变，用于四色分解"
+  },
+  {
+    "path": "assets/06-separations.png",
+    "width": 850,
+    "height": 800,
+    "min_font_px": 36,
+    "role": "由线性RGB实际变换得到4张CMYK覆盖率灰度图"
+  },
+  {
+    "path": "assets/07-screens.png",
+    "width": 850,
+    "height": 820,
+    "min_font_px": 36,
+    "role": "同一图像区域的四色实际二值AM网点分色，角度15/75/0/45"
+  },
+  {
+    "path": "assets/08-composite.png",
+    "width": 850,
+    "height": 690,
+    "min_font_px": 36,
+    "role": "四色二值mask按理想反射模型实际合成"
+  },
+  {
+    "path": "assets/09-pooling.png",
+    "width": 850,
+    "height": 1150,
+    "min_font_px": 36,
+    "role": "实际合成图同一裁切的点阵与24×24线性平均对照"
+  },
+  {
+    "path": "assets/10-angle.png",
+    "width": 850,
+    "height": 590,
+    "min_font_px": 36,
+    "role": "实际恒定覆盖C/M相同网角同相位vs不同网角形态；非真实印刷最优性比较"
+  },
+  {
+    "path": "assets/11-register.png",
+    "width": 850,
+    "height": 1080,
+    "min_font_px": 36,
+    "role": "实际同一图中M层横移5像素，边缘套印与网点关系改变"
+  },
+  {
+    "path": "originals/photos/closeup.jpg",
+    "width": 1600,
+    "height": 1200,
+    "role": "真实CMYK照片放大",
+    "source": "https://commons.wikimedia.org/wiki/File:CMYK_closeup.jpg",
+    "author": "Psiĥedelisto",
+    "license": "CC0 1.0",
+    "sha256": "e20f3124cb6826a2c12a51d3affa05a5a813d755196e07430b8275cdde665dba"
+  },
+  {
+    "path": "originals/photos/micro.jpg",
+    "width": 1600,
+    "height": 1200,
+    "role": "同一CMYK印刷照片更高倍率显微图",
+    "source": "https://commons.wikimedia.org/wiki/File:CMYK_under_a_microscope.jpg",
+    "author": "Psiĥedelisto",
+    "license": "CC0 1.0",
+    "sha256": "b8731ba414794137e80113ab783b152f13e4dbf70302aaa14e957b4d77286456"
+  },
+  {
+    "path": "originals/photos/ink.jpg",
+    "width": 683,
+    "height": 1024,
+    "role": "四种印刷油墨实物",
+    "source": "https://commons.wikimedia.org/wiki/File:CMYK_process_ink.jpg",
+    "author": "vv_lebelie",
+    "license": "CC BY 2.0",
+    "sha256": "49333e6a82634f928bd5e18b79d1717d0493ff33b96ab71d9faa128ad3aca972"
+  },
+  {
+    "path": "originals/photos/raster.jpg",
+    "width": 250,
+    "height": 200,
+    "role": "报纸天气图套印错位近拍，作者已增强对比",
+    "source": "https://commons.wikimedia.org/wiki/File:CMYK_raster_print.jpg",
+    "author": "Hankwang",
+    "license": "CC BY 2.5",
+    "sha256": "fa38c0be8ec9914dc227e9aec6e36e29ed5be4997aeeb4a6b603063b39c91a7c"
+  }
+]

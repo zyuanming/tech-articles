@@ -3680,6 +3680,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-04-cmyk-print-dots",
+    "title": "彩色照片印到纸上，为什么放大后只剩几种颜色的小点？",
+    "date": "2027-02-04",
+    "path": "articles/2027-02-04-cmyk-print-dots/read.md",
+    "public_sha256": "7706410e3703d9198924e4be1cb6bf2be9c3e3d211b1a622eb2a76ff04f8f1f8",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-08-gaussian-pivoting",
     "title": "同一个方程组，换个消元顺序为什么会得到截然不同的数值结果？",
     "date": "2027-02-08",

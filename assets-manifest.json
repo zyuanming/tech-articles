@@ -35280,6 +35280,96 @@
     "sha256": "c4d12b6218efca6a14e1146049e611775e530cd208533f371e929a12a3a3bc0d"
   },
   {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/01-reflectance.png",
+    "bytes": 57418,
+    "sha256": "246875fb9dcd01b41816b285d2a961733cec248be85a905a893e9f94d0c69d9d"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/02-overlap.png",
+    "bytes": 36611,
+    "sha256": "b3565dbd2841560102a18bb51080c95a18d15ad3ce88137cd8f0a479b5ef14c5"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/03-area.png",
+    "bytes": 35057,
+    "sha256": "ab34ac53f7137f8fc56b1c4a99078a23ec9cd3ef362e57f429e65c5835dedcb0"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/04-average.png",
+    "bytes": 71408,
+    "sha256": "26180a04345bc07eabc2a79dd805342276fb17e3c924ac926af764976bf22a60"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/05-original.png",
+    "bytes": 31208,
+    "sha256": "2894eb7e9dc0384c1c2094699b3abee3b19fcf17f18983550e5ddb3da6df10f6"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/06-separations.png",
+    "bytes": 68885,
+    "sha256": "0b05256c1b518716119396cb4a63ac0e12a0300d62a2b366b8bbbd0147f14deb"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/07-screens.png",
+    "bytes": 46043,
+    "sha256": "ed9a54c94b1e3d7fe5c4d2fec8756f2fdde84c29095ced7745b8b9314b746578"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/08-composite.png",
+    "bytes": 88649,
+    "sha256": "9db5206ddd5d7f9a69ecc5abeb4e373d3125ded5556498e99ff290fc850dac04"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/09-pooling.png",
+    "bytes": 64411,
+    "sha256": "2be15031c5b5cf14750de4b1865e23618c0f2fa20b1a55d838a775f5929770f8"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/10-angle.png",
+    "bytes": 48030,
+    "sha256": "0715d517b5baa0b969ff1928aed223867b8077b8c30f688e860a6a26c1f4f26e"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/assets/11-register.png",
+    "bytes": 93728,
+    "sha256": "d8414a5eb1b3621511733b2242c8c556a5c83a4a60430d13284b33be0fd8abeb"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/experiment.json",
+    "bytes": 1534,
+    "sha256": "31899a4b41e5dd1bd71d23e5629fdb5d9ef2b7b175e3700cad650dc5f4b373f6"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/figure-metadata.json",
+    "bytes": 3504,
+    "sha256": "eed80f40218c0d2abd3b0c277d18f67bb3b9a0a7faf987a55c2ba1a0a26bfdc0"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/originals/photos/closeup.jpg",
+    "bytes": 2081826,
+    "sha256": "e20f3124cb6826a2c12a51d3affa05a5a813d755196e07430b8275cdde665dba"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/originals/photos/ink.jpg",
+    "bytes": 256652,
+    "sha256": "49333e6a82634f928bd5e18b79d1717d0493ff33b96ab71d9faa128ad3aca972"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/originals/photos/micro.jpg",
+    "bytes": 1854295,
+    "sha256": "b8731ba414794137e80113ab783b152f13e4dbf70302aaa14e957b4d77286456"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/originals/photos/raster.jpg",
+    "bytes": 22838,
+    "sha256": "fa38c0be8ec9914dc227e9aec6e36e29ed5be4997aeeb4a6b603063b39c91a7c"
+  },
+  {
+    "path": "articles/2027-02-04-cmyk-print-dots/render.py",
+    "bytes": 11840,
+    "sha256": "74bc3a1dd00cc1d10f1f6c577cfc689f24615335e8c0c451f908ccd86758bf8f"
+  },
+  {
     "path": "articles/2027-02-08-gaussian-pivoting/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

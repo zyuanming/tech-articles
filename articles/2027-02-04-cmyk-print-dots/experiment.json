@@ -1,0 +1,73 @@
+{
+  "model": "ideal three bands/white paper, binary full dots, no ink dot gain/spectral calibration",
+  "source_pixels": [
+    720,
+    480
+  ],
+  "angles": [
+    15,
+    75,
+    0,
+    45
+  ],
+  "period_px": 12,
+  "area_test_20_50_80": [
+    {
+      "dot_pixels": 80,
+      "cell_pixels": 400,
+      "coverage": 0.2,
+      "linear_reflectance": 0.8,
+      "sRGB8": 231
+    },
+    {
+      "dot_pixels": 200,
+      "cell_pixels": 400,
+      "coverage": 0.5,
+      "linear_reflectance": 0.5,
+      "sRGB8": 188
+    },
+    {
+      "dot_pixels": 320,
+      "cell_pixels": 400,
+      "coverage": 0.8,
+      "linear_reflectance": 0.2,
+      "sRGB8": 124
+    }
+  ],
+  "continuous_separation_max_error": 1.1102230246251565e-16,
+  "coverage_mean": [
+    0.5556541695402591,
+    0.34686641095875825,
+    0.13529698038654075,
+    0.6453506532103092
+  ],
+  "binary_mask_mean": [
+    0.5545341435185185,
+    0.3475665509259259,
+    0.1338888888888889,
+    0.647416087962963
+  ],
+  "original_block_mean": [
+    0.19372470628358107,
+    0.2215114713092662,
+    0.27090749646506246
+  ],
+  "halftone_block_mean": [
+    0.19181134259259258,
+    0.2208188657407406,
+    0.2717187499999998
+  ],
+  "avg_abs_linear_error": 0.01466083739857535,
+  "same_angle_actual_coverage": [
+    0.3587239583333333,
+    0.3587239583333333
+  ],
+  "rotated_actual_coverage": [
+    0.3794759114583333,
+    0.3803914388020833
+  ],
+  "same_angle_overlap": 0.3587239583333333,
+  "rotated_overlap": 0.14609781901041666,
+  "M_shift_pixels": 5,
+  "shift_changed_pixels": 43869
+}
