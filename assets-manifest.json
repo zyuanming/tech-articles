@@ -34550,6 +34550,96 @@
     "sha256": "97c74619ba5ec3a20a15ab0e0c24ce96f963e3a2b170e4c9e69320c95201aaa9"
   },
   {
+    "path": "articles/2027-01-29-knight-bitboard/assets/01-eight.png",
+    "bytes": 32079,
+    "sha256": "b440cc8dc9e97b049bebad35251358c1c78de94ce7677543eb5709cc58163bbf"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/02-index.png",
+    "bytes": 81867,
+    "sha256": "bbec3265cee2d31085055adf452398217f30e91199758a9bcfb6c59c8495740c"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/03-one-bit.png",
+    "bytes": 47115,
+    "sha256": "b5f4b20a9cba1d8671886dd1fdc206e9910a89dd4d4e2a6fa3c3457a5d4c21e2"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/04-wrap.png",
+    "bytes": 39909,
+    "sha256": "0632027e46489264a113c1f39ac0080c0e3e55be026c2baaada59f7197054aa3"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/05-mask.png",
+    "bytes": 43313,
+    "sha256": "dd6ae06c5fc8194c25a7f10c5844b7cfba3290ab32176c6bb3998f33267b1c9a"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/06-shift17.png",
+    "bytes": 26777,
+    "sha256": "d3c9036943220ae812bf157e1029ef585d3419b3ca432e5f16c6e37f3e61347b"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/07-shift10.png",
+    "bytes": 31932,
+    "sha256": "26c2a2c6d467e381015d326a5c2881cb47e102fc2c3780e894f7bda3c705d3a7"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/08-directions.png",
+    "bytes": 81021,
+    "sha256": "3576abef6320530114d2847025a9ccceda6ebc1c12c350cd5ff52401ae61891b"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/09-corner.png",
+    "bytes": 33807,
+    "sha256": "091796ef8404f583da15e7747caef3d37916015df5064ad9168c7e3469a5fab0"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/10-counts.png",
+    "bytes": 56029,
+    "sha256": "85f41a622ad03e1d7c60e5a4a9482a59fb61854d14079c909832ec6ad477b725"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/11-occupancy.png",
+    "bytes": 35903,
+    "sha256": "d11c8e2f2ab2685854b260dc02c0f9b10c33a23d2dd92797f81d68343b9b4456"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/12-union.png",
+    "bytes": 35489,
+    "sha256": "90e3747e088b394f9d5d384de96d505d75fa5614dc163924abf7d2ee68146047"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/assets/13-pin.png",
+    "bytes": 48392,
+    "sha256": "55f469f798d554246d09ef339f17d821f4a0e3d8e6f51c80a4d226c76ab79196"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/experiment.json",
+    "bytes": 1596,
+    "sha256": "92beaf273496a344542e404d36aaf9f5413b798067955c99266510919dd35a6d"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/figure-metadata.json",
+    "bytes": 2884,
+    "sha256": "a65e8c318662cd8dd4ae19dea321a68744c2336cb98ae14c3b2e2e416efa9fc7"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/originals/photos/giant.jpg",
+    "bytes": 3989594,
+    "sha256": "3599dde222bcd7b16ccd2fee8df40f87b6c89ec0364f78a7c42efb4612472f65"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/originals/photos/medieval.jpg",
+    "bytes": 1159168,
+    "sha256": "0eedb1330ada36e63e960855b4388571e89d37784eccae8d7126338f913a56d6"
+  },
+  {
+    "path": "articles/2027-01-29-knight-bitboard/render.py",
+    "bytes": 7520,
+    "sha256": "37ad8a157fc4c2bf7019d53dc4b70ac1bbb0de0cc5fbf06d5a41ab1451762482"
+  },
+  {
     "path": "articles/2027-02-01-regex-backtracking/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

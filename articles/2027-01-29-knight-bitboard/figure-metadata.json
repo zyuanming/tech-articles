@@ -1,0 +1,113 @@
+[
+  {
+    "path": "assets/01-eight.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "中心格d4的8个几何落点"
+  },
+  {
+    "path": "assets/02-index.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "a1为0至h8为63的索引规则"
+  },
+  {
+    "path": "assets/03-one-bit.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "d4对应第27位的单位掩码"
+  },
+  {
+    "path": "assets/04-wrap.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "h4索引31左移一位误成a5索引32"
+  },
+  {
+    "path": "assets/05-mask.png",
+    "width": 850,
+    "height": 825,
+    "min_font_px": 36,
+    "role": "水平跨两格时的来源列屏蔽，跨一格时仅屏蔽外侧列"
+  },
+  {
+    "path": "assets/06-shift17.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "d4到e6索引27→44"
+  },
+  {
+    "path": "assets/07-shift10.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "d4→f5偏移10与d4→b5偏移6"
+  },
+  {
+    "path": "assets/08-directions.png",
+    "width": 850,
+    "height": 730,
+    "min_font_px": 36,
+    "role": "8种方向偏移与来源屏蔽完整表"
+  },
+  {
+    "path": "assets/09-corner.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "a1掩码运算输出b3和c2"
+  },
+  {
+    "path": "assets/10-counts.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "全部64格几何落点计数热图"
+  },
+  {
+    "path": "assets/11-occupancy.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "d4几何落点减去己方占据格，余6格，敌方落点可捕获"
+  },
+  {
+    "path": "assets/12-union.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "d4与f4的攻击集合，重复格被OR合并"
+  },
+  {
+    "path": "assets/13-pin.png",
+    "width": 850,
+    "height": 850,
+    "min_font_px": 36,
+    "role": "d4白马挡住d8黑车通往d1白王的直线；任意马移动使白王受攻"
+  },
+  {
+    "path": "originals/photos/giant.jpg",
+    "width": 5248,
+    "height": 3936,
+    "role": "户外大型国际象棋马",
+    "source": "https://commons.wikimedia.org/wiki/File:Knight_on_chess_board_V%26A_Waterfront.jpg",
+    "author": "Nkansahrexford",
+    "license": "CC BY-SA 4.0",
+    "sha256": "3599dde222bcd7b16ccd2fee8df40f87b6c89ec0364f78a7c42efb4612472f65"
+  },
+  {
+    "path": "originals/photos/medieval.jpg",
+    "width": 1488,
+    "height": 1861,
+    "role": "约1250年英国马棋子",
+    "source": "https://commons.wikimedia.org/wiki/File:Chess_Piece_in_the_Form_of_a_Knight_MET_DT225439.jpg",
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0 1.0",
+    "sha256": "0eedb1330ada36e63e960855b4388571e89d37784eccae8d7126338f913a56d6"
+  }
+]

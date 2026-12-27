@@ -3610,6 +3610,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-29-knight-bitboard",
+    "title": "国际象棋的马走哪几格，为什么位运算不用挨个检查棋盘？",
+    "date": "2027-01-29",
+    "path": "articles/2027-01-29-knight-bitboard/read.md",
+    "public_sha256": "05401e5545c09d06d0358a57645688541e3a9e374f6f9409726b4c2f59a13aaf",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-01-regex-backtracking",
     "title": "正则匹配为什么有时越难找到结果，消耗的时间越长？",
     "date": "2027-02-01",
