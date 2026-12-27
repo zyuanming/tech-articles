@@ -1,0 +1,115 @@
+[
+  {
+    "path": "assets/01-threshold-comparison.png",
+    "width": 850,
+    "height": 1680,
+    "min_font_px": 36,
+    "role": "同一原书页带受控渐变；全局与局部阈值实算比较"
+  },
+  {
+    "path": "assets/02-two-windows.png",
+    "width": 850,
+    "height": 660,
+    "min_font_px": 36,
+    "role": "输入两处空白纸面的矩形平均值实测"
+  },
+  {
+    "path": "assets/03-direct-sum.png",
+    "width": 850,
+    "height": 660,
+    "min_font_px": 36,
+    "role": "固定4×5示例内六格求和与目标"
+  },
+  {
+    "path": "assets/04-prefix-row.png",
+    "width": 850,
+    "height": 515,
+    "min_font_px": 36,
+    "role": "从同一示例的第二行理解一维边界前缀"
+  },
+  {
+    "path": "assets/05-prefix-area.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "前缀积累区域的几何定义"
+  },
+  {
+    "path": "assets/06-recurrence.png",
+    "width": 850,
+    "height": 600,
+    "min_font_px": 36,
+    "role": "构造前缀表时重叠与新增像素的数值示例"
+  },
+  {
+    "path": "assets/07-full-table.png",
+    "width": 850,
+    "height": 715,
+    "min_font_px": 36,
+    "role": "全部数值及前缀表零边界索引"
+  },
+  {
+    "path": "assets/08-four-regions.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "查询容斥四块区域，各自边界及正负号"
+  },
+  {
+    "path": "assets/09-lookups.png",
+    "width": 850,
+    "height": 740,
+    "min_font_px": 36,
+    "role": "实算四表格数值抵消得到目标17"
+  },
+  {
+    "path": "assets/10-clipped-window.png",
+    "width": 850,
+    "height": 665,
+    "min_font_px": 36,
+    "role": "边缘窗口截断与真实除数处理"
+  },
+  {
+    "path": "assets/11-mean-maps.png",
+    "width": 850,
+    "height": 1120,
+    "min_font_px": 36,
+    "role": "两种窗口的实际局部平均响应"
+  },
+  {
+    "path": "assets/12-threshold-profile.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "第182行实际原灰度、局部阈值与全局128对比"
+  },
+  {
+    "path": "assets/13-small-window.png",
+    "width": 850,
+    "height": 1120,
+    "min_font_px": 36,
+    "role": "同输入同阈值系数下局部窗口不足的实际反例"
+  },
+  {
+    "path": "assets/14-read-count.png",
+    "width": 850,
+    "height": 625,
+    "min_font_px": 36,
+    "role": "窗口变大时直接读取数平方增长，前缀读取数不变"
+  },
+  {
+    "path": "assets/15-integer-range.png",
+    "width": 850,
+    "height": 570,
+    "min_font_px": 36,
+    "role": "全白图前缀最大累加值与整数范围"
+  },
+  {
+    "path": "originals/photos/principia.jpg",
+    "width": 434,
+    "height": 600,
+    "min_font_px": null,
+    "role": "1687原书扉页数字扫描，公有领域，原文件",
+    "sha256": "6360e5d6ccd2112e0b205008d015d29a86a7a2755dacb8cfd975078b0c855a35"
+  }
+]

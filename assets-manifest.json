@@ -32990,6 +32990,101 @@
     "sha256": "e2ebd8395ec7a94cdfbe49f1fc786154bf3ebf7eb7f62fbdb449fc4264346fe3"
   },
   {
+    "path": "articles/2027-01-17-integral-image/assets/01-threshold-comparison.png",
+    "bytes": 144403,
+    "sha256": "89ade0edca57cf09c8520074585be44fe5336e5db3b1a09a391ed9a5184cd0d3"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/02-two-windows.png",
+    "bytes": 114226,
+    "sha256": "bf924af73d5283c1d6f5e8a91f6af801e248f372fb5ffb7afb975bf02e1b8973"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/03-direct-sum.png",
+    "bytes": 30893,
+    "sha256": "b48147470a14f7a4467f400a60481cec60ef2df588407543187108ab98e283aa"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/04-prefix-row.png",
+    "bytes": 25862,
+    "sha256": "a6aa3bf249f10330e1052950667d0d6bdc7033706bfe65ce5fd7e2ec24d02f53"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/05-prefix-area.png",
+    "bytes": 32054,
+    "sha256": "ad71622aef557131fab43bf180064438d8198c2f2933c939f2742dd2d9fadeed"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/06-recurrence.png",
+    "bytes": 44009,
+    "sha256": "008739ccf5abdb7b298d332abdbd37c8dc21e3b987a8f2026837ce310ba9c1b5"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/07-full-table.png",
+    "bytes": 44792,
+    "sha256": "a6cfac523a95b3b81d90cd0c0b9293822e7895598cce3be007cb69c3359e8c4e"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/08-four-regions.png",
+    "bytes": 29489,
+    "sha256": "dfd4001548c20eac81d6c6d65b31b7c84f9fafab11354078d9c289cca763a256"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/09-lookups.png",
+    "bytes": 44119,
+    "sha256": "621541e2c529f8799db3f8e9aa69c8d466c3518a130870b4123a1e62e7477b16"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/10-clipped-window.png",
+    "bytes": 37255,
+    "sha256": "53b4565662efe503322927c22b8c0ad9dc0420ed454c318c8dc073df62932733"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/11-mean-maps.png",
+    "bytes": 59116,
+    "sha256": "1cb97170fc19637e506337ae8954910658f56d1b3f52e2f8b19222ad9b336a48"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/12-threshold-profile.png",
+    "bytes": 43194,
+    "sha256": "fa4c69897b48ededc27112e57a2013458af57cb4c7aca583567ca4f2a08512b0"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/13-small-window.png",
+    "bytes": 34107,
+    "sha256": "212e31708eca635d43fea3359fe6b0bf7c7cff4237d3823125b3609c0298cd78"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/14-read-count.png",
+    "bytes": 57496,
+    "sha256": "e218e62e427a6446e92259beba22368bdf65cb73fe3b6b3e3590484f2979c0c1"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/assets/15-integer-range.png",
+    "bytes": 53168,
+    "sha256": "9f0ca38c6fbb23380d72360d14893a7e11ca8653ac23ae6e9c046e7256496aa6"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/experiment.json",
+    "bytes": 1051,
+    "sha256": "34689ab2362ba80061a67d9a009c8e6c39506a6817103623aae470f6191f11aa"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/figure-metadata.json",
+    "bytes": 2890,
+    "sha256": "a8c36249bc9c3cfcfd30167df32ecb0317a155f57ff041dc9d67997442e7bb35"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/originals/photos/principia.jpg",
+    "bytes": 115790,
+    "sha256": "6360e5d6ccd2112e0b205008d015d29a86a7a2755dacb8cfd975078b0c855a35"
+  },
+  {
+    "path": "articles/2027-01-17-integral-image/render.py",
+    "bytes": 11219,
+    "sha256": "1d8c000efc8c5e4c38aa3fb8e7ecbddfad4ef6687877550cb2f7f19823ff19c4"
+  },
+  {
     "path": "articles/2027-01-18-consistent-hashing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
