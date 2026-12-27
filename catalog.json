@@ -3580,6 +3580,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-26-webb-diffraction",
+    "title": "韦布望远镜照片里的亮星，为什么有八道尖刺？",
+    "date": "2027-01-26",
+    "path": "articles/2027-01-26-webb-diffraction/read.md",
+    "public_sha256": "95b2ed13156cf71dd80f635c26d17380e1949b70c74910bd6162e2b7a1bbacc1",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-01-regex-backtracking",
     "title": "正则匹配为什么有时越难找到结果，消耗的时间越长？",
     "date": "2027-02-01",

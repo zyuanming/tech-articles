@@ -34270,6 +34270,101 @@
     "sha256": "6a69a6943e8524eab0eb7f420c9d293c61d8a48dc471bc215c7ed7c313ca4b0c"
   },
   {
+    "path": "articles/2027-01-26-webb-diffraction/assets/00-hh-closeup.png",
+    "bytes": 157986,
+    "sha256": "09c9880a2b7f53c757bb24ed1d4b2203ca158cdb07907d85dc791595ed27aa1d"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/01-circle.png",
+    "bytes": 141586,
+    "sha256": "3489274cc4258f4ae3b2eec92deebc41980bae7c997586c76ab0e97b4530ab1b"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/02-slits.png",
+    "bytes": 88209,
+    "sha256": "54e074041ad07abac25485350fa05dce3783edf757ca7b7cb82349ea702d39e0"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/03-bar.png",
+    "bytes": 178097,
+    "sha256": "191e611e3b773ffae99a14efe9fc114b3bddaea23a22e841cfa6b4930c19bca7"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/04-cross.png",
+    "bytes": 189042,
+    "sha256": "6aa1bfbfbc38022c413d64a7fa7112f68732b31341dbaa7c445d5348ddb3e2ad"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/05-hex.png",
+    "bytes": 123327,
+    "sha256": "355ccf5ceab3a86c352b6c0e72f77df99e2be8e249a984b578c23f412bac0e12"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/06-struts.png",
+    "bytes": 177720,
+    "sha256": "be6c2581548995662f75e92135707ee5b101814aec9e4825cd157858f925b3e1"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/07-combine.png",
+    "bytes": 267878,
+    "sha256": "cd99c746e462e300477f59386fc485f70fbaba7f762d4e3fb8d669af053a8c5f"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/08-directions.png",
+    "bytes": 41334,
+    "sha256": "da5d97d88711dbdd9fcab43609caa9259bb5ddfb83dee64b811a693d659c26b1"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/assets/09-brightness.png",
+    "bytes": 159573,
+    "sha256": "83559925eeaf8fd6eed05089a50dd8a60a2f166d5c9144931e8de9501ad53800"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/experiment.json",
+    "bytes": 7106,
+    "sha256": "5e010a6f0f0ca1c4fd912fdf3598beab091a879f8b275a280f01ba668d69b20c"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/figure-metadata.json",
+    "bytes": 4421,
+    "sha256": "bea1951ae64948dea25da41c0d2a4e380fde86289aad5fd743797b37b8d4b5c4"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/originals/photos/hh.jpg",
+    "bytes": 289047,
+    "sha256": "46dee51732a067c5fac47859796e69d8ce18a691152f221ab33ddb1301fd7c99"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/originals/photos/hubble.jpg",
+    "bytes": 176403,
+    "sha256": "8cf22dd3c5f59b5eca3c4fc8566444c610a94a97026e20499c1d4f76798f0b5d"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/originals/photos/mirror18.jpg",
+    "bytes": 1195767,
+    "sha256": "29dcca91ae238f81d9b7da45af3fdaa1597d856d7be12391a18edf2cd1652b77"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/originals/photos/neptune.jpg",
+    "bytes": 327992,
+    "sha256": "623a6e84409bd730ab161f8149ad3888ff891c2836f34db27e456ee09cdbd90f"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/originals/photos/ote.jpg",
+    "bytes": 140514,
+    "sha256": "020533123cf74df7463e552496d1c0f59efbddfce84fdcf14a8d2cc89a570224"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/originals/photos/segment.jpg",
+    "bytes": 980960,
+    "sha256": "32748a87602352048d4faedba9ab56d41bdcf3aa30df4415f1fc21473d2dd704"
+  },
+  {
+    "path": "articles/2027-01-26-webb-diffraction/render.py",
+    "bytes": 8911,
+    "sha256": "f476a00478605befd07099644e734f8a1c800f1255b8c2d240c9bd8492ec82de"
+  },
+  {
     "path": "articles/2027-02-01-regex-backtracking/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

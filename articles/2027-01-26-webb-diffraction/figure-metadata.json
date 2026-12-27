@@ -1,0 +1,135 @@
+[
+  {
+    "path": "assets/01-circle.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "理想圆孔的真实FFT强度艾里环，无直边定向尖刺"
+  },
+  {
+    "path": "assets/02-slits.png",
+    "width": 850,
+    "height": 710,
+    "min_font_px": 36,
+    "role": "旋转矩形孔径90度，FFT衍射点扩散方向旋转"
+  },
+  {
+    "path": "assets/03-bar.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "竖直细遮挡条形成水平成对尖刺"
+  },
+  {
+    "path": "assets/04-cross.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "理想圆形加水平竖直支撑，四道衍射尖刺；非Hubble精确模型"
+  },
+  {
+    "path": "assets/05-hex.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "单理想六边形边缘方向导致六个主要尖刺"
+  },
+  {
+    "path": "assets/06-struts.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "模拟圆形光瞳中三径向支杆及中间遮挡，主方向0/30/150"
+  },
+  {
+    "path": "assets/07-combine.png",
+    "width": 850,
+    "height": 1090,
+    "min_font_px": 36,
+    "role": "18六角镜段与三支杆联合实际FFT，对照新增水平轴"
+  },
+  {
+    "path": "assets/08-directions.png",
+    "width": 850,
+    "height": 805,
+    "min_font_px": 36,
+    "role": "角度示意，箭头长度不是测量强度；6+6-4=8方向"
+  },
+  {
+    "path": "assets/09-brightness.png",
+    "width": 850,
+    "height": 655,
+    "min_font_px": 36,
+    "role": "同一PSF按源亮度缩放，共用对数显示范围，弱尖刺较暗"
+  },
+  {
+    "path": "originals/photos/hh.jpg",
+    "width": 1280,
+    "height": 746,
+    "role": "HH46/47 NIRCam观测屏幕版，真实亮星尖刺",
+    "source": "https://esawebb.org/images/weic2319a/",
+    "author": "NASA, ESA, CSA, J. DePasquale (STScI)",
+    "license": "CC BY 4.0 ESA/Webb",
+    "sha256": "46dee51732a067c5fac47859796e69d8ce18a691152f221ab33ddb1301fd7c99"
+  },
+  {
+    "path": "originals/photos/hubble.jpg",
+    "width": 1280,
+    "height": 1274,
+    "role": "V372 Orionis真实观测屏幕版四道尖刺",
+    "source": "https://esahubble.org/images/potw2304a/",
+    "author": "ESA/Hubble & NASA, J. Bally, M. Robberto",
+    "license": "CC BY 4.0 ESA/Hubble",
+    "sha256": "8cf22dd3c5f59b5eca3c4fc8566444c610a94a97026e20499c1d4f76798f0b5d"
+  },
+  {
+    "path": "originals/photos/neptune.jpg",
+    "width": 1059,
+    "height": 1059,
+    "role": "Neptune NIRCam官方标注版的Triton",
+    "source": "https://esawebb.org/images/weic2214b/",
+    "author": "NASA, ESA, CSA, and STScI",
+    "license": "CC BY 4.0 ESA/Webb",
+    "sha256": "623a6e84409bd730ab161f8149ad3888ff891c2836f34db27e456ee09cdbd90f"
+  },
+  {
+    "path": "originals/photos/mirror18.jpg",
+    "width": 2460,
+    "height": 3696,
+    "role": "2016安装完18块镜面的真实照片",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_18_mirrors.jpg",
+    "author": "NASA/Chris Gunn",
+    "license": "Public Domain NASA",
+    "sha256": "29dcca91ae238f81d9b7da45af3fdaa1597d856d7be12391a18edf2cd1652b77"
+  },
+  {
+    "path": "originals/photos/segment.jpg",
+    "width": 2500,
+    "height": 1667,
+    "role": "2010年镀金EDU单镜段工程设计单元，非飞行镜段",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirror30.jpg",
+    "author": "NASA/Drew Noel",
+    "license": "Public Domain NASA",
+    "sha256": "32748a87602352048d4faedba9ab56d41bdcf3aa30df4415f1fc21473d2dd704"
+  },
+  {
+    "path": "originals/photos/ote.jpg",
+    "width": 1072,
+    "height": 758,
+    "role": "官方旧版OTE光学组件分解示意图",
+    "source": "https://commons.wikimedia.org/wiki/File:Ote1jwst.jpg",
+    "author": "NASA（原网站OTE图，具体作者未注明）",
+    "license": "Public Domain NASA",
+    "sha256": "020533123cf74df7463e552496d1c0f59efbddfce84fdcf14a8d2cc89a570224"
+  },
+  {
+    "path": "assets/00-hh-closeup.png",
+    "width": 720,
+    "height": 720,
+    "source": "https://esawebb.org/images/weic2319a/",
+    "author": "NASA, ESA, CSA, J. DePasquale (STScI)",
+    "license": "CC BY 4.0 ESA/Webb",
+    "role": "原HH真实影像亮星局部放大，具体裁剪(717,380,957,620)，3倍最近邻；未增强亮度",
+    "sha256": "09c9880a2b7f53c757bb24ed1d4b2203ca158cdb07907d85dc791595ed27aa1d"
+  }
+]
