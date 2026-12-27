@@ -1,0 +1,119 @@
+[
+  {
+    "path": "assets/01-latency.png",
+    "width": 850,
+    "height": 640,
+    "min_font_px": 36,
+    "role": "具体4KiB读的模型时间比例；规格均值、理论和假设区分"
+  },
+  {
+    "path": "assets/02-platter.png",
+    "width": 850,
+    "height": 710,
+    "min_font_px": 36,
+    "role": "盘面磁道和扇区区别、磁头与臂粗略位置示意"
+  },
+  {
+    "path": "assets/03-seek.png",
+    "width": 850,
+    "height": 525,
+    "min_font_px": 36,
+    "role": "径向寻道目标与距离；不暗示读写臂直线机械运动"
+  },
+  {
+    "path": "assets/04-rotation.png",
+    "width": 850,
+    "height": 645,
+    "min_font_px": 36,
+    "role": "同一磁道顺时针旋转四分之一圈的等待示意"
+  },
+  {
+    "path": "assets/05-rpm.png",
+    "width": 850,
+    "height": 680,
+    "min_font_px": 36,
+    "role": "不同转速理论平均 rotational latency，不代表各型号实测"
+  },
+  {
+    "path": "assets/06-sequential-random.png",
+    "width": 850,
+    "height": 695,
+    "min_font_px": 36,
+    "role": "固定假设模型16次4KiB对比连续64KiB，条长同一时间尺度"
+  },
+  {
+    "path": "assets/07-queue.png",
+    "width": 850,
+    "height": 500,
+    "min_font_px": 36,
+    "role": "固定请求队列与磁头当前编号，不是现实LBA"
+  },
+  {
+    "path": "assets/08-fifo.png",
+    "width": 850,
+    "height": 880,
+    "min_font_px": 36,
+    "role": "FIFO实际队列路径和每次编号差"
+  },
+  {
+    "path": "assets/09-sstf.png",
+    "width": 850,
+    "height": 880,
+    "min_font_px": 36,
+    "role": "SSTF实际贪心选择（同距挑小号）"
+  },
+  {
+    "path": "assets/10-look.png",
+    "width": 850,
+    "height": 880,
+    "min_font_px": 36,
+    "role": "LOOK实际固定初始方向向大号，当前队列耗尽才折返"
+  },
+  {
+    "path": "assets/11-positioning.png",
+    "width": 850,
+    "height": 655,
+    "min_font_px": 36,
+    "role": "具体假设A/B定位时间反例；相同转速、不同角度"
+  },
+  {
+    "path": "originals/photos/actuator.jpg",
+    "width": 3872,
+    "height": 2592,
+    "min_font_px": null,
+    "role": "真实硬件原件/历史照片，实际来源见sources.md",
+    "sha256": "f8bc5502a88f8bcab2c6990429a18ccad2336a6ac903081c42a74afc5013119a"
+  },
+  {
+    "path": "originals/photos/head.jpg",
+    "width": 3702,
+    "height": 2592,
+    "min_font_px": null,
+    "role": "真实硬件原件/历史照片，实际来源见sources.md",
+    "sha256": "53c072de6c13a3e88baafc00f0016ef0727e99866eaceaa42e626d49a2ac07de"
+  },
+  {
+    "path": "originals/photos/open-drive.jpg",
+    "width": 2428,
+    "height": 2116,
+    "min_font_px": null,
+    "role": "真实硬件原件/历史照片，实际来源见sources.md",
+    "sha256": "d5d1fd7e0577364a4bde3d7c46aef148f896d94ca711b251fb9b23b19ea60069"
+  },
+  {
+    "path": "originals/photos/ramac.jpeg",
+    "width": 647,
+    "height": 439,
+    "min_font_px": null,
+    "role": "真实硬件原件/历史照片，实际来源见sources.md",
+    "sha256": "8e40b94d203ba37daa2d07ff096493faa7bbfe36681eef38b92a569505989f8c"
+  },
+  {
+    "path": "originals/photos/ssd.jpg",
+    "width": 4000,
+    "height": 2848,
+    "min_font_px": null,
+    "role": "真实硬件原件/历史照片，实际来源见sources.md",
+    "sha256": "dea587fb582c448cf9db28f2a49c703dc696908452a57b40fdc902cc377cf4f9"
+  }
+]

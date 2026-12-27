@@ -33425,6 +33425,101 @@
     "sha256": "c7596c4f01197366fbb816d290ccc34efdcf39ab1aeca724b46df33a71b3699e"
   },
   {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/01-latency.png",
+    "bytes": 55616,
+    "sha256": "62bf2569e6c51fbe2d8433a31085ac91efbe15a2538ce79bf4ee7cfd19282f9e"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/02-platter.png",
+    "bytes": 31511,
+    "sha256": "ad19fc84f875dae5f30a80429dea83bd60e021fd985d93c6bbd25bb07bea292d"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/03-seek.png",
+    "bytes": 33472,
+    "sha256": "82458b7e49d750dd64e650664e2c05ff373e02547b6c5464cf483e5517eed6d6"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/04-rotation.png",
+    "bytes": 37464,
+    "sha256": "698548b89aa1b9689b16cc2bc63891fd1d5f30c48ea3b74e34f2c804076c40e8"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/05-rpm.png",
+    "bytes": 47550,
+    "sha256": "0fb1ae99d78e9b5248c2aadb44945569229cd723144ff7f5ee2988310ee6e4ac"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/06-sequential-random.png",
+    "bytes": 43819,
+    "sha256": "510fd42f09e0eac4f7b623b4682fc84a41a54b682a71310c7c7d47d5f79bfad6"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/07-queue.png",
+    "bytes": 49671,
+    "sha256": "28de959a89ca828ad697b102f3ff0c94034833a22ebb386cb8fd05d2bf58e207"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/08-fifo.png",
+    "bytes": 55313,
+    "sha256": "3e44d5789c94d5d6f4624aa009d4b73f9818aa4f5e3080acdb052e4341660748"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/09-sstf.png",
+    "bytes": 57964,
+    "sha256": "6a867742e71f24cb74373090d9e0862976cd13c8f0afac7a9b634e0b4af3856f"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/10-look.png",
+    "bytes": 57127,
+    "sha256": "51761c0a19116e166fc821114cb8aabade63d4ca8a89802d12e5a0e066a58a97"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/assets/11-positioning.png",
+    "bytes": 42022,
+    "sha256": "947e190d3d03da404de1b912e0f4b4a7678130e39735c6e8311959f83b3422ac"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/experiment.json",
+    "bytes": 1067,
+    "sha256": "9bb2063e199cd220ecc1eeef5ad826b8ecdf1a9b7ec27e81ec19a9d27796d46a"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/figure-metadata.json",
+    "bytes": 3357,
+    "sha256": "f65ef608696eae83f930043d00940462043ddcf76daa171449881162cabc8c74"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/originals/photos/actuator.jpg",
+    "bytes": 2496823,
+    "sha256": "f8bc5502a88f8bcab2c6990429a18ccad2336a6ac903081c42a74afc5013119a"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/originals/photos/head.jpg",
+    "bytes": 2243155,
+    "sha256": "53c072de6c13a3e88baafc00f0016ef0727e99866eaceaa42e626d49a2ac07de"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/originals/photos/open-drive.jpg",
+    "bytes": 760620,
+    "sha256": "d5d1fd7e0577364a4bde3d7c46aef148f896d94ca711b251fb9b23b19ea60069"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/originals/photos/ramac.jpeg",
+    "bytes": 89206,
+    "sha256": "8e40b94d203ba37daa2d07ff096493faa7bbfe36681eef38b92a569505989f8c"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/originals/photos/ssd.jpg",
+    "bytes": 4025634,
+    "sha256": "dea587fb582c448cf9db28f2a49c703dc696908452a57b40fdc902cc377cf4f9"
+  },
+  {
+    "path": "articles/2027-01-20-hdd-seek-rotation/render.py",
+    "bytes": 9075,
+    "sha256": "bae680949218c2ac48c5377f3640aefe2e07cc0e3f83d12a32ac307ce44d5e3c"
+  },
+  {
     "path": "articles/2027-01-25-crdt-merge/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

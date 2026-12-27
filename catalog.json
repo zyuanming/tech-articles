@@ -3510,6 +3510,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-20-hdd-seek-rotation",
+    "title": "机械硬盘读 4 KiB 数据，为什么大部分时间都在等待？",
+    "date": "2027-01-20",
+    "path": "articles/2027-01-20-hdd-seek-rotation/read.md",
+    "public_sha256": "19f5448cc5e838c29bc3c78a2fa53ca16b53f975fb6a298b05421012bc309860",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-25-crdt-merge",
     "title": "两台设备同时修改购物车，CRDT 怎样决定合并后的内容？",
     "date": "2027-01-25",
