@@ -34825,6 +34825,126 @@
     "sha256": "6eac0c4f7856f691082778380d20466e03adf832239fe6379c71fe06160b2ffe"
   },
   {
+    "path": "articles/2027-02-01-moon-libration/assets/01-moon-pair.png",
+    "bytes": 374707,
+    "sha256": "7804a5329282f115f0675f35987a0fb65dcc7b0b6ab9f4529884dfd63514f25c"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/02-synchronous.png",
+    "bytes": 31631,
+    "sha256": "26af36c98ba59e82243be373c00092f0c0f8d30e20e605a751e09be99b9effd8"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/03-no-rotation.png",
+    "bytes": 31250,
+    "sha256": "a75c92dc236a25a928295685c220ad713fd30f5a4d287ca7f0536d8fd4b2341d"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/04-ellipse.png",
+    "bytes": 43327,
+    "sha256": "cc59c6ba14eed622c71d1d4dd6ead1c78928eb3f92ccc9417008cb484bd9e571"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/05-longitude-model.png",
+    "bytes": 43065,
+    "sha256": "6af1c361aa30a42a0b1d12447f209c63bde27efbafa3a61ccc43fe667a4a2c4f"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/06-wedge.png",
+    "bytes": 53361,
+    "sha256": "eca07ab761f0b504ee849862d22b9c3a7d8bbc7b9080fb4291525bd2359031a0"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/07-longitude-data.png",
+    "bytes": 40465,
+    "sha256": "0b906ec8e697cb868762c592fd939401f4c606db5d617edaef9a2a274f7384de"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/08-latitude-pair.png",
+    "bytes": 376770,
+    "sha256": "d1d323c79e5e4deed483361bc9d2aaa62b6f57fbf5b388b5378f6233fd955663"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/09-tilt.png",
+    "bytes": 48330,
+    "sha256": "4c3250fdb96245bebfbabc136ec672b843b3a57d96101fefa5ec4722eee6f99b"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/10-latitude-data.png",
+    "bytes": 39633,
+    "sha256": "b4233591ba4e08c8ad4eb949e8ac56ee6b3e8eaae43d98ff9f453b24e6cd9d6d"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/11-scatter.png",
+    "bytes": 39817,
+    "sha256": "a2f87e3d4bb1ad91a255d73aa959ccb05ce5e9676e4ba42d39fe67202438f200"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/12-visible-map.png",
+    "bytes": 65064,
+    "sha256": "9fc51c74686c44323189aa133919591875db46242c02278ddf26f662a2888f7e"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/13-cumulative.png",
+    "bytes": 59485,
+    "sha256": "6c2830df8afa5831e15e5b46bfd48beb01b7ad70be39e7ddf84b11c6f5fd83a5"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/assets/14-phase.png",
+    "bytes": 63290,
+    "sha256": "fbcf619a3f01c1e8ed845226f81fcc26b6228870f4f2aa18d827e849fdbc6317"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/experiment.json",
+    "bytes": 10299,
+    "sha256": "900e60db1e78a6836c17ad3ec1b7e65d57b6ae119202c9c1062106941021a3cd"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/figure-metadata.json",
+    "bytes": 5270,
+    "sha256": "ba559161455049564699f51e14813108dee5bef4d09b6d3d8d8ce3f68a92d829"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/originals/horizons-2025.txt",
+    "bytes": 39620,
+    "sha256": "6bc9e4cfc75868b7bf615a91eb54bd436d71838afef99a94c5a59cc14afb0c89"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/originals/horizons-crisium.txt",
+    "bytes": 6795,
+    "sha256": "5371e9a35c74d461d3153be69a458bd366b31f0aae90740ff488e45f3b5d5af8"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/originals/photos/apollo16.jpg",
+    "bytes": 3195443,
+    "sha256": "03afe16d98944c886b83980f3f366a0d67388a40e7d42b2ec3bfa6a0c4e3dd1d"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/originals/photos/moon.0337.jpg",
+    "bytes": 104738,
+    "sha256": "d4fc516835282da8af5c89310343676a6a006308bc5a7d1d1f4122b72a5ae942"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/originals/photos/moon.3889.jpg",
+    "bytes": 97534,
+    "sha256": "847093397ab99a2fa07eefd796b14fc3beda85cab5018d435646cb02e035d482"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/originals/photos/moon.5977.jpg",
+    "bytes": 107972,
+    "sha256": "10a8e3b5dd8e698dca8af492828812e14983cb8daf6e5edae8d2b7a00aa0dca6"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/originals/photos/moon.8113.jpg",
+    "bytes": 118204,
+    "sha256": "c5d41238c138d99e9c910b016fcf0c8d1d1857167ca49e29fdbac07c4130da5a"
+  },
+  {
+    "path": "articles/2027-02-01-moon-libration/render.py",
+    "bytes": 13164,
+    "sha256": "129096919bc9d098422a5c0a530a360bce7237c39593b92ae92fb8788b91a70d"
+  },
+  {
     "path": "articles/2027-02-01-regex-backtracking/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

@@ -3640,6 +3640,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-01-moon-libration",
+    "title": "月球总是同一面朝着地球，为什么我们却能看到超过一半的月面？",
+    "date": "2027-02-01",
+    "path": "articles/2027-02-01-moon-libration/read.md",
+    "public_sha256": "e1927d0f67147af3a3b3052e5475e11d9915b7c2ad10b277badec64c2f5ef71b",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-01-regex-backtracking",
     "title": "正则匹配为什么有时越难找到结果，消耗的时间越长？",
     "date": "2027-02-01",

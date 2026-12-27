@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01-moon-pair.png",
+    "width": 850,
+    "height": 675,
+    "min_font_px": 36,
+    "role": "NASA SVS原始帧337/5977并排、黄色圈指危海、JPL数据中心经度，等像素框非等盘面直径"
+  },
+  {
+    "path": "assets/02-synchronous.png",
+    "width": 850,
+    "height": 750,
+    "min_font_px": 36,
+    "role": "圆形轨道四位置，同一标记始终面向地球"
+  },
+  {
+    "path": "assets/03-no-rotation.png",
+    "width": 850,
+    "height": 750,
+    "min_font_px": 36,
+    "role": "同一标记在空间固定方向，绕地球时不同面面向地球"
+  },
+  {
+    "path": "assets/04-ellipse.png",
+    "width": 850,
+    "height": 850,
+    "min_font_px": 36,
+    "role": "e=.35夸张形状；12个等时间Kepler位置，近地点弧段疏"
+  },
+  {
+    "path": "assets/05-longitude-model.png",
+    "width": 850,
+    "height": 625,
+    "min_font_px": 36,
+    "role": "实际数值求解Kepler方程，真实方位ν减平均方位M的差"
+  },
+  {
+    "path": "assets/06-wedge.png",
+    "width": 850,
+    "height": 735,
+    "min_font_px": 36,
+    "role": "赤道截面示意，从赤道原观察方向与偏移观察方向所得新增窄区"
+  },
+  {
+    "path": "assets/07-longitude-data.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "2025前61天JPL地心盘面中心经度"
+  },
+  {
+    "path": "assets/08-latitude-pair.png",
+    "width": 850,
+    "height": 675,
+    "min_font_px": 36,
+    "role": "NASA SVS接近满月帧3889/8113并排，中心纬度与盘面大小/朝向同时变化"
+  },
+  {
+    "path": "assets/09-tilt.png",
+    "width": 850,
+    "height": 680,
+    "min_font_px": 36,
+    "role": "从月球赤道平面侧看轨道平面略倾斜，月球南北纬方向观察变化"
+  },
+  {
+    "path": "assets/10-latitude-data.png",
+    "width": 850,
+    "height": 630,
+    "min_font_px": 36,
+    "role": "前61天的JPL地心盘面中心纬度"
+  },
+  {
+    "path": "assets/11-scatter.png",
+    "width": 850,
+    "height": 670,
+    "min_font_px": 36,
+    "role": "365个地心盘面中心经纬度，展示二维取值不覆盖所有组合"
+  },
+  {
+    "path": "assets/12-visible-map.png",
+    "width": 850,
+    "height": 715,
+    "min_font_px": 36,
+    "role": "全年365地心方向，有限距离球面可见判据，720×360等面积格；正面0经度为参照"
+  },
+  {
+    "path": "assets/13-cumulative.png",
+    "width": 850,
+    "height": 660,
+    "min_font_px": 36,
+    "role": "有限距离球面等面积累积：首日49.78%，365日56.61%"
+  },
+  {
+    "path": "assets/14-phase.png",
+    "width": 850,
+    "height": 1050,
+    "min_font_px": 36,
+    "role": "相同日期的照明比例和中心经度对比，两个不同观测量"
+  },
+  {
+    "path": "originals/photos/moon.0337.jpg",
+    "width": 730,
+    "height": 730,
+    "role": "原始科学可视化帧（生成拼图）",
+    "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005400/a005415/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.0337.jpg",
+    "author": "NASA SVS: Ernie Wright, Noah Petro, James Tralie",
+    "license": "Public domain USGov",
+    "sha256": "d4fc516835282da8af5c89310343676a6a006308bc5a7d1d1f4122b72a5ae942",
+    "timestamp": "2025-01-15 00:00:00"
+  },
+  {
+    "path": "originals/photos/moon.5977.jpg",
+    "width": 730,
+    "height": 730,
+    "role": "原始科学可视化帧（生成拼图）",
+    "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005400/a005415/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.5977.jpg",
+    "author": "NASA SVS: Ernie Wright, Noah Petro, James Tralie",
+    "license": "Public domain USGov",
+    "sha256": "10a8e3b5dd8e698dca8af492828812e14983cb8daf6e5edae8d2b7a00aa0dca6",
+    "timestamp": "2025-09-07 00:00:00"
+  },
+  {
+    "path": "originals/photos/moon.3889.jpg",
+    "width": 730,
+    "height": 730,
+    "role": "原始科学可视化帧（生成拼图）",
+    "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005400/a005415/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.3889.jpg",
+    "author": "NASA SVS: Ernie Wright, Noah Petro, James Tralie",
+    "license": "Public domain USGov",
+    "sha256": "847093397ab99a2fa07eefd796b14fc3beda85cab5018d435646cb02e035d482",
+    "timestamp": "2025-06-12 00:00:00"
+  },
+  {
+    "path": "originals/photos/moon.8113.jpg",
+    "width": 730,
+    "height": 730,
+    "role": "原始科学可视化帧（生成拼图）",
+    "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005400/a005415/frames/730x730_1x1_30p.jpg/_jcr_content/items/moon.8113.jpg",
+    "author": "NASA SVS: Ernie Wright, Noah Petro, James Tralie",
+    "license": "Public domain USGov",
+    "sha256": "c5d41238c138d99e9c910b016fcf0c8d1d1857167ca49e29fdbac07c4130da5a",
+    "timestamp": "2025-12-05 00:00:00"
+  },
+  {
+    "path": "originals/photos/apollo16.jpg",
+    "width": 2400,
+    "height": 2386,
+    "role": "Apollo16月背真实照片",
+    "source": "https://commons.wikimedia.org/wiki/File:Back_side_of_the_Moon_AS16-3021.jpg",
+    "author": "NASA Apollo 16",
+    "license": "Public domain USGov",
+    "sha256": "03afe16d98944c886b83980f3f366a0d67388a40e7d42b2ec3bfa6a0c4e3dd1d"
+  }
+]
