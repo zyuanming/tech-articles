@@ -1,0 +1,118 @@
+[
+  {
+    "path": "assets/01-structure.png",
+    "width": 850,
+    "height": 590,
+    "min_font_px": 36,
+    "role": "95模块实际逻辑编码，首位不单列条纹，有6+6组"
+  },
+  {
+    "path": "assets/02-modules.png",
+    "width": 850,
+    "height": 590,
+    "min_font_px": 36,
+    "role": "数字6的A型逻辑七模块与四段连续宽度"
+  },
+  {
+    "path": "assets/03-three-codes.png",
+    "width": 850,
+    "height": 705,
+    "min_font_px": 36,
+    "role": "数字6的A/B/C实际模块位形与奇偶性"
+  },
+  {
+    "path": "assets/04-parity-example.png",
+    "width": 850,
+    "height": 710,
+    "min_font_px": 36,
+    "role": "首位0与1编码类型差异，六数字一样但位形变化；只比较左半边"
+  },
+  {
+    "path": "assets/05-parity-table.png",
+    "width": 850,
+    "height": 1180,
+    "min_font_px": 36,
+    "role": "按GS1规则生成10个首位可用类型组合"
+  },
+  {
+    "path": "assets/06-guards.png",
+    "width": 850,
+    "height": 700,
+    "min_font_px": 36,
+    "role": "95逻辑模块划分和保护模式，不计静区"
+  },
+  {
+    "path": "assets/07-reverse.png",
+    "width": 850,
+    "height": 790,
+    "min_font_px": 36,
+    "role": "反向读到C会呈B位形，需选择合法方向"
+  },
+  {
+    "path": "assets/08-check-weights.png",
+    "width": 850,
+    "height": 830,
+    "min_font_px": 36,
+    "role": "实际12位加权乘积，交替1、3"
+  },
+  {
+    "path": "assets/09-check-digit.png",
+    "width": 850,
+    "height": 510,
+    "min_font_px": 36,
+    "role": "实际教学串校验位6，完整加权和120"
+  },
+  {
+    "path": "assets/10-single-error.png",
+    "width": 850,
+    "height": 605,
+    "min_font_px": 36,
+    "role": "教学串单字错误，校验检测"
+  },
+  {
+    "path": "assets/11-double-error.png",
+    "width": 850,
+    "height": 635,
+    "min_font_px": 36,
+    "role": "穷举117种单字错误；交换1/6导致模10校验仍有效"
+  },
+  {
+    "path": "assets/12-lookup.png",
+    "width": 850,
+    "height": 735,
+    "min_font_px": 36,
+    "role": "编码解码和数据库查询是不同过程"
+  },
+  {
+    "path": "originals/photos/label.jpg",
+    "width": 418,
+    "height": 324,
+    "role": "商品EAN-13实际标签照片",
+    "source": "https://commons.wikimedia.org/wiki/File:Barcode-EAN13-Bulgaria.jpg",
+    "author": "Vassia Atanassova - Spiritia",
+    "license": "CC BY-SA 3.0",
+    "sha256": "d9c18840977d64978375a7ee9519448fea3ddade812a6f6af78222e2dd539fb6"
+  },
+  {
+    "path": "originals/photos/scanner.jpg",
+    "width": 1620,
+    "height": 2700,
+    "role": "手持无线扫码器实物照片，Commons已裁剪发布版",
+    "source": "https://commons.wikimedia.org/wiki/File:Microvision_Flic_Wireless_Barcode_Scanner.jpg",
+    "author": "Eugenious monk（现版由Elmepi裁剪旋转）",
+    "license": "CC BY-SA 4.0",
+    "sha256": "46195eda58b901919f1d0365ac8146e5e8c21843f30b2ad4b8837c190414a837"
+  },
+  {
+    "path": "assets/13-checkout-crop.png",
+    "width": 1100,
+    "height": 610,
+    "author": "Preston bl",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Self_checkout_kiosk.png",
+    "role": "原照片透明背景裁剪机器主体(1100,1550,2200,2160)并以白底合成，未改变主体内容",
+    "source_file": "originals/photos/checkout.png",
+    "source_sha256": "a2c4be41c26a1310b725ff866bc19034002588696dd3d39852fb65ab1c35246f",
+    "sha256": "1e6d600e40654bc821293294d0b4aab2a232f99be860fba6c0c892cc1cbe2c28"
+  }
+]

@@ -3600,6 +3600,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-28-ean13-parity",
+    "title": "商品条形码明明写了 13 个数字，为什么里面只有 12 组条纹？",
+    "date": "2027-01-28",
+    "path": "articles/2027-01-28-ean13-parity/read.md",
+    "public_sha256": "79b08ffab8c4ae23cd10001afef73645ccb94bc12206d5d5f28c74b6bc623b43",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-01-regex-backtracking",
     "title": "正则匹配为什么有时越难找到结果，消耗的时间越长？",
     "date": "2027-02-01",

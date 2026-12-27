@@ -1,0 +1,80 @@
+{
+  "teaching_number": "1601234567896",
+  "weighted_sum_12": 114,
+  "checksum": 6,
+  "parity": "AABABB",
+  "logical_bits": "10101011110001101011001100100110100001001110101010100111010100001000100100100011101001010000101",
+  "module_count": 95,
+  "valid_forward": "1601234567896",
+  "valid_reverse": "1601234567896",
+  "roundtrip_random_examples": 1000,
+  "seed": 20261227,
+  "single_substitutions": 117,
+  "single_undetected": 0,
+  "adjacent_swaps": [
+    [
+      1,
+      "6101234567896",
+      true
+    ],
+    [
+      2,
+      "1061234567896",
+      false
+    ],
+    [
+      3,
+      "1610234567896",
+      false
+    ],
+    [
+      4,
+      "1602134567896",
+      false
+    ],
+    [
+      5,
+      "1601324567896",
+      false
+    ],
+    [
+      6,
+      "1601243567896",
+      false
+    ],
+    [
+      7,
+      "1601235467896",
+      false
+    ],
+    [
+      8,
+      "1601234657896",
+      false
+    ],
+    [
+      9,
+      "1601234576896",
+      false
+    ],
+    [
+      10,
+      "1601234568796",
+      false
+    ],
+    [
+      11,
+      "1601234567986",
+      false
+    ],
+    [
+      12,
+      "1601234567869",
+      false
+    ]
+  ],
+  "single_example": "1602234567896",
+  "single_weighted": 123,
+  "swap_example": "6101234567896",
+  "swap_weighted": 110
+}
