@@ -3520,6 +3520,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-21-landsat7-slc",
+    "title": "Landsat 7 失去扫描校正后，为什么影像越靠扫描边缘缺口越宽？",
+    "date": "2027-01-21",
+    "path": "articles/2027-01-21-landsat7-slc/read.md",
+    "public_sha256": "e79736d174c28788e7c4cf513395f473a941a6a0ae6c2d3980552b6f687b5358",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-25-crdt-merge",
     "title": "两台设备同时修改购物车，CRDT 怎样决定合并后的内容？",
     "date": "2027-01-25",

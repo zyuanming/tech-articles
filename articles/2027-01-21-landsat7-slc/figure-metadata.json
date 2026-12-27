@@ -1,0 +1,128 @@
+[
+  {
+    "path": "assets/01-sweep.png",
+    "width": 850,
+    "height": 785,
+    "min_font_px": 36,
+    "role": "交替扫描方向、飞行位移与斜轨迹"
+  },
+  {
+    "path": "assets/02-gap-geometry.png",
+    "width": 850,
+    "height": 795,
+    "min_font_px": 36,
+    "role": "固定扫描带宽/交替斜率的几何模型；边缘漏扫与重叠"
+  },
+  {
+    "path": "assets/03-dark-vs-missing.png",
+    "width": 850,
+    "height": 520,
+    "min_font_px": 36,
+    "role": "相同显示色不可推断数据有效；需掩膜"
+  },
+  {
+    "path": "assets/04-primary.png",
+    "width": 850,
+    "height": 400,
+    "min_font_px": 36,
+    "role": "十二格主景玩具样本，确定第3—5格未知"
+  },
+  {
+    "path": "assets/05-donor.png",
+    "width": 850,
+    "height": 655,
+    "min_font_px": 36,
+    "role": "两景相异缺口逐格对照"
+  },
+  {
+    "path": "assets/06-filled.png",
+    "width": 850,
+    "height": 435,
+    "min_font_px": 36,
+    "role": "合并后主景优先，9原始3外部0缺测"
+  },
+  {
+    "path": "assets/07-overlap.png",
+    "width": 850,
+    "height": 730,
+    "min_font_px": 36,
+    "role": "反例：重合的4、5仍缺测，不能承诺完全填充"
+  },
+  {
+    "path": "assets/08-shoreline.png",
+    "width": 850,
+    "height": 700,
+    "min_font_px": 36,
+    "role": "假设水陆变化、主景未知；不可把补值当原日期观测"
+  },
+  {
+    "path": "originals/photos/scene.jpg",
+    "width": 799,
+    "height": 470,
+    "role": "原始USGS局部及放大示例，未修改",
+    "author": "USGS",
+    "license": "Public Domain (USGS source page)",
+    "source": "https://www.usgs.gov/media/images/a-landsat-7-slc-scene-example",
+    "sha256": "ae9ea17a267225cc45bda9b071dc8f69a2d84c2725c5a289e22ba37edbade6bb"
+  },
+  {
+    "path": "originals/photos/model.jpg",
+    "width": 4032,
+    "height": 3024,
+    "role": "ETM+工程模型搬运，2023-03-07，未修改",
+    "author": "USGS",
+    "license": "Public Domain (USGS source page)",
+    "source": "https://www.usgs.gov/media/images/landsat-7-etm-sensor-getting-ready-transport",
+    "sha256": "24c4b1b97d2f7f64cdb7162a64271f0bc6e166d91535c1fe586e355c0699e917"
+  },
+  {
+    "path": "originals/photos/with-without.jpg",
+    "width": 350,
+    "height": 157,
+    "role": "USGS原始示意，未修改",
+    "author": "USGS",
+    "license": "Public Domain (USGS source page)",
+    "source": "https://www.usgs.gov/media/images/illustration-landsat-7-scan-line-corrector-slc-failure",
+    "sha256": "1576b0a975516fb6243deac2366fcafb418c2a54489211a0b06ccab0deb74415"
+  },
+  {
+    "path": "originals/photos/gsl7.jpg",
+    "width": 520,
+    "height": 520,
+    "role": "2013-03-29 L7同日同轨行裁剪，未修改",
+    "author": "USGS",
+    "license": "Public Domain (USGS source page)",
+    "source": "https://www.usgs.gov/media/images/crop-landsat-7-path-38-row-31-acquired-march-29-2013",
+    "sha256": "27c1302176dc13b302393a2d65397e17bbf54edcced069e967d186404af7a7e0"
+  },
+  {
+    "path": "originals/photos/gsl8.jpg",
+    "width": 520,
+    "height": 520,
+    "role": "2013-03-29 L8同日同轨行裁剪，未修改",
+    "author": "USGS",
+    "license": "Public Domain (USGS source page)",
+    "source": "https://www.usgs.gov/media/images/crop-landsat-8-path-38-row-31-acquired-march-29-2013",
+    "sha256": "fbf650073ec9d7cf8230e85202c5f61a88a5f0b01e015f7bf5b144b8676038a8"
+  },
+  {
+    "path": "originals/photos/gap-mask.jpg",
+    "width": 1020,
+    "height": 487,
+    "role": "USGS多景来源颜色样例，未修改",
+    "author": "USGS",
+    "license": "Public Domain (USGS source page)",
+    "source": "https://www.usgs.gov/media/images/sample-slc-slc-gap-mask",
+    "sha256": "d9d0a699abb444adb4794f91308afe29df4dbb4cf50cd2f8ec6347b7edd8cfc3"
+  },
+  {
+    "path": "originals/photos/salton.jpg",
+    "width": 1200,
+    "height": 1200,
+    "role": "USGS原始缺口填充并排比较，未修改",
+    "author": "USGS",
+    "license": "Public Domain (USGS source page)",
+    "source": "https://www.usgs.gov/media/images/salton-sea-california-usa",
+    "sha256": "7b75a5617dc22a4921615370ec35108142c98abfa770862fa7348ad5bb204337"
+  }
+]

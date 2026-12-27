@@ -1,0 +1,97 @@
+{
+  "primary": [
+    "A",
+    "A",
+    "·",
+    "·",
+    "·",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+  ],
+  "donor": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "·",
+    "·",
+    "·",
+    "B",
+    "B"
+  ],
+  "donor_overlap": [
+    "B",
+    "B",
+    "B",
+    "·",
+    "·",
+    "·",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+  ],
+  "filled": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+  ],
+  "filled_overlap": [
+    "A",
+    "A",
+    "B",
+    "·",
+    "·",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+  ],
+  "counts": {
+    "primary": {
+      "A": 9,
+      "B": 0,
+      "·": 3
+    },
+    "filled": {
+      "A": 9,
+      "B": 3,
+      "·": 0
+    },
+    "filled_overlap": {
+      "A": 9,
+      "B": 1,
+      "·": 2
+    }
+  },
+  "geometry": {
+    "band_width": 86,
+    "edge_shift": 35,
+    "center_gap": 0,
+    "edge_gap": 70,
+    "edge_overlap": 70,
+    "unit": "schematic pixels only"
+  }
+}

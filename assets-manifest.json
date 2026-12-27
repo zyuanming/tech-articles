@@ -33520,6 +33520,96 @@
     "sha256": "bae680949218c2ac48c5377f3640aefe2e07cc0e3f83d12a32ac307ce44d5e3c"
   },
   {
+    "path": "articles/2027-01-21-landsat7-slc/assets/01-sweep.png",
+    "bytes": 32848,
+    "sha256": "0f8c978bf4db85341daed3211a472cd164eb33ff04e24e48b5aa56c647e303d4"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/assets/02-gap-geometry.png",
+    "bytes": 34759,
+    "sha256": "8882b434e7ba75eaef5ac509f9c14e6b7e73c26991f6c3a83bf75109565c71bc"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/assets/03-dark-vs-missing.png",
+    "bytes": 33746,
+    "sha256": "6d0bcf32c43ede6251dd49478b2ea620872f80114d93f65915f008320512da52"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/assets/04-primary.png",
+    "bytes": 27274,
+    "sha256": "d8e5ea93cd1a59b19ec83769eea0d846b04f79bee81861ce013f37cc488b4412"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/assets/05-donor.png",
+    "bytes": 39205,
+    "sha256": "5e1827e86ea66bb367564528daf3bdd60b838a980d2256ffccc4b837a8c94396"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/assets/06-filled.png",
+    "bytes": 27650,
+    "sha256": "6c94d97781642482aefd42cbf82a2b17e9c7c2544591a001d75b0814430b7f0e"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/assets/07-overlap.png",
+    "bytes": 36954,
+    "sha256": "0c157ee5c5cf26ee347cb5f69abdb9ba81591612988be3c8c18a6d4a2123fad6"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/assets/08-shoreline.png",
+    "bytes": 36183,
+    "sha256": "67d4cdcb8b2f036df09239921aea50e6e1eab0214ad251474538ad402099a2dd"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/experiment.json",
+    "bytes": 1047,
+    "sha256": "bd700c49915eb090bae694f8c679bf9c754c46455c0862fa844405cf94daa694"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/figure-metadata.json",
+    "bytes": 4162,
+    "sha256": "5ef9e2d0e1f8c29659c61f86258cb502f862d3bb0cfb618821497534fd89733f"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/originals/photos/gap-mask.jpg",
+    "bytes": 113834,
+    "sha256": "d9d0a699abb444adb4794f91308afe29df4dbb4cf50cd2f8ec6347b7edd8cfc3"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/originals/photos/gsl7.jpg",
+    "bytes": 89566,
+    "sha256": "27c1302176dc13b302393a2d65397e17bbf54edcced069e967d186404af7a7e0"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/originals/photos/gsl8.jpg",
+    "bytes": 87796,
+    "sha256": "fbf650073ec9d7cf8230e85202c5f61a88a5f0b01e015f7bf5b144b8676038a8"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/originals/photos/model.jpg",
+    "bytes": 3141837,
+    "sha256": "24c4b1b97d2f7f64cdb7162a64271f0bc6e166d91535c1fe586e355c0699e917"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/originals/photos/salton.jpg",
+    "bytes": 280828,
+    "sha256": "7b75a5617dc22a4921615370ec35108142c98abfa770862fa7348ad5bb204337"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/originals/photos/scene.jpg",
+    "bytes": 54547,
+    "sha256": "ae9ea17a267225cc45bda9b071dc8f69a2d84c2725c5a289e22ba37edbade6bb"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/originals/photos/with-without.jpg",
+    "bytes": 23884,
+    "sha256": "1576b0a975516fb6243deac2366fcafb418c2a54489211a0b06ccab0deb74415"
+  },
+  {
+    "path": "articles/2027-01-21-landsat7-slc/render.py",
+    "bytes": 7072,
+    "sha256": "3e09538cc918e16b7ffe0178d40e5cb8bada55391017ceba098d49b1e6c76213"
+  },
+  {
     "path": "articles/2027-01-25-crdt-merge/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
