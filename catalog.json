@@ -3620,6 +3620,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-30-rail-wheelset",
+    "title": "火车的左右车轮固定在同一根轴上，转弯时为何还能走不同距离？",
+    "date": "2027-01-30",
+    "path": "articles/2027-01-30-rail-wheelset/read.md",
+    "public_sha256": "7848036c4877d7bb15a53427cd0baa406db40a5de5cadfad3e03e8a6bba31670",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-01-regex-backtracking",
     "title": "正则匹配为什么有时越难找到结果，消耗的时间越长？",
     "date": "2027-02-01",

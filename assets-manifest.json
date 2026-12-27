@@ -34640,6 +34640,96 @@
     "sha256": "37ad8a157fc4c2bf7019d53dc4b70ac1bbb0de0cc5fbf06d5a41ab1451762482"
   },
   {
+    "path": "articles/2027-01-30-rail-wheelset/assets/01-curve.png",
+    "bytes": 41492,
+    "sha256": "7009ed155fd756345b37e0b5bdd628ecd370616f31e967c1dc9c25aecc50213f"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/02-axle.png",
+    "bytes": 32982,
+    "sha256": "2006c41237103cc632d044b2ae09cfa92e413166a393149e1b0363fe08c8fd8b"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/03-cylinder.png",
+    "bytes": 35869,
+    "sha256": "0157f35138987a79508085161791024d3c9f22be97beeec5135f308cf9569b1a"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/04-taper.png",
+    "bytes": 45566,
+    "sha256": "de5859076bd96a701d69f841ea8b18ae8aba16d27fd6c711b473e5663f673cd3"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/05-centered.png",
+    "bytes": 48532,
+    "sha256": "a2cf1149b4516a26a841a4a338f654d9d27ea9dad408c3ccc541ffa2cbb3e621"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/06-offset.png",
+    "bytes": 52855,
+    "sha256": "b7ad3e0b8d974fd404182bf0f805107b2db7d40025d7ea438eb99f701c4648c7"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/07-circumference.png",
+    "bytes": 38998,
+    "sha256": "b5dda98a9e3f950b3e73df4735d55baa5e9d72e70906bf1641882ff5a8723e1e"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/08-delta.png",
+    "bytes": 42424,
+    "sha256": "cdc36a6c239b8cc17b1f802991f617c02f3df143e924a9e11d778c3923a0ebdc"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/09-ratio.png",
+    "bytes": 58063,
+    "sha256": "c059a31ac0200419abb4857216fe3829d38a2b522a50888dfdf1841cb325318d"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/10-turns.png",
+    "bytes": 55233,
+    "sha256": "91d98a6f4cc7de25d0326f87e1ff54de56fe1cfa44e101c02e30d3a81d0177a2"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/11-shift-curve.png",
+    "bytes": 43622,
+    "sha256": "e003c377f344fc6a10dda7eee942742271b49127b2467c13bc8c7b1c04873122"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/assets/12-limit.png",
+    "bytes": 48072,
+    "sha256": "2361e105263fe01ce9823bf8722207230f8c6535c037349a49e2a3a3b045204e"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/experiment.json",
+    "bytes": 510,
+    "sha256": "c8e2c692094fbb0245e950cb13ce5682fa99469c175f0347835f0b121f1fd130"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/figure-metadata.json",
+    "bytes": 3269,
+    "sha256": "970c2f4574a51d45bbb6b8c8953fbcc245eb418ce3588f34ab9e8792a4690bb8"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/originals/photos/curve.jpg",
+    "bytes": 1734904,
+    "sha256": "e012effa9b43e7420eab4b33e7e2c08dfed67913d1ed276ed2d28d4f5ae2d72e"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/originals/photos/freight.jpg",
+    "bytes": 792749,
+    "sha256": "e425114ac8861d6bb80d4968343f42533453e49a308dc5b036edf14fda57ab5d"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/originals/photos/wheelsets.jpg",
+    "bytes": 691847,
+    "sha256": "da2774e76482b77cd5963ac600d95b292093e9073b91710ce2f2597e379ee410"
+  },
+  {
+    "path": "articles/2027-01-30-rail-wheelset/render.py",
+    "bytes": 9878,
+    "sha256": "06c41807c3dde83955f2373ae0d4354810695fbd467b38e84d8bba55b39a7541"
+  },
+  {
     "path": "articles/2027-02-01-regex-backtracking/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

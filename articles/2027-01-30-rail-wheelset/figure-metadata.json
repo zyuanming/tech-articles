@@ -1,0 +1,116 @@
+[
+  {
+    "path": "assets/01-curve.png",
+    "width": 850,
+    "height": 690,
+    "min_font_px": 36,
+    "role": "内外轨同心圆弧走相同角度，外轨路径长（间距夸张）"
+  },
+  {
+    "path": "assets/02-axle.png",
+    "width": 850,
+    "height": 620,
+    "min_font_px": 36,
+    "role": "刚性轮对左右轮角位移相等，轮面为示意展开"
+  },
+  {
+    "path": "assets/03-cylinder.png",
+    "width": 850,
+    "height": 650,
+    "min_font_px": 36,
+    "role": "等半径等转角，纯滚动路程完全相同"
+  },
+  {
+    "path": "assets/04-taper.png",
+    "width": 850,
+    "height": 640,
+    "min_font_px": 36,
+    "role": "两个相对锥形踏面，内侧较大外侧较小，非真实剖面比例"
+  },
+  {
+    "path": "assets/05-centered.png",
+    "width": 850,
+    "height": 755,
+    "min_font_px": 36,
+    "role": "接触点居中，两个有效滚动半径皆为1"
+  },
+  {
+    "path": "assets/06-offset.png",
+    "width": 850,
+    "height": 755,
+    "min_font_px": 36,
+    "role": "右偏0.25，左轮半径0.95右轮1.05，接触位置相对于轮面左移"
+  },
+  {
+    "path": "assets/07-circumference.png",
+    "width": 850,
+    "height": 580,
+    "min_font_px": 36,
+    "role": "同尺度两周长条，实际差0.2π≈0.6283"
+  },
+  {
+    "path": "assets/08-delta.png",
+    "width": 850,
+    "height": 640,
+    "min_font_px": 36,
+    "role": "线性锥度模型 Δr=2ky=0.4y，y=0.25时Δr=0.1"
+  },
+  {
+    "path": "assets/09-ratio.png",
+    "width": 850,
+    "height": 745,
+    "min_font_px": 36,
+    "role": "弧长比=滚动半径比，42/38=1.05/.95"
+  },
+  {
+    "path": "assets/10-turns.png",
+    "width": 850,
+    "height": 635,
+    "min_font_px": 36,
+    "role": "90度同心弧实际计算：等半径10.5/9.5圈，锥形条件均10圈"
+  },
+  {
+    "path": "assets/11-shift-curve.png",
+    "width": 850,
+    "height": 640,
+    "min_font_px": 36,
+    "role": "模型理想所需横移随R的反比曲线；非真实轮轨尺寸"
+  },
+  {
+    "path": "assets/12-limit.png",
+    "width": 850,
+    "height": 610,
+    "min_font_px": 36,
+    "role": "相同玩具几何的横移需求对照任意模型界限"
+  },
+  {
+    "path": "originals/photos/wheelsets.jpg",
+    "width": 1536,
+    "height": 1024,
+    "role": "芬兰维修场轮对",
+    "source": "https://commons.wikimedia.org/wiki/File:Railway_wheels_in_Tampere_Aug2008_001.jpg",
+    "author": "Methem (Mikko J. Putkonen)",
+    "license": "Public domain",
+    "sha256": "da2774e76482b77cd5963ac600d95b292093e9073b91710ce2f2597e379ee410"
+  },
+  {
+    "path": "originals/photos/curve.jpg",
+    "width": 2048,
+    "height": 1536,
+    "role": "印度山地铁路曲线",
+    "source": "https://commons.wikimedia.org/wiki/File:Curve_on_Matheran_Hill_railway.JPG",
+    "author": "G Karunakar",
+    "license": "CC BY-SA 3.0",
+    "sha256": "e012effa9b43e7420eab4b33e7e2c08dfed67913d1ed276ed2d28d4f5ae2d72e"
+  },
+  {
+    "path": "originals/photos/freight.jpg",
+    "width": 2048,
+    "height": 1536,
+    "role": "货车轮对端面",
+    "source": "https://commons.wikimedia.org/wiki/File:Train_wheels_IMG_1161.jpg",
+    "author": "Juhani Pirttilahti",
+    "license": "CC BY 4.0",
+    "sha256": "e425114ac8861d6bb80d4968343f42533453e49a308dc5b036edf14fda57ab5d"
+  }
+]
