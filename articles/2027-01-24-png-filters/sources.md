@@ -1,0 +1,5 @@
+# 事实、实验、素材来源
+
+- W3C [PNG Specification (Third Edition), Recommendation 24 June 2025](https://www.w3.org/TR/2025/REC-png-3-20250624/)，过滤§9、编码推荐过滤器选择、IHDR/IDAT/IEND、DEFLATE与zlib数据流、按字节过滤，模256和缺失邻居零值、Paeth精确整数运算/平局顺序。Adaptive为编码端逐行取最低绝对残差和而不是第六种文件滤波类型，非最优保证。原理图原创，不复用规范图片。
+- [NASA AS08-14-2383](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=2383&mission=AS08&roll=14)，1968-12-24阿波罗8号地出；[Commons 发布版本](https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg)，NASA/Bill Anders，美国政府作品公有领域，2400×2400，原JPEG未经本次修改；实验使用Pillow解码RGB及Lanczos缩小至256×256，缩放先于固定输入压缩，不声称原JPEG无损或恢复细节。
+- Python、NumPy、zlib、Pillow实际执行render.py；固定8位灰度/8位RGB，非隔行，单IDAT，zlib level9，签名/IHDR/IDAT/IEND，过滤策略 None/Sub/Up/Average/Paeth 及Adaptive最小有符号残差和。四类输入共24个真正PNG全部保存originals/encoded，Pillow实际逐像素验证，文件总字节及IDAT字节、展开行长、每行过滤计数、输入像素及文件SHA256见experiment.json。渐变来自两个正弦/余弦分量，纵向图由0…255行组成，噪声PCG64固定种子20261227。残差图将模256字节加128绕回，以中灰呈现零，仅数据可视化。图01使用实际解码结果。14原创图+1张真实历史照片，图与权利见figure-metadata.json。正文原创CC BY 4.0，不改变第三方权利；AI辅助资料、文本、图表，数值实际执行。

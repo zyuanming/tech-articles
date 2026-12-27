@@ -3550,6 +3550,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-01-24-png-filters",
+    "title": "同一张 PNG 像素完全不变，为什么文件能从 14148 字节缩到 2590 字节？",
+    "date": "2027-01-24",
+    "path": "articles/2027-01-24-png-filters/read.md",
+    "public_sha256": "14f0fffaa23549da27e66c754164a527e467b99c2789308b4560adfd052eb527",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-01-25-crdt-merge",
     "title": "两台设备同时修改购物车，CRDT 怎样决定合并后的内容？",
     "date": "2027-01-25",

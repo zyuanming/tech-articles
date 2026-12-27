@@ -1,0 +1,110 @@
+[
+  {
+    "path": "assets/01-equal-pixels.png",
+    "width": 850,
+    "height": 690,
+    "min_font_px": 36,
+    "role": "实际磁盘PNG文件解码并同图比较，总字节数"
+  },
+  {
+    "path": "assets/02-pipeline.png",
+    "width": 850,
+    "height": 720,
+    "min_font_px": 36,
+    "role": "固定尺寸扫描行字节数不减少，过滤类型开销与压缩阶段区分"
+  },
+  {
+    "path": "assets/03-sub.png",
+    "width": 850,
+    "height": 495,
+    "min_font_px": 36,
+    "role": "6字节单通道示例,首字节左邻按0"
+  },
+  {
+    "path": "assets/04-reverse.png",
+    "width": 850,
+    "height": 680,
+    "min_font_px": 36,
+    "role": "解码依赖已恢复的左字节，不损失信息"
+  },
+  {
+    "path": "assets/05-modulo.png",
+    "width": 850,
+    "height": 465,
+    "min_font_px": 36,
+    "role": "PNG8位字节模256可逆而非截断"
+  },
+  {
+    "path": "assets/06-sub-residual.png",
+    "width": 850,
+    "height": 660,
+    "min_font_px": 36,
+    "role": "实际渐变Sub残差，居中显示且原图不变"
+  },
+  {
+    "path": "assets/07-up.png",
+    "width": 850,
+    "height": 660,
+    "min_font_px": 36,
+    "role": "纵向渐变、上邻差，真实完整残差"
+  },
+  {
+    "path": "assets/08-paeth.png",
+    "width": 850,
+    "height": 720,
+    "min_font_px": 36,
+    "role": "三邻域Paeth预测取离p最近的真实邻居"
+  },
+  {
+    "path": "assets/09-rgb.png",
+    "width": 850,
+    "height": 720,
+    "min_font_px": 36,
+    "role": "8bit RGB bpp=3，按相邻像素对应字节预测"
+  },
+  {
+    "path": "assets/10-gradient-sizes.png",
+    "width": 850,
+    "height": 785,
+    "min_font_px": 36,
+    "role": "六种路径实际完整PNG字节数"
+  },
+  {
+    "path": "assets/11-vertical-sizes.png",
+    "width": 850,
+    "height": 785,
+    "min_font_px": 36,
+    "role": "纵向样本真实6种PNG大小"
+  },
+  {
+    "path": "assets/12-photo-input.png",
+    "width": 850,
+    "height": 665,
+    "min_font_px": 36,
+    "role": "Earthrise实际256×256输入的最近邻放大，以便看清；原图缩小使用Lanczos"
+  },
+  {
+    "path": "assets/13-photo-sizes.png",
+    "width": 850,
+    "height": 785,
+    "min_font_px": 36,
+    "role": "真实照片固定与自适应过滤实际完整文件大小"
+  },
+  {
+    "path": "assets/14-noise.png",
+    "width": 850,
+    "height": 750,
+    "min_font_px": 36,
+    "role": "噪声原图及实际差值，缺少可利用相关性"
+  },
+  {
+    "path": "originals/photos/earthrise.jpg",
+    "width": 2400,
+    "height": 2400,
+    "author": "NASA/Bill Anders",
+    "license": "Public Domain NASA",
+    "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+    "sha256": "24fd2a4f833534ca6741ed96d03b028ac1d8fda2cd129ded4d208535f541d4da",
+    "role": "1968年12月24日地出照片，保留Commons发布版；用于实际缩放编码实验"
+  }
+]

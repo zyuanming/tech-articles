@@ -33795,6 +33795,216 @@
     "sha256": "d1c1af73453bed079dbc78219dda46663256ff5106cf60eaa90d95048874e8ab"
   },
   {
+    "path": "articles/2027-01-24-png-filters/assets/01-equal-pixels.png",
+    "bytes": 58108,
+    "sha256": "01084f186f30540c3cc6e932f1ce435f8379a218795977b44193ca0978488b8b"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/02-pipeline.png",
+    "bytes": 59772,
+    "sha256": "69ff2f372925d06baf0366b594e25090ddb32e59dd6176c6e9ee5401d4dc8fff"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/03-sub.png",
+    "bytes": 30934,
+    "sha256": "1ae1b55e762026e986b405218780e6e2f9490730d72fc65ad82636fd90714cc1"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/04-reverse.png",
+    "bytes": 43100,
+    "sha256": "fe57a473099cb10f19e62b079b9bbbecf3a97dc53123317dd8d93fc6fc7f9be9"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/05-modulo.png",
+    "bytes": 36249,
+    "sha256": "9c42182e2d9c64b50238d448a91afc0405eaf089104876bf2ee5e9d2469fb3be"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/06-sub-residual.png",
+    "bytes": 76236,
+    "sha256": "89ff0fcc7eef257b08af5443c48e2b500fa38ff4fe99a0278b5a67319b8f8293"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/07-up.png",
+    "bytes": 41710,
+    "sha256": "549d60a5ad136dc33adc0ab1b9fa890df0b9c56e1227d695de5dcb18151c6cba"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/08-paeth.png",
+    "bytes": 37148,
+    "sha256": "c4da85a6ac0aa2d0a1489bd1ba806fdb71cdac218d1e3bff0bd21ef3afc2a5c6"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/09-rgb.png",
+    "bytes": 38709,
+    "sha256": "20a1aa3b14200cfa49f28f534aa7b773472a641fce3d15ef6b62c4f99c1dd6ec"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/10-gradient-sizes.png",
+    "bytes": 52400,
+    "sha256": "2932c77d7bd1121f0ec80bfe6fc2a289a2e527b45d25d1f78839574153e76a8c"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/11-vertical-sizes.png",
+    "bytes": 45216,
+    "sha256": "9743ac38fb14b25a8d60a4073c6d778c597e8d2aa79397d1f422de615ee1e989"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/12-photo-input.png",
+    "bytes": 56756,
+    "sha256": "5285b59e66e701dda602f0adaac330cdd1763a3fc7fb68df82100e2cb7c2d3d5"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/13-photo-sizes.png",
+    "bytes": 54541,
+    "sha256": "b151e3fb39af834d17b4a78509292872456dc175b76eebcb765fbbf77065b69d"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/assets/14-noise.png",
+    "bytes": 390414,
+    "sha256": "017ee8cf5ee1da1ac806932a71bbc96ce8b1def9cd91aa1899c6f01282e147cb"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/experiment.json",
+    "bytes": 11526,
+    "sha256": "7fe2f8af3e08b3352ce9d973a0ac32dacf175b526e3858c09517b1c0dbb24722"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/figure-metadata.json",
+    "bytes": 2884,
+    "sha256": "9faba0107ee985e1e3ad46e23b2730f3b36c3c4da842ba8efb665e11021727e8"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/earthrise-adaptive.png",
+    "bytes": 28498,
+    "sha256": "7015ef445afb7e10f49395bc1ef8e0dc283c62194241952291bb566283318c6d"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/earthrise-average.png",
+    "bytes": 28909,
+    "sha256": "0aedc8e55a24aa3fd2ddd20c9f08eff887ad04f836284141cb2a0d89eb077a29"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/earthrise-none.png",
+    "bytes": 34704,
+    "sha256": "f3953b4f29b2d1009304a985c183a2cd6e39b458cb801de6f21b8917a0abab94"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/earthrise-paeth.png",
+    "bytes": 29841,
+    "sha256": "31efc5df588f0d6abb56ee90deef8c2d48450a0ecea628d293a30eb12b18418c"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/earthrise-sub.png",
+    "bytes": 28885,
+    "sha256": "ca41b12f77274cce014c590f3e6b4c85b162c953a3672ae4447a1a3d11afb0c4"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/earthrise-up.png",
+    "bytes": 31894,
+    "sha256": "adc9a55b4f5dc573f825f8e9e09b24503a9e809044c948fa6f33f09cba8eebf2"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/gradient-adaptive.png",
+    "bytes": 7957,
+    "sha256": "ff3baa4ce2296a48ea56ab0776244e8d0dd99941ad3c762a8ed0337878c76ef0"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/gradient-average.png",
+    "bytes": 7402,
+    "sha256": "0adf448d97999ed61d6c6a7badddaabae23b858fad5e77df24fce505cd955b11"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/gradient-none.png",
+    "bytes": 14148,
+    "sha256": "ff1b72da3a741c663216ccdfc84f0ac893a27c05a95b0a6736d45ee153f1520d"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/gradient-paeth.png",
+    "bytes": 8122,
+    "sha256": "69586d4eb74b3a69f9bdccef2c147f223d6f438ff7feda263503448ebdd9eae5"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/gradient-sub.png",
+    "bytes": 2590,
+    "sha256": "2133b12d2a70606b34f2dbacfd0d7463641d1bd8ce20bf954ea47973716f8e02"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/gradient-up.png",
+    "bytes": 7398,
+    "sha256": "4b2495a749441ca3af8f017610bad5a3918ff1a474fa94ae1eef545bdbd249ba"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/noise-adaptive.png",
+    "bytes": 65880,
+    "sha256": "1a3f59379cfccdeafaca8f155c0686b3f580fabda62677c9509d2261279cec09"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/noise-average.png",
+    "bytes": 65880,
+    "sha256": "7eb1ba645f5c95371909639d9828cb927a07b8a7b31419580ca7fe139bbc6a25"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/noise-none.png",
+    "bytes": 65880,
+    "sha256": "e7d1b42baada104acdf2c19ec8ca651790e85050d7c232cfc7c8fc664021940c"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/noise-paeth.png",
+    "bytes": 65880,
+    "sha256": "cde43ca645cad48e5dfdd1f02ffc64f94a465530ab10502e839dc672efb86c2d"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/noise-sub.png",
+    "bytes": 65880,
+    "sha256": "d5fde330e710368c67fc4cf515293ce72ad49c3880140eee8a96ee6d6ad4d780"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/noise-up.png",
+    "bytes": 65880,
+    "sha256": "fab81a081f7c899cb28f3cdb69a06ef1ad97eeee7c90c3d5bb95a3c1c5776317"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/vertical-adaptive.png",
+    "bytes": 374,
+    "sha256": "a0572cb92ae8ddf8ae3b03a20b8d251dae8a3fb3d94e2d70ff72659b32ea20f4"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/vertical-average.png",
+    "bytes": 627,
+    "sha256": "f0590e735c20d2f6cd151edb5e1ad30cec054cfd331aa5304386563e0a65a80d"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/vertical-none.png",
+    "bytes": 700,
+    "sha256": "03d656b3171da626cd4032958ad1caf2c3d95c5c7b1fe140e2f8d4cc3799a323"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/vertical-paeth.png",
+    "bytes": 369,
+    "sha256": "ec2bfad1d7b052ccc22c8066b2951e6a8e7f7586e231b3502a284aca61d0e9f3"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/vertical-sub.png",
+    "bytes": 834,
+    "sha256": "7f51dc016667602f6a8be2d3597e7cca1a61b71fe1e216fe6a2608cc6df8071c"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/encoded/vertical-up.png",
+    "bytes": 369,
+    "sha256": "680123aaf794ec2b536753c58b4416f1a3506d84b710a77af786a00243a22384"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/originals/photos/earthrise.jpg",
+    "bytes": 311263,
+    "sha256": "24fd2a4f833534ca6741ed96d03b028ac1d8fda2cd129ded4d208535f541d4da"
+  },
+  {
+    "path": "articles/2027-01-24-png-filters/render.py",
+    "bytes": 10530,
+    "sha256": "0dfad2c3dac0d64f90808fce16c9ba0659c28d21684c9ac3339d8ef5e0901fbe"
+  },
+  {
     "path": "articles/2027-01-25-crdt-merge/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
