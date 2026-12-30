@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 600,
+    "role": "同一信号正确结果与丢掉块尾错误输出",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 765,
+    "role": "贯穿示例输入和FIR系数",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 600,
+    "role": "单输入样本缩放平移有限脉冲响应",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 540,
+    "role": "直接卷积手算跨块输出n4",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 450,
+    "role": "原始输入不重叠分成三块",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 645,
+    "role": "每块实际卷积6、6、4项的局部排列",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 525,
+    "role": "真实各块输出全局支持范围与两段相交",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 600,
+    "role": "实际重叠项6+4=10、3+9=12",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 600,
+    "role": "全12项实际OLA与独立直接序列匹配",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 600,
+    "role": "截掉前中块尾部的正确值减错误值",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 630,
+    "role": "线性块尾6和3绕回前两格形成循环卷积",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 600,
+    "role": "错误FFT长度4在分块输出全局的正确值减错误值",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 600,
+    "role": "同长度8的实际输入及滤波器补零示意",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 645,
+    "role": "一次真实复数FFT频率格乘积",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 600,
+    "role": "末块短输入2项与完整4项输出",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "width": 900,
+    "height": 555,
+    "role": "主例分块完成后可输出范围与暂存尾项",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "width": 900,
+    "height": 570,
+    "role": "另一例L2 M5在n4实际三块贡献",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "width": 900,
+    "height": 600,
+    "role": "13组固定随机长度各两种K的实际最大误差",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "width": 900,
+    "height": 600,
+    "role": "4096项与65系数下基于Klog2K的非计时模型",
+    "type": "原创有限离散序列的真实数值实验图",
+    "minimum_font_px": 33
+  }
+]
