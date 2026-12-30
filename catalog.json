@@ -3920,6 +3920,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-25-cubic-resampling-ringing",
+    "title": "放大一张灰度图，为什么边缘会冒出原本没有的亮暗条纹？",
+    "date": "2027-02-25",
+    "path": "articles/2027-02-25-cubic-resampling-ringing/read.md",
+    "public_sha256": "dd63aadb900e598d578a0c7d10ba198ad8af8220ec6921a66b2194a77d553116",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-01-string-search",
     "title": "字符串搜索：KMP 与 Boyer–Moore 怎样跳过不可能的匹配位置？",
     "date": "2027-03-01",

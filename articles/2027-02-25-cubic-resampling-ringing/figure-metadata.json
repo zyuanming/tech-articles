@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 980,
+    "height": 672,
+    "role": "同一个阶跃的实际采样曲线",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/02.png",
+    "width": 980,
+    "height": 560,
+    "role": "源数据与中心坐标",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/03.png",
+    "width": 980,
+    "height": 560,
+    "role": "阶梯输出与取整",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/04.png",
+    "width": 980,
+    "height": 560,
+    "role": "手算四分之一位置",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/05.png",
+    "width": 980,
+    "height": 644,
+    "role": "核的有限支撑与负瓣",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/06.png",
+    "width": 980,
+    "height": 560,
+    "role": "具体位置的四个权重",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/07.png",
+    "width": 980,
+    "height": 560,
+    "role": "计算实际贡献项",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/08.png",
+    "width": 980,
+    "height": 560,
+    "role": "权重和为1的对照",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/09.png",
+    "width": 980,
+    "height": 560,
+    "role": "线性一致性对照",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/10.png",
+    "width": 980,
+    "height": 560,
+    "role": "响应局部亮点",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/11.png",
+    "width": 980,
+    "height": 560,
+    "role": "实际越界值与限幅",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/12.png",
+    "width": 980,
+    "height": 560,
+    "role": "三种核参数实际比较",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/13.png",
+    "width": 840,
+    "height": 700,
+    "role": "二维人工原始样本",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/14.png",
+    "width": 980,
+    "height": 560,
+    "role": "相同图标180×180实际插值结果",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/15.png",
+    "width": 980,
+    "height": 630,
+    "role": "二维差值定位",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  }
+]
