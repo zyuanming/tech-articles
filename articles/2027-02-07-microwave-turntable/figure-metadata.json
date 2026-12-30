@@ -1,0 +1,103 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "金属反射导致同一位置两列波，示意相位"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "以光速和2.45GHz计算波长"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "两时刻驻波节点保持不动"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "sin²电场幅度平方的节点和峰间距"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "介电损耗的概念图"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 740,
+    "min_font_px": 34,
+    "role": "明确假设的二维条纹功率图"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 740,
+    "min_font_px": 34,
+    "role": "相对炉腔坐标的旋转路径"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "720个角样本三条功率轨迹"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 740,
+    "min_font_px": 34,
+    "role": "按半径角平均而非真实炉内温度"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "321个半径的精确离散积分结果"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 640,
+    "min_font_px": 34,
+    "role": "循环网格热扩散的独立边界模型"
+  },
+  {
+    "path": "originals/photos/oven.jpg",
+    "width": 777,
+    "height": 480,
+    "role": "真实微波炉外观"
+  },
+  {
+    "path": "originals/photos/interior.jpg",
+    "width": 3956,
+    "height": 1927,
+    "role": "真实微波炉内腔与转盘"
+  },
+  {
+    "path": "originals/photos/thermal.png",
+    "width": 2546,
+    "height": 2840,
+    "role": "论文实测热像和照片 Figure 8"
+  },
+  {
+    "path": "originals/photos/slices.png",
+    "width": 2197,
+    "height": 5484,
+    "role": "论文样本真实切面照片 Figure 7"
+  }
+]

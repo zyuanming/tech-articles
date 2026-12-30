@@ -35550,6 +35550,96 @@
     "sha256": "9d1b10dea07a0d0f62ff4c4c015879053156586b5b11772d6922d7596148b6e2"
   },
   {
+    "path": "articles/2027-02-07-microwave-turntable/assets/01.png",
+    "bytes": 39205,
+    "sha256": "35660c08c4e2bd24579cee66e74a6dac3c03c25d2011316dee576f01d47e2912"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/02.png",
+    "bytes": 30748,
+    "sha256": "c6a87dd46b9d37e7f4519339d889a1c0c5853d227db381026cdcc76b2c11678e"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/03.png",
+    "bytes": 30758,
+    "sha256": "a922d174feb58c46b2d93ebf3f675eb37b75bde11ce1bed983d2cc74c5fa2db1"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/04.png",
+    "bytes": 32503,
+    "sha256": "579548a84ebcfc9b40625f1516ac4db1081206c41bffdf12ff3ff20b8fe12f51"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/05.png",
+    "bytes": 49022,
+    "sha256": "393b856c25120cc73415303ff08dd35dc929ed7683873f2db5a729eb5e63204a"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/06.png",
+    "bytes": 36528,
+    "sha256": "395bcdaeab519c5336e1607840ac1afd163af33b4fbc7c2e37f1c6472e932e0e"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/07.png",
+    "bytes": 39094,
+    "sha256": "d221935b3795908ea3b75edb79b9c74a772afa7b7b42c21bbc1f3497099e6f1c"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/08.png",
+    "bytes": 34854,
+    "sha256": "d9e10e115f3392f839b72bb9afdca3728785cc3bf3bd9c862009948b13b270da"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/09.png",
+    "bytes": 73807,
+    "sha256": "703ccff937315c6cdc2295469b5dcfac7dbfc9728083c02c9d85df05b388c705"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/10.png",
+    "bytes": 32397,
+    "sha256": "77a924d3d3cab7ba3c05bacf00add7d02d32c6a49525f3370df064ceb27cb48b"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/assets/11.png",
+    "bytes": 39926,
+    "sha256": "e7b3f57b953c70e4696099f7711773341e26790275262a320a4d50fb86526127"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/calculation.json",
+    "bytes": 508,
+    "sha256": "1962ca5d2ff98a432646472ceac233dc26632c875595212e19772298bc5d3158"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/draw.py",
+    "bytes": 6771,
+    "sha256": "10f0961518cc6e53e4b779c80cdb988fd7e652666b2aec29114786cd535d1aef"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/figure-metadata.json",
+    "bytes": 2205,
+    "sha256": "494687976bf990cef498e0f308da13ed88f0cb151ded77f464665128107fa091"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/originals/photos/interior.jpg",
+    "bytes": 2130279,
+    "sha256": "d8e0facf90f633e17ed7b6baad516b020917289220100a8f90d0b1b0c73f2e8f"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/originals/photos/oven.jpg",
+    "bytes": 80862,
+    "sha256": "4dfd6c7d0fb20f1c946cb0ddbcd41fac123c9bca5fc21d3d8d4d663c8441fd7c"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/originals/photos/slices.png",
+    "bytes": 1760107,
+    "sha256": "b9570ff2466b614aac2a639f859dd11a40329bb52dd6a0d440003b3524902d6b"
+  },
+  {
+    "path": "articles/2027-02-07-microwave-turntable/originals/photos/thermal.png",
+    "bytes": 1264726,
+    "sha256": "2edde42d57c8bce2be9a4bb9bcb45d50c133bb75580a537ad2a33b8509f0850a"
+  },
+  {
     "path": "articles/2027-02-08-gaussian-pivoting/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
