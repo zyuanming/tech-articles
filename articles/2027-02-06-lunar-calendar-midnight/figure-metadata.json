@@ -1,0 +1,105 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 580,
+    "min_font_px": 34,
+    "role": "真实历表日期和农历日"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 580,
+    "min_font_px": 34,
+    "role": "整日坐标标注朔在接近午夜"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 600,
+    "min_font_px": 34,
+    "role": "新月方向而非精确共线"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "月球相对太阳方向周期示意"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 620,
+    "min_font_px": 34,
+    "role": "轨道倾斜与交点示意"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 630,
+    "min_font_px": 34,
+    "role": "全食与环食的视大小对照"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 620,
+    "min_font_px": 34,
+    "role": "HKO真实月长和天文间隔不同"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "29日历月与初一的实际计数"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 640,
+    "min_font_px": 34,
+    "role": "两个实际月反例"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 610,
+    "min_font_px": 34,
+    "role": "精确时刻的两个日期边界表示"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 560,
+    "min_font_px": 34,
+    "role": "分钟内按真实比例绘制午夜前精确预测"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 640,
+    "min_font_px": 34,
+    "role": "日期分类和显示舍入的反例"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "秒级边界测试"
+  },
+  {
+    "path": "originals/photos/eclipse-2023.jpg",
+    "width": 1024,
+    "height": 682,
+    "role": "2023年真实环食照片"
+  },
+  {
+    "path": "originals/photos/path.gif",
+    "width": 1121,
+    "height": 1452,
+    "role": "2027年NASA预测地理范围"
+  }
+]

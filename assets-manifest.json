@@ -35460,6 +35460,96 @@
     "sha256": "5006ac71f3e40fea3e7b33bceb4a764b5ebbf82b250a0d64f74c0595fa0268c5"
   },
   {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/01.png",
+    "bytes": 32547,
+    "sha256": "da7796c2eb7b8f0d4f06797a81f49a2f647602e8bd4cbff4ec507534859b3536"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/02.png",
+    "bytes": 28337,
+    "sha256": "fa3b05038633fd78e34d2c9a7cb5683aa797ad37dab7f380c247c58ca069da5e"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/03.png",
+    "bytes": 29021,
+    "sha256": "6541ce7461466463fc33fd4a7eb69fd7c5eb4a5da2b69c9d4024f87f1ef9de78"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/04.png",
+    "bytes": 32224,
+    "sha256": "7b307d971172255ac40a63aac5a87f5d3913ced4603de497254261aa93a08d43"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/05.png",
+    "bytes": 43807,
+    "sha256": "4dd6df209c7c9c6f5dc4afd63ce5d78a6dfa22406ea8d3b42129324a0cb81267"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/06.png",
+    "bytes": 29152,
+    "sha256": "dfc432ef00f5d5dac86df7b18f01805795e918fc246aac4f2717095ed66d164c"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/07.png",
+    "bytes": 37264,
+    "sha256": "4099c7236f3289e8288f37426629b705013605ce821d4aaee6a813f073b5c651"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/08.png",
+    "bytes": 47482,
+    "sha256": "f11f24544f0f8a25154e4553d6debc75aa017e73d2ad067c3376bd2559f5020a"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/09.png",
+    "bytes": 39830,
+    "sha256": "2da803ecddfa52c5cb4bb84f9ecd80c2f7d004833f623aae3d4b4c5d47ade355"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/10.png",
+    "bytes": 31740,
+    "sha256": "684ec1b432bc61e7f51a2d98a308cc69822f1f5681d04d3b5203c3b60b5ea54d"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/11.png",
+    "bytes": 24651,
+    "sha256": "92d0b3fdf2333e7441451195ebcfd79a5c99fcfce82ac6385c850554234d610e"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/12.png",
+    "bytes": 42719,
+    "sha256": "03813c0b2e718ba05e989b5f50f1047cc60df48ed10d4f3a7d85c2b6fa69145b"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/assets/13.png",
+    "bytes": 38554,
+    "sha256": "65c5e61c691c1a7d961dc000c04df307f40dfa3714e4ff58c683b43efe2d0f58"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/calculation.json",
+    "bytes": 192,
+    "sha256": "21570236ff06c5675b8d8e2630f2b5e0cf186d2eab63833259632b7acea920be"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/draw.py",
+    "bytes": 7003,
+    "sha256": "37ef4e55db29fc9bea0c4bd01d659cc84b246fc37a1473fa542e0892f39a33d4"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/figure-metadata.json",
+    "bytes": 2168,
+    "sha256": "db0531614e33f1f54d3a372241ff09ed346301f59022dbd9d19e70a3bbf61052"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/originals/photos/eclipse-2023.jpg",
+    "bytes": 67277,
+    "sha256": "036fc2d9dd3c1d857225455f0872bc975148f850d173ba37ddd40348aef8218e"
+  },
+  {
+    "path": "articles/2027-02-06-lunar-calendar-midnight/originals/photos/path.gif",
+    "bytes": 52147,
+    "sha256": "9d1b10dea07a0d0f62ff4c4c015879053156586b5b11772d6922d7596148b6e2"
+  },
+  {
     "path": "articles/2027-02-08-gaussian-pivoting/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
