@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 765,
+    "role": "搜索建议的真实距离排序及并列候选",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 660,
+    "role": "三个单位编辑操作的三个真实单步示例",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 600,
+    "role": "两条合法编辑路径与最短成本区别",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 555,
+    "role": "D[2,3]只处理pl与pla的前缀",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 705,
+    "role": "初始化首行与首列的距离",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 615,
+    "role": "手算不匹配格D[2,3]的三来源",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 615,
+    "role": "匹配末尾的斜向零成本",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 705,
+    "role": "完整DP表与最终距离",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 630,
+    "role": "重叠子问题D[3,4]被多个递归来源请求",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 645,
+    "role": "真实递归调用数与30个表格状态",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 705,
+    "role": "回溯路径形成具体编辑计划",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 525,
+    "role": "最短回溯对齐并定位插入a",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 630,
+    "role": "独立BFS整串图的部分两层路径",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 645,
+    "role": "31×31有序字符串对与独立BFS校验",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 765,
+    "role": "实际重新计算带权成本导致候选排名变化",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "width": 900,
+    "height": 600,
+    "role": "普通Levenshtein相邻互换代价2而扩展代价1",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "width": 900,
+    "height": 600,
+    "role": "两个汉字逐码点距离1但逐字节距离2",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "width": 900,
+    "height": 630,
+    "role": "组合字符规范化前后真实码点距离",
+    "type": "原创精确整数编辑距离实验图",
+    "minimum_font_px": 33
+  }
+]

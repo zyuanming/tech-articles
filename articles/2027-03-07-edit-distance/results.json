@@ -1,0 +1,282 @@
+{
+  "query": "plne",
+  "target": "plane",
+  "rank": [
+    [
+      "pane",
+      1
+    ],
+    [
+      "pine",
+      1
+    ],
+    [
+      "plane",
+      1
+    ],
+    [
+      "phone",
+      2
+    ],
+    [
+      "plan",
+      2
+    ],
+    [
+      "planet",
+      2
+    ],
+    [
+      "plant",
+      2
+    ],
+    [
+      "apple",
+      3
+    ]
+  ],
+  "weighted_insert_2": [
+    [
+      "pane",
+      1
+    ],
+    [
+      "pine",
+      1
+    ],
+    [
+      "plan",
+      2
+    ],
+    [
+      "plane",
+      2
+    ],
+    [
+      "phone",
+      3
+    ],
+    [
+      "plant",
+      3
+    ],
+    [
+      "apple",
+      4
+    ],
+    [
+      "planet",
+      4
+    ]
+  ],
+  "weighted_direction_example": {
+    "input_to_candidate": 2,
+    "candidate_to_input": 1
+  },
+  "matrix": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      3,
+      2,
+      1,
+      1,
+      1,
+      2
+    ],
+    [
+      4,
+      3,
+      2,
+      2,
+      2,
+      1
+    ]
+  ],
+  "path": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "ops": [
+    [
+      "match",
+      "p",
+      "p"
+    ],
+    [
+      "match",
+      "l",
+      "l"
+    ],
+    [
+      "insert",
+      "",
+      "a"
+    ],
+    [
+      "match",
+      "n",
+      "n"
+    ],
+    [
+      "match",
+      "e",
+      "e"
+    ]
+  ],
+  "hand_cell": {
+    "ij": [
+      2,
+      3
+    ],
+    "up": 3,
+    "left": 1,
+    "diagonal": 2,
+    "value": 1
+  },
+  "matched_cell": {
+    "ij": [
+      3,
+      4
+    ],
+    "up": 3,
+    "left": 2,
+    "diagonal": 1,
+    "value": 1
+  },
+  "naive_recursive_calls": 1021,
+  "dp_cells": 30,
+  "dp_interior_cells": 20,
+  "bfs": {
+    "alphabet": "ab",
+    "max_input_length": 4,
+    "depth_bound": 4,
+    "pairs": 961,
+    "mismatches": 0,
+    "histogram": {
+      "0": 31,
+      "1": 226,
+      "2": 424,
+      "3": 228,
+      "4": 52
+    },
+    "visited_state_sum": 8815,
+    "a_layers": {
+      "0": 1,
+      "1": 5,
+      "2": 8,
+      "3": 16,
+      "4": 32
+    }
+  },
+  "weighted_replace_3_example": {
+    "a": "ab",
+    "b": "ac",
+    "standard": 1,
+    "weighted": 2
+  },
+  "transpose": {
+    "a": "form",
+    "b": "from",
+    "ordinary": 2,
+    "adjacent_swap_distance": 1
+  },
+  "unicode": {
+    "database": "15.0.0",
+    "chinese": {
+      "a": "猫",
+      "b": "狗",
+      "codepoints_a": [
+        "U+732B"
+      ],
+      "codepoints_b": [
+        "U+72D7"
+      ],
+      "bytes_a": [
+        "E7",
+        "8C",
+        "AB"
+      ],
+      "bytes_b": [
+        "E7",
+        "8B",
+        "97"
+      ],
+      "distance_codepoints": 1,
+      "distance_bytes": 2,
+      "distance_nfc": 1
+    },
+    "accent": {
+      "a": "é",
+      "b": "é",
+      "codepoints_a": [
+        "U+00E9"
+      ],
+      "codepoints_b": [
+        "U+0065",
+        "U+0301"
+      ],
+      "bytes_a": [
+        "C3",
+        "A9"
+      ],
+      "bytes_b": [
+        "65",
+        "CC",
+        "81"
+      ],
+      "distance_codepoints": 2,
+      "distance_bytes": 3,
+      "distance_nfc": 0
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  }
+}

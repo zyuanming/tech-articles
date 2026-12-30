@@ -4020,6 +4020,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-07-edit-distance",
+    "title": "把 plane 打成 plne，搜索框怎样找到拼写相近的单词？",
+    "date": "2027-03-07",
+    "path": "articles/2027-03-07-edit-distance/read.md",
+    "public_sha256": "10b4c9ae7c875bdd72e9170c4e5991b0992cd2957861450c393fa028d0f8eb89",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-08-astar-heuristic",
     "title": "A* 有正确的启发函数，也可能探索大量节点",
     "date": "2027-03-08",
