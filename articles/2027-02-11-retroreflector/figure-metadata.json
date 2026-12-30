@@ -1,0 +1,103 @@
+[
+  {
+    "path": "originals/photos/bicycle.jpg",
+    "width": 2048,
+    "height": 1536,
+    "role": "真实自行车闪光灯反光安全装置"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "三类反射方向概念区别"
+  },
+  {
+    "path": "originals/photos/road-marker.jpg",
+    "width": 1944,
+    "height": 2592,
+    "role": "真实道路导向柱上的反射器"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "平镜40度入射反射与法向"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "二维光线首次真实反射"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "二维实际光线第二反射与偏移出口"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "反射变换合成得到2倍镜面夹角，箭头只表示方向"
+  },
+  {
+    "path": "originals/photos/corner-cube.jpg",
+    "width": 1500,
+    "height": 1200,
+    "role": "真实三面金色角反射镜"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "三维光线真实反射向量顺序"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 850,
+    "min_font_px": 34,
+    "role": "实际三维反射交点的等轴投影"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 850,
+    "min_font_px": 34,
+    "role": "三维有限孔径真实未完成第三次反射反例"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "回返光有实际有限角宽，使近旁眼睛能看到"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "假设灯眼距0.7米精确观察角随距离变化"
+  },
+  {
+    "path": "originals/photos/apollo11.jpg",
+    "width": 2349,
+    "height": 2373,
+    "role": "Apollo11真实月面反射器装置"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "地月平均距离实际光速往返时间计算"
+  }
+]

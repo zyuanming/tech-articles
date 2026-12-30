@@ -36050,6 +36050,96 @@
     "sha256": "8e0356694ca604600858d7c141d4eee9ae77f05f17d06f3d51526a4dceec2970"
   },
   {
+    "path": "articles/2027-02-11-retroreflector/assets/02.png",
+    "bytes": 27995,
+    "sha256": "c5eda5e1d7bbb5519e65614d2f89232a17df7c301513cec141b514f3a8402800"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/04.png",
+    "bytes": 26489,
+    "sha256": "304c81b47bfd3af5bafc8945d7aed6a93360e8643ae10b95efb6f5ab1701afcd"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/05.png",
+    "bytes": 38289,
+    "sha256": "377c1108a5ce6f375d0c0f478eeb8bf4990d66cd9a3a1fc3d4e1371e9a188c47"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/06.png",
+    "bytes": 39501,
+    "sha256": "3ac3847a06d1c642c6e92558b1913e5b60634b6f312e9fb6c061b42e6712934d"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/07.png",
+    "bytes": 35511,
+    "sha256": "81a80a17de55e1f4a3492a42c8b1dcf52d8dd756ccfcd25da401ac73297caffa"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/09.png",
+    "bytes": 40445,
+    "sha256": "75abaded82de8255f77e814da4f73f939db63a5fe3d3152a869b8646cb655fa1"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/10.png",
+    "bytes": 53611,
+    "sha256": "dcdea8d555897f8341f286946f7bf3c0c2d8cb2bac66c85d57296a6b7341a569"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/11.png",
+    "bytes": 56583,
+    "sha256": "be81b48ec298c81196a103048e6e342d3e890855bdf0ce2401e60ff4112b3136"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/12.png",
+    "bytes": 34259,
+    "sha256": "4b1c388771a97db46616d44b8b41e7298e90e325049cff2c5eb37b8ce95b015c"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/13.png",
+    "bytes": 36386,
+    "sha256": "056d7dd30fd0fb1bb160f1bc9c557f3154093ab0e0a8d9ed376f80ac00a34339"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/assets/15.png",
+    "bytes": 43343,
+    "sha256": "7002ef7c878e30ae976c8a1317ff08e6b7151e2e7fdb002af32bcc61ee413851"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/calculation.json",
+    "bytes": 1743,
+    "sha256": "e6ea92c50dff6563c39c3f2a0f67172e0abcd980e6fb526038b4e5d4210f7ca8"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/draw.py",
+    "bytes": 9178,
+    "sha256": "b640721253e40494d66de929003cf62c230cb2420bc887a6144289bad8ff11e0"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/figure-metadata.json",
+    "bytes": 2311,
+    "sha256": "b5c858b97e6aaac052acda69c7e867acd783085b67ff18f3a6fff6a71c9ce7c2"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/originals/photos/apollo11.jpg",
+    "bytes": 1494687,
+    "sha256": "6cd24981c6841ec6cfe0589dfe250b811f4cb1098a3f7542f2b9835aecffebf5"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/originals/photos/bicycle.jpg",
+    "bytes": 1405459,
+    "sha256": "01a051a585dc59a8806f886888e3e35831eb980909e4314958f6ad3daaff3ce4"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/originals/photos/corner-cube.jpg",
+    "bytes": 63035,
+    "sha256": "130b972869bbac484a76f2f65f7d277f9b09e8424c8bf1a71ba22ae0c74db0a4"
+  },
+  {
+    "path": "articles/2027-02-11-retroreflector/originals/photos/road-marker.jpg",
+    "bytes": 2168082,
+    "sha256": "8eba6b46ecbceb2f0a1228ff0318abf12abe5c1b7055dd5560e02c80cf309223"
+  },
+  {
     "path": "articles/2027-02-15-linear-probing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

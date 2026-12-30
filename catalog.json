@@ -3760,6 +3760,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-11-retroreflector",
+    "title": "反光片不是灯，为什么车灯一照就特别亮？",
+    "date": "2027-02-11",
+    "path": "articles/2027-02-11-retroreflector/read.md",
+    "public_sha256": "3d457363f89f9fb086b09fe4e225359877f15318927fbab592aa2206007006c0",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-15-linear-probing",
     "title": "哈希表九成满时，为什么查一个不存在的键会格外慢？",
     "date": "2027-02-15",
