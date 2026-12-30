@@ -3980,6 +3980,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-03-go-slice-append-aliasing",
+    "title": "Go 切片追加一个数，为什么另一段切片的第一个数变了？",
+    "date": "2027-03-03",
+    "path": "articles/2027-03-03-go-slice-append-aliasing/read.md",
+    "public_sha256": "c54a29f3e10c8d157e0095536a61b051ff2859eebadff1210c7b6769de330968",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-08-astar-heuristic",
     "title": "A* 有正确的启发函数，也可能探索大量节点",
     "date": "2027-03-08",

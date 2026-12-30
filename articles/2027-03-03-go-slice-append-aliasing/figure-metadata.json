@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 800,
+    "height": 454,
+    "role": "实际 Go 首屏现象：两组右侧结果",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/02.png",
+    "width": 800,
+    "height": 350,
+    "role": "数组赋值值语义与独立存储",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/03.png",
+    "width": 800,
+    "height": 350,
+    "role": "一份底层数组上的两个视图",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/04.png",
+    "width": 800,
+    "height": 450,
+    "role": "以不同起点解释 len 和 cap 的区别",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/05.png",
+    "width": 800,
+    "height": 400,
+    "role": "实际越界 panic 与重新切片",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/06.png",
+    "width": 800,
+    "height": 390,
+    "role": "append 首次写入的位置及旧right起点",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/07.png",
+    "width": 800,
+    "height": 450,
+    "role": "原切片值未更新而返回切片变长",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/08.png",
+    "width": 800,
+    "height": 395,
+    "role": "完整切片表达式容量边界",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/09.png",
+    "width": 800,
+    "height": 460,
+    "role": "容量不足时复制旧前缀并追加",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/10.png",
+    "width": 800,
+    "height": 330,
+    "role": "限容量的共享前缀，append前修改",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/11.png",
+    "width": 800,
+    "height": 540,
+    "role": "前缀修改在复用与分配路径的差异",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/12.png",
+    "width": 800,
+    "height": 495,
+    "role": "实际多值append恰好装满或超出",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/13.png",
+    "width": 800,
+    "height": 360,
+    "role": "make+copy实验与复制数量",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/14.png",
+    "width": 800,
+    "height": 506,
+    "role": "浅复制指针槽和目标地址关系",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  },
+  {
+    "path": "assets/15.png",
+    "width": 800,
+    "height": 550,
+    "role": "函数忽略和接收append结果的两次实测",
+    "type": "原创结构示意及真实运行结果",
+    "minimum_font_px": 28
+  }
+]
