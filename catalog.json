@@ -4130,6 +4130,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-16-circular-hue-interpolation",
+    "title": "两种几乎一样的红色，为什么渐变到一半会变成青色？",
+    "date": "2027-03-16",
+    "path": "articles/2027-03-16-circular-hue-interpolation/read.md",
+    "public_sha256": "20358d1d91cf07b8da0e7a0854264c276a0e4b84882143a08681ad1ff590fc2f",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-22-runge-phenomenon",
     "title": "等距插值点越来越多，为什么高次多项式反而可能在边缘振荡？龙格现象",
     "date": "2027-03-22",

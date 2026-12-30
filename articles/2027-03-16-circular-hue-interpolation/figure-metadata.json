@@ -1,0 +1,147 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 960,
+    "height": 570,
+    "role": "359°与1°普通及环形短弧的实际色条强反差",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/02.png",
+    "width": 960,
+    "height": 510,
+    "role": "HSL端点各自真实8位RGB值",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/03.png",
+    "width": 960,
+    "height": 780,
+    "role": "HSL色相轮真实计算，展示周期六色主方向",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/04.png",
+    "width": 960,
+    "height": 495,
+    "role": "展开359→361后取模，0°就是跨界中点",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/05.png",
+    "width": 960,
+    "height": 765,
+    "role": "放大差异用350→10展示同一端点的两条定向圆弧",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/06.png",
+    "width": 960,
+    "height": 585,
+    "role": "真实数值趋势：359→361短弧与359→1普通长路径",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/07.png",
+    "width": 960,
+    "height": 585,
+    "role": "180°平局选择不同方向产生完全不同渐变",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/08.png",
+    "width": 960,
+    "height": 780,
+    "role": "20到300四种CSS式插值方法的实际色带",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/09.png",
+    "width": 960,
+    "height": 570,
+    "role": "同色端点CSS longer全圈与shorter不移动",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/10.png",
+    "width": 960,
+    "height": 480,
+    "role": "无彩色S0的三种角度产生相同RGB",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/11.png",
+    "width": 960,
+    "height": 570,
+    "role": "灰色端点无固有色相，借用红端点色相避免人为绿黄过渡",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/12.png",
+    "width": 960,
+    "height": 510,
+    "role": "HSL与HSV同数字不同真实RGB，L与V不能互换",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/13.png",
+    "width": 960,
+    "height": 735,
+    "role": "同一红绿端点三种插值模式实际中点RGB8",
+    "type": "原创数学数值色彩图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "originals/photos/rose.jpg",
+    "width": 2160,
+    "height": 3840,
+    "role": "CC0原照片（下载后字节未修改）真实来源",
+    "type": "CC0 1.0 原件",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Flower_rose.jpg"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 960,
+    "height": 705,
+    "role": "CC0原照片局部裁剪及LANCZOS缩小后真实RGB",
+    "type": "CC0照片衍生数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/16.png",
+    "width": 960,
+    "height": 1155,
+    "role": "真实照片普通0至25规则和圆周红色选区对比，白为选中",
+    "type": "CC0照片衍生数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/17.png",
+    "width": 960,
+    "height": 555,
+    "role": "通过S V门限后只展示相对红色±30°范围的直方图，橙区为±25°选择",
+    "type": "CC0照片衍生数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/18.png",
+    "width": 960,
+    "height": 705,
+    "role": "仅循环色相掩膜选中像素加120度，S、V保持，其他RGB字节保持",
+    "type": "CC0照片衍生数值图",
+    "minimum_font_px": 31
+  }
+]

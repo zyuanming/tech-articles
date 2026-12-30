@@ -1,0 +1,154 @@
+{
+  "seed": 20261231,
+  "angular_pairs": 129600,
+  "angular_methods": 4,
+  "conversion_cases_per_space": 2048,
+  "conversion_max_abs_errors": {
+    "hsl": 9.992007221626409e-16,
+    "hsv": 7.771561172376096e-16
+  },
+  "main": {
+    "naive": {
+      "delta": -358,
+      "mid_hue": 180.0,
+      "mid_rgb8": [
+        0,
+        255,
+        255
+      ]
+    },
+    "shorter": {
+      "delta": 2,
+      "mid_hue": 0.0,
+      "mid_rgb8": [
+        255,
+        0,
+        0
+      ]
+    },
+    "longer": {
+      "delta": -358,
+      "mid_hue": 180.0,
+      "mid_rgb8": [
+        0,
+        255,
+        255
+      ]
+    },
+    "increasing": {
+      "delta": 2,
+      "mid_hue": 0.0,
+      "mid_rgb8": [
+        255,
+        0,
+        0
+      ]
+    },
+    "decreasing": {
+      "delta": -358,
+      "mid_hue": 180.0,
+      "mid_rgb8": [
+        0,
+        255,
+        255
+      ]
+    }
+  },
+  "endpoints_rgb8": [
+    [
+      255,
+      0,
+      4
+    ],
+    [
+      255,
+      4,
+      0
+    ]
+  ],
+  "space_samples": {
+    "hsl": [
+      235,
+      153,
+      71
+    ],
+    "hsv": [
+      153,
+      92,
+      31
+    ]
+  },
+  "blend_red_green_midpoints": {
+    "encoded": [
+      128,
+      128,
+      0
+    ],
+    "linear": [
+      188,
+      188,
+      0
+    ],
+    "hsl": [
+      255,
+      255,
+      0
+    ]
+  },
+  "ties": {
+    "0_to_180": {
+      "naive": 180,
+      "shorter": 180,
+      "longer": 180,
+      "increasing": 180,
+      "decreasing": -180
+    },
+    "180_to_0": {
+      "naive": -180,
+      "shorter": -180,
+      "longer": -180,
+      "increasing": 180,
+      "decreasing": -180
+    },
+    "equal_30": {
+      "naive": 0,
+      "shorter": 0,
+      "longer": 360,
+      "increasing": 0,
+      "decreasing": 0
+    }
+  },
+  "photo": {
+    "sha1": "25ec2ff168d1bb4bcd3ff8402466a18c70d3fb54",
+    "sha256": "8f03752a7347c01d36cc965f59206f27e3283010d894ee1573c6750401118c21",
+    "size": [
+      2160,
+      3840
+    ],
+    "icc_profile_present": false,
+    "crop_xyxy": [
+      1000,
+      1050,
+      1900,
+      1680
+    ],
+    "resize": [
+      360,
+      252
+    ],
+    "s_at_least": 0.35,
+    "v_at_least": 0.12,
+    "hue_distance_at_most": 25,
+    "ordinary_selected": 812,
+    "circular_selected": 21412,
+    "upper_side_added": 20600,
+    "unchanged_outside": 69308,
+    "hue_shift": 120,
+    "input_rgb_sha256": "69b33cf598dda86443e4d2adb40e27d2ac80d0c5792793d9342f3ef067f1912e",
+    "recolor_rgb_sha256": "a4dc6aecbc84fb99d771d8f2a80d0ad88a3230918fde7c9ef9d8d7cc5e91eaab"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  }
+}

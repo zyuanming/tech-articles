@@ -39635,6 +39635,111 @@
     "sha256": "7b231fd43b48c0bc8b3b5f89bfe94c0cba7428701844f1f89e49dd4b53dd8b29"
   },
   {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/01.png",
+    "bytes": 50688,
+    "sha256": "2a8fc32a60d7e072f9b7e789e3f481c1a21432dab065f03f053163df01f59281"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/02.png",
+    "bytes": 22070,
+    "sha256": "a2865b895779c4dc75c9752a8a1bee6d3bb6cddb94294a904ccb2def526044fd"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/03.png",
+    "bytes": 71084,
+    "sha256": "46c7cffe0f207eac1d46bc40ab0a3ab9bba2684d56ecaea057ef5b7dd79734d2"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/04.png",
+    "bytes": 48704,
+    "sha256": "80a861cdab2643f020e9752d9244405aa264da2c7e912b384c0308c88e720435"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/05.png",
+    "bytes": 60369,
+    "sha256": "d68cd1c5fa17f5ad555d6b73cb5d06b789ef301f361c1d293124e052ee2c8f6d"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/06.png",
+    "bytes": 74876,
+    "sha256": "93920a53045bdf8478e78633504dc46fc27f8c54f5a0cf4a5fe00c08febbb1aa"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/07.png",
+    "bytes": 35345,
+    "sha256": "13131d9d1dcec6fa37c0ab5951ddabca946a9eb6bc96fd51928ac961493aa8af"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/08.png",
+    "bytes": 44745,
+    "sha256": "84223dcc5e9758790c3e172e8f6c60c43ab09f487a0b76632080f17c43e1c55e"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/09.png",
+    "bytes": 35205,
+    "sha256": "6522b1d57f3d558e8ae67823d8907048f32359961b35a3c66d695847341900fa"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/10.png",
+    "bytes": 34518,
+    "sha256": "d8abac8bc25a373f38a443f3c1da4024ad49dec0c88723dc2985dabeed88260a"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/11.png",
+    "bytes": 40759,
+    "sha256": "0e53408e0647715616f204c2dd81ef7a1fcaa1068f8a76cbd8ea665abad7b8c9"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/12.png",
+    "bytes": 25230,
+    "sha256": "686a9eb71b6f17654ba7328618719cc7d7a731b4dd9d1d66f22e7c44559ef9d2"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/13.png",
+    "bytes": 61432,
+    "sha256": "a345a1d25373fbe0a2aaef37b90de877b40f5d760db4e20d5287ddb6e72dd41d"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/15.png",
+    "bytes": 572154,
+    "sha256": "9dbf1124c7c0dbd1b6c0d8f720b0e97c979dc132431ac1acd53691ebffea06c9"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/16.png",
+    "bytes": 37505,
+    "sha256": "26d2064123642c1edbf5493372e1dfdabcb548608d71488b265c917a0ae36d46"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/17.png",
+    "bytes": 57076,
+    "sha256": "6a2870f63d6acd3771fbf2d435e2a726ff1b5fb6392ce1405aad70f7ee765af4"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/assets/18.png",
+    "bytes": 589518,
+    "sha256": "7240af930bb8e1592a3a4734c5191f3d46673d326e9936d66c16f32b0da2a11e"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/experiment.py",
+    "bytes": 15203,
+    "sha256": "79d565729caf777643ae52e5949ee049ae401d80ee0e00111d5ee835cdb9c604"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/figure-metadata.json",
+    "bytes": 3973,
+    "sha256": "f3dfd612f41d3e556d257179d6ea4aa071032e737f68be16c00f7b0699b3acd9"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/originals/photos/rose.jpg",
+    "bytes": 1211499,
+    "sha256": "8f03752a7347c01d36cc965f59206f27e3283010d894ee1573c6750401118c21"
+  },
+  {
+    "path": "articles/2027-03-16-circular-hue-interpolation/results.json",
+    "bytes": 2571,
+    "sha256": "1cac4bcba70f1bde040a9732b553b6c774a03ae38fef6efa533dfbe7f69ba313"
+  },
+  {
     "path": "articles/2027-03-22-runge-phenomenon/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
