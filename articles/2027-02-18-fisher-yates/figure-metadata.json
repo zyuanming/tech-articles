@@ -1,0 +1,107 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "逐条穷举27条路径得到6种排列的频数"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 740,
+    "min_font_px": 34,
+    "role": "三次交换真实示例"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "第一步交换三种实际状态"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 790,
+    "min_font_px": 34,
+    "role": "27路径矩阵显示所有终点"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 790,
+    "min_font_px": 34,
+    "role": "同一个排列的五条随机决策序列"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 730,
+    "min_font_px": 34,
+    "role": "4张牌完整256条路径频数分布"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 740,
+    "min_font_px": 34,
+    "role": "4张牌Fisher-Yates一步步收缩"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 790,
+    "min_font_px": 34,
+    "role": "两级分支穷举六种排列"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "Fisher-Yates六种排列各出现一次"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 630,
+    "min_font_px": 34,
+    "role": "固定末位构造唯一选择序列"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "3到6张牌完整穷举验证"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际随机抽样错误算法六排列频数"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际随机抽样正确算法六排列频数"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "整数模3偏差与拒绝采样"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "六张牌中间状态的不变式与空间开销"
+  }
+]

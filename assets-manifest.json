@@ -36780,6 +36780,96 @@
     "sha256": "ab7ecc638501e010330db60f2822d02c182cbfd4f2a32c164d0438df36b54017"
   },
   {
+    "path": "articles/2027-02-18-fisher-yates/assets/01.png",
+    "bytes": 35710,
+    "sha256": "c03cb33e7d8be8c4e41e6ca4f04bda16cdd716e9082a07c7f3769b5103e31d02"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/02.png",
+    "bytes": 46271,
+    "sha256": "fee4c1e2fa88370184d7b1b99e528d748e29ef0bb6ebae6311bd75c3faaef705"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/03.png",
+    "bytes": 33994,
+    "sha256": "1c1921d661d19806fb4559b3d0549aaee6bbcf135faecd4ed60df5c684c032d5"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/04.png",
+    "bytes": 74524,
+    "sha256": "0da269d211ef4748dddebf2903481dbd3141ce6e8635c0729692beb0b405c92f"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/05.png",
+    "bytes": 46942,
+    "sha256": "6e951c02eb1dbef5dfe43f153c97eb4174fcc6d4cfe4164aeb277a4c778e61a7"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/06.png",
+    "bytes": 41783,
+    "sha256": "71d70cf72e05e2814e8598d9065065c2b11431a6b1d0253fbfd2cea90f26017d"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/07.png",
+    "bytes": 54501,
+    "sha256": "699e617a1b30458c0d536f3ba6205ce86b5cc4ceee4c2ad82b1d8259e0ad3452"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/08.png",
+    "bytes": 48100,
+    "sha256": "d6f732b08cdf3d177c85a8ce486f3bcd4dc6756b0d7dbae9cdc20b4795386812"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/09.png",
+    "bytes": 31423,
+    "sha256": "3a7d2eaa56304809434c1fcfae59b1b7d4aa3ceea7c9de0d322210b50eca5f70"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/10.png",
+    "bytes": 37520,
+    "sha256": "eb8dbb75f9abeade3a8466653c50eb82c6d045f4a3e5eaabf8cadcf72cb023e9"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/11.png",
+    "bytes": 65211,
+    "sha256": "f6382d10c757d8edb83604bde6df64aa887f46bf316f8d58707b7a14e2b5dee1"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/12.png",
+    "bytes": 47952,
+    "sha256": "b733112b4d02c9aac9c79545c4a69f6d37ae07f345e813dbd3c86244614dea89"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/13.png",
+    "bytes": 44991,
+    "sha256": "1f25179e4d58c528e7253b2bba89b879a46ff875c4a7cba672f658c662da9f3f"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/14.png",
+    "bytes": 58028,
+    "sha256": "b672b95724419d45a803041df30a4696c4808d8bf534aa30edde4b4b8063c7ff"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/assets/15.png",
+    "bytes": 45420,
+    "sha256": "ddc77f2f744cc9a55516c6651421a2792a27dc5213818aed5c6168dd33a8ba53"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/calculation.json",
+    "bytes": 34044,
+    "sha256": "e069c2bd53befce29201c4f41c5b15a0ee7cbf092c14144678f47470e131b0c1"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/draw.py",
+    "bytes": 7183,
+    "sha256": "b2f9fbc623f7881737a5a38d478e37edc1470e7d6569d97c00f8cb8df91c99f0"
+  },
+  {
+    "path": "articles/2027-02-18-fisher-yates/figure-metadata.json",
+    "bytes": 2251,
+    "sha256": "4a41132553fe2e4375dd0335bef5670c9c0b7e2f60deff98fce2fa38ffd52643"
+  },
+  {
     "path": "articles/2027-02-22-fixed-timestep/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

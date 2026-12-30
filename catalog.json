@@ -3840,6 +3840,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-18-fisher-yates",
+    "title": "洗牌时每次都从整副牌里随机选一张来交换，为什么还不公平？",
+    "date": "2027-02-18",
+    "path": "articles/2027-02-18-fisher-yates/read.md",
+    "public_sha256": "488c11f939c46f6cdc37fb041636a80a5cd809fe93a7112371432c89ef81a493",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-22-fixed-timestep",
     "title": "为什么同一次游戏跳跃会受屏幕刷新率影响？固定时间步长的作用",
     "date": "2027-02-22",
