@@ -38375,6 +38375,106 @@
     "sha256": "254ae5d2e4a96791e69418a15361aa688de9078071f280dbedc96bc3560cfe85"
   },
   {
+    "path": "articles/2027-03-06-floppy-mfm/assets/01.png",
+    "bytes": 40293,
+    "sha256": "5fbdb32af540690e38bbd2ea972c5e2380505a4a6014be635ba3dc964b933ecc"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/05.png",
+    "bytes": 65834,
+    "sha256": "8b60dd080914385d5be9cd263e420ad39b66086695dd2c017561b531ea0638c5"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/06.png",
+    "bytes": 38226,
+    "sha256": "e3e530e98cac2601e4d7d30afe88349a550129e4cc8b7be1f613b30a1c1f859b"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/07.png",
+    "bytes": 35919,
+    "sha256": "e99485cddf92a154c01e5e89b160763f148ba768e2e6b90f9b613fc70726a4f4"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/08.png",
+    "bytes": 24399,
+    "sha256": "21f5fee2fd5ea9c1fc23b4cbcaf4ccbe23a54d5f611029fbd2cde47af544e776"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/09.png",
+    "bytes": 25315,
+    "sha256": "f8cd51e8f8dff4547425c2a21c4e041bb88b304c069068252550362f893f8cb8"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/10.png",
+    "bytes": 31758,
+    "sha256": "8b8352f10c06da12df5d414241690dbd190fe6df4b181fa50cfac6228f2d0ca6"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/11.png",
+    "bytes": 32986,
+    "sha256": "5a61dadc01462b8579b014f7ab3560ca2958e8347c02e8e06a832c81eba3bc84"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/12.png",
+    "bytes": 44600,
+    "sha256": "9a74532470fae927c79189b1d00464df5d1ed1c08849d5d2797e41fe75bb761b"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/13.png",
+    "bytes": 28181,
+    "sha256": "dffcb0d7566230efa8947d35f32b97c8b067bfa89de7ae27f383562d5e030c77"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/14.png",
+    "bytes": 55057,
+    "sha256": "b02ab6386f196bd4488a2eb380f486b2d8b5a34778232debc6cfdfe68dddd369"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/15.png",
+    "bytes": 35712,
+    "sha256": "45267af06c49ad131ebe1034844883ce8ccbcd034fb5b9f848629cb2a1e4b778"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/16.png",
+    "bytes": 49770,
+    "sha256": "fedf7b2ec17d7c28af5591f51777c64b1044ff1e33dfbf641a2f60ba612baf53"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/assets/17.png",
+    "bytes": 36361,
+    "sha256": "70a399461b416f79f9d931339538843161caed934cac00fb74559937451b0f44"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/experiment.py",
+    "bytes": 12393,
+    "sha256": "34c7791e094e15afa96911560e097353090711200b175bab746e0120d33570be"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/figure-metadata.json",
+    "bytes": 3457,
+    "sha256": "e57b2df9d80eeb5bb0dfa18755a09b34039bd0dbfa64a900911d9655fcb3ba6d"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/originals/photos/01-floppy.jpg",
+    "bytes": 540273,
+    "sha256": "c658ac07bc74cfaf9687b33118161572b31859817b59b4a7f11d21dc065e1a74"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/originals/photos/02-magnetic-disk.jpg",
+    "bytes": 344345,
+    "sha256": "ac73ea6ee826689307924ca100c20cd88297d31f17131f10f91db776aa10ec84"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/originals/photos/03-head.jpg",
+    "bytes": 258287,
+    "sha256": "18c9bc10686017f1d6c126f3e347ad1352ca9ea2069127a2f5207176359f9947"
+  },
+  {
+    "path": "articles/2027-03-06-floppy-mfm/results.json",
+    "bytes": 2975,
+    "sha256": "9f86758de00f5d3e689f722a82db719c36647e76a1b5064ccb7948c32a850d5b"
+  },
+  {
     "path": "articles/2027-03-08-astar-heuristic/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

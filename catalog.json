@@ -4010,6 +4010,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-06-floppy-mfm",
+    "title": "软盘上连续的 0，为什么还要不断改变磁化方向？",
+    "date": "2027-03-06",
+    "path": "articles/2027-03-06-floppy-mfm/read.md",
+    "public_sha256": "04973dec7beed36501676bae29ad0d5a9c8db73b02194de196657ae1305cd5e3",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-08-astar-heuristic",
     "title": "A* 有正确的启发函数，也可能探索大量节点",
     "date": "2027-03-08",

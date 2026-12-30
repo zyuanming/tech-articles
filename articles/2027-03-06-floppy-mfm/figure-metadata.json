@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 675,
+    "role": "连续八个零的无转变与MFM有转变对比",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "originals/photos/01-floppy.jpg",
+    "width": 1052,
+    "height": 1104,
+    "role": "3.5英寸软盘正面实物扫描",
+    "type": "真实原站JPEG字节未改",
+    "minimum_font_px": 0
+  },
+  {
+    "path": "originals/photos/02-magnetic-disk.jpg",
+    "width": 732,
+    "height": 679,
+    "role": "软盘内部柔性磁性盘片实拍",
+    "type": "真实原站JPEG字节未改",
+    "minimum_font_px": 0
+  },
+  {
+    "path": "originals/photos/03-head.jpg",
+    "width": 1600,
+    "height": 1200,
+    "role": "TEAC软驱读写磁头实拍",
+    "type": "真实原站JPEG字节未改",
+    "minimum_font_px": 0
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 705,
+    "role": "理想磁化翻转与简化感应脉冲模型，极性无关数据值",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 510,
+    "role": "不插时钟的数据长零串导致22半格无新转变",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 495,
+    "role": "C边界和D中心位置的网格定义",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 555,
+    "role": "同数据FM的时钟与数据转变13次",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 555,
+    "role": "MFM前位与当前位的完整真值表",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 555,
+    "role": "同位格MFM，5个D及1个C转变",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 555,
+    "role": "主例全部间隔2/3/3/4/2",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 600,
+    "role": "固定最短翻转2μs，FM/MFM同8位分别32/16μs",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 600,
+    "role": "已知位格原点抽出数据中心，恢复11001011",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 570,
+    "role": "枚举12位×两种前置数据位的间隔分布",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 705,
+    "role": "相同间隔脉冲在未知网格相位下不能唯一确定0/1",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "width": 900,
+    "height": 570,
+    "role": "理想恒定速度偏差，恢复格距后纠正",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "width": 900,
+    "height": 720,
+    "role": "A1同步标记刻意缺一个正常clock转变",
+    "type": "原创数值模型图",
+    "minimum_font_px": 33
+  }
+]
