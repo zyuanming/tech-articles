@@ -38180,6 +38180,101 @@
     "sha256": "beccb7ccd52515e33e982cb7455fa6c4b85402723cd4e625b0cd064db6205c07"
   },
   {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/01.png",
+    "bytes": 56585,
+    "sha256": "20e64b971a2438857e3cd7a7e82b00c609b6fa7e598fc17fc97af30b63fe2fda"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/02.png",
+    "bytes": 60448,
+    "sha256": "fccc4238bf4d42974629cf7a1e8e468952aaee3657324035c0ea8cc8ab06ae7b"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/03.png",
+    "bytes": 105348,
+    "sha256": "7e3ad12d3968eefa92be9f60f4efb4e6c5e3c4ebd1c95b87bfbe019fd6960a12"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/04.png",
+    "bytes": 34961,
+    "sha256": "20229c8060505668438ef874da6424ea435aed02969f0ae53dce5ef32102466e"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/05.png",
+    "bytes": 28555,
+    "sha256": "ca3890dfb3df7dfa28888830ec5bf1fabf4f7bd2cf32d591cc77b4861d1b7ec9"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/06.png",
+    "bytes": 74009,
+    "sha256": "e2330c6f5e331e5c3b4679de4148eac508bcfb406ba0704246a517ff9d56bfcc"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/07.png",
+    "bytes": 68375,
+    "sha256": "9528321c72d69248e490d93f251ba2cfb6995aa23e0775ade8c40ad22a939b23"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/08.png",
+    "bytes": 62377,
+    "sha256": "e631ef1b2feadd3c40b39c8790c807c998044e20ec2daf35970d506f2d0803a4"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/09.png",
+    "bytes": 103879,
+    "sha256": "58ca8beb407cb69ee9477a03bd196491ce159ce43ffafe33221f9fada6f435da"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/10.png",
+    "bytes": 77174,
+    "sha256": "8f7f112e75fdefce2d540cb16a164b86b8c6c81d0c8d1539058d3eabeb130043"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/11.png",
+    "bytes": 94909,
+    "sha256": "cbeb096efb028665f1db1c804c573254e42b2fd5809a87295d56918659467e6f"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/12.png",
+    "bytes": 48934,
+    "sha256": "c0df9534ce4a5f7bbc1d3230102719f9c3b357f9168c7e7b0e06e12ab48c1338"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/13.png",
+    "bytes": 87955,
+    "sha256": "464f8a9522fdd4065e85b49d04c7dd76301a15c04b0de5c033e8d2f8f68e54d0"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/14.png",
+    "bytes": 67708,
+    "sha256": "ea8e849d65abe3b2c80b566f6e4ce1ad7bf6ab5de472a4e42950fb7f90e5519a"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/15.png",
+    "bytes": 78141,
+    "sha256": "ebff8697f665b9574b463093046f3f795c8a4051a33f2d6344a3c68dc4a4570a"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/assets/16.png",
+    "bytes": 66741,
+    "sha256": "6624105e9def0124dd43d7908d27ea8509c238d5ab6a67313e9e75b1b58ae071"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/experiment.py",
+    "bytes": 11828,
+    "sha256": "00aa62c35297379b223c89dd12fef40286d8753d854542e4c091d258422360bb"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/figure-metadata.json",
+    "bytes": 3412,
+    "sha256": "70edcebec67a834379b49ede4a815604281a566c7c5eedbddfaf94e47ec6ac5c"
+  },
+  {
+    "path": "articles/2027-03-04-fft-spectral-leakage/results.json",
+    "bytes": 2109,
+    "sha256": "641e7272f89451e5fa99167c13a8eb94b7525682d43641403dec409a83ab6ce8"
+  },
+  {
     "path": "articles/2027-03-08-astar-heuristic/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

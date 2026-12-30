@@ -1,0 +1,130 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 945,
+    "role": "相同纯频率两种长度的真实离散频谱",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 615,
+    "role": "相同时间序列末尾四个附加样本",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 900,
+    "role": "DFT周期延拓的端点对齐与不对齐",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 525,
+    "role": "网格间距改变且真实频率落在两格之间",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 720,
+    "role": "正频复指数分支同向累加与旋转累加",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 615,
+    "role": "真正实余弦的复DFT逐样本累加",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 615,
+    "role": "矩形窗独立频率响应的主瓣和旁瓣",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 615,
+    "role": "矩形与周期Hann窗的逐样本权重",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 615,
+    "role": "同一132点信号的时域包络变化",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 615,
+    "role": "同一输入的两窗实际频谱及原FFT采样点",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 615,
+    "role": "窗口响应dB：主瓣宽度与远旁瓣的权衡",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 615,
+    "role": "补零增加FFT输入长度但非观察数据",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 615,
+    "role": "补零与原FFT频率格点逐点重合",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 615,
+    "role": "132个观测样本的两个近频信号即使密集补零仍混合",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 615,
+    "role": "相同双频信号长记录的可分辨峰",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "width": 900,
+    "height": 615,
+    "role": "单峰估计网格误差改善不是双峰分辨率",
+    "type": "原创 NumPy 合成数值实验图",
+    "minimum_font_px": 33
+  }
+]

@@ -3990,6 +3990,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-04-fft-spectral-leakage",
+    "title": "同一个纯正弦，为什么多截取四个采样点，FFT 就冒出了许多频率？",
+    "date": "2027-03-04",
+    "path": "articles/2027-03-04-fft-spectral-leakage/read.md",
+    "public_sha256": "a901d60af6462870af0f35520bdb5535b54846da692c88f85913e88c8b0c9071",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-08-astar-heuristic",
     "title": "A* 有正确的启发函数，也可能探索大量节点",
     "date": "2027-03-08",
