@@ -38275,6 +38275,106 @@
     "sha256": "641e7272f89451e5fa99167c13a8eb94b7525682d43641403dec409a83ab6ce8"
   },
   {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/01.png",
+    "bytes": 36802,
+    "sha256": "a447e3608e03f7a9692d34696887740dc5a600f69f64a0d5cef064b953f3dc63"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/02.png",
+    "bytes": 31415,
+    "sha256": "3c2495a0bf8454ff596d6345c3046b394df3338bb2bffacd781715b6bed72e0d"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/03.png",
+    "bytes": 28637,
+    "sha256": "2ae1afcce25303e1b5b027c527191aa65a5a62c682700454a414670bba5dbd76"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/04.png",
+    "bytes": 36069,
+    "sha256": "3defab2f001a67906a05ae2510fe0c1895ab18f7749e95d615e58a3bfd65e2ee"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/05.png",
+    "bytes": 39834,
+    "sha256": "a7f99e450f57dce8e1440c5427d0e563cc1860b0177c4077cf940e8adeca9dcf"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/06.png",
+    "bytes": 34602,
+    "sha256": "893daa965142785c3e0d3192d4c2ab78d82ba489673b5ed5956069b85bac8f12"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/07.png",
+    "bytes": 34138,
+    "sha256": "e8c8cd1312b084b68855e795cc18dcd33e0ddb6720e752a9301cd00f905483a4"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/08.png",
+    "bytes": 32153,
+    "sha256": "31aec5d7ddbf52ddc17c8892535972aa9cd38fd439b88fe4c0c22b9df89ab9d0"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/09.png",
+    "bytes": 26824,
+    "sha256": "e9907efa30a0daeafa58ed20ed40167c7b29cbccd0b1353f7db84660ce7eef97"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/10.png",
+    "bytes": 32668,
+    "sha256": "5b6c76e67f92897183da409659017eea69d6bf1d74fbc575cbd2c68ffdaa701d"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/11.png",
+    "bytes": 35841,
+    "sha256": "303a28508968bf579ef21df90125c3b0c011b7f83da0d370cb106e84570298f1"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/12.png",
+    "bytes": 30115,
+    "sha256": "b8bd2d970b25e97aafd6dfacd95a92a8be38e9533508e84ccead6b184a1530b8"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/13.png",
+    "bytes": 35190,
+    "sha256": "e5bbb8e1914559d9240664e09749b1ecf573a95992416d6224073d9384259053"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/14.png",
+    "bytes": 33641,
+    "sha256": "9fa129c05b1d2e042bace60351e8a8fd35f014dcb66037025c96417e49b0dfe9"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/15.png",
+    "bytes": 31854,
+    "sha256": "2d2e00db0ecc400ca0a58fe7f286f1dba00c03d8724e8abada0320b37539d007"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/16.png",
+    "bytes": 49152,
+    "sha256": "691cdf0aa4e6aaba368827ae069ab4ab26d1aa87807dbdabac7bb48dd1788fee"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/assets/17.png",
+    "bytes": 35730,
+    "sha256": "f5853e6bec569d11071bd5c1560e70230e9afc7d2bed5fbc39a46b94bd8216ae"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/experiment.py",
+    "bytes": 12862,
+    "sha256": "ae774d0ea4240eec98a17098cf0fafb42961c13ce272395098f83c112a0075ad"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/figure-metadata.json",
+    "bytes": 3747,
+    "sha256": "10eb60f09994c36ed6f8b354b58e97d808432d1aabb1419a0f9be59041ae7ebc"
+  },
+  {
+    "path": "articles/2027-03-05-separating-axis-theorem/results.json",
+    "bytes": 5663,
+    "sha256": "254ae5d2e4a96791e69418a15361aa688de9078071f280dbedc96bc3560cfe85"
+  },
+  {
     "path": "articles/2027-03-08-astar-heuristic/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

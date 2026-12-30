@@ -4000,6 +4000,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-05-separating-axis-theorem",
+    "title": "两个凸多边形有没有碰撞，为什么只检查它们每条边的垂直方向就够了？",
+    "date": "2027-03-05",
+    "path": "articles/2027-03-05-separating-axis-theorem/read.md",
+    "public_sha256": "a9b35090fb5f11aea134bd26587dea0482f84f46eba00e97fff7c2b9fc656897",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-08-astar-heuristic",
     "title": "A* 有正确的启发函数，也可能探索大量节点",
     "date": "2027-03-08",

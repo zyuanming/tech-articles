@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 690,
+    "role": "真实几何间隙和一条分隔线",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 690,
+    "role": "外接矩形重叠的假阳性",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 555,
+    "role": "x和y方向投影区间都重叠",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 690,
+    "role": "真正几何投影落点与轴方向",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 690,
+    "role": "从三角形边向量得到垂直候选方向",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "role": "各顶点的真实点积构造区间",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 510,
+    "role": "斜轴投影区间[0,4]与[5,8]严格分离",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 690,
+    "role": "两个多边形各条边的法线，包含重复平行方向",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 555,
+    "role": "平移三角形的分离、接触、穿入三状态",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 690,
+    "role": "从两对顶点手算差向量",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 690,
+    "role": "Minkowski差凸包及原点不在其中",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 690,
+    "role": "支撑点减去支撑边得到差集暴露边",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 690,
+    "role": "独立线段交叉法必须额外检查包含",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 690,
+    "role": "凹U形与缺口内独立方块，轴测试不适用",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 690,
+    "role": "凹多边形分解并逐块SAT",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "width": 900,
+    "height": 690,
+    "role": "固定种子随机案例，与线段相交+绕数独立oracle对比",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "width": 900,
+    "height": 525,
+    "role": "轴长度缩放不改变分离布尔判定",
+    "type": "原创精确坐标几何模型及计算结果",
+    "minimum_font_px": 33
+  }
+]
