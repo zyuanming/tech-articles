@@ -1,0 +1,105 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "两个材料同初始温度的实验假设"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "接触温差推动传热方向"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 720,
+    "min_font_px": 34,
+    "role": "钢木近表层升温幅度与热传播深度定性比较"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 740,
+    "min_font_px": 34,
+    "role": "皮肤与钢及木材模型热物性输入"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "热感受率模型实际值三材料比较"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "界面温度钢木对比及中点参照"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 745,
+    "min_font_px": 34,
+    "role": "0.1秒计算温度剖面"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 745,
+    "min_font_px": 34,
+    "role": "1秒计算温度剖面"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 760,
+    "min_font_px": 34,
+    "role": "理想模型热流密度随时间衰减"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 760,
+    "min_font_px": 34,
+    "role": "理想模型每平方厘米累计热量"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 670,
+    "min_font_px": 34,
+    "role": "一秒相同面积的真实累计热量对比"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "相同初温的零热流反例"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 700,
+    "min_font_px": 34,
+    "role": "40°C物体与32°C手指初温的反向界面温度"
+  },
+  {
+    "path": "originals/photos/steel.jpg",
+    "width": 2448,
+    "height": 3264,
+    "role": "真实不锈钢汤匙"
+  },
+  {
+    "path": "originals/photos/wood.jpg",
+    "width": 2448,
+    "height": 3264,
+    "role": "真实木匙"
+  }
+]

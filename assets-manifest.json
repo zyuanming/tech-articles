@@ -37245,6 +37245,96 @@
     "sha256": "229ea1075d6b93eb4d594db026f6a47fb9b87f42614e85892fac6ad289135ca4"
   },
   {
+    "path": "articles/2027-02-22-thermal-touch/assets/01.png",
+    "bytes": 33046,
+    "sha256": "caa091e777d47c35a3b9f78f96d69c3ad1aa4aceca58a91ac118f5b23a5fbc7f"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/02.png",
+    "bytes": 46187,
+    "sha256": "60bfe300e70d053bcb75b40245ce2be8b01f545c91c42262d9fc9b95bdf904ed"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/03.png",
+    "bytes": 43342,
+    "sha256": "67e2d18b6c07e84c7f2b0ff64feb6af90059de7e4c0ab917bb4d4a5cb0c89be4"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/04.png",
+    "bytes": 62301,
+    "sha256": "50433b0f8a425784c2a6987a13b8774a8231e86bf32da649c2fa022c026f9783"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/05.png",
+    "bytes": 40878,
+    "sha256": "ba5bff36403ac6953bee808afca6ec91e80f721970da08ea02b983adec86b43f"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/06.png",
+    "bytes": 43220,
+    "sha256": "656d244b95f11fdc82660a9da961c958dfa7d2e60c649b22bd5d33961784e8fc"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/07.png",
+    "bytes": 49644,
+    "sha256": "fdaf0b7ff48144678bb3d04f8a8980d6b5546c7848f6fb0cc6abd62823a9c30e"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/08.png",
+    "bytes": 49513,
+    "sha256": "1e75c02af21ae2bfaac29e448e6a45d1f4a24269648cc0180ecce42a4b6ba9e2"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/09.png",
+    "bytes": 44705,
+    "sha256": "e6f41a427632819937bae472060db7c2eedf8519d321788ca10928249d6d5af1"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/10.png",
+    "bytes": 37039,
+    "sha256": "3690d98870bd09c363c96c5daa4d9269af3fd17054270ab4cac8bac051d2a7c0"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/11.png",
+    "bytes": 36523,
+    "sha256": "7c9a154180b5255f5790503eedcd1721d8815fd9e6ca83c075b71300b3bfc9d3"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/12.png",
+    "bytes": 48708,
+    "sha256": "456f617178eda51f9dfd6a6d0dbc131a2e0078912898dca9ed64d2c4cf1ecea7"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/assets/13.png",
+    "bytes": 64036,
+    "sha256": "323eb0cdf493cc127fb6904591dc4b477df9a98c044543f56f5aa1ad453ec1c6"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/calculation.json",
+    "bytes": 5737,
+    "sha256": "49d2b6b0731f0cd272b1d3f3d163946a6752d01642db4f537020fc738f99e489"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/draw.py",
+    "bytes": 8301,
+    "sha256": "a94ef63d04302059bf2d753bad29a59cd5de1959db231e3835ec06a4450f8297"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/figure-metadata.json",
+    "bytes": 2217,
+    "sha256": "b8ddf8e188e87cf8607bfa6dd5f1f65dee8a20dc9c8198a27eaff71fed090c6d"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/originals/photos/steel.jpg",
+    "bytes": 751882,
+    "sha256": "e6df6f1550a2e7770aa8f2dc5259d6d0bf54b909d964b5eced7fd8aeb1e4cbf3"
+  },
+  {
+    "path": "articles/2027-02-22-thermal-touch/originals/photos/wood.jpg",
+    "bytes": 1300455,
+    "sha256": "8180488f5c1d20a97a917721b70aa01f65be9e0e2c99000b3bd64873f3c73550"
+  },
+  {
     "path": "articles/2027-03-01-string-search/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

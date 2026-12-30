@@ -3890,6 +3890,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-22-thermal-touch",
+    "title": "同一间屋子里的两把勺子，为什么摸起来金属那把更冷？",
+    "date": "2027-02-22",
+    "path": "articles/2027-02-22-thermal-touch/read.md",
+    "public_sha256": "f5a936296070847b183c157bab927583a1ffa8df1c83ae24332426e6229f2cfa",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-01-string-search",
     "title": "字符串搜索：KMP 与 Boyer–Moore 怎样跳过不可能的匹配位置？",
     "date": "2027-03-01",
