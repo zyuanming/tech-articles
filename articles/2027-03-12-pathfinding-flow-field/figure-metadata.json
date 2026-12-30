@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 960,
+    "height": 810,
+    "role": "四条真实最短路径共享唯一缺口并逐渐汇合",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/02.png",
+    "width": 960,
+    "height": 810,
+    "role": "主例坐标、可走四邻格、墙与孤立角格",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/03.png",
+    "width": 960,
+    "height": 810,
+    "role": "只按目标的几何方向移动会穿越墙",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/04.png",
+    "width": 960,
+    "height": 1455,
+    "role": "BFS早期和绕过缺口后的实际已确定层",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/05.png",
+    "width": 960,
+    "height": 810,
+    "role": "主网格各格完整反向BFS距离与不可达孤立格",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/06.png",
+    "width": 960,
+    "height": 810,
+    "role": "从距离场导出共享局部下一步箭头",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/07.png",
+    "width": 825,
+    "height": 735,
+    "role": "主例(1,1)有两个等距最优下一步",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/08.png",
+    "width": 975,
+    "height": 570,
+    "role": "沿主例第一条真实路径的距离严格下降保证终止",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/09.png",
+    "width": 960,
+    "height": 810,
+    "role": "关闭唯一通道后的重算距离与不可达区域",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/10.png",
+    "width": 945,
+    "height": 540,
+    "role": "加权例费用是进入目标格的费用，非停留成本",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/11.png",
+    "width": 945,
+    "height": 540,
+    "role": "同起终点按步数最短与费用最小的两条真实路径",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/12.png",
+    "width": 945,
+    "height": 540,
+    "role": "进入费用模型真实反向Dijkstra积分场",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/13.png",
+    "width": 990,
+    "height": 570,
+    "role": "实际四个邻点的立即费用与未来费用相加，不能只选最小D",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/14.png",
+    "width": 960,
+    "height": 600,
+    "role": "三格方向性入格费用与反向Dijkstra更新例：橙色正向移动、绿色虚线反向搜索",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/15.png",
+    "width": 1020,
+    "height": 570,
+    "role": "相邻障碍夹角限制使可达性改变，整数14对角步长",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/16.png",
+    "width": 960,
+    "height": 585,
+    "role": "主例实际统计一次与70个早停单源BFS节点出队量，非计时",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/17.png",
+    "width": 960,
+    "height": 585,
+    "role": "40组固定随机地图与独立Floyd–Warshall全部距离相符且逐路径复核",
+    "type": "原创网格数值实验图",
+    "minimum_font_px": 31
+  }
+]

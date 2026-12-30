@@ -4080,6 +4080,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-12-pathfinding-flow-field",
+    "title": "一群游戏单位要去同一个地方，为什么不必给每个单位单独算一条路？",
+    "date": "2027-03-12",
+    "path": "articles/2027-03-12-pathfinding-flow-field/read.md",
+    "public_sha256": "10527a1113c5a1d26b5b9aa66dd77276a0493f4553fc044b96aada6f0f219389",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-15-reversed-z-depth",
     "title": "远处两面墙相隔几十厘米却可能无法区分：Reversed-Z 深度缓冲",
     "date": "2027-03-15",
