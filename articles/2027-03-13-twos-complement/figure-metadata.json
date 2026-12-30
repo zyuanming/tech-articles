@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 960,
+    "height": 675,
+    "role": "5+253与5+(-3)实际共享同一8位输入输出及最高位出进位C1",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/02.png",
+    "width": 960,
+    "height": 450,
+    "role": "实际253各位无符号权重与求和",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/03.png",
+    "width": 960,
+    "height": 615,
+    "role": "4位符号数值编码5与-3直接相加失败的真实算术反例",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/04.png",
+    "width": 960,
+    "height": 825,
+    "role": "4位余数周期圈与15+1折回0",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/05.png",
+    "width": 960,
+    "height": 450,
+    "role": "同样253码字按最高位负权重得-3",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/06.png",
+    "width": 960,
+    "height": 690,
+    "role": "五个边界码字的两种解释",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/07.png",
+    "width": 960,
+    "height": 615,
+    "role": "3取反252加1得253并与3相加消去",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/08.png",
+    "width": 960,
+    "height": 780,
+    "role": "实际全加器8种输入真值表",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/09.png",
+    "width": 960,
+    "height": 705,
+    "role": "真实逐位进位链，最高位进出均1",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/10.png",
+    "width": 960,
+    "height": 600,
+    "role": "127+1产生有符号溢出但无最高位进位",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/11.png",
+    "width": 960,
+    "height": 600,
+    "role": "同一255+1的无符号进位及有符号正常求和",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/12.png",
+    "width": 960,
+    "height": 660,
+    "role": "四个真实样例分别覆盖所有C V组合",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/13.png",
+    "width": 945,
+    "height": 825,
+    "role": "全部65536输入的真实有符号V矩阵",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/14.png",
+    "width": 960,
+    "height": 570,
+    "role": "全部四种进位/溢出组合真实计数",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/15.png",
+    "width": 960,
+    "height": 615,
+    "role": "最小负数取反加1仍返回原码字的真实溢出例",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/16.png",
+    "width": 960,
+    "height": 645,
+    "role": "8位−3扩到16位的符号扩展与零扩展差异",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/17.png",
+    "width": 960,
+    "height": 600,
+    "role": "5−3用同一加法器及初始进位1的真实结果",
+    "type": "原创固定宽度算术实算示意",
+    "minimum_font_px": 31
+  }
+]

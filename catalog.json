@@ -4090,6 +4090,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-13-twos-complement",
+    "title": "为什么同一套二进制加法器，既能算5＋253，也能算5＋(−3)？",
+    "date": "2027-03-13",
+    "path": "articles/2027-03-13-twos-complement/read.md",
+    "public_sha256": "1ccda582d0f0810ae0d89f6d0a70a375bbb71594331d21ebc10cd6e82f15f41d",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-15-reversed-z-depth",
     "title": "远处两面墙相隔几十厘米却可能无法区分：Reversed-Z 深度缓冲",
     "date": "2027-03-15",

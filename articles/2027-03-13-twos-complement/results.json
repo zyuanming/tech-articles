@@ -1,0 +1,494 @@
+{
+  "width": 8,
+  "examples": {
+    "mixed": {
+      "a": 5,
+      "b": 253,
+      "signed_a": 5,
+      "signed_b": -3,
+      "raw_result": 2,
+      "signed_result": 2,
+      "exact_signed_sum": 2,
+      "exact_unsigned_sum": 258,
+      "C": 1,
+      "V": 0,
+      "steps": [
+        {
+          "bit": 0,
+          "a": 1,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 1,
+          "a": 0,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 2,
+          "a": 1,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 3,
+          "a": 0,
+          "b": 1,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 4,
+          "a": 0,
+          "b": 1,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 5,
+          "a": 0,
+          "b": 1,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 6,
+          "a": 0,
+          "b": 1,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 7,
+          "a": 0,
+          "b": 1,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        }
+      ]
+    },
+    "positive_overflow": {
+      "a": 127,
+      "b": 1,
+      "signed_a": 127,
+      "signed_b": 1,
+      "raw_result": 128,
+      "signed_result": -128,
+      "exact_signed_sum": 128,
+      "exact_unsigned_sum": 128,
+      "C": 0,
+      "V": 1,
+      "steps": [
+        {
+          "bit": 0,
+          "a": 1,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 1,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 2,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 3,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 4,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 5,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 6,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 7,
+          "a": 0,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 1,
+          "carry_out": 0
+        }
+      ]
+    },
+    "unsigned_carry": {
+      "a": 255,
+      "b": 1,
+      "signed_a": -1,
+      "signed_b": 1,
+      "raw_result": 0,
+      "signed_result": 0,
+      "exact_signed_sum": 0,
+      "exact_unsigned_sum": 256,
+      "C": 1,
+      "V": 0,
+      "steps": [
+        {
+          "bit": 0,
+          "a": 1,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 1,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 2,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 3,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 4,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 5,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 6,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 7,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        }
+      ]
+    },
+    "both": {
+      "a": 128,
+      "b": 255,
+      "signed_a": -128,
+      "signed_b": -1,
+      "raw_result": 127,
+      "signed_result": 127,
+      "exact_signed_sum": -129,
+      "exact_unsigned_sum": 383,
+      "C": 1,
+      "V": 1,
+      "steps": [
+        {
+          "bit": 0,
+          "a": 0,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 1,
+          "a": 0,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 2,
+          "a": 0,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 3,
+          "a": 0,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 4,
+          "a": 0,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 5,
+          "a": 0,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 6,
+          "a": 0,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 7,
+          "a": 1,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 1
+        }
+      ]
+    },
+    "none": {
+      "a": 5,
+      "b": 3,
+      "signed_a": 5,
+      "signed_b": 3,
+      "raw_result": 8,
+      "signed_result": 8,
+      "exact_signed_sum": 8,
+      "exact_unsigned_sum": 8,
+      "C": 0,
+      "V": 0,
+      "steps": [
+        {
+          "bit": 0,
+          "a": 1,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 1,
+          "a": 0,
+          "b": 1,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 2,
+          "a": 1,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 0,
+          "carry_out": 1
+        },
+        {
+          "bit": 3,
+          "a": 0,
+          "b": 0,
+          "carry_in": 1,
+          "sum": 1,
+          "carry_out": 0
+        },
+        {
+          "bit": 4,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 5,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 6,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 7,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        }
+      ]
+    },
+    "negative_overflow": {
+      "a": 128,
+      "b": 128,
+      "signed_a": -128,
+      "signed_b": -128,
+      "raw_result": 0,
+      "signed_result": 0,
+      "exact_signed_sum": -256,
+      "exact_unsigned_sum": 256,
+      "C": 1,
+      "V": 1,
+      "steps": [
+        {
+          "bit": 0,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 1,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 2,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 3,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 4,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 5,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 6,
+          "a": 0,
+          "b": 0,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 0
+        },
+        {
+          "bit": 7,
+          "a": 1,
+          "b": 1,
+          "carry_in": 0,
+          "sum": 0,
+          "carry_out": 1
+        }
+      ]
+    }
+  },
+  "addition_pairs": 65536,
+  "subtraction_pairs": 65536,
+  "negation_cases": 256,
+  "sign_extension_cases": 256,
+  "flag_counts": {
+    "C0V0": 24768,
+    "C0V1": 8128,
+    "C1V0": 24384,
+    "C1V1": 8256
+  },
+  "sign_extension_examples": {
+    "-3": 65533,
+    "+5": 5,
+    "zero_extend_253": 253
+  },
+  "negation_minimum": {
+    "input": 128,
+    "inverted": 127,
+    "wrapped": 128
+  },
+  "python": "3.12.16"
+}
