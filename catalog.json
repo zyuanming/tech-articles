@@ -4120,6 +4120,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-15-spatial-hash-broadphase",
+    "title": "这200个圆盘本来有19900对，为什么网格筛选后只剩317个候选？",
+    "date": "2027-03-15",
+    "path": "articles/2027-03-15-spatial-hash-broadphase/read.md",
+    "public_sha256": "6fee54fd81b7c749d0a6e31ebcffec676652028f5f461eba2ac4bd8bc2a5f9d1",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-22-runge-phenomenon",
     "title": "等距插值点越来越多，为什么高次多项式反而可能在边缘振荡？龙格现象",
     "date": "2027-03-22",

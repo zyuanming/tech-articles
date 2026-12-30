@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 960,
+    "height": 915,
+    "role": "固定随机200圆盘真实场景和候选相对全对计数",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/02.png",
+    "width": 960,
+    "height": 570,
+    "role": "无序对组合数由四物体六对直观解释",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/03.png",
+    "width": 960,
+    "height": 750,
+    "role": "圆盘AABB实际覆盖四个网格，橙色格均登记",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/04.png",
+    "width": 960,
+    "height": 570,
+    "role": "圆心落两不同格却重叠的真实几何反例",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/05.png",
+    "width": 960,
+    "height": 750,
+    "role": "半径13大圆盘覆盖3乘3共9个格，无固定4格假设",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/06.png",
+    "width": 960,
+    "height": 540,
+    "role": "x=-1除10向下取整得到-1的实际边界坐标",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/07.png",
+    "width": 960,
+    "height": 600,
+    "role": "闭区间AABB将切点x10对应格登记，两个圆相切也保留",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/08.png",
+    "width": 960,
+    "height": 750,
+    "role": "两圆AABB共同覆盖四格造成4次原始pair产生",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/09.png",
+    "width": 960,
+    "height": 600,
+    "role": "实际四格重复对按ID归一集合仅保留一对",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/10.png",
+    "width": 960,
+    "height": 720,
+    "role": "同格两小圆中心距√72大于半径和2，实际未碰撞",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/11.png",
+    "width": 1080,
+    "height": 630,
+    "role": "同一200圆盘候选边与真实接触边集合对照",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/12.png",
+    "width": 960,
+    "height": 570,
+    "role": "玩具哈希(31i+j)%4让不同完整坐标碰入同桶，需分辨键",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/13.png",
+    "width": 960,
+    "height": 600,
+    "role": "实际同场景随网格大小变化的候选数量",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/14.png",
+    "width": 960,
+    "height": 600,
+    "role": "实际同场景网格大小与物体登记开销的代理计数",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/15.png",
+    "width": 960,
+    "height": 615,
+    "role": "实际各格生成原始重复对与唯一候选差别",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/16.png",
+    "width": 960,
+    "height": 795,
+    "role": "同200半径但圆心限制在515至520的6×6整数坐标点（跨度5）的最坏例",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/17.png",
+    "width": 960,
+    "height": 600,
+    "role": "实际分散与密集场景候选数及全对上限比较",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/18.png",
+    "width": 960,
+    "height": 600,
+    "role": "40组不同负正坐标/尺寸场景各4格长真实候选和相交量；oracle完全一致",
+    "type": "原创离散网格及几何数值实验图",
+    "minimum_font_px": 31
+  }
+]

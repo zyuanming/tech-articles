@@ -39530,6 +39530,111 @@
     "sha256": "024383de51db9c163ed6de7798ac4ce8da7bdbe79804102581f9059061b96dd8"
   },
   {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/01.png",
+    "bytes": 220307,
+    "sha256": "4f5f865ee7e3cea6cb76ab5466e6862297565d75218fc8810a4a9de90e71606b"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/02.png",
+    "bytes": 40979,
+    "sha256": "3963d366961b67b4285421b36c37f759da7a791f630ed0276689565163b3480c"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/03.png",
+    "bytes": 38379,
+    "sha256": "7df83e4c94b10ef9a63134936387519194ff9689c91b6cd57a02f24d3b0691fb"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/04.png",
+    "bytes": 43267,
+    "sha256": "68eb4a56ca175dd09d20ffef92b5c08a1b533cae3f98b222887ea6184d16641d"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/05.png",
+    "bytes": 53745,
+    "sha256": "a09ab91007c85b78c4542e8753ef7e37d08f302bcd74a8b3ca5950b665e0f684"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/06.png",
+    "bytes": 34883,
+    "sha256": "f3538881aa853fee13e87765cb54d1846caae2a60546ed09fe5a23424521cd37"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/07.png",
+    "bytes": 39978,
+    "sha256": "38cfca9637064a37b22b9ca72fdc49cce1c0d706a7e49d13f435795c13ec75ab"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/08.png",
+    "bytes": 44538,
+    "sha256": "b1f83c14361e4c4cb665b42688b04843fa4be7d3cf2fd11740a80dc8f0995d48"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/09.png",
+    "bytes": 59953,
+    "sha256": "abebbde9f18be1555205e1ee1752e69e125c426ae56209dd2d38c7bcfaa9df80"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/10.png",
+    "bytes": 41626,
+    "sha256": "1dc8e8592bf4c3470735a4845f501c6fd7e7988af474db74ee69b38a47ea0b5d"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/11.png",
+    "bytes": 111654,
+    "sha256": "456d536976c95ea04ecb87d377dba39a96892a7538d72b6b42dd72cb6494bb6b"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/12.png",
+    "bytes": 52835,
+    "sha256": "3a52e043fb2accac3c6409e7a6df8c9c4cca66fea825fd7630ceac837edf3957"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/13.png",
+    "bytes": 60011,
+    "sha256": "0cc60b0bd5e2e547a0914e5055f87933f1bce5e6a2b584f4b4085725a91536ab"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/14.png",
+    "bytes": 67498,
+    "sha256": "21dac42e604d40cd7f335729234034dc4a4ee28a85e5f0401f9dab30810cb0f8"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/15.png",
+    "bytes": 69595,
+    "sha256": "9821b677caa26ce630580fbbb75ae159d3576bbfa3e6713855b4430ef6a48929"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/16.png",
+    "bytes": 58954,
+    "sha256": "4bbf7b697e87ec45ee8023a125964565cc1a6a57b2d8a778852c1f972cceb4ef"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/17.png",
+    "bytes": 62702,
+    "sha256": "1fc0ce48520b80e65d0cc234a8d185efc5f5aaa1e22957545c853229227fb745"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/assets/18.png",
+    "bytes": 116567,
+    "sha256": "fe7993bff97ab7c9da88ac11f20739545c53c121bcbd15715ad4907fb9744ba9"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/experiment.py",
+    "bytes": 13463,
+    "sha256": "c533abcdb6efc98f6f8ce5084f771d63087743d18e1b1439880f525ca8410325"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/figure-metadata.json",
+    "bytes": 4239,
+    "sha256": "707f1e135c1687b205254760520f612a3353ae99e2c1ff88b620dae5799366fd"
+  },
+  {
+    "path": "articles/2027-03-15-spatial-hash-broadphase/results.json",
+    "bytes": 72739,
+    "sha256": "7b231fd43b48c0bc8b3b5f89bfe94c0cba7428701844f1f89e49dd4b53dd8b29"
+  },
+  {
     "path": "articles/2027-03-22-runge-phenomenon/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
