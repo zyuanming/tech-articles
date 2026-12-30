@@ -39740,6 +39740,111 @@
     "sha256": "1cac4bcba70f1bde040a9732b553b6c774a03ae38fef6efa533dfbe7f69ba313"
   },
   {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/01.png",
+    "bytes": 18229,
+    "sha256": "c9d7a66ba75ef1cb1ea84cc49e44f18c6a5c0368b1256ec63df2ec8d269942d9"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/02.png",
+    "bytes": 23358,
+    "sha256": "2c24c86f1e972fe89fd34ceba346823598f81df9fbb5209054036f66a26f1cf4"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/04.png",
+    "bytes": 43451,
+    "sha256": "4acdab256daa538c592af5cb8a0f189b66f518537ffad251ddec2a07c43e4e0b"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/05.png",
+    "bytes": 66525,
+    "sha256": "69184cc9621409b338ff814ff81cc66abb2ced8ba46df01c7acf08bebd85acac"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/06.png",
+    "bytes": 51883,
+    "sha256": "7f4476271dd4593179a2c6c375e2a09536185423cf059864e6f21c46ae025f38"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/07.png",
+    "bytes": 33982,
+    "sha256": "67bf3254abf3202de41bccb2430087ee89fcc62b34b9be0d074d6ae9d21ace26"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/08.png",
+    "bytes": 22073,
+    "sha256": "d946f36cdf06a017eaca35e4e51a924e00fc45b4ace63eb262498181f2b512c8"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/09.png",
+    "bytes": 13342,
+    "sha256": "b0e88a8fa43a28caeeb9f5b595a745768b54033f999fc77b21b0945fe548b376"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/10.png",
+    "bytes": 20448,
+    "sha256": "be9f794032d3f6a8fe019654a4d2945cd2fa599bb2e3be4716c7a6e71f200855"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/11.png",
+    "bytes": 37387,
+    "sha256": "830e964adabf5e6c5008cee285c59213014f1ddf6f5f6e0e6c5095409e7b47f6"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/12.png",
+    "bytes": 54693,
+    "sha256": "c3ad48e2b8d9cacf4d10108b14454fa9ee641f6fb9a7039d304f32c31494ae48"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/13.png",
+    "bytes": 45463,
+    "sha256": "d34632a1ea76ffceed069dbea02dd54a1a6d9bf67cc3258bd3a33c4a55095cef"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/14.png",
+    "bytes": 41757,
+    "sha256": "a76fe48764741e0587bc27ca443f71acbab815991cad0cbaaa2d8e30c7bb33b7"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/15.png",
+    "bytes": 57795,
+    "sha256": "b2952ba3a4495eb6f487587c5deb50ef36706972869c08807b7528b7e5dbfe3d"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/16.png",
+    "bytes": 41177,
+    "sha256": "a604be26d518d50f632bae0bce9176f05a204de6814cf6de4cf1cbc85d7d1e05"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/17.png",
+    "bytes": 53000,
+    "sha256": "2797446d4158fcc19266bc380c126fd11b3323cbf0f877c525e1796b18c64d3c"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/assets/18.png",
+    "bytes": 100946,
+    "sha256": "a821b90c625ac87bc9a9e2f9d99796554c1386d5c75cd76340ff4f9dec84535c"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/experiment.py",
+    "bytes": 16830,
+    "sha256": "4e30b46f0de5972deb58f3ddb2f8bd4c6dfb9984841c69952844947ef6e32b5c"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/figure-metadata.json",
+    "bytes": 4345,
+    "sha256": "787651cec0f0537947379530f504f86efb62c081d6e76de69c500b0d918f34dc"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/originals/photos/crt-monitor.jpg",
+    "bytes": 814870,
+    "sha256": "ac924acd54ad1f5226bec99a85c595a2fc2954edd14683580107dfc9bf929de7"
+  },
+  {
+    "path": "articles/2027-03-17-screen-tearing-vsync/results.json",
+    "bytes": 44379,
+    "sha256": "0901eb5f39362b9b62b61acbbe1e5582464146a078f54b2c201228cbc69f4e11"
+  },
+  {
     "path": "articles/2027-03-22-runge-phenomenon/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

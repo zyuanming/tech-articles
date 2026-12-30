@@ -4140,6 +4140,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-17-screen-tearing-vsync",
+    "title": "游戏画面为什么会在中间裂开，上下两截还是不同时间的画面？",
+    "date": "2027-03-17",
+    "path": "articles/2027-03-17-screen-tearing-vsync/read.md",
+    "public_sha256": "095210af9fc6b855eaa160b4ab72b209cb45f52fb4cb2ba5940498c80ebd63e7",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-22-runge-phenomenon",
     "title": "等距插值点越来越多，为什么高次多项式反而可能在边缘振荡？龙格现象",
     "date": "2027-03-22",

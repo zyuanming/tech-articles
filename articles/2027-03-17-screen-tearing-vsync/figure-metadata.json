@@ -1,0 +1,147 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 960,
+    "height": 600,
+    "role": "同一显示扫描120行在6ms换帧产生实际48/72行错位",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/02.png",
+    "width": 960,
+    "height": 990,
+    "role": "两个独立完整CPU生成画面，对比人为撕裂",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "originals/photos/crt-monitor.jpg",
+    "width": 2486,
+    "height": 2268,
+    "role": "真实CRT显示器物件照片，非撕裂或模型面板实证",
+    "type": "CC0原件",
+    "license": "CC0 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Korea_Data_Systems_Visual_Sensations_VS-7E_CRT_Monitor_(Made_June,_1991).jpg"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 960,
+    "height": 525,
+    "role": "固定60Hz周期与教学模型15ms有效扫描、余下1.667ms消隐",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/05.png",
+    "width": 960,
+    "height": 615,
+    "role": "120行逐行中点读出时间及6ms对应47/48行边界",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/06.png",
+    "width": 960,
+    "height": 600,
+    "role": "前景读取从已完成A切向已完成B的缓冲指针示意，非写到半帧",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/07.png",
+    "width": 960,
+    "height": 555,
+    "role": "真实CPU行源分布及各范围长度",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/08.png",
+    "width": 960,
+    "height": 600,
+    "role": "6、12ms两次换帧造成三段实际图像",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/09.png",
+    "width": 960,
+    "height": 570,
+    "role": "16ms消隐换帧时本次所有120行仍旧A",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/10.png",
+    "width": 1050,
+    "height": 540,
+    "role": "相同60Hz生产频率但相位晚6ms，连续3次刷新均在47与48行之间分界",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/11.png",
+    "width": 960,
+    "height": 510,
+    "role": "30fps按刷新边界更新的实际序列A A B B C C D",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/12.png",
+    "width": 960,
+    "height": 585,
+    "role": "同步边界等待单一B完成6ms到16.667ms，图与主模型一致",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/13.png",
+    "width": 960,
+    "height": 585,
+    "role": "25/55/85ms慢就绪实际刷帧A A B B C C D",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/14.png",
+    "width": 960,
+    "height": 675,
+    "role": "相同6/12/18/28/42/58/75/91ms就绪序列，FIFO与latest显示ID对照",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/15.png",
+    "width": 960,
+    "height": 585,
+    "role": "仅实际被选帧的就绪→扫描开始等待；latest丢弃B/D，FIFO观察期未展示H/I，无对应统计",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/16.png",
+    "width": 960,
+    "height": 570,
+    "role": "48-120Hz假想范围内可变10/12/14/18/17ms周期，有效扫描固定7ms",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/17.png",
+    "width": 960,
+    "height": 585,
+    "role": "假想48-120Hz范围导出的8.333到20.833ms周期，早晚边界事件",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/18.png",
+    "width": 960,
+    "height": 570,
+    "role": "80组精确分数时间事件含等时切换，独立行来源核验全部一致",
+    "type": "原创CPU逐行读出模型数值图",
+    "minimum_font_px": 31
+  }
+]
