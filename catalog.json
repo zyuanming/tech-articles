@@ -3790,6 +3790,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-14-cdrom-efm",
+    "title": "CD-ROM上的凹坑不是1，平地也不是0，那它究竟怎样保存数据？",
+    "date": "2027-02-14",
+    "path": "articles/2027-02-14-cdrom-efm/read.md",
+    "public_sha256": "c3f8b71862728a2ac20c37c6ecbbffb9f53955a87e5efc6de160cee6f17532bb",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-15-linear-probing",
     "title": "哈希表九成满时，为什么查一个不存在的键会格外慢？",
     "date": "2027-02-15",

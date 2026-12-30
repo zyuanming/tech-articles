@@ -36320,6 +36320,96 @@
     "sha256": "52378c3a6dfa10ed3e9bd9b4c8abf48fdb3c089f9a5ad47cfcc778eef35c9183"
   },
   {
+    "path": "articles/2027-02-14-cdrom-efm/assets/04.png",
+    "bytes": 45234,
+    "sha256": "c594be74545d17485cc7ffc7d86b90f8e4c08ba5b36c3f8593c8512aa2d98ee8"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/05.png",
+    "bytes": 35144,
+    "sha256": "dcbb6254a599542fdb661392e060385fbf327728f96c29c7bbce76b213e92ffb"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/06.png",
+    "bytes": 45002,
+    "sha256": "a78dd7a606b85f7a47c9f8795c1a494e18099f3204c12447fa517d6eacf508d1"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/07.png",
+    "bytes": 41587,
+    "sha256": "236d1a26ef0d0bb09fdf9d38052da53db0e9b6366effafebe69aa4a24ecc912c"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/08.png",
+    "bytes": 37133,
+    "sha256": "4ec064f753545205b16b0bc6ab4d0a65ecbe9ff99e171578898fa516e1a12f53"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/09.png",
+    "bytes": 27272,
+    "sha256": "fbdea14902bb7a56db35405ce89c1c9e431c881546003906a75c1956d2a21d2f"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/10.png",
+    "bytes": 56128,
+    "sha256": "abe6dc5028d5938f206180468cab5e322f55e55cee92ed9852aef0fdf4f65173"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/11.png",
+    "bytes": 56278,
+    "sha256": "14f2d78c05bcacfe94bb0d46fbbf547803f880ef00c89f264f6ebdae81dc5536"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/12.png",
+    "bytes": 44209,
+    "sha256": "f204ebe4943340977de750300b74795bfbcc5f438f83601656dc99f7a85d6ee0"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/13.png",
+    "bytes": 75254,
+    "sha256": "d775cd56df8603315cceb0ab255375ed6279354e1537ebc1301642da7008c594"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/14.png",
+    "bytes": 36453,
+    "sha256": "d30469d90709c5b507e6c190711c31d804727ae439008d99e73f49740519f33b"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/assets/15.png",
+    "bytes": 46239,
+    "sha256": "ba08708e33fdd7b1eb7a37a886b466dd98d1a53ce6c4291d26beccb048891129"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/calculation.json",
+    "bytes": 1505,
+    "sha256": "a039a2d14af6804cac411e8cab2dc9703f69a4ac352f9cadc51497aa53ce445e"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/draw.py",
+    "bytes": 8752,
+    "sha256": "25e83ac0bdff99265ca5eb13a41e4f7b89bbf78fe92627a831ca7f22c2f83aa9"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/figure-metadata.json",
+    "bytes": 2330,
+    "sha256": "3fb6351085fcfc2a6de1224e41e5a03773be30864013a84274e23ac4fa5a7ee8"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/originals/photos/drive.jpg",
+    "bytes": 572875,
+    "sha256": "c0f5c0ec028d6e9299cf304b7486b649b6ed47f2b1f21007f9667bedfb0666e6"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/originals/photos/pits.jpg",
+    "bytes": 1290449,
+    "sha256": "55d3127bf349654c5d0267707058350e5e9a4bb842292b6f69b2f07ac3e2e26a"
+  },
+  {
+    "path": "articles/2027-02-14-cdrom-efm/originals/photos/sem.jpg",
+    "bytes": 762711,
+    "sha256": "a22fa962c5ab266167ce41089863823e34bcc813f87a884011b000dcd0f4274a"
+  },
+  {
     "path": "articles/2027-02-15-linear-probing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

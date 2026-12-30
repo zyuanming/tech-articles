@@ -1,0 +1,104 @@
+[
+  {
+    "path": "originals/photos/sem.jpg",
+    "width": 1280,
+    "height": 960,
+    "role": "真实压制CD-ROM凹坑扫描电镜图"
+  },
+  {
+    "path": "originals/photos/drive.jpg",
+    "width": 1896,
+    "height": 1315,
+    "role": "真实光驱透镜与机械部件"
+  },
+  {
+    "path": "originals/photos/pits.jpg",
+    "width": 2036,
+    "height": 2035,
+    "role": "真实CD光学显微镜照片"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "同一反射层两高度的光学路径差概念"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "两等幅光场同相与反相真实波形"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "理想两相干光束强度随反射高度差真实函数"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "真实合成信道位串NRZI高度序列"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "同一信道序列两种相反初态的真实恢复"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "示例标准最短与最长游程的实际比特位置"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "直接编码相邻1与无变化区段示例"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "独立枚举8–14位受限候选字串"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "ECMA130数据码表三个字节示例"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "实际两个EFM码字直拼与三位合并的检验"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "标准扫描速度下T/3T/6T/11T实际距离换算"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "标准信道帧长度构成，非用户数据率"
+  }
+]
