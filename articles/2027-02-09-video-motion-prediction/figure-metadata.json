@@ -1,0 +1,107 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际源动画相邻帧"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实静止背景像素对照"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "两帧真实逐RGB绝对差"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际选取的当前图块"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实搜索窗口及最优位置"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实17候选SAD扫描"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实最优匹配像素"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "概念性的预测加残差过程"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实固定背景与移动块构造的部分预测"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "遮挡露出背景的真实残差反例"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "ffprobe的逐帧类型60×2"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实ffprobe帧包大小曲线"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "两个真实封装MP4文件大小"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实解码帧视觉对照"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 640,
+    "min_font_px": 34,
+    "role": "真实误差与PSNR，非感知质量保证"
+  }
+]

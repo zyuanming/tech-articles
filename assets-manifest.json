@@ -35860,6 +35860,106 @@
     "sha256": "09948e169b02d257665574c2311b7b12798c3b67224e746f6009d859048fb408"
   },
   {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/01.png",
+    "bytes": 33957,
+    "sha256": "5afc92867e5b84160fb34303f23619f8e634cbafc9c2a76b32b66a687b0c6c35"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/02.png",
+    "bytes": 29966,
+    "sha256": "23db51381d016d5f2359ab5f3e5cd7ee380c066e52eb502d1ed2b7e96907363e"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/03.png",
+    "bytes": 35088,
+    "sha256": "bf8da7d58df343af901bc22719407c9f8baceb16c414993d8c1e091de8f341e8"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/04.png",
+    "bytes": 27576,
+    "sha256": "5e9c1adfce81091583711807316519dbff3d0579dda363eb29bc54d01aff9e18"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/05.png",
+    "bytes": 25312,
+    "sha256": "c2f4f98301ada71bc5783564fcb599c76dacdf33dadb9ec0dce50a0abddc985e"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/06.png",
+    "bytes": 44277,
+    "sha256": "0d6f251e0c49d82be41dce5373d2bf42f9d56f08f06af893036cafc090443c36"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/07.png",
+    "bytes": 35473,
+    "sha256": "7b970209acdccb32ed3ec6e6adba3474ee6f0755f7fcfb4f70d595442c88d700"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/08.png",
+    "bytes": 38660,
+    "sha256": "b440fed4dfcd1d36c7fc584f01494a53005a81d373eac448a7dd16e3dbaedadf"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/09.png",
+    "bytes": 32010,
+    "sha256": "49a10b6972c99260e5d968d070430888c76fb605cf43c4225ab8b11480120978"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/10.png",
+    "bytes": 30114,
+    "sha256": "b02dc9d3d47a97f67dafdf096c7285f4db26f40390692d6aa9796f90c5913ee1"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/11.png",
+    "bytes": 21574,
+    "sha256": "8f1d37741c72affad5b1051175cc99ca290d550fd23a57a33817f84aa4d575ab"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/12.png",
+    "bytes": 37059,
+    "sha256": "a9b2b1544494ab360e60b3bbdd7ce05b99afdd931d35436903479b0dba6c34c3"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/13.png",
+    "bytes": 34545,
+    "sha256": "e16f12492d078d3e1666b6b40fb97e55db10c36b19a1f263db0fa0b943ef7b41"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/14.png",
+    "bytes": 54934,
+    "sha256": "542968c94582de83165f9525eab92f79be14d828c75223e2fb45f6b38444234e"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/assets/15.png",
+    "bytes": 46162,
+    "sha256": "1e19a57682f2474afebdba9befef80d35602a9e181243121ed7ac05934d27357"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/calculation.json",
+    "bytes": 8789,
+    "sha256": "bdd89b037e76f489252c1f792c135217c3375b7c1715610fb33655f36d7ebd46"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/draw.py",
+    "bytes": 8752,
+    "sha256": "a79b49eee89248e4383a96242d2c8ee78b7ebee4cd7d4e83ab8e047fa32872c8"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/figure-metadata.json",
+    "bytes": 2169,
+    "sha256": "602f469c77b69958f30045f073e79772f1872106d242aa65282075ef90df356b"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/originals/inter.mp4",
+    "bytes": 16084,
+    "sha256": "ad07b16f4f44ef21b459a79dedfb9d9c78778e743f4c8349ddacb6915a0c0d24"
+  },
+  {
+    "path": "articles/2027-02-09-video-motion-prediction/originals/intra.mp4",
+    "bytes": 182473,
+    "sha256": "aea6972271ee0b97feadd9dbdddea3d307aece0fb3a5a8332e6ef8c294bdf386"
+  },
+  {
     "path": "articles/2027-02-15-linear-probing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
