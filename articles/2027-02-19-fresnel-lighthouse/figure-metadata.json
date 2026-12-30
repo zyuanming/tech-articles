@@ -1,0 +1,104 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 640,
+    "min_font_px": 34,
+    "role": "点源多方向发光模型"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 640,
+    "min_font_px": 34,
+    "role": "聚光准直模型"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "两界面折射光路示意"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "焦点距离与各高度入射角"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 670,
+    "min_font_px": 34,
+    "role": "四位置出口法线计算"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 670,
+    "min_font_px": 34,
+    "role": "球面厚透镜截面与实际尺寸比例"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 670,
+    "min_font_px": 34,
+    "role": "厚透镜的四个同心环分区"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 670,
+    "min_font_px": 34,
+    "role": "分区移动保持局部表面斜率"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 640,
+    "min_font_px": 34,
+    "role": "旋转对称表面圆环"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "旋转积分计算模型玻璃体积"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "理想薄透镜光源近于焦点时发散"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 660,
+    "min_font_px": 34,
+    "role": "四面闪光透镜的俯视演示"
+  },
+  {
+    "path": "originals/photos/cape.jpg",
+    "width": 1136,
+    "height": 793,
+    "role": "真实Cape Willoughby透镜"
+  },
+  {
+    "path": "originals/photos/ganot.png",
+    "width": 492,
+    "height": 578,
+    "role": "1872年Ganot灯塔光路图"
+  },
+  {
+    "path": "originals/photos/jones.jpg",
+    "width": 3648,
+    "height": 5472,
+    "role": "Jones Point五等透镜照片"
+  }
+]

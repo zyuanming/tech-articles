@@ -36870,6 +36870,96 @@
     "sha256": "4a41132553fe2e4375dd0335bef5670c9c0b7e2f60deff98fce2fa38ffd52643"
   },
   {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/01.png",
+    "bytes": 36201,
+    "sha256": "108d783acb5631d206a337992a300a11081692b157a2dde708a7beeda079c13c"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/02.png",
+    "bytes": 33409,
+    "sha256": "744f648783054fa38b974eab85adf4494afce26fe79e8ca560c60a66f2b66470"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/03.png",
+    "bytes": 49296,
+    "sha256": "9d28c764ff3fb1be16a7ed4e554f30b2a2efcc843121f9836acbf910101e4bc2"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/04.png",
+    "bytes": 44019,
+    "sha256": "1919c59b8027e28deee73b732290514f03b15a1a67277ef1cbab7e2a3c1daf66"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/05.png",
+    "bytes": 35000,
+    "sha256": "567b401e286fdf1a8d87c4cba1565eca01df363da906742d691af9b0c12af953"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/06.png",
+    "bytes": 37063,
+    "sha256": "d453dc69c4c54cba26d07c7659f9f7a4392751a4121c0bfbd350ceb5e7aaaff2"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/07.png",
+    "bytes": 27570,
+    "sha256": "92f79b7a4bca33cc5b30a5d6def323a7c8c91bd7a708e57a13f5093c5d79c900"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/08.png",
+    "bytes": 33874,
+    "sha256": "ac6fcde0bf2200fc1b47b9f4388d1e38b9adbf3f094bc550953841eb9b046e18"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/09.png",
+    "bytes": 34512,
+    "sha256": "6542af2bdfe64273fca6f5cce30ec6eb2600e2d483614d32ff790f4910b93757"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/10.png",
+    "bytes": 50065,
+    "sha256": "669f37e4dc8ac443426ffa2eb2dddfb5c4216cf440aa6ea4731b781aa218a04d"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/11.png",
+    "bytes": 32830,
+    "sha256": "8a5d4664e216652d075a9a404ca43f68d17256d957b65728f397792837b66456"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/assets/12.png",
+    "bytes": 36507,
+    "sha256": "bce831df1d711db13bdb2b61de12eb63e3825c66786bdda3bf613aabe7f06bee"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/calculation.json",
+    "bytes": 867,
+    "sha256": "e46df2900c98e49292aec99332e1bf68c06cdaf364a9c4fcc330ef3289603eb8"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/draw.py",
+    "bytes": 7579,
+    "sha256": "4fe05f81e3387b800421b92349c48c06cb36ee7a6c28b2cbc2f2efdd1429c08c"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/figure-metadata.json",
+    "bytes": 2131,
+    "sha256": "4fbea13c5f7034b212b60d43fe08027d2575d0023e4bb854f9e0752ce3c6cc34"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/originals/photos/cape.jpg",
+    "bytes": 205624,
+    "sha256": "41bf4b71c573877e1b59f42e2ff60a2b996aa35cbda9b44c7443ac60ee5e1e7c"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/originals/photos/ganot.png",
+    "bytes": 90202,
+    "sha256": "0be37e7db65b7f066373d9a33a5747360ea6d1a3e3d96bb573bcc8757bf88cfa"
+  },
+  {
+    "path": "articles/2027-02-19-fresnel-lighthouse/originals/photos/jones.jpg",
+    "bytes": 4199181,
+    "sha256": "576f45653d044eb26b29daf1228741ac4fd584bc9f68a545a740387609c57557"
+  },
+  {
     "path": "articles/2027-02-22-fixed-timestep/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
