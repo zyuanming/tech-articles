@@ -3810,6 +3810,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-15-vacuum-flask-heat",
+    "title": "保温瓶夹层都是真空了，里面的水为什么还是会凉？",
+    "date": "2027-02-15",
+    "path": "articles/2027-02-15-vacuum-flask-heat/read.md",
+    "public_sha256": "5b0ad60a2461833aa82ad5cb7da866381168e6292b0fab1ba97dd27ff42337d5",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-22-fixed-timestep",
     "title": "为什么同一次游戏跳跃会受屏幕刷新率影响？固定时间步长的作用",
     "date": "2027-02-22",

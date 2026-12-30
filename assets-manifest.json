@@ -36510,6 +36510,96 @@
     "sha256": "b1eec93dc35da384b5aacce828ccf2d393ebb9df8bcde48dffe9a3e9c30cdd06"
   },
   {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/02.png",
+    "bytes": 46350,
+    "sha256": "c6845f71eab0a5cbd490cc0f90562f190c4eecca1b3cfb7e7674c5324215eda2"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/03.png",
+    "bytes": 35331,
+    "sha256": "6a7a557bec0f8fe8477f60a416700233ab7cfd28ef625e4eebd34d555622f449"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/04.png",
+    "bytes": 56398,
+    "sha256": "4550b1ae6f6b5c8409aab8c75ad1b5462c3901fb05278b482a742898021ea686"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/05.png",
+    "bytes": 48958,
+    "sha256": "ae6f61ad293fbc204ef4c3ba78acf45d117be575655e1ab5d4a1b85166c58a87"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/06.png",
+    "bytes": 37391,
+    "sha256": "a43fe0b8b23da44c89d927fbafbf46b54b1fa544509df8a40f1b98b917f0e78e"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/08.png",
+    "bytes": 51892,
+    "sha256": "bcdba0b03b91f97daee866f998c4659a82fb4eae2a71fd06915489df0901c7d7"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/09.png",
+    "bytes": 57521,
+    "sha256": "f8843dbe05e4e25aed8650d69020a69ffa429804b4783fff340e348ffa0fac09"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/10.png",
+    "bytes": 60907,
+    "sha256": "3ece5a647bdbe3edc11264d52a5edc1f4aa0b314e60720163b5cc38aa040ab5d"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/11.png",
+    "bytes": 53800,
+    "sha256": "966bd3fc687188c93b76904a4e79afd64aff8dd31952df7a9ec4d37ffad0fa09"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/12.png",
+    "bytes": 48597,
+    "sha256": "037505354ddfce7a8634aa8184729b4b36b57d51b35338f71fd3a29d74e534f2"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/13.png",
+    "bytes": 41293,
+    "sha256": "77cdc6bff9906585439dfc8df555ff656469bd2f565b8980358c26925d0e303d"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/assets/15.png",
+    "bytes": 46681,
+    "sha256": "59a87887d0474c5170a7de2c8b017ce14751f0cf9b22a35b1b95e6b62ad85551"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/calculation.json",
+    "bytes": 2393,
+    "sha256": "d2c2372a7710a5eadac1583e2566df2afcfe36ddd20e503fc2eeb4a5f0b923d6"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/draw.py",
+    "bytes": 9380,
+    "sha256": "71114a9712277497a38f1ab1c3471e2e71908bc042a0e5d5021ab92a574731db"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/figure-metadata.json",
+    "bytes": 2302,
+    "sha256": "22b9e03cc27e3df6b2f65d4db04f08b064d2ad97badb3935ee07e924767d5d1c"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/originals/photos/dewar.jpg",
+    "bytes": 451211,
+    "sha256": "18e0b582ea457fe7da60e98143c2dafb6a1bcd51590308af424d6c2a6b795e3b"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/originals/photos/glass.jpg",
+    "bytes": 527914,
+    "sha256": "3ccc7c30e335ec80cda461981657a98c30f89aa6e09eaeb86a54bd4e19efc8f3"
+  },
+  {
+    "path": "articles/2027-02-15-vacuum-flask-heat/originals/photos/steel.jpg",
+    "bytes": 1868237,
+    "sha256": "49dd8f78dbf857af66931e984df5b13c1bdda55064f205ec174b9126138852ed"
+  },
+  {
     "path": "articles/2027-02-22-fixed-timestep/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

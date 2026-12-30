@@ -1,0 +1,104 @@
+[
+  {
+    "path": "originals/photos/glass.jpg",
+    "width": 1500,
+    "height": 1200,
+    "role": "真实拆解旧式玻璃真空瓶与完整外壳"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "双层真空瓶示意及各部件"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "有气体分子传热与理想真空缺失气体的概念图"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际假设空气静态导热计算"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真空两表面双向辐射与净热流概念"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实平行灰表面模型两种发射率初始辐射功率"
+  },
+  {
+    "path": "originals/photos/steel.jpg",
+    "width": 4032,
+    "height": 3024,
+    "role": "真实不锈钢保温瓶开盖和瓶塞"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "合并热路热平衡模型"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "四组假设结构的初始实际分项热功率"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 760,
+    "min_font_px": 34,
+    "role": "RK4四条真实12h模型温度曲线"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "四种模型6小时实际RK4温度"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真空低ε模型实际分支功率随时间"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "同一模型冷水实际12h升温趋势"
+  },
+  {
+    "path": "originals/photos/dewar.jpg",
+    "width": 2592,
+    "height": 1944,
+    "role": "真实实验室Dewar容器"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际模型六小时分项累计失热与能量守恒"
+  }
+]
