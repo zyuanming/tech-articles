@@ -3970,6 +3970,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-02-homogeneous-clipping",
+    "title": "摄像机贴近三角形时，为什么不能直接做透视除法再裁剪？",
+    "date": "2027-03-02",
+    "path": "articles/2027-03-02-homogeneous-clipping/read.md",
+    "public_sha256": "ab166bc19228a0ceadbb470b0d7648bd3ee041711bfdd7bd5b4955374a22e45f",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-08-astar-heuristic",
     "title": "A* 有正确的启发函数，也可能探索大量节点",
     "date": "2027-03-08",

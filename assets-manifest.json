@@ -37995,6 +37995,96 @@
     "sha256": "9573611f230c66926baeb3b55228b0e563eefe0dfcfed0676729afe3a222e539"
   },
   {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/01.png",
+    "bytes": 22613,
+    "sha256": "e5f2e685b8a755ba16bebacca1d864ee8603915fe47b6585dc9e800dee5c2451"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/02.png",
+    "bytes": 53380,
+    "sha256": "0ff3958afad8d0c25a127f0fe181a958b9652093e0d30a4df2067593278bd9f4"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/03.png",
+    "bytes": 51167,
+    "sha256": "17ecae0af7c97ac88ecac23a27ed8583b3ad7a0f105128095163abcfa9cfe39d"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/04.png",
+    "bytes": 52304,
+    "sha256": "dca7d6a51bec32520edfb5c7b58381ef91be5c808298d97aa3f3db6ad830f182"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/05.png",
+    "bytes": 54552,
+    "sha256": "70f477b2723090869e593884c59ea9bc255893960f27d1840648c522abaa395a"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/06.png",
+    "bytes": 62371,
+    "sha256": "7f5c945ee017b8cf7fc13f5d07852bb2c62930f19c67d657f53445d3f32cb902"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/07.png",
+    "bytes": 32211,
+    "sha256": "d139cfa29e4b1100c239372d76fd0780f927586d63f044ccd6e7d3ec2ba1ca87"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/08.png",
+    "bytes": 52070,
+    "sha256": "b9afd486c79599e7c962087164c6c7e6a76da6f71fe4ed866d5bdf91c4db50c8"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/09.png",
+    "bytes": 43943,
+    "sha256": "9746d0cd2b8813f6fbe1efa24bc88f12bef2be9390fdd660ddd13e26a0df811b"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/10.png",
+    "bytes": 46459,
+    "sha256": "5b2fdeeaeb8cb7b4006c79ece0f887c9208ea83ec64a47cc4f6c8363702c98bc"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/11.png",
+    "bytes": 49849,
+    "sha256": "816251dcd63fe86d7a16e26280f472ff185a469564719e28e05890ed3d810ab0"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/12.png",
+    "bytes": 58032,
+    "sha256": "b3f324ce497529994eaa08ed5f1a8c8c2529db18beeee4bab00bd9a6ddbd533d"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/13.png",
+    "bytes": 62742,
+    "sha256": "17628179972110acc4ca1de60a7209f93fb77672ea380cdc956e13b9608138c3"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/14.png",
+    "bytes": 47538,
+    "sha256": "b5516313a8f418151aa47c305dca2babea0b46e33179bec4e02f34b918fb4550"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/assets/15.png",
+    "bytes": 86189,
+    "sha256": "12d177e53deaed5ead65830d64cedc8fa58f8ad071d1371c3ad2f6ac1f84fa8a"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/experiment.py",
+    "bytes": 11451,
+    "sha256": "21ba6f3a2b9286b2280e0a8c6c6c30cb679210a8ed0754936257d08052b08abc"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/figure-metadata.json",
+    "bytes": 2802,
+    "sha256": "0194dc84868cb0d14b45e67c3dba4cccf18a81c3fe5ee2e23b5dd4e2e6d7b9ce"
+  },
+  {
+    "path": "articles/2027-03-02-homogeneous-clipping/results.json",
+    "bytes": 4616,
+    "sha256": "54bd1ee6ecb07d95e138b81c11e557905f6406081402d29ce7cd13aa30dcdf15"
+  },
+  {
     "path": "articles/2027-03-08-astar-heuristic/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

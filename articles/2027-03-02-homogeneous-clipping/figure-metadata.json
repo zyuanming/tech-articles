@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 630,
+    "role": "同一三角形两种实际软件掩膜",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 675,
+    "role": "侧视实际输入与近面位置",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 675,
+    "role": "相似三角形展示同射线投影",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 675,
+    "role": "除法跨零的极点与反号",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 675,
+    "role": "线段的投影不是简单连接端点",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 675,
+    "role": "视锥剖面对应六个半空间",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 675,
+    "role": "线性测试值区分内外",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 675,
+    "role": "线性求交 t=1/2",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 675,
+    "role": "裁剪后三角形变四边形（x-y投影）",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 675,
+    "role": "正确四边形的NDC坐标",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 675,
+    "role": "三角化用于光栅化",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 750,
+    "role": "真正进行三维NDC立方体后裁剪的反例",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 675,
+    "role": "独立射线法逐像素核对",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 675,
+    "role": "全正w的几何后裁剪控制",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 675,
+    "role": "移动实验覆盖面积变化",
+    "type": "原创数学模型图",
+    "minimum_font_px": 35
+  }
+]
