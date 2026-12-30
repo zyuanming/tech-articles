@@ -1,0 +1,104 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 620,
+    "min_font_px": 34,
+    "role": "18块探测器的抽象示意，不代表真实排列"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "固定天空与探测器边界的坐标示意"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 720,
+    "min_font_px": 34,
+    "role": "固定8×8目标区第一次实算掩膜"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 720,
+    "min_font_px": 34,
+    "role": "水平偏移的实际覆盖并集"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 720,
+    "min_font_px": 34,
+    "role": "第三次曝光仍有交叉点空缺的负例"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 720,
+    "min_font_px": 34,
+    "role": "二维偏移求并集终值"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 620,
+    "min_font_px": 34,
+    "role": "实算覆盖格数及共同尺度"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 760,
+    "min_font_px": 34,
+    "role": "实际曝光深度图"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 660,
+    "min_font_px": 34,
+    "role": "同一星在不同相机坐标的配准示意"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 610,
+    "min_font_px": 34,
+    "role": "大尺度铺砖重叠与小尺度补缝不同"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 640,
+    "min_font_px": 34,
+    "role": "档案五波段与四波段发布图区别"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 620,
+    "min_font_px": 34,
+    "role": "实际档案曝光总时长，非观测窗口"
+  },
+  {
+    "path": "originals/photos/orion.jpg",
+    "width": 1913,
+    "height": 2000,
+    "role": "真实罗曼猎户星云展示影像"
+  },
+  {
+    "path": "originals/photos/footprints.png",
+    "width": 1782,
+    "height": 1936,
+    "role": "档案实际曝光位置图"
+  },
+  {
+    "path": "originals/photos/f158.png",
+    "width": 2736,
+    "height": 2665,
+    "role": "真实档案F158灰度图"
+  }
+]

@@ -35370,6 +35370,96 @@
     "sha256": "74bc3a1dd00cc1d10f1f6c577cfc689f24615335e8c0c451f908ccd86758bf8f"
   },
   {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/01.png",
+    "bytes": 30033,
+    "sha256": "1edcb42319f61fe16ff0946b47873cb433d27e9b913e9dfce30148e66412c412"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/02.png",
+    "bytes": 39450,
+    "sha256": "d4019d48d891aef985cf94f1662c769471a323c24b377f52dead93515b16aabb"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/03.png",
+    "bytes": 22052,
+    "sha256": "2924ff96bde4a5fd29160ed2d830b5175436f3100c05b1c55acf1e7f414ac7cf"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/04.png",
+    "bytes": 29918,
+    "sha256": "8f07b64ef5c9f48e2d95962d214bc884c240b4feaa68ed0bb55e70a45a38878b"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/05.png",
+    "bytes": 26065,
+    "sha256": "4e3a380dda2b422e57c3946a65948c0d2729cc5ee1df61f1e0f78ed68c8719e1"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/06.png",
+    "bytes": 23917,
+    "sha256": "2dae2146c4230db636efd1c6225f648ea0989ee962f67440f4103640f2725920"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/07.png",
+    "bytes": 37383,
+    "sha256": "4940962a5620d9f1a5c390928c97400e72598b674d4433a1901d3a58a6b4e41b"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/08.png",
+    "bytes": 42882,
+    "sha256": "754c3139cf831d09cc4aca452b7a10726953ab3a4c52b49d70befe39c126d0f9"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/09.png",
+    "bytes": 35855,
+    "sha256": "5da4c43ab999323bc2b16eccfe52560e4bcef6cd16413c75b7466b46b1e7c877"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/10.png",
+    "bytes": 33308,
+    "sha256": "b41dcca665b0bb486e48f7f011a3a23327f32b95d250ea6a2b0a7fac1b3d6ab5"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/11.png",
+    "bytes": 38073,
+    "sha256": "f78512400d6e929eea79217890d43c50a8dd7b33cf6b6352d70a032b48997771"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/assets/12.png",
+    "bytes": 30093,
+    "sha256": "7f7c7b5f735c2f9304974223f58c48425ba011e0907c1cca8296b367c328bc3b"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/calculation.json",
+    "bytes": 255,
+    "sha256": "0bbd5f8db4b3ad100334cdc6d2aa7208f9524543b69c2943816891cf61e20f54"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/draw.py",
+    "bytes": 5335,
+    "sha256": "d4824cbb8559977baa90b8b5e00c07509316f04fa4d468d1b4ecdb20af204299"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/figure-metadata.json",
+    "bytes": 2239,
+    "sha256": "d4588f6afdbd1a61e4285e57637f4ec841f205c347192a78be6bf1619489f025"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/originals/photos/f158.png",
+    "bytes": 2397594,
+    "sha256": "b8263eef1bc66656e1fa56f9dd92dcdcca1ded93d2b1f4c1b89a267d576fd32a"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/originals/photos/footprints.png",
+    "bytes": 983978,
+    "sha256": "dcf4f3241f3c7a9f5b24de24963f1a6007bafaec367dc335e40b5892ca402b43"
+  },
+  {
+    "path": "articles/2027-02-05-roman-detector-gaps/originals/photos/orion.jpg",
+    "bytes": 3550437,
+    "sha256": "5006ac71f3e40fea3e7b33bceb4a764b5ebbf82b250a0d64f74c0595fa0268c5"
+  },
+  {
     "path": "articles/2027-02-08-gaussian-pivoting/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
