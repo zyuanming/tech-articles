@@ -35640,6 +35640,96 @@
     "sha256": "2edde42d57c8bce2be9a4bb9bcb45d50c133bb75580a537ad2a33b8509f0850a"
   },
   {
+    "path": "articles/2027-02-08-double-rainbow/assets/01.png",
+    "bytes": 35738,
+    "sha256": "7b06f2df3ebc6269e0afe7a655180241a21fe2297347a67c1a57b933a5aadcc6"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/02.png",
+    "bytes": 28453,
+    "sha256": "18134aba0b31aaede27772f29079aec9a817da5ddfbeb6ed7c8974bfe069b703"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/03.png",
+    "bytes": 22182,
+    "sha256": "4ebce9ed691005be628c7a1892bd731b263ee0d3a7eb1693f0a68d1bf1d94a23"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/04.png",
+    "bytes": 37422,
+    "sha256": "d932052a404d361d072a7e08ecbfbc9fa6e010ee5036a0c889a558cf453d5983"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/05.png",
+    "bytes": 37208,
+    "sha256": "179e10a5f52eaa3c6ab04308e9e068cfddfe47b3c8be38bc96e76cba48240205"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/06.png",
+    "bytes": 54524,
+    "sha256": "bf9759a6393ceaac450b26642b6796434795fbae370cb4f7a3047984fb41e39a"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/07.png",
+    "bytes": 24553,
+    "sha256": "cb928adbb17b9de6986dbe1f1b6fa93f11f102f0d6c43cd512ebbf64f9bf6a90"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/08.png",
+    "bytes": 39682,
+    "sha256": "c4b92795865149a81f09a2faaeed7726c3fe6e98fc41ace89da50a5642b3ad85"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/09.png",
+    "bytes": 42506,
+    "sha256": "604e197106c692ac1441f05947247d62cc95768c2bf3bd75c7c0b1d08085c29a"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/10.png",
+    "bytes": 41050,
+    "sha256": "35bc203e267a07dba5552d8904f5ae85049c4795d07b1c1fc194fe2ac44816b6"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/11.png",
+    "bytes": 37532,
+    "sha256": "36f74017853ac207b0a0d5d3b7633d38abdffa96b9326003db38da99491848dd"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/assets/12.png",
+    "bytes": 38838,
+    "sha256": "f234b2e1544c2cf500851b6153c3fc6f47ff3c1071cbeac8af21d20df70177b0"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/calculation.json",
+    "bytes": 682,
+    "sha256": "fb7e105ab6ab85cbac6f0bccce313e6b29725f3984258d092e8e8bb095f31053"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/draw.py",
+    "bytes": 8111,
+    "sha256": "b4de617f2a25737d9b4ecdd1cda085a2be3064c06ae452dd1cbb1352bce5664c"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/figure-metadata.json",
+    "bytes": 2228,
+    "sha256": "06042cb2e763f929bc3fc8cd20de67f98b1f7563d80c91e042ff8839a3231c4d"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/originals/photos/double.jpg",
+    "bytes": 2012211,
+    "sha256": "29ab0dd1edd72e6ba9e334fea8af8561d54cae55842dabe334abba32b68fd20c"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/originals/photos/halo.jpg",
+    "bytes": 489490,
+    "sha256": "59b9aba332e2e1ec9990912c7a541049b96f40c6aadcf8673583351aa9db5be8"
+  },
+  {
+    "path": "articles/2027-02-08-double-rainbow/originals/photos/mist.jpg",
+    "bytes": 3318248,
+    "sha256": "2c5829b1deaa29bd0dcc5723566b09db33e816e19f393005a1bfbe832320ac51"
+  },
+  {
     "path": "articles/2027-02-08-gaussian-pivoting/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

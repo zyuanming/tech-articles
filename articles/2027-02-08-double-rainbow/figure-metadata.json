@@ -1,0 +1,104 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "太阳与反太阳方向、观察者和雨滴"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "Snell定律一次入射示范"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "向量实算主虹一次内反射"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 940,
+    "min_font_px": 34,
+    "role": "红紫光对应各自驻点的路径"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "主虹角随入射角变化，出现极大值"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "均匀impact parameter样本角度直方图，非光强"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "向量实算副虹两次内反射"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "副虹角随入射角变化，出现极小值"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "实算四个边缘半径，直接比较色序"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "两道圆锥截面形成圆环的示意"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "两个观察位置的光路几何"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "同一主虹角下的顶端高度对照"
+  },
+  {
+    "path": "originals/photos/double.jpg",
+    "width": 1635,
+    "height": 1943,
+    "role": "真实双虹和暗带"
+  },
+  {
+    "path": "originals/photos/mist.jpg",
+    "width": 4032,
+    "height": 3024,
+    "role": "真实人工水雾彩虹"
+  },
+  {
+    "path": "originals/photos/halo.jpg",
+    "width": 2048,
+    "height": 1536,
+    "role": "22°日晕真实反例，不是虹"
+  }
+]
