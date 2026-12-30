@@ -36230,6 +36230,96 @@
     "sha256": "e17d85b63ef52b525940b1288d98e07b23d591283485d947c5eda1af7e3f01f5"
   },
   {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/02.png",
+    "bytes": 37042,
+    "sha256": "56aeda9f34096e693ed9a7e43137a9c4612acd556f07e56e01192436cc6f0b67"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/03.png",
+    "bytes": 39377,
+    "sha256": "2dd4e4a5e40741aef73cedc981f3f2a3c848327bf8e7e79e71031a530e77b5c1"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/04.png",
+    "bytes": 39123,
+    "sha256": "ebae1de27e5865bf355ee60e4e101853940746062241c5581de5ea133be71ddd"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/05.png",
+    "bytes": 43996,
+    "sha256": "29b6efb3bab0555c133ed1032d2ee646b70032249eaf3506f85753d10d212bbc"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/06.png",
+    "bytes": 40776,
+    "sha256": "0e05f6ad58184c7308e29ac948406003b8755a4c48f0494a106334c3539028a6"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/07.png",
+    "bytes": 47306,
+    "sha256": "bc3f2016d30d3702d918d8dc625a073be3c3690026a5066038411f39029ef039"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/08.png",
+    "bytes": 78989,
+    "sha256": "ea501f8f867d65a7c6e136b760c785b42a7c9a33ba99a6c79c2339ea43b03114"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/09.png",
+    "bytes": 44362,
+    "sha256": "8f418b28b232bf7ac28aab127578a394c751eae19e120815eaec8148299ef582"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/10.png",
+    "bytes": 46099,
+    "sha256": "35847caae860d1755639ab86e962c93cb8149183406122a8efe5db5b5b1ee788"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/12.png",
+    "bytes": 40852,
+    "sha256": "00c8295a043766606cae2b353e08fb99da564b213aa19ef542546cd0f384c466"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/14.png",
+    "bytes": 45839,
+    "sha256": "22d0309df508e34e79afda0663ae5266e231427d8cdc20cc29c2d4964c1ef52e"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/assets/15.png",
+    "bytes": 50039,
+    "sha256": "dc8eba6e2630657fcb6ccf156cedf92d922f24c97a38dc9080a91e2475e1510f"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/calculation.json",
+    "bytes": 1616,
+    "sha256": "289560493b93aea1f3a3295cbe97de0c0bb828b08771a6e271695fb473f3eb61"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/draw.py",
+    "bytes": 9362,
+    "sha256": "9dbc9e9ffefe78850cc3f3a433c8bd8130270c788309122d66fe8a7ebcca557f"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/figure-metadata.json",
+    "bytes": 2350,
+    "sha256": "fea185d10323f3d3ba905892f02f63f756152d6410c834190f3ffd386c598648"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/originals/photos/clock.jpg",
+    "bytes": 141262,
+    "sha256": "ac94b94994af1ca148c439e31934a7d1277c89d981e265566bb2d1f41f2abfed"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/originals/photos/escapement.jpg",
+    "bytes": 641095,
+    "sha256": "956b388a88aae4039cd9fa5686c2a64c2b8a0715c549f3919ed1131a6811bc8d"
+  },
+  {
+    "path": "articles/2027-02-13-pendulum-amplitude/originals/photos/huygens.png",
+    "bytes": 150902,
+    "sha256": "52378c3a6dfa10ed3e9bd9b4c8abf48fdb3c089f9a5ad47cfcc778eef35c9183"
+  },
+  {
     "path": "articles/2027-02-15-linear-probing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

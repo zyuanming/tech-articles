@@ -3780,6 +3780,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-13-pendulum-amplitude",
+    "title": "同一根钟摆，为什么摆得更大，时钟反而会走慢？",
+    "date": "2027-02-13",
+    "path": "articles/2027-02-13-pendulum-amplitude/read.md",
+    "public_sha256": "4080208c8cc7898d63dce2650c405326541f129ed47b353bb14372dd707776d9",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-15-linear-probing",
     "title": "哈希表九成满时，为什么查一个不存在的键会格外慢？",
     "date": "2027-02-15",

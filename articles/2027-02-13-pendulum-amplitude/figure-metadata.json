@@ -1,0 +1,104 @@
+[
+  {
+    "path": "originals/photos/clock.jpg",
+    "width": 1024,
+    "height": 1365,
+    "role": "真实摆钟实例"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "两种同长度释放振幅几何示意"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "重力切向和杆方向的真实向量分解"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际sin theta 与小角度线性曲线"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际恢复力与线性预测比值 sinθ/θ"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "相同摆长两个起始角度的实际势能高度"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "真实RK4归一化角位移时间曲线"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "RK4首个过零时间与能量法最低点速度"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "精确周期数值积分曲线与二阶近似"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "校准于5度的理想钟一日累计走慢"
+  },
+  {
+    "path": "originals/photos/escapement.jpg",
+    "width": 1704,
+    "height": 1587,
+    "role": "真实19世纪末摆钟擒纵机构锚与擒纵轮"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "RK4阻尼摆幅衰减真实模拟"
+  },
+  {
+    "path": "originals/photos/huygens.png",
+    "width": 818,
+    "height": 1417,
+    "role": "惠更斯1673年摆钟原始历史绘图公开领域版本"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "原始绘制同底部曲率半径的摆线和圆弧"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "摆线实际简谐解析曲线，两不同初始弧长周期相同"
+  }
+]
