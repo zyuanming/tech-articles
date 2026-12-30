@@ -37425,6 +37425,101 @@
     "sha256": "8a4994082cdffeb546cd03d7547ed44a4aadc1807359aabbbb70d04836e7750d"
   },
   {
+    "path": "articles/2027-02-24-magnetic-declination/assets/01.png",
+    "bytes": 34941,
+    "sha256": "a302ed91e9799673639141a6d0597ac2f19708d850395012684cea3824cd5fe1"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/02.png",
+    "bytes": 40309,
+    "sha256": "06778a754abfebdc87a641c206507f9c11ad78dcc983452a0af60b134bdb2781"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/03.png",
+    "bytes": 46725,
+    "sha256": "42e2acefe605110b2cac3819965b9fa1875788152048dfca6ba41a059dff9f63"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/04.png",
+    "bytes": 44589,
+    "sha256": "db913419950efb835c30480b25b658aa4da5d46b9b72bf6cb073804b06d6a01e"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/05.png",
+    "bytes": 43132,
+    "sha256": "b6768cd9370620de2b257b6518ba0d1d0c354c6f07ab2302f28c2b2b2c2388cb"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/06.png",
+    "bytes": 45185,
+    "sha256": "1cbdece14be58602a9c74379128734de65c3cbec025c859a3114b009b62ac43e"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/07.png",
+    "bytes": 53113,
+    "sha256": "6961a61d708bd8f265bb2951ddb2541f8798de5abcf421ecdd328944f5a5efcf"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/08.png",
+    "bytes": 38324,
+    "sha256": "b703f4d5daee7913223a9b87141a8250d71e1f0cb9f4f575ee107d2673d6f2b6"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/09.png",
+    "bytes": 64147,
+    "sha256": "48c69ac61a85ae9f4fe081751bd5c9203b2c2d30a502ea3ea1c21ca7946e0c1f"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/10.png",
+    "bytes": 45519,
+    "sha256": "416d5f8a1459726822fe5476b6c272273d0fba5194b983a1b6e67aa5f7f47f5b"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/11.png",
+    "bytes": 41813,
+    "sha256": "a0fecf19cfdda166aefcd16ae2c499a5b1b6e1e7549bec36f58516da64f20733"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/12.png",
+    "bytes": 42770,
+    "sha256": "af0c312dae441fa7a3b96f2624183024b18415d5abdf10c89d813eacf82645a6"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/assets/13.png",
+    "bytes": 65655,
+    "sha256": "9a6bc00edd462717c950566f8382266498fee4c7505e35a7bb1ac2b0f102295d"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/calculation.json",
+    "bytes": 4904,
+    "sha256": "f029c2da4ebe469ee82dc21c76c2a2295a68c735b7e245a1bcbbbe2d51ac5fbd"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/draw.py",
+    "bytes": 8992,
+    "sha256": "146a2022d6e1919fc899a9543a22057d5489b25b2a3a17c8b21014d0d08d75a0"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/figure-metadata.json",
+    "bytes": 2240,
+    "sha256": "e11c497f997279d75f679d0034ce4a02c3e3c82c120889efa38c6833afa2496c"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/originals/data/WMM2025_TEST_VALUES.txt",
+    "bytes": 2652,
+    "sha256": "ae289c94e2200e4deeae2dfdedf543a8a0e93096512b30d6a754199731f570d0"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/originals/photos/compass.jpg",
+    "bytes": 1663252,
+    "sha256": "96a85854a77646e1055ef29ecd8354e904d48d02781e128692bcaef4040b3e96"
+  },
+  {
+    "path": "articles/2027-02-24-magnetic-declination/originals/photos/map.jpg",
+    "bytes": 1533828,
+    "sha256": "847aefbf6dadacfac3167d5c14f61707f2a10156e3851d6640447f0037726e11"
+  },
+  {
     "path": "articles/2027-03-01-string-search/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

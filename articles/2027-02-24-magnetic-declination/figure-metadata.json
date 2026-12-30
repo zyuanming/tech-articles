@@ -1,0 +1,105 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "地理北与磁北方向及正偏角"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "经线方向定义地理北"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 700,
+    "min_font_px": 34,
+    "role": "N/E/Down三维磁场的水平投影"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "南纬80度实际WMM测试值向量计算"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 750,
+    "min_font_px": 34,
+    "role": "2025.0三个WMM公开测试点偏角比较"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "三地点水平磁场真实计算强度"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 700,
+    "min_font_px": 34,
+    "role": "三测试点总场与水平场比较"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 760,
+    "min_font_px": 34,
+    "role": "WMM三地点真实磁倾角侧视"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 770,
+    "min_font_px": 34,
+    "role": "WMM测试点时间变化比较"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "倾斜磁偶极轴与地理轴模型"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 730,
+    "min_font_px": 34,
+    "role": "四经度倾斜偶极的当地水平偏角计算"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "同样东向扰动对强弱水平场的角误差"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 770,
+    "min_font_px": 34,
+    "role": "同一时刻WMM公开点不同高度偏角"
+  },
+  {
+    "path": "originals/photos/compass.jpg",
+    "width": 3527,
+    "height": 3609,
+    "role": "真实指南针特写"
+  },
+  {
+    "path": "originals/photos/map.jpg",
+    "width": 3456,
+    "height": 2880,
+    "role": "NOAA NCEI发布的WMM2025 2025.0磁偏角图"
+  }
+]

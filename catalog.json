@@ -3910,6 +3910,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-24-magnetic-declination",
+    "title": "指南针指着北方，为什么未必是地图上的正北？",
+    "date": "2027-02-24",
+    "path": "articles/2027-02-24-magnetic-declination/read.md",
+    "public_sha256": "abacc84d849b3fd0c4818740ef8ebf493058b7bffa367944a56bd4d7373cfa63",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-01-string-search",
     "title": "字符串搜索：KMP 与 Boyer–Moore 怎样跳过不可能的匹配位置？",
     "date": "2027-03-01",
