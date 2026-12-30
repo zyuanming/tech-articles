@@ -3750,6 +3750,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-10-birthday-probability",
+    "title": "一个班只有23个人，为什么撞生日的概率已经超过一半？",
+    "date": "2027-02-10",
+    "path": "articles/2027-02-10-birthday-probability/read.md",
+    "public_sha256": "c17d9ea12aaffbd4b983b24f85998c1dce3ce9040b5f384acea171f38cfae101",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-15-linear-probing",
     "title": "哈希表九成满时，为什么查一个不存在的键会格外慢？",
     "date": "2027-02-15",

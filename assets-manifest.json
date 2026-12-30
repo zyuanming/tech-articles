@@ -35960,6 +35960,96 @@
     "sha256": "aea6972271ee0b97feadd9dbdddea3d307aece0fb3a5a8332e6ef8c294bdf386"
   },
   {
+    "path": "articles/2027-02-10-birthday-probability/assets/01.png",
+    "bytes": 47694,
+    "sha256": "999a16ff7cbb06bcb6aa1011454091ded4550a94b6f1af4a25e29155b20ea5c6"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/02.png",
+    "bytes": 24109,
+    "sha256": "ee0e0debd4b5e9c099f4ba108027a3a0cba602b074e3201ec75d7e3e947f0936"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/03.png",
+    "bytes": 35860,
+    "sha256": "937f78d508e130803e792cf601154e3378609365c9f0ec962952ed73abaf9f34"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/04.png",
+    "bytes": 23855,
+    "sha256": "e6f377f05c116619196a0d4881721d2732ed3ea8c4d201c8ea5d13260259d3ad"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/05.png",
+    "bytes": 30857,
+    "sha256": "ed48a274d253c8830efdaf25e5a6f0a72f80f3608316897e86007f0104c91e7b"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/06.png",
+    "bytes": 27647,
+    "sha256": "43fcf4bc038adfdbe45cf16af719f8198a84740d028c2a482c965c92a59c4ff0"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/07.png",
+    "bytes": 44311,
+    "sha256": "655e4a78f5d9ca790ad8dfe00f109d9f725084b6818d64ef88fda4db8fdf3fbd"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/08.png",
+    "bytes": 45010,
+    "sha256": "ac717216dd4fd104450117a0c3ec41f5bcd7e085152e2b582af63d7fb85be9b7"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/09.png",
+    "bytes": 40174,
+    "sha256": "b7ef8e093f615a16c10cc4ee54891e072232f8b3aae8f97891fe501f2b185563"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/10.png",
+    "bytes": 37773,
+    "sha256": "582f0814295e03ecd2bd230dffe77a3b16ff51c4925c703561e8d4d0df685980"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/11.png",
+    "bytes": 46273,
+    "sha256": "e1e20af06c80476db28b5dd96abdd8ea4c9c6ee963896235f9cb531f27b58470"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/12.png",
+    "bytes": 25712,
+    "sha256": "83952c7940a9dafeb48e42535150196da253284f29e6b7dc790b968c9c2764b3"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/13.png",
+    "bytes": 56698,
+    "sha256": "1d7210f1287cbfbb17756304b11c887b38b954c7b0fc095dc839bd44c95c2354"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/14.png",
+    "bytes": 59531,
+    "sha256": "c99badc11fad1ca593bca54ed00105731dca0fd55f174165e404aeef7aeadc9d"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/assets/15.png",
+    "bytes": 32885,
+    "sha256": "3e20c3e97ecd3a5123383d862b2fc85ed6d479ab7a751d1a794a13c13838e5fe"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/calculation.json",
+    "bytes": 3574,
+    "sha256": "c328aba17f85b218d60f55d8e236e18b4c9e50007672df3c435a4d84c77d4b56"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/draw.py",
+    "bytes": 8393,
+    "sha256": "72188c3c65b01a1d18538b4bebe4f26269e7efb9ae906f2c1f9cff0c914f6f65"
+  },
+  {
+    "path": "articles/2027-02-10-birthday-probability/figure-metadata.json",
+    "bytes": 2279,
+    "sha256": "8e0356694ca604600858d7c141d4eee9ae77f05f17d06f3d51526a4dceec2970"
+  },
+  {
     "path": "articles/2027-02-15-linear-probing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

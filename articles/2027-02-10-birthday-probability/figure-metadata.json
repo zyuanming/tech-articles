@@ -1,0 +1,107 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "固定种子200000次样本中第一组发生重复的23个日期"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "固定目标生日比较的七条边"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "任意两人的28条边"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "实际23乘23配对上三角"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "3日2人9种等概率结果"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "三个人三天条件概率模型"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "无重复条件下第1/2/3/23人可接受日期比例"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "精确重复概率曲线和22/23临界点"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "两个不同事件的精确概率"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "真实随机实验与精确概率"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "实际样本每组匹配人对数直方图"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "三人同生日产生三配对的具体反例"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "精确生日概率与指数近似比较"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 780,
+    "min_font_px": 34,
+    "role": "六日期非均匀概率的精确216项枚举"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "365日366人的鸽巢必然重复边界"
+  }
+]
