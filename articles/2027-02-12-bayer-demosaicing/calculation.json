@@ -1,0 +1,46 @@
+{
+  "source_size": [
+    192,
+    194
+  ],
+  "sample_counts_8x8": [
+    16,
+    32,
+    16
+  ],
+  "sampled_values_preserved": 37248,
+  "same_samples_checker_green": true,
+  "raw_sha256_checker_u8": "4a4f9f0ac7057d12396bd0d330a170213e2ce34e2ac3b066a846bc545f88e5c9",
+  "gradient_center_rgb": [
+    44.0,
+    62.0,
+    114.0
+  ],
+  "gradient_green_target_red": 52.0,
+  "metrics": {
+    "butterfly": {
+      "mae": 6.0232048253150055,
+      "interior_mae": 6.039423428362573,
+      "mse": 176.67027946317774,
+      "sha256_reconstruction_u8": "f814e86a9d0e216bf05da2d08548c7c4df7d38451dc71265000f3ae0fb532704"
+    },
+    "gradient": {
+      "mae": 1.0416666666666667,
+      "interior_mae": 0.0,
+      "mse": 5.972222222222221,
+      "sha256_reconstruction_u8": "8584d2a4eb5d1cf4278dfdc26d75a632ad4087f9f08b4c03ef9e6cf8c04007bf"
+    },
+    "checkerboard": {
+      "mae": 127.5,
+      "interior_mae": 127.5,
+      "mse": 32512.5,
+      "sha256_reconstruction_u8": "0dbbbdfb52d3ca28b04204bf0a2c1029c1692b61e1d69628f544bb6bf7d81a39"
+    },
+    "prefiltered_checkerboard": {
+      "mae": 0.0,
+      "interior_mae": 0.0,
+      "mse": 0.0,
+      "sha256_reconstruction_u8": "7f3e5e4e65eca4390e9242558012bc9bdad133d7ac9f6aed53fa156a2288f73b"
+    }
+  }
+}

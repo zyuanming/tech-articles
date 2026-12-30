@@ -36140,6 +36140,96 @@
     "sha256": "8eba6b46ecbceb2f0a1228ff0318abf12abe5c1b7055dd5560e02c80cf309223"
   },
   {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/04.png",
+    "bytes": 45078,
+    "sha256": "d500cd2b40a9b9a4192f77b7db5cf2266bb19357306d52cc46cd5e9c5643e974"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/05.png",
+    "bytes": 42723,
+    "sha256": "5437283df68a3e77019e383f379c34c7eccf8285b3ff82715643d5d67613e4da"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/06.png",
+    "bytes": 33080,
+    "sha256": "c30c26af6ce2e63c836e10f352379e63d7eb6ec35850ca369792a42cccf6e42f"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/07.png",
+    "bytes": 43093,
+    "sha256": "647433bf2e0f8f48592231672cc51749238f8788f6a9c1586a2c5b3cfb79160b"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/08.png",
+    "bytes": 35755,
+    "sha256": "1314608d477903ebcf53b836c0e0f949dbb83b1e4da504a41909c8e1915f3f77"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/09.png",
+    "bytes": 34545,
+    "sha256": "0c1de99dd4d781ee09f57dc3bb953aa21026bf7e0828a6017edf6a02b318f5d7"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/10.png",
+    "bytes": 246032,
+    "sha256": "4eae2f7c146f90bf054a93cddc9d6d4573dac425922fd3a641cc6b0b7c5601e1"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/11.png",
+    "bytes": 56283,
+    "sha256": "b8cccbcf1076b47017fc4b94cff1f75a94d7a00661e3626766ba95a33159306f"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/12.png",
+    "bytes": 39765,
+    "sha256": "340d55af86342f38125c7e563cfd66ac9ff62f0dc77c7d258d814bd926119c1b"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/13.png",
+    "bytes": 46412,
+    "sha256": "897313ce9bcf14de52015e675d159ddb9e508946ce2563e175552b0112cf7283"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/14.png",
+    "bytes": 51166,
+    "sha256": "82c1988f1f4ac4d37711a1eb1d062f7f9aedfe1c0e69c71b6fc19140649938bc"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/assets/15.png",
+    "bytes": 61535,
+    "sha256": "6f7172ded280cc09177eca5de669c89ae7f728fc9d3eb15a68ad34dd29446129"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/calculation.json",
+    "bytes": 1242,
+    "sha256": "39efb8a51caf99715a72c580883e60ecc4b7fd54344c9ec76d62c1d5c82887e1"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/draw.py",
+    "bytes": 8696,
+    "sha256": "929c30b99c62c895cf7433a852e72aa9584c1aa2d896143866ff690a86fa357c"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/figure-metadata.json",
+    "bytes": 2286,
+    "sha256": "6bc289e0a828cdba109d3431e681ea6d57a4489aff67e546cf658cac3da5e72e"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/originals/photos/afm.jpg",
+    "bytes": 38083,
+    "sha256": "d0d4de21f752e4ba4c6b6f73d1bbee3238e6152b3a3d3e79c083e25d40f2d886"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/originals/photos/butterfly.jpg",
+    "bytes": 663066,
+    "sha256": "6a7189214a9611160d77242c200ff5ab188d360088ac67e729d0798b2f42df08"
+  },
+  {
+    "path": "articles/2027-02-12-bayer-demosaicing/originals/photos/sensor.jpg",
+    "bytes": 378510,
+    "sha256": "e17d85b63ef52b525940b1288d98e07b23d591283485d947c5eda1af7e3f01f5"
+  },
+  {
     "path": "articles/2027-02-15-linear-probing/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

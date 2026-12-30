@@ -3770,6 +3770,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-12-bayer-demosaicing",
+    "title": "拜耳传感器每个感光点只记录一个数，彩色照片是怎么来的？",
+    "date": "2027-02-12",
+    "path": "articles/2027-02-12-bayer-demosaicing/read.md",
+    "public_sha256": "230c085641e749c8c43a6acd431de900b1b9098250078424a044ce0689b6b00a",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-15-linear-probing",
     "title": "哈希表九成满时，为什么查一个不存在的键会格外慢？",
     "date": "2027-02-15",

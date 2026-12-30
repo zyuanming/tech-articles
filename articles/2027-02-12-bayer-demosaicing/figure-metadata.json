@@ -1,0 +1,104 @@
+[
+  {
+    "path": "originals/photos/butterfly.jpg",
+    "width": 3072,
+    "height": 3105,
+    "role": "真实蝴蝶照片，作为已处理RGB参考图"
+  },
+  {
+    "path": "originals/photos/sensor.jpg",
+    "width": 1024,
+    "height": 731,
+    "role": "真实旧相机600万像素CCD传感器"
+  },
+  {
+    "path": "originals/photos/afm.jpg",
+    "width": 608,
+    "height": 514,
+    "role": "真实CCD芯片Bayer滤镜原子力显微图"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "8×8实际RGGB采样掩模及计数"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "蝴蝶参考图片12×12实采样彩色可视化"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "真实稀疏各颜色通道网格"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "红中心周边四个实际绿通道值"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "绿中心实际水平红邻居"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "红中心实际四斜蓝邻居"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "真实照片缩小后RGGB模拟恢复的RGB全图"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "实际照片局部RGB恢复及误差"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "数学构造的同一CFA数据两种不同源图"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "实际计算黑白棋盘错误输出纯绿"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "实际2×2周期边界均值低通合成结果"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 740,
+    "min_font_px": 34,
+    "role": "真实四种输入内部RGB MAE及边缘排除"
+  }
+]
