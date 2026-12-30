@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 980,
+    "height": 630,
+    "role": "梳状频率响应",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 840,
+    "height": 602,
+    "role": "物理路径差",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 980,
+    "height": 588,
+    "role": "半周期错位",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 980,
+    "height": 588,
+    "role": "稳态相消",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 980,
+    "height": 588,
+    "role": "稳态增强",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 980,
+    "height": 588,
+    "role": "部分增强",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 980,
+    "height": 630,
+    "role": "相位差与合成振幅",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 840,
+    "height": 700,
+    "role": "向量和的几何解释",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 980,
+    "height": 560,
+    "role": "48样本延迟FIR",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 980,
+    "height": 630,
+    "role": "实际FFT验证",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 980,
+    "height": 630,
+    "role": "两种延迟频响",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 980,
+    "height": 630,
+    "role": "幅度比反例",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 980,
+    "height": 630,
+    "role": "极性反转",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 980,
+    "height": 560,
+    "role": "非稳态脉冲反例",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 980,
+    "height": 630,
+    "role": "时间对齐控制",
+    "minimum_font_px": 25,
+    "type": "原创计算图"
+  }
+]

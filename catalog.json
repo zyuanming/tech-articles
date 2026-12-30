@@ -3950,6 +3950,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-28-comb-filter",
+    "title": "两个话筒录同一个声音，混在一起为什么有些频率反而消失了？",
+    "date": "2027-02-28",
+    "path": "articles/2027-02-28-comb-filter/read.md",
+    "public_sha256": "cac86ab23506b724197d1ac44f37c5b78f236918f4766058ae75073baaff6312",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-01-string-search",
     "title": "字符串搜索：KMP 与 Boyer–Moore 怎样跳过不可能的匹配位置？",
     "date": "2027-03-01",
