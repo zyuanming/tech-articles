@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 980,
+    "height": 980,
+    "role": "同一照片及两种滤波实际输出",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 980,
+    "height": 588,
+    "role": "同位置像素局部对照",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 840,
+    "height": 700,
+    "role": "固定随机位置掩膜",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 770,
+    "height": 630,
+    "role": "手算输入",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 980,
+    "height": 560,
+    "role": "手算结果",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 980,
+    "height": 490,
+    "role": "排序位置",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 980,
+    "height": 560,
+    "role": "破坏点反例",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 980,
+    "height": 588,
+    "role": "单个脉冲的二维传播",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 980,
+    "height": 560,
+    "role": "阶跃边界",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 980,
+    "height": 588,
+    "role": "细线被删除的反例",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 980,
+    "height": 588,
+    "role": "角点被削的反例",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 980,
+    "height": 588,
+    "role": "五种方案错误比较",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 980,
+    "height": 588,
+    "role": "相同48×48局部，更大窗口的实际照片对比",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 980,
+    "height": 560,
+    "role": "另一噪声模型",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 980,
+    "height": 588,
+    "role": "同一色标的误差空间分布",
+    "minimum_font_px": 25,
+    "type": "原创数据图"
+  }
+]

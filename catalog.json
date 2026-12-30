@@ -3930,6 +3930,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-26-median-filter",
+    "title": "照片上突然多了黑白噪点，为什么把附近像素排序，比直接取平均更有用？",
+    "date": "2027-02-26",
+    "path": "articles/2027-02-26-median-filter/read.md",
+    "public_sha256": "ec12db257a7dcc691c032a05d057b36760a06f4dae532456d6ef737e69d60b2c",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-01-string-search",
     "title": "字符串搜索：KMP 与 Boyer–Moore 怎样跳过不可能的匹配位置？",
     "date": "2027-03-01",
