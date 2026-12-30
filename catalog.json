@@ -4100,6 +4100,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-14-binary-morphology",
+    "title": "扫描文字周围的小黑点，为什么先把字变细、再变粗反而能去掉它们？",
+    "date": "2027-03-14",
+    "path": "articles/2027-03-14-binary-morphology/read.md",
+    "public_sha256": "631dabe2fb58266081dba56306bdcb22e03b379aa825d73e70844cbb2fff8795",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-15-reversed-z-depth",
     "title": "远处两面墙相隔几十厘米却可能无法区分：Reversed-Z 深度缓冲",
     "date": "2027-03-15",

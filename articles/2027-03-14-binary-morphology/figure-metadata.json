@@ -1,0 +1,155 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 960,
+    "height": 900,
+    "role": "真实扫描裁剪阈值后的原掩膜与开运算输出",
+    "type": "PD历史图像派生数值实验",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "originals/photos/typewriter-letter.jpg",
+    "width": 1274,
+    "height": 982,
+    "role": "1829信件的1924年出版复制图扫描，下载文件保持原字节",
+    "type": "PD授权原件",
+    "license": "Public Domain Mark 1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:First_letter_on_a_typewriter_1829.jpg"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 975,
+    "height": 412,
+    "role": "原件确定坐标裁剪的灰度图",
+    "type": "PD历史图像派生数值实验",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/04.png",
+    "width": 960,
+    "height": 540,
+    "role": "真实裁剪灰度直方图与阈值边界",
+    "type": "PD历史图像派生数值实验",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/05.png",
+    "width": 1020,
+    "height": 450,
+    "role": "三种结构元形状及橙框中心锚点",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/06.png",
+    "width": 960,
+    "height": 630,
+    "role": "人工掩膜同时含可保留实块与不同细小结构",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/07.png",
+    "width": 975,
+    "height": 600,
+    "role": "3×3实际两锚点腐蚀判断，完整覆盖才留下中心",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/08.png",
+    "width": 960,
+    "height": 630,
+    "role": "方形结构元实际腐蚀输出，孤点、细枝及细线消失",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/09.png",
+    "width": 990,
+    "height": 540,
+    "role": "相同单点经方形与十字结构元膨胀形成不同覆盖范围",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/10.png",
+    "width": 960,
+    "height": 630,
+    "role": "原始小图直接膨胀使主体、细枝、噪点和线扩大",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/11.png",
+    "width": 960,
+    "height": 630,
+    "role": "同一A实际开运算恢复实块，已删小结构不恢复",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/12.png",
+    "width": 960,
+    "height": 630,
+    "role": "两实块相距一像素，左块含一个单像素内孔",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/13.png",
+    "width": 960,
+    "height": 990,
+    "role": "闭运算真实两阶段，桥接裂缝并填小孔",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/14.png",
+    "width": 960,
+    "height": 660,
+    "role": "大孔对同一结构元闭运算的反例",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/15.png",
+    "width": 960,
+    "height": 1380,
+    "role": "同一合成线条输入，方向性结构元保留不同方向细线",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/16.png",
+    "width": 990,
+    "height": 825,
+    "role": "非对称L结构元，同一单点，改变锚点导致膨胀位置偏移",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/17.png",
+    "width": 990,
+    "height": 750,
+    "role": "橙线标左图像边界，真实腐蚀9/12格及闭运算20/25格",
+    "type": "原创数值实验图",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/18.png",
+    "width": 960,
+    "height": 900,
+    "role": "真实扫描掩膜与闭运算的实际结果及粘连风险",
+    "type": "PD历史图像派生数值实验",
+    "minimum_font_px": 31
+  },
+  {
+    "path": "assets/19.png",
+    "width": 960,
+    "height": 570,
+    "role": "真实扫描同一裁剪及阈值下5种操作像素数量对照",
+    "type": "PD历史图像派生数值实验",
+    "minimum_font_px": 31
+  }
+]

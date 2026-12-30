@@ -39320,6 +39320,116 @@
     "sha256": "1011263f90b2f7da62903898a71ae0029d0eed57bb7e95f92dc7e3f124771988"
   },
   {
+    "path": "articles/2027-03-14-binary-morphology/assets/01.png",
+    "bytes": 52207,
+    "sha256": "959db4938f8cc66d56bc281ff64b4e6dea45a233400d49db2e04d39c7c83159c"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/03.png",
+    "bytes": 221715,
+    "sha256": "ebb8ce9e935a8eb9193b460dbf5947f36f2d9dad8b031f7915131e20bd55f0b4"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/04.png",
+    "bytes": 72461,
+    "sha256": "0c6cdd211a33412ed1a585800daaa2f08a9482be21a38dd221b7a5cb9ac158c8"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/05.png",
+    "bytes": 11121,
+    "sha256": "56d4f6e831f2cf8180c8aa51717fd5fbc712d3706969f14015287f7b7055799d"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/06.png",
+    "bytes": 19126,
+    "sha256": "5718945386ee6f1baf3fc93754b532755b6da6c58f0e0794e4a6c11e2ff8c88f"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/07.png",
+    "bytes": 19153,
+    "sha256": "4ea194adfb68095bd703d1f2b8c3608e8afbb996b7771bf8828f155d1a0383b0"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/08.png",
+    "bytes": 17875,
+    "sha256": "2de593d6921e1813a138be6bae06b21e4c298b656a2293f28ce5cc6d085b9e85"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/09.png",
+    "bytes": 12428,
+    "sha256": "ace0eedaf6688be12792bb6af142c971fd2279a39d226c3f9378ab63fa46fa16"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/10.png",
+    "bytes": 22837,
+    "sha256": "760e0613afe6b4595f51db165f817e60a44c548c20f0634c618cf6bb90197c78"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/11.png",
+    "bytes": 18786,
+    "sha256": "a3c32a07a8d68a4492a42afe4fcfdea9612d8ea30b6b11b70912390a0dfee6ce"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/12.png",
+    "bytes": 21639,
+    "sha256": "f1300f52c0de2aa6d5c68c4c5681871cb00c5576d6671d1b82d1ac703197cd88"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/13.png",
+    "bytes": 31091,
+    "sha256": "cabc34cd6e73d32a6d6fb6a75d0fa4646fcf72f3b01a4bb452c4dcc4732b8d85"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/14.png",
+    "bytes": 17996,
+    "sha256": "3e3cd96b59b93c6d7365dd713cf8377689a2506b3e58830baf02c9f20e5f8620"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/15.png",
+    "bytes": 42758,
+    "sha256": "0aa5b4cdd5da59aacb32912310aa75187c31b47685b7c45ed2e07a7afb1c9548"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/16.png",
+    "bytes": 25521,
+    "sha256": "4c99434c8abd01dae0d2b7be4401b282d3cacd719596a37e541ec5e6e48b6b75"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/17.png",
+    "bytes": 33686,
+    "sha256": "7a2e3e5aced340186445f09a2f81e1a9a0e6dc55d73cc4736b8be46c87977d83"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/18.png",
+    "bytes": 48799,
+    "sha256": "df3194781c38536a088ad0471b4f5c17777f18efff17e1e3bf3f8da1eccf1819"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/assets/19.png",
+    "bytes": 63853,
+    "sha256": "b030670f87a951750ce56ebceaf597e7964acb7d0c9d0222022afcd319c7bf83"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/experiment.py",
+    "bytes": 12451,
+    "sha256": "6ea9f9a5edf54ac762cc516f00ecf7e78ff3ad3a931b5f8a7db6444cc4596d33"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/figure-metadata.json",
+    "bytes": 4220,
+    "sha256": "a4db1ed1f8e061db1dfb131a4fb01dd99386c123be4d3fac86ea66cfdb41a4d3"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/originals/photos/typewriter-letter.jpg",
+    "bytes": 362400,
+    "sha256": "a36c310b21925d2d13b408d89cae69ebaf3491f46bf331fe4b7b44f4a8c7b81e"
+  },
+  {
+    "path": "articles/2027-03-14-binary-morphology/results.json",
+    "bytes": 16258,
+    "sha256": "215bef47754c1358fcc4889ad2f32bc3df170197bfddfcef6f65c62004300044"
+  },
+  {
     "path": "articles/2027-03-15-reversed-z-depth/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

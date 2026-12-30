@@ -1,0 +1,1122 @@
+{
+  "source": {
+    "sha1": "c779d990f802575f634eb748bb77f4b4dfe0c55e",
+    "sha256": "a36c310b21925d2d13b408d89cae69ebaf3491f46bf331fe4b7b44f4a8c7b81e",
+    "size": [
+      1274,
+      982
+    ],
+    "crop_xyxy": [
+      10,
+      205,
+      400,
+      320
+    ],
+    "threshold_lt": 215,
+    "input": {
+      "ones": 11654,
+      "components_4": 900
+    },
+    "eroded": {
+      "ones": 5384,
+      "components_4": 41
+    },
+    "dilated": {
+      "ones": 23554,
+      "components_4": 284
+    },
+    "opened": {
+      "ones": 9689,
+      "components_4": 29
+    },
+    "closed": {
+      "ones": 12708,
+      "components_4": 579
+    }
+  },
+  "synthetic_A": {
+    "input": {
+      "ones": 34,
+      "components_4": 3
+    },
+    "erosion": {
+      "ones": 9,
+      "components_4": 1
+    },
+    "dilation": {
+      "ones": 88,
+      "components_4": 1
+    },
+    "opening": {
+      "ones": 25,
+      "components_4": 1
+    }
+  },
+  "synthetic_B": {
+    "input": {
+      "ones": 49,
+      "components_4": 2
+    },
+    "dilation": {
+      "ones": 91,
+      "components_4": 1
+    },
+    "closing": {
+      "ones": 55,
+      "components_4": 1
+    }
+  },
+  "large_hole": {
+    "before": 21,
+    "after": 21
+  },
+  "impulse": {
+    "square": [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "cross": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "asym": [
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "asym_shift": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        3
+      ]
+    ]
+  },
+  "lines": {
+    "input": {
+      "ones": 14,
+      "components_4": 3
+    },
+    "horizontal": {
+      "ones": 7,
+      "components_4": 1
+    },
+    "vertical": {
+      "ones": 6,
+      "components_4": 1
+    }
+  },
+  "boundary": {
+    "input": {
+      "ones": 25,
+      "components_4": 1
+    },
+    "E0": {
+      "ones": 9,
+      "components_4": 1
+    },
+    "E1": {
+      "ones": 12,
+      "components_4": 1
+    },
+    "close0": {
+      "ones": 20,
+      "components_4": 1
+    },
+    "close_padded": {
+      "ones": 25,
+      "components_4": 1
+    }
+  },
+  "random": {
+    "seed": 20261231,
+    "cases": [
+      {
+        "case": 1,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 2,
+        "B": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 3,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 4,
+        "B": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 5,
+        "B": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 6,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 7,
+        "B": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 8,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 9,
+        "B": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 10,
+        "B": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          1
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 11,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 12,
+        "B": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 13,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 14,
+        "B": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 15,
+        "B": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 16,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 17,
+        "B": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 18,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 19,
+        "B": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 20,
+        "B": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          1
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 21,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 22,
+        "B": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 23,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 24,
+        "B": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 25,
+        "B": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 26,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 27,
+        "B": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 28,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 29,
+        "B": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 30,
+        "B": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          1
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 31,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 32,
+        "B": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 33,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 34,
+        "B": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 35,
+        "B": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 36,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 37,
+        "B": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 38,
+        "B": [
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 39,
+        "B": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "origin": [
+          0,
+          0
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      },
+      {
+        "case": 40,
+        "B": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          1
+        ],
+        "compared_outputs": 378,
+        "mismatches": 0
+      }
+    ],
+    "compared_outputs": 15120
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}
