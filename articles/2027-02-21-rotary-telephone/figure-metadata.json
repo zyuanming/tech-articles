@@ -1,0 +1,103 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "拨1、3、7、0的相对回程差异"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "闭合/断开电流状态概念"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "数字3的300ms理想波形"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "单脉冲断开闭合时序及占空"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "1/9/0的脉冲数明确差异"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "207三组连续数字实际模拟时序"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "3、4与单个7的分组歧义"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "以10pps计算数字1/5/0的名义脉冲时间"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 695,
+    "min_font_px": 34,
+    "role": "脉冲计数转为机械选位一维示意"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 740,
+    "min_font_px": 34,
+    "role": "两运动选择器二维地址模型"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "207时间组成实际计算"
+  },
+  {
+    "path": "originals/photos/phone.jpg",
+    "width": 534,
+    "height": 511,
+    "role": "转盘电话整机"
+  },
+  {
+    "path": "originals/photos/mechanics.jpg",
+    "width": 431,
+    "height": 412,
+    "role": "转盘实际机械和触点"
+  },
+  {
+    "path": "originals/photos/selector.jpg",
+    "width": 972,
+    "height": 1447,
+    "role": "斯特罗格升降旋转选择器"
+  },
+  {
+    "path": "originals/photos/rack.jpg",
+    "width": 431,
+    "height": 640,
+    "role": "1989年Lords交换局真实选择器机架"
+  }
+]

@@ -3870,6 +3870,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-21-rotary-telephone",
+    "title": "老式转盘电话拨0，为什么反而要转最长的距离？",
+    "date": "2027-02-21",
+    "path": "articles/2027-02-21-rotary-telephone/read.md",
+    "public_sha256": "44a6c60ec155cb967ce3634dac3b6f868b52541e33f6e940ab0d14e9f16bc744",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-22-fixed-timestep",
     "title": "为什么同一次游戏跳跃会受屏幕刷新率影响？固定时间步长的作用",
     "date": "2027-02-22",

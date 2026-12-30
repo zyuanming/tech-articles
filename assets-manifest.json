@@ -37050,6 +37050,96 @@
     "sha256": "6fee2df23ea5e196bde814b1f568d662fc3c69802909f5a7b432268d40b89e44"
   },
   {
+    "path": "articles/2027-02-21-rotary-telephone/assets/01.png",
+    "bytes": 45112,
+    "sha256": "84e2d044c5175c564b982dfad263cc3756b105618da7ab2d8d8b2d541c13b807"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/02.png",
+    "bytes": 49218,
+    "sha256": "8e7c548702ea9815d7506dda4aba6e0d299af21857b77e18a9040e6df51fc31d"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/03.png",
+    "bytes": 34596,
+    "sha256": "90bd1d8042526224c3e43f705d50b9ab77ac5addfac996b5d429802292b9665b"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/04.png",
+    "bytes": 33358,
+    "sha256": "a00eb55814f9700e09cc44e82b16e0f9d917fe7502e1cbdd09b409984c98d972"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/05.png",
+    "bytes": 32496,
+    "sha256": "406474b924e316ebf94d02e38d3df0fd73b1ed66713be183d1b60b52d4433fec"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/06.png",
+    "bytes": 40375,
+    "sha256": "6bf284a386d06c7188e0f467aaf292d741f3d8a31e6066623b3cf5f253021dd3"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/07.png",
+    "bytes": 34121,
+    "sha256": "2ee727ddc4f0180f21127d79c4d8d9644dbc6b8745f51c51ba04d858568b7045"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/08.png",
+    "bytes": 37536,
+    "sha256": "b88c1384ee8da44206ee86b046a05ff82115fe2bd7cefde0d2eb350f022a83ff"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/09.png",
+    "bytes": 48488,
+    "sha256": "ed2c73accbdf09b2fd6471da5714ff66a0d2adf73b0ba68ff010099778fdded8"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/10.png",
+    "bytes": 57934,
+    "sha256": "bbcdf51c9449453e1b21a939582c7c141eb7e46ec1b8163c3180c0c41e60d354"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/assets/11.png",
+    "bytes": 42055,
+    "sha256": "835968c55b87232c2ec9f37f544908d8c3a50bc631f6d6809398cd45ef9d8c9c"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/calculation.json",
+    "bytes": 1462,
+    "sha256": "9addb6275b2b13c0a4ab2ef116620f01d365757bea1bf035239ce27140d1729a"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/draw.py",
+    "bytes": 7141,
+    "sha256": "56034301268216026d76318d37f2e5dc0bae512258bcb0112858460a1d251f53"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/figure-metadata.json",
+    "bytes": 2165,
+    "sha256": "53e918ca8058bb2da469cf8d7f2bce6f43a26eceb502c08096f77ec12c82de96"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/originals/photos/mechanics.jpg",
+    "bytes": 58263,
+    "sha256": "535a1f4abba402fe897159d788b339ace6f48f046f0c44b08dbe1e4d0bc2c349"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/originals/photos/phone.jpg",
+    "bytes": 79457,
+    "sha256": "9574432afb35f07b758af55fe732578b76e040bc0ee38901f37d926ec5b4eaf7"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/originals/photos/rack.jpg",
+    "bytes": 205916,
+    "sha256": "a054ed33286e5ebac3e929e7c1dd4d9246180a2ed78f738fd7fa0214074beb36"
+  },
+  {
+    "path": "articles/2027-02-21-rotary-telephone/originals/photos/selector.jpg",
+    "bytes": 65270,
+    "sha256": "4ec55bf80886f62fe48c6eb900ca2aa572809bcee85709051a480d4bdd1d80e0"
+  },
+  {
     "path": "articles/2027-02-22-fixed-timestep/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
