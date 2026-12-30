@@ -1,0 +1,106 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 730,
+    "min_font_px": 34,
+    "role": "实际分析输入的中心512×512灰度裁剪"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "贯穿小数组输入值"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 760,
+    "min_font_px": 34,
+    "role": "数组前四步计数状态"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际完整小数组计数"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "按计数构建已排序数组"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 750,
+    "min_font_px": 34,
+    "role": "小数组累计计数用于定位排名"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "有重复键的关联记录真实输入"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "排好序以后每类键的起始位置"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 790,
+    "min_font_px": 34,
+    "role": "六次稳定计数排序实际状态"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 720,
+    "min_font_px": 34,
+    "role": "正确稳定与错误反向扫描结果比较"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 730,
+    "min_font_px": 34,
+    "role": "实际512²月面图全部256灰度计数"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 730,
+    "min_font_px": 34,
+    "role": "真实月面灰度像素按排序重排后的图"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 670,
+    "min_font_px": 34,
+    "role": "照片计数排序实际循环数量量级"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "巨大稀疏键域直接计数开销反例"
+  },
+  {
+    "path": "originals/photos/moon.jpg",
+    "width": 3900,
+    "height": 3900,
+    "role": "NASA Apollo 11真实月面轨道照片"
+  }
+]

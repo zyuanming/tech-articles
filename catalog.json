@@ -3900,6 +3900,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-23-counting-sort",
+    "title": "给26万个灰度像素排序，为什么不必比较任意两个像素的大小？",
+    "date": "2027-02-23",
+    "path": "articles/2027-02-23-counting-sort/read.md",
+    "public_sha256": "a6a385cd6abf86fb30beaf113200bf4fb7c914044d4f08480a6bb2422db1ac42",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-01-string-search",
     "title": "字符串搜索：KMP 与 Boyer–Moore 怎样跳过不可能的匹配位置？",
     "date": "2027-03-01",
