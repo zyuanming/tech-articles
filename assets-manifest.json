@@ -38785,6 +38785,121 @@
     "sha256": "e70d85f7254810663bc024dd2a5c74faf7541c780b90cd9ac296ac6a13c6c2f5"
   },
   {
+    "path": "articles/2027-03-09-sobel-scharr/assets/01.png",
+    "bytes": 342864,
+    "sha256": "c099a780fb1bca2eb3f30b78806fa682f9f25592461c43ef1b8c3a27cab041de"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/03.png",
+    "bytes": 55400,
+    "sha256": "8d16089efc7e895bfe3bc3082163617a5ccdae6ff1725af03af91a17c8fa653d"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/04.png",
+    "bytes": 63350,
+    "sha256": "e0f0de646d8ebbee5025d276b3227ef8c4f894031e00c2d311941f28525549ef"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/05.png",
+    "bytes": 29850,
+    "sha256": "21f42b84190222f9023c1824cf1e043e2fd05a97bd9b3a66350f9e957f40c573"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/06.png",
+    "bytes": 36201,
+    "sha256": "393aec7c6deb63c223524c021b59199bca1c307bc59249816788ce0e6edb919e"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/07.png",
+    "bytes": 34011,
+    "sha256": "df2efa3306b5eb4d38549f969a4e969a670b489a652f3da262ec2368a551556a"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/08.png",
+    "bytes": 41170,
+    "sha256": "054be2ee7d8df797011106752c2fdf6e46914ef41255dd60320d8e86ea08dc0a"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/09.png",
+    "bytes": 522592,
+    "sha256": "5a990717f7bd7fc6eea5fcb817e5e5cbf390ff0bd7b80c0bc3cc3fba0875d25c"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/10.png",
+    "bytes": 42051,
+    "sha256": "1febfcad30601c1c9191f7a1bb98ba61ff92757939b6d463174116f8ddf512a4"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/11.png",
+    "bytes": 15826,
+    "sha256": "8118b4da90be649d2818bb08c596a566d2fa027628af6c6b06fcacaaf01d53af"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/12.png",
+    "bytes": 49736,
+    "sha256": "f69ee21dab8d9fab9cfb67b57529d799fb7117592296bee10eb9c2f813419313"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/13.png",
+    "bytes": 30438,
+    "sha256": "3da84445c005f0709d89adb9a487901db7f3bc74a3c77a15ce2f26420e23e73f"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/14.png",
+    "bytes": 69018,
+    "sha256": "6b62dae11ad3d3c90f129a3fe474444c2c65bff0c69c2dca83c583827d96d2d8"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/15.png",
+    "bytes": 14624,
+    "sha256": "a8a0afd18f69bd7a4cab9cd80cb6ee54a57a44491c7933fdc8271e22a6dea612"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/16.png",
+    "bytes": 34100,
+    "sha256": "f35014557656683809426a2853a7d4895ea5d3affcffa25e24975cf7fa3ed2cf"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/17.png",
+    "bytes": 69599,
+    "sha256": "e2e93f1b5adfd00246af5cb0f23c78d8d34b9f0612b7d0f3aa5a905c4993cb46"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/18.png",
+    "bytes": 59011,
+    "sha256": "f101b14a9540ed40369322306503dbec0d4652c22c1af6ffcefab4293d5817e5"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/19.png",
+    "bytes": 244003,
+    "sha256": "36b159710776b17051f93fc1e5f16b87a9b47eead8235fddf8dd9b82cc3d57a8"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/assets/20.png",
+    "bytes": 24983,
+    "sha256": "9fc15cc4eaa3a9ec7a13e9d08620d946c6e4cd5cef88d68a43b4aa15dc6d4831"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/experiment.py",
+    "bytes": 14354,
+    "sha256": "ea998eea2fef97ee9eb08fabb2361cf702e9a6eb26d93ff369a4f65b108739f3"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/figure-metadata.json",
+    "bytes": 4568,
+    "sha256": "9e5b64858c24a53e58ebb1bc1b27be35210e627d4a1174b5ce7916d8b96423a5"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/originals/photos/jones-point.jpg",
+    "bytes": 59447,
+    "sha256": "b0ebffcd7493662d2e4e409069eac08bf6f471bf41a7d7d0562e64e56a304dd9"
+  },
+  {
+    "path": "articles/2027-03-09-sobel-scharr/results.json",
+    "bytes": 14802,
+    "sha256": "34e99f24238d5e2548b89bdb64fa94258c00b3bdab8f2475e4e1e5f9d0b1dc2a"
+  },
+  {
     "path": "articles/2027-03-15-reversed-z-depth/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

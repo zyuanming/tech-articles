@@ -4050,6 +4050,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-09-sobel-scharr",
+    "title": "电脑怎样在一张老照片里找出屋顶和窗框？从 Sobel 到 Scharr",
+    "date": "2027-03-09",
+    "path": "articles/2027-03-09-sobel-scharr/read.md",
+    "public_sha256": "88831dc9d14b60da3ee19b1f14e4372754b0cec90cf51d6520b363644b97202c",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-15-reversed-z-depth",
     "title": "远处两面墙相隔几十厘米却可能无法区分：Reversed-Z 深度缓冲",
     "date": "2027-03-15",

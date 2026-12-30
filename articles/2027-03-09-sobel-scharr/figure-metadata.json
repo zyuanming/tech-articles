@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 540,
+    "role": "同一个原照片局部与归一化梯度强度结果",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "originals/photos/jones-point.jpg",
+    "width": 801,
+    "height": 617,
+    "role": "1961年灯塔原始照片，完整实验输入",
+    "type": "真实USCG原站灰度JPEG未编辑",
+    "minimum_font_px": 0
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 795,
+    "role": "一维台阶灰度和中心差分出现的两个响应",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 630,
+    "role": "灰度反转时带符号梯度的实算对照",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 570,
+    "role": "手算的真实3×3取样值",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 555,
+    "role": "x核与手算逐元素乘积，求和160",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 555,
+    "role": "y核与手算逐元素乘积，求和40",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 630,
+    "role": "真实手算梯度向量(20,5)的空间方向",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 570,
+    "role": "同一真实照片的带符号左右和上下梯度",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 540,
+    "role": "真实照片两个阈值的边缘线变化",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 570,
+    "role": "边缘像素集合与对象分割内部区域不同",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 825,
+    "role": "同样Sobel作用于清洁及实际固定随机噪声输入",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 570,
+    "role": "σ=1平滑预处理对真实含噪梯度的影响",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 630,
+    "role": "横切矩形左边缘的实际18行平均剖面",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 570,
+    "role": "恒定灰度100的两种边界延拓导致伪边缘",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "width": 900,
+    "height": 555,
+    "role": "两种x方向3×3核及公平归一化",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "width": 900,
+    "height": 510,
+    "role": "按同一正弦公式实算三种方向的条带和中心真实梯度箭头",
+    "type": "原创算法计算图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "width": 900,
+    "height": 630,
+    "role": "周期4像素的正弦场中心梯度方向角误差",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "width": 900,
+    "height": 630,
+    "role": "相同正弦测试下真实幅值比及方向变化",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "width": 900,
+    "height": 525,
+    "role": "真实照片墙面窗口局部同尺度两核结果",
+    "type": "原创算法计算图（摄影输入见来源）",
+    "minimum_font_px": 33
+  }
+]
