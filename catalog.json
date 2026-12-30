@@ -3860,6 +3860,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-20-a4-paper-ratio",
+    "title": "为什么A4纸对半折，形状几乎不会变？",
+    "date": "2027-02-20",
+    "path": "articles/2027-02-20-a4-paper-ratio/read.md",
+    "public_sha256": "9e4af4e8d18f9d2d6755000203ec7c605e9833898bd79652028063d96a076818",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-22-fixed-timestep",
     "title": "为什么同一次游戏跳跃会受屏幕刷新率影响？固定时间步长的作用",
     "date": "2027-02-22",

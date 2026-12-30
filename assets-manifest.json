@@ -36960,6 +36960,96 @@
     "sha256": "576f45653d044eb26b29daf1228741ac4fd584bc9f68a545a740387609c57557"
   },
   {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/01.png",
+    "bytes": 30118,
+    "sha256": "422ea414cf03764d91664359e8858eeec14785a9c1f32042f476ef1a08b371a8"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/02.png",
+    "bytes": 37030,
+    "sha256": "60e44d33b994162185b04e128ae55b5ab844a602746101bc3a8ded3b167d62e3"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/03.png",
+    "bytes": 24870,
+    "sha256": "596b6f8777b619ab13b82215fcaf4ed930d43e5c973b61c67747aa52e0cdd623"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/04.png",
+    "bytes": 33618,
+    "sha256": "0236c4bf03eece563d738b79057ce6282c903ff3e6e49cde5f7ce521657b58d7"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/05.png",
+    "bytes": 30347,
+    "sha256": "e7eaef353790f9be9ef07098e7046553c5fa702d6d4c3a44e6f3afd715cd034c"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/06.png",
+    "bytes": 28358,
+    "sha256": "350a75c71e8e7a3bcb5007b400c83a83297d39ebe7ab4943f044a81abdaf7a30"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/07.png",
+    "bytes": 34874,
+    "sha256": "6d941f26a68e3108649132b3c866e585faaef7b22d3cd89d9ed2479bdd986c33"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/08.png",
+    "bytes": 38850,
+    "sha256": "a609c9a0dcfee29828bf7996d236bedb459bfb60deff7496bc97c7abfb7b3a34"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/09.png",
+    "bytes": 84207,
+    "sha256": "7d65dab1c2c0aee46509aaa57ed7048e7a3ac7dde089feb84fe8e8d02ca43496"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/10.png",
+    "bytes": 38981,
+    "sha256": "139649f367ba8948bb5052533a97bf58c06f9ea70e8546223592e6d9d6ddf2db"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/11.png",
+    "bytes": 40384,
+    "sha256": "f96831d77813d2e90d05ae5ad8e2e68939410d879033693a8443c2bdc8a8931a"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/12.png",
+    "bytes": 32028,
+    "sha256": "73cb30f80a7c7cea8e1bc4b9a8680196abed97663f6d83597da1e40cb37cfb2e"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/assets/13.png",
+    "bytes": 37715,
+    "sha256": "8d9197379be426efaafb77b206f5980f8fec917cd6428a9e1e3cc68493059447"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/calculation.json",
+    "bytes": 2114,
+    "sha256": "c23f8695cc807ac64d376bc6b67421f94b590c9abc23363105ff06cb54ebb1eb"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/draw.py",
+    "bytes": 6635,
+    "sha256": "53af992fca5341e864315288ad9fea8fee7332c238d5bc15895f68aea0377380"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/figure-metadata.json",
+    "bytes": 2198,
+    "sha256": "14741b8b4f20c9d9e1abfd42f0c0e362786ccb3b093c14bf275b56ea722d78a0"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/originals/photos/fold.jpg",
+    "bytes": 34464,
+    "sha256": "9ea09880d461466abf40ebe7215d778def71d82b77c6f0a16927f7bf4feea98d"
+  },
+  {
+    "path": "articles/2027-02-20-a4-paper-ratio/originals/photos/museum.jpg",
+    "bytes": 174579,
+    "sha256": "6fee2df23ea5e196bde814b1f568d662fc3c69802909f5a7b432268d40b89e44"
+  },
+  {
     "path": "articles/2027-02-22-fixed-timestep/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

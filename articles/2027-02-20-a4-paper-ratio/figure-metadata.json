@@ -1,0 +1,105 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 700,
+    "min_font_px": 34,
+    "role": "A4真实名义边长尺寸"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "实际A4对半与旋转尺寸"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "正方形不满足折半相似反例"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "3比2长方形折半反例"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "折半相似关系对应的四条边"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "单位正方形勾股构造根号二"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "理想A0面积与比例求尺寸"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 670,
+    "min_font_px": 34,
+    "role": "A0四次裁切的16等分"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 830,
+    "min_font_px": 34,
+    "role": "ISO标准A0–A6实际比例差异"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 650,
+    "min_font_px": 34,
+    "role": "A4物理对半与A5名义尺寸微小差异"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 700,
+    "min_font_px": 34,
+    "role": "A4内容缩至理想A5同比例"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 700,
+    "min_font_px": 34,
+    "role": "真实名义A4与Letter共左上角叠加对比"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 710,
+    "min_font_px": 34,
+    "role": "按最小比例适配Letter的真实数值"
+  },
+  {
+    "path": "originals/photos/museum.jpg",
+    "width": 1881,
+    "height": 1329,
+    "role": "巴塞罗那科学博物馆A0至A8实际大小展品"
+  },
+  {
+    "path": "originals/photos/fold.jpg",
+    "width": 533,
+    "height": 600,
+    "role": "A4对半折实际纸张"
+  }
+]
