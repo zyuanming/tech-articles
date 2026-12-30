@@ -1,0 +1,1994 @@
+{
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "main": [
+    {
+      "op": "初始",
+      "result": null,
+      "buf": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 0,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    },
+    {
+      "op": "put",
+      "value": "A",
+      "result": true,
+      "buf": [
+        "A",
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 1,
+      "count": 1,
+      "valid_indices": [
+        0
+      ],
+      "fifo": [
+        "A"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "B",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 2,
+      "count": 2,
+      "valid_indices": [
+        0,
+        1
+      ],
+      "fifo": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "C",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 3,
+      "count": 3,
+      "valid_indices": [
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "D",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 0,
+      "write": 4,
+      "count": 4,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "E",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 0,
+      "write": 0,
+      "count": 5,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "X",
+      "result": false,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 0,
+      "write": 0,
+      "count": 5,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "A"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 1,
+      "write": 0,
+      "count": 4,
+      "valid_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "B"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 2,
+      "write": 0,
+      "count": 3,
+      "valid_indices": [
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "C"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 0,
+      "count": 2,
+      "valid_indices": [
+        3,
+        4
+      ],
+      "fifo": [
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "F",
+      "result": true,
+      "buf": [
+        "F",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 1,
+      "count": 3,
+      "valid_indices": [
+        3,
+        4,
+        0
+      ],
+      "fifo": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "G",
+      "result": true,
+      "buf": [
+        "F",
+        "G",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 2,
+      "count": 4,
+      "valid_indices": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "fifo": [
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "H",
+      "result": true,
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 3,
+      "count": 5,
+      "valid_indices": [
+        3,
+        4,
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "Y",
+      "result": false,
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 3,
+      "count": 5,
+      "valid_indices": [
+        3,
+        4,
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "D"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 4,
+      "write": 3,
+      "count": 4,
+      "valid_indices": [
+        4,
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "E"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 0,
+      "write": 3,
+      "count": 3,
+      "valid_indices": [
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "F"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 1,
+      "write": 3,
+      "count": 2,
+      "valid_indices": [
+        1,
+        2
+      ],
+      "fifo": [
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "G"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 2,
+      "write": 3,
+      "count": 1,
+      "valid_indices": [
+        2
+      ],
+      "fifo": [
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "H"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 3,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        false,
+        null
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 3,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    }
+  ],
+  "seq": [
+    {
+      "op": "初始",
+      "result": null,
+      "buf": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 0,
+      "read_seq": 0,
+      "write_seq": 0,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    },
+    {
+      "op": "put",
+      "value": "A",
+      "result": true,
+      "buf": [
+        "A",
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 1,
+      "read_seq": 0,
+      "write_seq": 1,
+      "count": 1,
+      "valid_indices": [
+        0
+      ],
+      "fifo": [
+        "A"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "B",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 2,
+      "read_seq": 0,
+      "write_seq": 2,
+      "count": 2,
+      "valid_indices": [
+        0,
+        1
+      ],
+      "fifo": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "C",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 3,
+      "read_seq": 0,
+      "write_seq": 3,
+      "count": 3,
+      "valid_indices": [
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "D",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 0,
+      "write": 4,
+      "read_seq": 0,
+      "write_seq": 4,
+      "count": 4,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "E",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 0,
+      "write": 0,
+      "read_seq": 0,
+      "write_seq": 5,
+      "count": 5,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "X",
+      "result": false,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 0,
+      "write": 0,
+      "read_seq": 0,
+      "write_seq": 5,
+      "count": 5,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "A"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 1,
+      "write": 0,
+      "read_seq": 1,
+      "write_seq": 5,
+      "count": 4,
+      "valid_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "B"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 2,
+      "write": 0,
+      "read_seq": 2,
+      "write_seq": 5,
+      "count": 3,
+      "valid_indices": [
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "C"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 0,
+      "read_seq": 3,
+      "write_seq": 5,
+      "count": 2,
+      "valid_indices": [
+        3,
+        4
+      ],
+      "fifo": [
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "F",
+      "result": true,
+      "buf": [
+        "F",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 1,
+      "read_seq": 3,
+      "write_seq": 6,
+      "count": 3,
+      "valid_indices": [
+        3,
+        4,
+        0
+      ],
+      "fifo": [
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "G",
+      "result": true,
+      "buf": [
+        "F",
+        "G",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 2,
+      "read_seq": 3,
+      "write_seq": 7,
+      "count": 4,
+      "valid_indices": [
+        3,
+        4,
+        0,
+        1
+      ],
+      "fifo": [
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "H",
+      "result": true,
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 3,
+      "read_seq": 3,
+      "write_seq": 8,
+      "count": 5,
+      "valid_indices": [
+        3,
+        4,
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "Y",
+      "result": false,
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 3,
+      "read_seq": 3,
+      "write_seq": 8,
+      "count": 5,
+      "valid_indices": [
+        3,
+        4,
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "D"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 4,
+      "write": 3,
+      "read_seq": 4,
+      "write_seq": 8,
+      "count": 4,
+      "valid_indices": [
+        4,
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "E"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 0,
+      "write": 3,
+      "read_seq": 5,
+      "write_seq": 8,
+      "count": 3,
+      "valid_indices": [
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "F"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 1,
+      "write": 3,
+      "read_seq": 6,
+      "write_seq": 8,
+      "count": 2,
+      "valid_indices": [
+        1,
+        2
+      ],
+      "fifo": [
+        "G",
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "G"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 2,
+      "write": 3,
+      "read_seq": 7,
+      "write_seq": 8,
+      "count": 1,
+      "valid_indices": [
+        2
+      ],
+      "fifo": [
+        "H"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "H"
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 3,
+      "read_seq": 8,
+      "write_seq": 8,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        false,
+        null
+      ],
+      "buf": [
+        "F",
+        "G",
+        "H",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 3,
+      "read_seq": 8,
+      "write_seq": 8,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    }
+  ],
+  "linear": [
+    {
+      "op": "初始",
+      "result": null,
+      "buf": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 0,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    },
+    {
+      "op": "put",
+      "value": "A",
+      "result": true,
+      "buf": [
+        "A",
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 1,
+      "count": 1,
+      "valid_indices": [
+        0
+      ],
+      "fifo": [
+        "A"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "B",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 2,
+      "count": 2,
+      "valid_indices": [
+        0,
+        1
+      ],
+      "fifo": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "C",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 3,
+      "count": 3,
+      "valid_indices": [
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "D",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 0,
+      "write": 4,
+      "count": 4,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "E",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 0,
+      "write": 5,
+      "count": 5,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "X",
+      "result": false,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 0,
+      "write": 5,
+      "count": 5,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "A"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 1,
+      "write": 5,
+      "count": 4,
+      "valid_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "B"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 2,
+      "write": 5,
+      "count": 3,
+      "valid_indices": [
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "C"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 5,
+      "count": 2,
+      "valid_indices": [
+        3,
+        4
+      ],
+      "fifo": [
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "F",
+      "result": false,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 3,
+      "write": 5,
+      "count": 2,
+      "valid_indices": [
+        3,
+        4
+      ],
+      "fifo": [
+        "D",
+        "E"
+      ]
+    }
+  ],
+  "one_slot": [
+    {
+      "op": "初始",
+      "result": null,
+      "buf": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 0,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    },
+    {
+      "op": "put",
+      "value": "A",
+      "result": true,
+      "buf": [
+        "A",
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 1,
+      "count": 1,
+      "valid_indices": [
+        0
+      ],
+      "fifo": [
+        "A"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "B",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 2,
+      "count": 2,
+      "valid_indices": [
+        0,
+        1
+      ],
+      "fifo": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "C",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 3,
+      "count": 3,
+      "valid_indices": [
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "D",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 0,
+      "write": 4,
+      "count": 4,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "E",
+      "result": false,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 0,
+      "write": 4,
+      "count": 4,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "A"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 1,
+      "write": 4,
+      "count": 3,
+      "valid_indices": [
+        1,
+        2,
+        3
+      ],
+      "fifo": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "B"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 2,
+      "write": 4,
+      "count": 2,
+      "valid_indices": [
+        2,
+        3
+      ],
+      "fifo": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "F",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "read": 2,
+      "write": 0,
+      "count": 3,
+      "valid_indices": [
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "C",
+        "D",
+        "F"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "G",
+      "result": true,
+      "buf": [
+        "G",
+        "B",
+        "C",
+        "D",
+        "F"
+      ],
+      "read": 2,
+      "write": 1,
+      "count": 4,
+      "valid_indices": [
+        2,
+        3,
+        4,
+        0
+      ],
+      "fifo": [
+        "C",
+        "D",
+        "F",
+        "G"
+      ]
+    }
+  ],
+  "bulk": [
+    {
+      "op": "初始",
+      "result": null,
+      "buf": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 0,
+      "count": 0,
+      "valid_indices": [],
+      "fifo": []
+    },
+    {
+      "op": "put",
+      "value": "A",
+      "result": true,
+      "buf": [
+        "A",
+        null,
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 1,
+      "count": 1,
+      "valid_indices": [
+        0
+      ],
+      "fifo": [
+        "A"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "B",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        null,
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 2,
+      "count": 2,
+      "valid_indices": [
+        0,
+        1
+      ],
+      "fifo": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "C",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        null,
+        null
+      ],
+      "read": 0,
+      "write": 3,
+      "count": 3,
+      "valid_indices": [
+        0,
+        1,
+        2
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "D",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 0,
+      "write": 4,
+      "count": 4,
+      "valid_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fifo": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "A"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 1,
+      "write": 4,
+      "count": 3,
+      "valid_indices": [
+        1,
+        2,
+        3
+      ],
+      "fifo": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "get",
+      "value": null,
+      "result": [
+        true,
+        "B"
+      ],
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        null
+      ],
+      "read": 2,
+      "write": 4,
+      "count": 2,
+      "valid_indices": [
+        2,
+        3
+      ],
+      "fifo": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "E",
+      "result": true,
+      "buf": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 2,
+      "write": 0,
+      "count": 3,
+      "valid_indices": [
+        2,
+        3,
+        4
+      ],
+      "fifo": [
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "F",
+      "result": true,
+      "buf": [
+        "F",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 2,
+      "write": 1,
+      "count": 4,
+      "valid_indices": [
+        2,
+        3,
+        4,
+        0
+      ],
+      "fifo": [
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "op": "put",
+      "value": "G",
+      "result": true,
+      "buf": [
+        "F",
+        "G",
+        "C",
+        "D",
+        "E"
+      ],
+      "read": 2,
+      "write": 2,
+      "count": 5,
+      "valid_indices": [
+        2,
+        3,
+        4,
+        0,
+        1
+      ],
+      "fifo": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    }
+  ],
+  "bulk_pieces": [
+    1,
+    2
+  ],
+  "random_seed": 20261231,
+  "random_tests": [
+    {
+      "logical_capacity": 1,
+      "physical_slots": [
+        1,
+        2,
+        1
+      ],
+      "steps": 5000,
+      "success_put": 1263,
+      "success_get": 1263,
+      "blocked_put": 1426,
+      "blocked_get": 1048,
+      "wrap_counts": [
+        2526,
+        1262,
+        2526
+      ],
+      "final_len": 0,
+      "mismatch": 0
+    },
+    {
+      "logical_capacity": 2,
+      "physical_slots": [
+        2,
+        3,
+        2
+      ],
+      "steps": 5000,
+      "success_put": 1687,
+      "success_get": 1687,
+      "blocked_put": 1005,
+      "blocked_get": 621,
+      "wrap_counts": [
+        1686,
+        1124,
+        1686
+      ],
+      "final_len": 0,
+      "mismatch": 0
+    },
+    {
+      "logical_capacity": 5,
+      "physical_slots": [
+        5,
+        6,
+        5
+      ],
+      "steps": 5000,
+      "success_put": 2053,
+      "success_get": 2053,
+      "blocked_put": 621,
+      "blocked_get": 273,
+      "wrap_counts": [
+        820,
+        684,
+        820
+      ],
+      "final_len": 0,
+      "mismatch": 0
+    },
+    {
+      "logical_capacity": 8,
+      "physical_slots": [
+        8,
+        9,
+        8
+      ],
+      "steps": 5000,
+      "success_put": 2198,
+      "success_get": 2191,
+      "blocked_put": 451,
+      "blocked_get": 160,
+      "wrap_counts": [
+        547,
+        487,
+        547
+      ],
+      "final_len": 7,
+      "mismatch": 0
+    }
+  ],
+  "total_operations": 20000,
+  "total_variant_checks": 60000,
+  "policy": {
+    "reject_accepted": false,
+    "reject_fifo": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "overwrite_fifo": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ]
+  },
+  "drain_list_moves": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "drain_ring_moves": 0,
+  "mod_mask": {
+    "n5_mod": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "n5_mask": [
+      0,
+      0,
+      0,
+      0,
+      4,
+      4,
+      4,
+      4,
+      0,
+      0
+    ],
+    "n8_equal": true
+  }
+}

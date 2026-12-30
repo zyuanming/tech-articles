@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 600,
+    "role": "跨界后实际数组FGHDE与FIFO顺序DEFGH",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 615,
+    "role": "线性指针模式在尾部失败但前面空闲",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 630,
+    "role": "物理槽号由成功写入序号 mod 5 得到",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 525,
+    "role": "初始两个下标同一位置且计数0",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 525,
+    "role": "写指针移动到槽3，读指针还在0",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 525,
+    "role": "满状态R=W=0但计数5",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 525,
+    "role": "读取推进R，灰色旧值不再是有效排队元素",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 525,
+    "role": "W从0前进，F覆盖旧A槽不挪动D/E",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 660,
+    "role": "同一对r=w=3的满和空实际快照",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 570,
+    "role": "跨界的两段物理连续区域读取顺序",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 585,
+    "role": "满状态额外put被拒且原数据未改变",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 525,
+    "role": "仅两下标，一空槽策略W下一步等于R则满",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 570,
+    "role": "一空槽法跨界占用数的取余公式",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 630,
+    "role": "相同逻辑容量的物理槽数比较",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 615,
+    "role": "累计序号3与8保留距离5，物理下标同为3",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "width": 900,
+    "height": 615,
+    "role": "实际跨界批量写入E/F/G在4,0,1",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "width": 900,
+    "height": 615,
+    "role": "固定容量拒绝与有界deque丢弃最旧数据的真实区别",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "width": 900,
+    "height": 630,
+    "role": "紧凑数组逐个删首总计28次移位，环形不移剩余数据",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "width": 900,
+    "height": 630,
+    "role": "固定随机流20,000操作，三种实现各自独立核对",
+    "type": "原创实际单线程程序状态图",
+    "minimum_font_px": 33
+  }
+]

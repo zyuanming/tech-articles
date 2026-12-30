@@ -4060,6 +4060,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-10-ring-buffer",
+    "title": "五格数组写满后，怎样不搬动剩余消息就能继续写？聊聊环形缓冲区",
+    "date": "2027-03-10",
+    "path": "articles/2027-03-10-ring-buffer/read.md",
+    "public_sha256": "af6e8bb49f495c46d88b8acaa4ddb9f58b2d43512c331066bfd14853466067b2",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-15-reversed-z-depth",
     "title": "远处两面墙相隔几十厘米却可能无法区分：Reversed-Z 深度缓冲",
     "date": "2027-03-15",

@@ -38900,6 +38900,116 @@
     "sha256": "34e99f24238d5e2548b89bdb64fa94258c00b3bdab8f2475e4e1e5f9d0b1dc2a"
   },
   {
+    "path": "articles/2027-03-10-ring-buffer/assets/01.png",
+    "bytes": 46308,
+    "sha256": "bdfd25a851b069a5c1744610a8bf31fda64fd2dd71acf0e06ffb593cd33ac1bd"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/02.png",
+    "bytes": 41304,
+    "sha256": "30f3935b990ce3a5fb9204313dadd6cd1d3106b10a6e68f6ce0f4b7b75b30e8e"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/03.png",
+    "bytes": 44176,
+    "sha256": "406c0172feaa7a12562208d38fde9fcd058559cf9072730e9dfe35f01082c05a"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/04.png",
+    "bytes": 25835,
+    "sha256": "d72157f125e8c97401bd7ef2a06189134d4b4f545dccbe8abcb755b282c5bb64"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/05.png",
+    "bytes": 29048,
+    "sha256": "748da033745ed9cce1f6290d16a4ce538ae4cdcbd4551a6401e160e53e67026b"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/06.png",
+    "bytes": 28305,
+    "sha256": "6a399f68e108c8a785b05558f0b69b4431369ddb1feab2545e773615629a6185"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/07.png",
+    "bytes": 29518,
+    "sha256": "2b5c1403652f68b62bbe0ed6b948ebca41248c0d9ec8d9c6b5cd989b7be4c938"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/08.png",
+    "bytes": 28383,
+    "sha256": "dc0b9d5b11ca9538c6da914c760f9215d50f4fecff157aeb5650bad9b43d79ff"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/09.png",
+    "bytes": 40770,
+    "sha256": "e6ec60d7ee6cc4e9fb34182fa92006bc4fba2117e290f0dae06e21d1172e4a3e"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/10.png",
+    "bytes": 41007,
+    "sha256": "2282d1429de38b62c8bcbb2d089e5e8723751cde36f968b7d5c8331f1c3f73cc"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/11.png",
+    "bytes": 31078,
+    "sha256": "8686bcf919e57bb17121c25fbd411f2dc3d11fc428a29d1dc2f53a4d81b19373"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/12.png",
+    "bytes": 33212,
+    "sha256": "9a97bc2f05bd9b32bf60ec9d5158c10060baac405ca3732d59714782e494d3fc"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/13.png",
+    "bytes": 35668,
+    "sha256": "31f44866a44ff36ccd261c353ef3a2e97c755bc45960b64c7ff64e656add1ba7"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/14.png",
+    "bytes": 43023,
+    "sha256": "3f7ee1cd7ef3ce92206fd14e68edcbb5b8b0f8405aba5d5b8cb636225bfcfb65"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/15.png",
+    "bytes": 47464,
+    "sha256": "1b8b622f8e85eb8b7a4e4536af0e426766995f59f6a80c1eb885a9f6cbc6bdf8"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/16.png",
+    "bytes": 46377,
+    "sha256": "a1ee15fc088d1639be91b7f41cf5e6184cc2a800547ef538219489af5cfcada4"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/17.png",
+    "bytes": 39217,
+    "sha256": "79a7acd16dad391d0e225c418659f8a97fc05da20efa00cf207f3dd9e517081d"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/18.png",
+    "bytes": 67142,
+    "sha256": "dde22c1e5ec957e1e489e6b6319202a0989138a97a6d83ca791b4a8fdb7e89d4"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/assets/19.png",
+    "bytes": 54628,
+    "sha256": "5d75ea1120dab9731dbe689690d331d89535f3ae4a1819bdcb6294e58dfd449d"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/experiment.py",
+    "bytes": 14817,
+    "sha256": "f5b832c1a45a4f09edd7b3885bec8837d66ce13d1bbf4fd7a9a52f197f130f27"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/figure-metadata.json",
+    "bytes": 4095,
+    "sha256": "42f3ac369b8df3e23597d8f48357a0d5bbc1a0e38649de9c725ccfaf453aa728"
+  },
+  {
+    "path": "articles/2027-03-10-ring-buffer/results.json",
+    "bytes": 27827,
+    "sha256": "efcd7bea8932b1bdc64a81684aae8670a85c708c1bbf006f50b6cc3a0601de57"
+  },
+  {
     "path": "articles/2027-03-15-reversed-z-depth/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
