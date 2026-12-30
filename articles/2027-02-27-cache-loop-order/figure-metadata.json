@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 980,
+    "height": 672,
+    "role": "同一64×64数组冷缓存访问序列",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/02.png",
+    "width": 840,
+    "height": 700,
+    "role": "4×4线性地址布局",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/03.png",
+    "width": 980,
+    "height": 504,
+    "role": "缓存行组成",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/04.png",
+    "width": 980,
+    "height": 728,
+    "role": "前32次访问所需块编号",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/05.png",
+    "width": 840,
+    "height": 700,
+    "role": "行优先顺序网格",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/06.png",
+    "width": 840,
+    "height": 700,
+    "role": "列优先顺序网格",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/07.png",
+    "width": 980,
+    "height": 630,
+    "role": "直接映射冲突位置",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/08.png",
+    "width": 980,
+    "height": 630,
+    "role": "未命中随访问累积",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/09.png",
+    "width": 980,
+    "height": 630,
+    "role": "容量与相联度反例",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/10.png",
+    "width": 980,
+    "height": 630,
+    "role": "固定容量相联度实算",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/11.png",
+    "width": 840,
+    "height": 700,
+    "role": "分块布局",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/12.png",
+    "width": 980,
+    "height": 644,
+    "role": "分块尺寸模型结果",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/13.png",
+    "width": 980,
+    "height": 644,
+    "role": "装入量，不是实测DRAM流量",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/14.png",
+    "width": 980,
+    "height": 630,
+    "role": "真实计时结果",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  },
+  {
+    "path": "assets/15.png",
+    "width": 980,
+    "height": 560,
+    "role": "实际程序步长差异",
+    "type": "原创实验图",
+    "minimum_font_px": 25
+  }
+]

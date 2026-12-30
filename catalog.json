@@ -3940,6 +3940,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-27-cache-loop-order",
+    "title": "两层循环都访问同一张二维数组，交换循环顺序为何可能慢十几倍？",
+    "date": "2027-02-27",
+    "path": "articles/2027-02-27-cache-loop-order/read.md",
+    "public_sha256": "dfd4295d3c0b830d8197acabfc790d14ea0e009bea93e48d9eddac31c1ac6db9",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-01-string-search",
     "title": "字符串搜索：KMP 与 Boyer–Moore 怎样跳过不可能的匹配位置？",
     "date": "2027-03-01",
