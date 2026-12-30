@@ -1,0 +1,104 @@
+[
+  {
+    "path": "originals/photos/siphoning.jpg",
+    "width": 1562,
+    "height": 2490,
+    "role": "真实将液体从较高容器转移到较低容器的虹吸照片"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "虹吸模型几何，两高度相互独立"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "虹吸重力净势能落差"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "同高自由出口的稳态无驱动反例"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际四种落差的理想伯努利流速"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "固定下落差时改变管顶静压的实际计算"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "实际各位置静压与几何高度计算"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 750,
+    "min_font_px": 34,
+    "role": "不同环境压力的理想顶部压力计算，负压仅模型延伸"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "普通含气水蒸气压判据最大管顶高度计算"
+  },
+  {
+    "path": "originals/photos/s3-24s.png",
+    "width": 1280,
+    "height": 720,
+    "role": "2014实验视频s3 24秒真实低压瀑布现象帧"
+  },
+  {
+    "path": "originals/photos/s4-34s.png",
+    "width": 1280,
+    "height": 720,
+    "role": "2014实验视频s4 34秒真实恢复现象帧"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "根据2014论文实测报告绘制四状态流量"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "2014试验观察解说示意，并非逐帧测量"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "2015年论文报告当地普通判据9.94与脱气15m实测比较"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 690,
+    "min_font_px": 34,
+    "role": "各净高度差每千克水实际能量守恒"
+  }
+]

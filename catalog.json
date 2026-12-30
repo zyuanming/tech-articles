@@ -3830,6 +3830,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-17-siphon-pressure",
+    "title": "虹吸管里的水为什么能先向上流，再自己流到下面？",
+    "date": "2027-02-17",
+    "path": "articles/2027-02-17-siphon-pressure/read.md",
+    "public_sha256": "73a9aad0e4c1e6d12294ebbc8fa22fb19cd18add5016cb4f08979b2b9df34b1a",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-22-fixed-timestep",
     "title": "为什么同一次游戏跳跃会受屏幕刷新率影响？固定时间步长的作用",
     "date": "2027-02-22",

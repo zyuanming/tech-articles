@@ -36690,6 +36690,96 @@
     "sha256": "8ea0b52b539a04420ee1dc0bc7c6093f997dcc2d546b841f3ad8ef98351f82e0"
   },
   {
+    "path": "articles/2027-02-17-siphon-pressure/assets/02.png",
+    "bytes": 27781,
+    "sha256": "1981e830db645cbf9bba47f723eaef3528949a3af057e368fc093bccd214c77a"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/03.png",
+    "bytes": 39835,
+    "sha256": "b4267aaa39f4f9f3096141387cf2fc0e4d9a33c9ed4ff41352c3c6ec24b62ead"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/04.png",
+    "bytes": 35317,
+    "sha256": "736975bbc6ce8eb49767aa7f1b29704d7d748030b64003dccf1a3440618b1ef6"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/05.png",
+    "bytes": 43177,
+    "sha256": "972b49f53827eb90a3b41805d4ce65cc1fd87cfd07d51b2e1c520451f617ad2d"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/06.png",
+    "bytes": 46764,
+    "sha256": "da159d1bef8c96cfcdd098a1da59136f6b49323f8bc42afb4b0f30f79471343a"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/07.png",
+    "bytes": 66349,
+    "sha256": "7042046b9ade006f144fc7cd99373f94f452cfc42de4786cd9de48fb9f49e319"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/08.png",
+    "bytes": 59682,
+    "sha256": "78298d4c1cbafe012f690ee1147c725b64855ddf96e72da2632d67d0326036d9"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/09.png",
+    "bytes": 54132,
+    "sha256": "e0bd1b3189669d56de1be556d8250845804683c562fa71e22032bb03c056acba"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/12.png",
+    "bytes": 49356,
+    "sha256": "9e5e052544d0d660e92aa435b704e3d0571e53090b2e71870ff37e59f76fde91"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/13.png",
+    "bytes": 48792,
+    "sha256": "5dc91f8a51ccd640ddeb1a59d58376f7fae03d59582ee0aed9918df40a5238ac"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/14.png",
+    "bytes": 63281,
+    "sha256": "dd7a0dc27c43fd3dabec55dd34695b0340c85d57b4127613bd14f8639050cb29"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/assets/15.png",
+    "bytes": 43989,
+    "sha256": "fda71a3a4d68a74452c21227308e6afb8eb2a9fca982ae6ada0b4c7de37b8487"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/calculation.json",
+    "bytes": 1261,
+    "sha256": "beebd40aad1a27a9653f6a0a6d44213b22c8182b01824ef6e4b9375201bd20a0"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/draw.py",
+    "bytes": 8262,
+    "sha256": "e1fe905d79934812433de08d535336efd307094cd9b64735e5b2e253082f052d"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/figure-metadata.json",
+    "bytes": 2416,
+    "sha256": "2dbac5aca6299902fec59ce225b0b215c6e9b6ee3c11a6fa3f25efd83f9e2db7"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/originals/photos/s3-24s.png",
+    "bytes": 479943,
+    "sha256": "880e3e4a30f2a8f8ad41cc6c2794e81b9339c79af7997cc5c8484463e3c72e9d"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/originals/photos/s4-34s.png",
+    "bytes": 518534,
+    "sha256": "89fd096a757e97f8d4dc3b01650ec69fb8e3b9fd69cbcbebf7c22fdeab3a844f"
+  },
+  {
+    "path": "articles/2027-02-17-siphon-pressure/originals/photos/siphoning.jpg",
+    "bytes": 278381,
+    "sha256": "ab7ecc638501e010330db60f2822d02c182cbfd4f2a32c164d0438df36b54017"
+  },
+  {
     "path": "articles/2027-02-22-fixed-timestep/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
