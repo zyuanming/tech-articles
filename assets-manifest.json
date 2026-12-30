@@ -38680,6 +38680,111 @@
     "sha256": "aa0ac23086c765d46a1f2bbdae7c3c58190d56756f7c22f8f7a2bbe1852aac84"
   },
   {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/01.png",
+    "bytes": 15875,
+    "sha256": "82bd2a9e948775a5aed46784e65bd05f8e16973789a7131546b8c55eb266b45a"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/02.png",
+    "bytes": 40590,
+    "sha256": "6f5e1a44cd25b7ce1569f379df9aead36bef67ad66c08f26f8e0a560c730995a"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/03.png",
+    "bytes": 51428,
+    "sha256": "d42e82138bcafe07a0356ad2669d86fa919ac8b1a615071193f4c3c37225a820"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/04.png",
+    "bytes": 47764,
+    "sha256": "befbcb0f100bd71a0e1a53c6c037fa69fa72f66118345e64a08922010024f0af"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/05.png",
+    "bytes": 10823,
+    "sha256": "662fa2bc3812f91d12d79ece9baa63b65cba18c8152716775a4f2c8efe472963"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/06.png",
+    "bytes": 41477,
+    "sha256": "5e148e92c0dc04cf83a563c5a55605ac1a166c0d406d865821eba8d6ea1fc232"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/07.png",
+    "bytes": 26343,
+    "sha256": "8a9c895b29b9ddc95ae03c02890422bb7b1226808bff4904429736755852e3c0"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/08.png",
+    "bytes": 61474,
+    "sha256": "0fb11e2a3af2637d4c87e5f8caef4535c6a2a9636e77509dbdc609f976db5db2"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/09.png",
+    "bytes": 43068,
+    "sha256": "a07bcba8b858d70b7313054cacf30fee54bed7c3756f5decba43ddd5456b919a"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/10.png",
+    "bytes": 14973,
+    "sha256": "ae0e94987a1e781fe700090f0916c2b3a58128c200805b87b354465af81d12fe"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/11.png",
+    "bytes": 20755,
+    "sha256": "348064e895fcda295e7bbc805c62a8daed1b2bfdd2cdfc8aa358b7c913f62989"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/12.png",
+    "bytes": 37900,
+    "sha256": "e722362f0530f236710d0d12a370db55f0313117dc1147894b99f6504e2597f6"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/13.png",
+    "bytes": 21752,
+    "sha256": "372d1473de2211c7622bf6bf8a3b022f21d93a9472433d75f7edf23ac88fd73a"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/14.png",
+    "bytes": 21631,
+    "sha256": "d417198a6f9f2bc93ae1247e032165f26ad1ea60c7fce6c7283e5d20c862eafe"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/15.png",
+    "bytes": 26031,
+    "sha256": "ee85458f4551a71f3e704d2a307893dfd7672f5838b328a3e6c51b0c00e641a1"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/16.png",
+    "bytes": 60743,
+    "sha256": "60911c74d67024fa58369cb40b2dfe1c20d7ca619fc03a6299339970f8f969b8"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/17.png",
+    "bytes": 70928,
+    "sha256": "d79523dfedd2b48d8474637a69fb419e1d8e57141a4e8225a3340fcb7a8158e5"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/assets/18.png",
+    "bytes": 66493,
+    "sha256": "8d616c464b28a5a4bce725db8485919b56d3ee5e6082377f7b95460ac89b653a"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/experiment.py",
+    "bytes": 14037,
+    "sha256": "c2c157f81027f81d103ab07581f7f26b97b8b687a8e37783b6639bce131f2f39"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/figure-metadata.json",
+    "bytes": 3771,
+    "sha256": "c621a2b200e2d7151c6d3a4607043a1ccfb9bf91523e62b98d1c52b537c9e3f1"
+  },
+  {
+    "path": "articles/2027-03-08-temporal-antialiasing/results.json",
+    "bytes": 2510,
+    "sha256": "e70d85f7254810663bc024dd2a5c74faf7541c780b90cd9ac296ac6a13c6c2f5"
+  },
+  {
     "path": "articles/2027-03-15-reversed-z-depth/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

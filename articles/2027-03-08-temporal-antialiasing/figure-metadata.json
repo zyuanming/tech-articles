@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 900,
+    "height": 525,
+    "role": "真实静止斜边软件输出单帧与四帧平均",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 705,
+    "role": "不重投影的实际残影与清晰参考",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "width": 900,
+    "height": 615,
+    "role": "连续几何与离散屏幕网格，选中像素",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 720,
+    "role": "单像素连续覆盖参考与中心点",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 615,
+    "role": "四个固定亚像素偏移次序（非Halton）",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "width": 900,
+    "height": 795,
+    "role": "四次真实单点采样渲染结果",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 615,
+    "role": "选定边缘像素四个二值样本、平均与连续参考",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 525,
+    "role": "精确面积参考与有限采样的剩余误差热图",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 615,
+    "role": "局部边缘误差随累计四帧的实际变化",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 615,
+    "role": "静态等权和指数历史融合的实际权重",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 705,
+    "role": "运动模型连续两帧，矩形右移3像素",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 525,
+    "role": "当前x=34.5回查上一帧31.5的物体同位置",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 705,
+    "role": "正确运动回查修前缘，显露区仍留历史",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 705,
+    "role": "对象ID不匹配的显露区精确掩膜",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 705,
+    "role": "理想ID验证/重置后模型逐像素一致",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "width": 900,
+    "height": 615,
+    "role": "运动模型中行实际亮度剖面",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "width": 900,
+    "height": 615,
+    "role": "九帧误差比较与验证零误差的理想边界",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "width": 900,
+    "height": 615,
+    "role": "恒定新颜色时历史残余权重衰减",
+    "type": "原创CPU数值渲染模型图",
+    "minimum_font_px": 33
+  }
+]

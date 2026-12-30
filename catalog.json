@@ -4040,6 +4040,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-08-temporal-antialiasing",
+    "title": "游戏画面里的锯齿变少了，为什么一动起来却可能拖出残影？聊聊 TAA",
+    "date": "2027-03-08",
+    "path": "articles/2027-03-08-temporal-antialiasing/read.md",
+    "public_sha256": "4a63add48817398573aa5c40dc5c717a9feaf4f2831292a6ed55fd884b7f95a3",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-15-reversed-z-depth",
     "title": "远处两面墙相隔几十厘米却可能无法区分：Reversed-Z 深度缓冲",
     "date": "2027-03-15",
