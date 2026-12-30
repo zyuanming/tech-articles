@@ -3820,6 +3820,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-02-16-ssd-write-amplification",
+    "title": "主机明明只写了两页，SSD内部为什么可能写四页？",
+    "date": "2027-02-16",
+    "path": "articles/2027-02-16-ssd-write-amplification/read.md",
+    "public_sha256": "6eeed9cba9f76a71960b493dcd1e846d2b9b35f1980231ba4e8586f61c6a5d31",
+    "images": 15,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-02-22-fixed-timestep",
     "title": "为什么同一次游戏跳跃会受屏幕刷新率影响？固定时间步长的作用",
     "date": "2027-02-22",

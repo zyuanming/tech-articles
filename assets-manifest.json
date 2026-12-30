@@ -36600,6 +36600,96 @@
     "sha256": "49dd8f78dbf857af66931e984df5b13c1bdda55064f205ec174b9126138852ed"
   },
   {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/03.png",
+    "bytes": 42117,
+    "sha256": "53291812cca454faead0737967afd4b040fdf7fba266cacbc5e28db8ce9b8ced"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/04.png",
+    "bytes": 47990,
+    "sha256": "b8e1f5025baa5db71632113ab0cd65866bd20155494e45c7624d3866bbed32bf"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/06.png",
+    "bytes": 55025,
+    "sha256": "9dc5f39b0ed56afa60a2184decf351e7e4e56a7c0234233057f3efe734360a23"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/07.png",
+    "bytes": 55632,
+    "sha256": "772345d0422b1c3200afb4ce6d51563c8e4caf886060d0f7ab8d2f83d8cba55e"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/08.png",
+    "bytes": 62482,
+    "sha256": "51899695aa9d628bb6f9d972c57408d549a73225843ba0202e3eea9f246e7ea2"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/09.png",
+    "bytes": 66915,
+    "sha256": "62d9760e58e7982681b8b71c79acd32c2be54a4c5777eee7b0c0e93e215c9fd6"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/10.png",
+    "bytes": 59792,
+    "sha256": "6582a865f853ae3c7229e44eceb5f4eb5cb3134aca931e5497055b2f5f1aa67a"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/11.png",
+    "bytes": 36977,
+    "sha256": "4188bad405500e5059dc656e1a75b6289d27604a1d20dd7bbddef003d15453b2"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/12.png",
+    "bytes": 68299,
+    "sha256": "cf9fc37eccc4983e4304a11bfb23641ca0fdcc55f3938dc5fbb451b2b9dd1857"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/13.png",
+    "bytes": 47862,
+    "sha256": "356ea241c666fea2c0785c00f54d00ecb2eba49aa65301fb58535759fb0b4b82"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/14.png",
+    "bytes": 57109,
+    "sha256": "bd0c126758cb51b52079e58d838723585eea69ebb87755dd33d15b4bcbe0830c"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/assets/15.png",
+    "bytes": 52598,
+    "sha256": "b4dc2b5a00380666dedc7bb3db22adccb0517dc06f93297eaf30fa929b910d7d"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/calculation.json",
+    "bytes": 826015,
+    "sha256": "772dfb00f787d0ac1f52bec4358c3e0029ab53200c9f6e42f53ce8b344eacc4b"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/draw.py",
+    "bytes": 9109,
+    "sha256": "2c780c839688b30cc302b9582163670b1ee496a578253ef45d2be0f72df52037"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/figure-metadata.json",
+    "bytes": 2308,
+    "sha256": "873c6e7255466a8369d508651e64c1539dd1677b2d6cb031cdfba56149739483"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/originals/photos/controller.jpg",
+    "bytes": 673919,
+    "sha256": "c4752d21b0bee04e185573eff2545662611897459d2692693b7c7db4fb6db4cc"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/originals/photos/nand.jpg",
+    "bytes": 147069,
+    "sha256": "e54298dd691b697c9402ef1df7537cc514d8a745d85e3e2e2dcaab65fcf89e04"
+  },
+  {
+    "path": "articles/2027-02-16-ssd-write-amplification/originals/photos/ssd.jpg",
+    "bytes": 1523359,
+    "sha256": "8ea0b52b539a04420ee1dc0bc7c6093f997dcc2d546b841f3ad8ef98351f82e0"
+  },
+  {
     "path": "articles/2027-02-22-fixed-timestep/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

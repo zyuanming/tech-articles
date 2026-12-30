@@ -1,0 +1,104 @@
+[
+  {
+    "path": "originals/photos/ssd.jpg",
+    "width": 3696,
+    "height": 2563,
+    "role": "真实固态硬盘外壳与接口"
+  },
+  {
+    "path": "originals/photos/nand.jpg",
+    "width": 1280,
+    "height": 949,
+    "role": "真实拆解Samsung SSD，照片侧有NAND和接口器件"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "三块每四页的教学物理布局"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "教学SLC 1→0编程与0→1擦除约束"
+  },
+  {
+    "path": "originals/photos/controller.jpg",
+    "width": 1200,
+    "height": 1600,
+    "role": "真实Intel固态硬盘控制器可见"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "初始真实FTL模拟3×4布局"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "一次原本逻辑改写后的真实模型"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "第二次逻辑改写后旧版与有效页"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "迁移有效页后实际映射状态"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "真实模型擦除后四空页、所有逻辑映射有效"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "真实2主机写2搬迁的单次回收模型WAF"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "实际批量实验三种物理空间配置"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "真实六组模型2000次写入放大比"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "真实GC受选块有效页数量分布"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 900,
+    "height": 680,
+    "min_font_px": 34,
+    "role": "真实逐次累计物理编程曲线与无放大基线"
+  }
+]
