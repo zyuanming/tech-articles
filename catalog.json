@@ -4280,6 +4280,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-29-tlb-page-locality",
+    "title": "读的是同一个大数组，为什么换个顺序，地址翻译的未命中次数也会变？",
+    "date": "2027-03-29",
+    "path": "articles/2027-03-29-tlb-page-locality/read.md",
+    "public_sha256": "bd967aebcb67cac9febbb679e95c2f56632f53da2f2a59f288dbcd613099dc4e",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-05-compensated-summation",
     "title": "加了十次 1，计算结果却纹丝不动：浮点数补偿求和",
     "date": "2027-04-05",

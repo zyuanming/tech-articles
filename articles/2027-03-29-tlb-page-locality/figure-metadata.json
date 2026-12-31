@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "同一16×512数组偏移集合的实际LRU模型未命中次数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "抽象4KiB分页将地址4120分为页1及偏移24",
+    "width": 792,
+    "height": 396,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "假想页表把页1翻成页框7而保持偏移24",
+    "width": 792,
+    "height": 505,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "地址翻译缓存与数据缓存分别存的抽象内容",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "抽象全相联LRU满8条目时新页8将替换最旧页0",
+    "width": 792,
+    "height": 374,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "16行模型每行一页；横向访问顺序，8列示意",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "同一二维数组按列读，纵向依次跨16页",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "实际逐行前16页号及命中标色",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "实际逐列前16页号，所有均冷未命中",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "三条LRU容量微例实际状态及命中/未命中",
+    "width": 792,
+    "height": 528,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "8192次完整模拟的实际累计未命中",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "实际8行分块的两组页，橙框先处理，再处理紫框",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "六种容量下同三种读取顺序实际未命中",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "8页工作集可容纳时两种顺序只有8次冷未命中",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "4个小页与1个同跨度大页的抽象覆盖比较",
+    "width": 792,
+    "height": 429,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "同容量下不同页大小的理论最大翻译覆盖，假设无重叠",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "同一64KiB偏移空间在4KiB/16KiB/64KiB/2MiB页大小的实际未命中",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创虚拟地址教学模型",
+    "role": "稀疏触及一处，大页可能需要覆盖更多未使用字节示意",
+    "width": 792,
+    "height": 462,
+    "minimum_font_px": 23
+  }
+]
