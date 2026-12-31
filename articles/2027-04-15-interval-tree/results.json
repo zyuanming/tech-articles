@@ -1,0 +1,575 @@
+{
+  "rotations": [
+    {
+      "case": "LL",
+      "tree": {
+        "record": [
+          2,
+          12,
+          "2"
+        ],
+        "maxend": 13,
+        "height": 2,
+        "left": {
+          "record": [
+            1,
+            11,
+            "1"
+          ],
+          "maxend": 11,
+          "height": 1,
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "record": [
+            3,
+            13,
+            "3"
+          ],
+          "maxend": 13,
+          "height": 1,
+          "left": null,
+          "right": null
+        }
+      }
+    },
+    {
+      "case": "RR",
+      "tree": {
+        "record": [
+          2,
+          12,
+          "2"
+        ],
+        "maxend": 13,
+        "height": 2,
+        "left": {
+          "record": [
+            1,
+            11,
+            "1"
+          ],
+          "maxend": 11,
+          "height": 1,
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "record": [
+            3,
+            13,
+            "3"
+          ],
+          "maxend": 13,
+          "height": 1,
+          "left": null,
+          "right": null
+        }
+      }
+    },
+    {
+      "case": "LR",
+      "tree": {
+        "record": [
+          2,
+          12,
+          "2"
+        ],
+        "maxend": 13,
+        "height": 2,
+        "left": {
+          "record": [
+            1,
+            11,
+            "1"
+          ],
+          "maxend": 11,
+          "height": 1,
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "record": [
+            3,
+            13,
+            "3"
+          ],
+          "maxend": 13,
+          "height": 1,
+          "left": null,
+          "right": null
+        }
+      }
+    },
+    {
+      "case": "RL",
+      "tree": {
+        "record": [
+          2,
+          12,
+          "2"
+        ],
+        "maxend": 13,
+        "height": 2,
+        "left": {
+          "record": [
+            1,
+            11,
+            "1"
+          ],
+          "maxend": 11,
+          "height": 1,
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "record": [
+            3,
+            13,
+            "3"
+          ],
+          "maxend": 13,
+          "height": 1,
+          "left": null,
+          "right": null
+        }
+      }
+    }
+  ],
+  "two_child_delete": {
+    "record": [
+      4,
+      7,
+      "c"
+    ],
+    "maxend": 7,
+    "height": 2,
+    "left": {
+      "record": [
+        0,
+        6,
+        "a"
+      ],
+      "maxend": 6,
+      "height": 1,
+      "left": null,
+      "right": null
+    },
+    "right": null
+  },
+  "boundary": [
+    {
+      "q": [
+        0,
+        4
+      ],
+      "found": [
+        "a"
+      ]
+    },
+    {
+      "q": [
+        4,
+        5
+      ],
+      "found": [
+        "b",
+        "c"
+      ]
+    },
+    {
+      "q": [
+        4,
+        4
+      ],
+      "found": []
+    },
+    {
+      "q": [
+        8,
+        9
+      ],
+      "found": []
+    }
+  ],
+  "records": [
+    [
+      0,
+      20,
+      "A"
+    ],
+    [
+      2,
+      4,
+      "B"
+    ],
+    [
+      5,
+      8,
+      "C"
+    ],
+    [
+      8,
+      11,
+      "D"
+    ],
+    [
+      10,
+      14,
+      "E"
+    ],
+    [
+      10,
+      18,
+      "F"
+    ],
+    [
+      15,
+      17,
+      "G"
+    ],
+    [
+      21,
+      24,
+      "H"
+    ],
+    [
+      30,
+      32,
+      "I"
+    ],
+    [
+      12,
+      12,
+      "J"
+    ]
+  ],
+  "query": [
+    12,
+    16
+  ],
+  "found": [
+    "A",
+    "E",
+    "F",
+    "G"
+  ],
+  "trace": [
+    [
+      "E",
+      "visit"
+    ],
+    [
+      "C",
+      "visit"
+    ],
+    [
+      "B",
+      "visit"
+    ],
+    [
+      "A",
+      "visit"
+    ],
+    [
+      "D",
+      "max-prune"
+    ],
+    [
+      "H",
+      "start-prune-right"
+    ],
+    [
+      "G",
+      "visit"
+    ],
+    [
+      "F",
+      "visit"
+    ]
+  ],
+  "tree": {
+    "record": [
+      10,
+      14,
+      "E"
+    ],
+    "maxend": 32,
+    "height": 4,
+    "left": {
+      "record": [
+        5,
+        8,
+        "C"
+      ],
+      "maxend": 20,
+      "height": 3,
+      "left": {
+        "record": [
+          2,
+          4,
+          "B"
+        ],
+        "maxend": 20,
+        "height": 2,
+        "left": {
+          "record": [
+            0,
+            20,
+            "A"
+          ],
+          "maxend": 20,
+          "height": 1,
+          "left": null,
+          "right": null
+        },
+        "right": null
+      },
+      "right": {
+        "record": [
+          8,
+          11,
+          "D"
+        ],
+        "maxend": 11,
+        "height": 1,
+        "left": null,
+        "right": null
+      }
+    },
+    "right": {
+      "record": [
+        21,
+        24,
+        "H"
+      ],
+      "maxend": 32,
+      "height": 3,
+      "left": {
+        "record": [
+          15,
+          17,
+          "G"
+        ],
+        "maxend": 18,
+        "height": 2,
+        "left": {
+          "record": [
+            10,
+            18,
+            "F"
+          ],
+          "maxend": 18,
+          "height": 1,
+          "left": null,
+          "right": null
+        },
+        "right": null
+      },
+      "right": {
+        "record": [
+          30,
+          32,
+          "I"
+        ],
+        "maxend": 32,
+        "height": 1,
+        "left": null,
+        "right": null
+      }
+    }
+  },
+  "after_delete": [
+    "E",
+    "F",
+    "G"
+  ],
+  "after_trace": [
+    [
+      "E",
+      "visit"
+    ],
+    [
+      "C",
+      "max-prune"
+    ],
+    [
+      "H",
+      "start-prune-right"
+    ],
+    [
+      "G",
+      "visit"
+    ],
+    [
+      "F",
+      "visit"
+    ]
+  ],
+  "after_tree": {
+    "record": [
+      10,
+      14,
+      "E"
+    ],
+    "maxend": 32,
+    "height": 4,
+    "left": {
+      "record": [
+        5,
+        8,
+        "C"
+      ],
+      "maxend": 11,
+      "height": 2,
+      "left": {
+        "record": [
+          2,
+          4,
+          "B"
+        ],
+        "maxend": 4,
+        "height": 1,
+        "left": null,
+        "right": null
+      },
+      "right": {
+        "record": [
+          8,
+          11,
+          "D"
+        ],
+        "maxend": 11,
+        "height": 1,
+        "left": null,
+        "right": null
+      }
+    },
+    "right": {
+      "record": [
+        21,
+        24,
+        "H"
+      ],
+      "maxend": 32,
+      "height": 3,
+      "left": {
+        "record": [
+          15,
+          17,
+          "G"
+        ],
+        "maxend": 18,
+        "height": 2,
+        "left": {
+          "record": [
+            10,
+            18,
+            "F"
+          ],
+          "maxend": 18,
+          "height": 1,
+          "left": null,
+          "right": null
+        },
+        "right": null
+      },
+      "right": {
+        "record": [
+          30,
+          32,
+          "I"
+        ],
+        "maxend": 32,
+        "height": 1,
+        "left": null,
+        "right": null
+      }
+    }
+  },
+  "rotation_tree": {
+    "record": [
+      4,
+      9,
+      "Y"
+    ],
+    "maxend": 13,
+    "height": 2,
+    "left": {
+      "record": [
+        0,
+        3,
+        "X"
+      ],
+      "maxend": 3,
+      "height": 1,
+      "left": null,
+      "right": null
+    },
+    "right": {
+      "record": [
+        8,
+        13,
+        "Z"
+      ],
+      "maxend": 13,
+      "height": 1,
+      "left": null,
+      "right": null
+    }
+  },
+  "random_seed": 894,
+  "ops": {
+    "insert": 1353,
+    "delete": 780,
+    "query": 867
+  },
+  "brute_record_checks": 237317,
+  "scales": [
+    {
+      "n": 64,
+      "mean_visits": 10.77,
+      "max_visits": 16,
+      "mean_hits": 3.06,
+      "height": 7
+    },
+    {
+      "n": 256,
+      "mean_visits": 13.72,
+      "max_visits": 19,
+      "mean_hits": 3.36,
+      "height": 9
+    },
+    {
+      "n": 1024,
+      "mean_visits": 16.85,
+      "max_visits": 28,
+      "mean_hits": 3.45,
+      "height": 11
+    },
+    {
+      "n": 4096,
+      "mean_visits": 19.67,
+      "max_visits": 26,
+      "mean_hits": 3.45,
+      "height": 13
+    }
+  ],
+  "all_overlap": {
+    "n": 1024,
+    "hits": 1024,
+    "visits": 1024
+  },
+  "degenerate": {
+    "n": 128,
+    "chain_height": 128,
+    "balanced_height": 8,
+    "chain_visits": 128,
+    "balanced_visits": 13
+  },
+  "empty": [
+    [],
+    []
+  ]
+}

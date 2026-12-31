@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "实际时间轴样本与命中片段",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "半开区间连接和真实交叠的边界示意",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "仅检索起点在选区之内无法找到较早开始的交叠段",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "排序键使用起点与ID，两个起点10记录均保留",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "实际中位数构建的搜索树结构",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "完整树各节点实际maxEnd注释",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "C节点实际maxEnd由子树20传递",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "所有结束不晚于查询起点的安全剪枝示意",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "按起点顺序省去右子树的实际片段",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "查询12..16实际访问命中、剪枝节点",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "实际结果的四个片段与查询范围",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "实际AVL删除并更新子树maxEnd",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "删除长片段后实际剪枝检查数变化",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "实际AVL插入X/Y/Z后旋转树及M",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "静态稀疏数据100次查询的实际平均访问数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "全重叠最坏情形的1024检查与1024输出",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "同一次末端查询不平衡与平衡树的实际节点检查数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创时间轴与实际数据结构仿真",
+    "role": "实际随机AVL操作及朴素结果对照类别统计",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

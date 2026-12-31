@@ -4470,6 +4470,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-15-interval-tree",
+    "title": "时间轴上几千个剪辑片段，怎样找出与当前选区重叠的那些？",
+    "date": "2027-04-15",
+    "path": "articles/2027-04-15-interval-tree/read.md",
+    "public_sha256": "3f152c9cc06b704657348982a490f4152dcc454d1c129221db390aa5333d8746",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-19-tone-mapping",
     "title": "HDR 图像里仍有云的纹理，SDR 屏幕上却只剩一片白：色调映射",
     "date": "2027-04-19",
