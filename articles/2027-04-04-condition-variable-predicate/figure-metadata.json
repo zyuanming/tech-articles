@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "真实if实验中的返回、消费和空队列保护诊断",
+    "width": 792,
+    "height": 505,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "共享队列谓词随真实队列状态变化",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "生产者与消费者使用同一Condition关联锁检查和修改队列",
+    "width": 792,
+    "height": 462,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "Condition.wait锁状态与返回前重取锁的阶段",
+    "width": 792,
+    "height": 450,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "通知动作在生产者持锁区内；消费者返回前需重新拿锁",
+    "width": 792,
+    "height": 473,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "两个消费者初始队列空且已开始wait",
+    "width": 792,
+    "height": 450,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "真实单次if线程事件轨迹，序号不表示时间",
+    "width": 792,
+    "height": 528,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "同一次if轨迹的实际队列长度",
+    "width": 792,
+    "height": 505,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "if失效逻辑示意，程序用诊断保护代替非法popleft",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "循环谓词控制流：空则wait、返回后重查，非空才消费",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "真实while实验的所有线程事件，两个任务分别被消耗",
+    "width": 792,
+    "height": 528,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "真实while实验队列状态：等待后第二次入队完成",
+    "width": 792,
+    "height": 505,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "真实无物品通知案例事件，确实wait两次，不宣称OS自发虚假唤醒",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "真实早到通知试验有任务时wait_for直接返回，不需要信号积累",
+    "width": 792,
+    "height": 450,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "抽象反例：检查和等待之间有缺口导致错过通知，未实际制造死锁",
+    "width": 792,
+    "height": 473,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "另一类应用谓词：任务可用或关闭标志，同锁维护",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "if/while各24次真实线程运行的消费数、诊断拦截数及wait次数",
+    "width": 792,
+    "height": 505,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创线程实验/状态教学图",
+    "role": "独立抽象枚举两种消费者恢复顺序，第二个都见空而非固定哪一线程",
+    "width": 792,
+    "height": 473,
+    "minimum_font_px": 23
+  }
+]

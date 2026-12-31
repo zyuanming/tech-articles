@@ -4340,6 +4340,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-04-condition-variable-predicate",
+    "title": "两个线程都被唤醒，队列里却只有一个任务：为什么 wait 返回后还要检查？",
+    "date": "2027-04-04",
+    "path": "articles/2027-04-04-condition-variable-predicate/read.md",
+    "public_sha256": "c98669f93b41970e31becfee9b2f19680954f149ec6d92ebacb1df6db79b4eee",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-05-compensated-summation",
     "title": "加了十次 1，计算结果却纹丝不动：浮点数补偿求和",
     "date": "2027-04-05",

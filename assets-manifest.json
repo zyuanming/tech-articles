@@ -41750,6 +41750,111 @@
     "sha256": "75b7bc91c7ba1ad6b8a98231ff631d1015ef1f3a5767451ecba53ca719eade00"
   },
   {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/01.png",
+    "bytes": 45571,
+    "sha256": "b97e6be3f597f245972a7e236dce5cf9a6550acc327a81fd64dd1e58c62ef642"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/02.png",
+    "bytes": 31661,
+    "sha256": "a770b6181534634cb7a42f596f5e20d9a26c0dc71009933a632047757f479eaf"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/03.png",
+    "bytes": 24732,
+    "sha256": "ecad77846f2ee6a01af95eaf05a9fb8ebf18c49ab9d9031d74b4b042bbbd5c47"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/04.png",
+    "bytes": 36497,
+    "sha256": "3e43a5277c7b4417e94d8f09e3f15992a3898f44f202033551b494fe6bdaebf1"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/05.png",
+    "bytes": 34867,
+    "sha256": "aac7dfe890d004dc2b93518a5b3cbae1304b0e5f6c63126a6075cf8732b6ef01"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/06.png",
+    "bytes": 24853,
+    "sha256": "cac338b716f20f9f48d3333cb84a1eb9da083f8c7543c3ffc67f3df4b2aa1a99"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/07.png",
+    "bytes": 42176,
+    "sha256": "f0797d8847c9a937dbee086a0ae48f9ee04947eb35c8a14e8786c178a8cdfcbd"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/08.png",
+    "bytes": 34772,
+    "sha256": "3730548134119ed316329a8e7a8487397743a1796f2eec9b43cb7d4ac05827b0"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/09.png",
+    "bytes": 34870,
+    "sha256": "190750212d9617350463f84f4013c9108287f00781e560dd2c2dd1911da418da"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/10.png",
+    "bytes": 31443,
+    "sha256": "b2a3770862254752f023b833b21c00400f1ca935e037cfa478c69c61cc0288f8"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/11.png",
+    "bytes": 41393,
+    "sha256": "d44ea587780d2afa4bd00663174094e29a802d6bedaa9c1488e7c3960c522a56"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/12.png",
+    "bytes": 35924,
+    "sha256": "91a3cba0c086bb4e82d0ec683ac94299a4a45dc4daa2fd6daa91e34f858e1cc0"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/13.png",
+    "bytes": 32938,
+    "sha256": "b2081c8aa2ff54a4cde00e7d7d82c96d81185ded3b09ec194b9e94f388a7835b"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/14.png",
+    "bytes": 34124,
+    "sha256": "b21da661020d9f327a62539b6a27815fc3fcd12daffc9ab00a134f71fff1547b"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/15.png",
+    "bytes": 38988,
+    "sha256": "c64aa8dfab71ee0998b285c148936de89303620dd2d7e1bf8b0abf6f1205601a"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/16.png",
+    "bytes": 30338,
+    "sha256": "bf1f6aeb8624659ea03f9db99c8f2fac1250c5bcffc90123f81c6bd4a3cdf4b2"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/17.png",
+    "bytes": 47053,
+    "sha256": "e358060e35e761266c5b060e5232e87bb8cb0f682cbe973340f59badd5a18e8c"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/assets/18.png",
+    "bytes": 30934,
+    "sha256": "5731fd0cbdcecef4da302a4dc2acda9f4524b8d82d0e6b9f864b16f030d3c791"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/figure-metadata.json",
+    "bytes": 4197,
+    "sha256": "a6658bcf35288b18cb999700d8b6136f7e2ed662e29f05c03046ddc626239483"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/reproduce.py",
+    "bytes": 13869,
+    "sha256": "1ca5c04ca6821604309e3c6bd41a6bee78cf918ac6f581fd1c39440de638c2ef"
+  },
+  {
+    "path": "articles/2027-04-04-condition-variable-predicate/results.json",
+    "bytes": 102902,
+    "sha256": "10b9b755b2ebd2b3fcb3340fb7121181e2f3c419405bed3b3ea62e56e3c5e444"
+  },
+  {
     "path": "articles/2027-04-05-compensated-summation/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

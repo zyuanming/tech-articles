@@ -1,0 +1,5787 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "if_trials": [
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C2",
+          "A"
+        ],
+        [
+          "C1",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C2",
+          "A"
+        ],
+        [
+          "C1",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C2",
+          "A"
+        ],
+        [
+          "C1",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C2",
+          "A"
+        ],
+        [
+          "C1",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    },
+    {
+      "mode": "if",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "empty_guard",
+          "queue": [],
+          "token": null
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "empty"
+        ]
+      ],
+      "waits": 2,
+      "returns": 2,
+      "consumes": 1,
+      "empty_guards": 1
+    }
+  ],
+  "while_trials": [
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C2",
+          "A"
+        ],
+        [
+          "C1",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C2",
+          "A"
+        ],
+        [
+          "C1",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C2",
+          "A"
+        ],
+        [
+          "C1",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    },
+    {
+      "mode": "while",
+      "trace": [
+        {
+          "who": "C1",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "enter",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "A"
+          ],
+          "token": "A"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "return",
+          "queue": [
+            "A"
+          ],
+          "token": null
+        },
+        {
+          "who": "C1",
+          "event": "consume",
+          "queue": [],
+          "token": "A"
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "wait",
+          "queue": [],
+          "token": null
+        },
+        {
+          "who": "P",
+          "event": "append",
+          "queue": [
+            "B"
+          ],
+          "token": "B"
+        },
+        {
+          "who": "P",
+          "event": "notify_all",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "return",
+          "queue": [
+            "B"
+          ],
+          "token": null
+        },
+        {
+          "who": "C2",
+          "event": "consume",
+          "queue": [],
+          "token": "B"
+        }
+      ],
+      "out": [
+        [
+          "C1",
+          "A"
+        ],
+        [
+          "C2",
+          "B"
+        ]
+      ],
+      "waits": 3,
+      "returns": 3,
+      "consumes": 2,
+      "empty_guards": 0
+    }
+  ],
+  "no_item_notification": [
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": []
+      },
+      {
+        "who": "C",
+        "event": "wait",
+        "queue": []
+      },
+      {
+        "who": "P",
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "P",
+        "event": "notify_all",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "return",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "who": "C",
+        "event": "consume",
+        "queue": []
+      }
+    ]
+  ],
+  "early_notification": [
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ],
+    [
+      {
+        "event": "append",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "notify_all_no_waiter",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "predicate_true",
+        "queue": [
+          "A"
+        ]
+      },
+      {
+        "event": "consume",
+        "queue": []
+      }
+    ]
+  ],
+  "abstract_orders": [
+    {
+      "order": [
+        "C1",
+        "C2"
+      ],
+      "mode": "if",
+      "steps": [
+        [
+          "C1",
+          "consume",
+          0
+        ],
+        [
+          "C2",
+          "empty_guard",
+          0
+        ]
+      ]
+    },
+    {
+      "order": [
+        "C1",
+        "C2"
+      ],
+      "mode": "while",
+      "steps": [
+        [
+          "C1",
+          "consume",
+          0
+        ],
+        [
+          "C2",
+          "wait_again",
+          0
+        ],
+        [
+          "P",
+          "append_B",
+          1
+        ],
+        [
+          "C2",
+          "consume_B",
+          0
+        ]
+      ]
+    },
+    {
+      "order": [
+        "C2",
+        "C1"
+      ],
+      "mode": "if",
+      "steps": [
+        [
+          "C2",
+          "consume",
+          0
+        ],
+        [
+          "C1",
+          "empty_guard",
+          0
+        ]
+      ]
+    },
+    {
+      "order": [
+        "C2",
+        "C1"
+      ],
+      "mode": "while",
+      "steps": [
+        [
+          "C2",
+          "consume",
+          0
+        ],
+        [
+          "C1",
+          "wait_again",
+          0
+        ],
+        [
+          "P",
+          "append_B",
+          1
+        ],
+        [
+          "C1",
+          "consume_B",
+          0
+        ]
+      ]
+    }
+  ],
+  "totals": {
+    "if": {
+      "consumes": 24,
+      "empty_guards": 24,
+      "waits": 48,
+      "returns": 48
+    },
+    "while": {
+      "consumes": 48,
+      "empty_guards": 0,
+      "waits": 72,
+      "returns": 72
+    }
+  }
+}
