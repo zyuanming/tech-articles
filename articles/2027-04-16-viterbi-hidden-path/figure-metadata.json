@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "人工观测与两种实际状态推断差异",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "隐藏状态与可能带误差观测之间的关系示意",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "实际初始分布",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "模型实际转移矩阵",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "实际两状态发射概率分布",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "逐帧发射与单路径贪心实际结果",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "最佳路径实际初始和各转移-发射乘积",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "两状态路径穷举规模的指数增长",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "Viterbi第一列两个实际路径分数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "同终点的两个实际候选分数及取最大",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "每个时间各状态实际DP分数与颜色尺度",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "真实回溯指针与最佳完整路径",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "四种路径真实联合概率比较",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "全路径穷举计算的真实边际后验",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "真实逐时刻后验最大与整路径最大比较",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "实际三状态零转移反例，边际选择出现不合法路径",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "2000时刻实际概率下溢及对数域稳定结果",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数值概率模型及动态规划实算图",
+    "role": "精确Fraction穷举交叉验证实际组数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

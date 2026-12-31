@@ -4480,6 +4480,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-16-viterbi-hidden-path",
+    "title": "传感器偶尔读错，怎样用维特比算法推断最可能的机器状态序列？",
+    "date": "2027-04-16",
+    "path": "articles/2027-04-16-viterbi-hidden-path/read.md",
+    "public_sha256": "ea95f8e23969f76f1190a8ed6e41af6f4c118bac707171ae6a5869ee00ec0930",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-19-tone-mapping",
     "title": "HDR 图像里仍有云的纹理，SDR 屏幕上却只剩一片白：色调映射",
     "date": "2027-04-19",
