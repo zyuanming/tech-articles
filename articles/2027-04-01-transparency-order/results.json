@@ -1,0 +1,50 @@
+{
+  "shape": [
+    160,
+    240
+  ],
+  "pair_black_exact": {
+    "red_front": [
+      "1/2",
+      "0",
+      "1/4",
+      "1"
+    ],
+    "blue_front": [
+      "1/4",
+      "0",
+      "1/2",
+      "1"
+    ]
+  },
+  "pair": {
+    "overlap_pixels": 4224,
+    "wrong_rmse": 0.08153051809770376,
+    "near_write_rmse": 0.03937764228884362,
+    "far_write_rmse": 0.0,
+    "weighted_rmse": 0.04222116115773946
+  },
+  "cross": {
+    "covered_pixels": 14784,
+    "fixed_red_first_rmse": 0.10330913560765088,
+    "fixed_blue_first_rmse": 0.10330913560765088,
+    "weighted_rmse": 0.073351831172532
+  },
+  "three": {
+    "order_rmse": {
+      "012": 0.09757567776716743,
+      "021": 0.10807176993291652,
+      "102": 0.05835055206590213,
+      "120": 0.0,
+      "201": 0.09272280664484579,
+      "210": 0.031035298253658042
+    },
+    "weighted_rmse": 0.05730895814428826,
+    "weighted_order_max_delta": 5.551115123125783e-17
+  },
+  "scalar_verification": {
+    "pixel_checks": 3220,
+    "max_abs_error": 2.7755575615628914e-17,
+    "exact_fraction_assoc_checks": 400
+  }
+}

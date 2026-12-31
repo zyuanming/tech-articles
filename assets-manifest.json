@@ -41440,6 +41440,111 @@
     "sha256": "3971673414136fe73bf5e410c085c78fb16d8ce055d7f14c1dc003029aff7e74"
   },
   {
+    "path": "articles/2027-04-01-transparency-order/assets/01.png",
+    "bytes": 12709,
+    "sha256": "9327a8a7e63242019a225d6347e08c8bb45be87aa27a2d116d9fec9f35de84c1"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/02.png",
+    "bytes": 19021,
+    "sha256": "8b3cb20c7694f7eb40805ae8274c27c0d2d09ad1ed6e81dcdb811103047aa865"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/03.png",
+    "bytes": 25425,
+    "sha256": "4d32349ff622a613289f4caf620009b05352c07e46522dd5987c9dd104aa90f0"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/04.png",
+    "bytes": 33364,
+    "sha256": "f457318a20fc34e2fe4dd6172de45253f558850710803ff48d25e314e64efa1d"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/05.png",
+    "bytes": 33799,
+    "sha256": "1718fa45ee925f3b7bcabaf71c1c72976e379a979eb27d26533e58d80c3447ab"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/06.png",
+    "bytes": 28196,
+    "sha256": "fd2abaa48deeee5c89db5cc38960c68d32d293fe55c11045a295ca88eb8f447a"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/07.png",
+    "bytes": 12364,
+    "sha256": "459ba08cf2998cbea5080d65d6c13fcee7b657616d32f4b9c0a29f40a69983e1"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/08.png",
+    "bytes": 16490,
+    "sha256": "99bea49df9ad358a8bdf3677a2924e2187a97b1fbbde13b69831e066692134db"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/09.png",
+    "bytes": 54916,
+    "sha256": "407089f27018a35ea2663e3a0b9e1d55db4ea0d589b2492457215fe9dba29a31"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/10.png",
+    "bytes": 7603,
+    "sha256": "d460c7658a7e48d6ba7f7c4576a427e275c1bb872fd5c31ccdec7e5567025ff3"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/11.png",
+    "bytes": 18336,
+    "sha256": "5e391fd846e64cc00c2c16d9c0c362dbb2f2fd05a9c7cd102c6d7b741c9c727c"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/12.png",
+    "bytes": 37758,
+    "sha256": "6d042f4a98d730f48b3d9bcf11e1975fd4f41e19dc745c8194ef799060c18cd4"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/13.png",
+    "bytes": 27851,
+    "sha256": "6a08007fa14e1461ea2537f11b3d1cf89377513164de156919ac88cf0770801e"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/14.png",
+    "bytes": 45404,
+    "sha256": "98a658900901b1f2307dc82e22b7e340befcfa2bb099f0b3dd8e31869eb498fc"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/15.png",
+    "bytes": 19880,
+    "sha256": "ed03fc6fd3e91e37bbe7cf5cda88f5129623410234fcad05246e7474be278755"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/16.png",
+    "bytes": 45516,
+    "sha256": "b47429b8604d2f5cd7f2ea89218fcb20a152609b81fcf8195d8eabd1ddab5f4c"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/17.png",
+    "bytes": 13868,
+    "sha256": "dede40ed73a1d70d4bf98938ba4cffc6af7232bcf1a2d1f9a406d1b27ac1cb25"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/assets/18.png",
+    "bytes": 38099,
+    "sha256": "ad32fd3bfbc3104a6c0be542db33fa0e99cc2cf4564280091e9b62168f8707d5"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/figure-metadata.json",
+    "bytes": 4003,
+    "sha256": "b7314991ecde0f0489a953c2c53f783bc2b9b3ee993ba804e74e8686384b4699"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/reproduce.py",
+    "bytes": 12538,
+    "sha256": "f713931db43645d181298235a83bf08f9c61c164d3aa93f509d6c893f478a099"
+  },
+  {
+    "path": "articles/2027-04-01-transparency-order/results.json",
+    "bytes": 1065,
+    "sha256": "85ce0b90a862b0f505173e0d0492a44d65eccde8631d1a38daf8974dfd711418"
+  },
+  {
     "path": "articles/2027-04-05-compensated-summation/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创软件合成/教学图",
+    "role": "真实程序合成同样两个透明圆形，重叠颜色不同",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创软件合成/教学图",
+    "role": "沿视线的两个透射层和不透明背景示意",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创软件合成/教学图",
+    "role": "简单source-over：α=0.5红覆盖不透明蓝的线性RGB",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创软件合成/教学图",
+    "role": "精确分数计算的交换源层颜色系数（黑背景）",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创软件合成/教学图",
+    "role": "两种顺序对红蓝背景的精确权重，背景透射均.25",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创软件合成/教学图",
+    "role": "不透明深度测试只保留最近可见层的示意",
+    "width": 792,
+    "height": 429,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创软件合成/教学图",
+    "role": "简化深度测试中近透明层先写入导致远层被拒绝，反序无该问题",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创软件合成/教学图",
+    "role": "不透明金色矩形深度1.5遮住蓝远层，红近层继续混合",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创软件合成/教学图",
+    "role": "两个相交面深度交叉及屏幕位置变化",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创软件合成/教学图",
+    "role": "整物体两种全局顺序都无法正确处理另一半",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创软件合成/教学图",
+    "role": "相交面每像素按远到近深度排序的基准",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创软件合成/教学图",
+    "role": "先红后蓝固定排序相对逐像素基准的误差热图",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创软件合成/教学图",
+    "role": "线性RGB乘以alpha的预乘表示，不是交换顺序算法",
+    "width": 792,
+    "height": 429,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创软件合成/教学图",
+    "role": "三透明圆六种提交顺序对逐像素基准的实际误差",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创软件合成/教学图",
+    "role": "三透明圆实际精确与单位加权无序近似对照",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创软件合成/教学图",
+    "role": "三层近似相对于精确计算的误差空间分布",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创软件合成/教学图",
+    "role": "交叉透明面反例：近似不表达任何一侧的真实前后遮挡",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创软件合成/教学图",
+    "role": "单位权重近似在三个实际软件场景上的误差，不是GPU性能",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

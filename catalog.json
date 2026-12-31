@@ -4310,6 +4310,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-01-transparency-order",
+    "title": "游戏里的两块半透明玻璃，为什么绘制顺序一换，颜色就变了？",
+    "date": "2027-04-01",
+    "path": "articles/2027-04-01-transparency-order/read.md",
+    "public_sha256": "5d6a5cbd627a3661b67159bc6bcee90809f304ec32f08226e8a3a72f219f21a0",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-05-compensated-summation",
     "title": "加了十次 1，计算结果却纹丝不动：浮点数补偿求和",
     "date": "2027-04-05",
