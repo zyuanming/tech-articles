@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "主例最近点6在根切分线另一侧",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "暴力距离比较的九个连接向量",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "根节点4=(5,0)，真实左右x有序划分",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "根左右子树的实际y中位数切分",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "实际递归非叶节点平面按子区域裁剪",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "实际二叉树拓扑与各节点切分轴",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "根结点初始距离平方26及搜索半径",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "真实根检查时近分支返回的最好候选与半径",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "查询到根切分线的轴向距离1，轴距平方1",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "真实近侧半径跨线，远侧点6更近",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "反例查询(1,1)精确匹配点0，根远侧距离下界非零",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "主例真实访问顺序及最优距离单调下降",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "等距边界反例严格>剪枝，等于保留使编号1胜编号2",
+    "width": 792,
+    "height": 583,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "主树121个二维查询的实际访问次数热图",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "31个相同坐标点的退化数据实际全部访问",
+    "width": 792,
+    "height": 462,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "五种维度固定1023点，32查询平均访问数的真实模拟",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创k-d树计算/几何图",
+    "role": "五个维度各32实际访问数的箱线分布",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  }
+]

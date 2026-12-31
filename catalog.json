@@ -4320,6 +4320,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-02-kd-tree-nearest-neighbor",
+    "title": "k-d树找最近的点，为什么有时还必须回头搜索另一边？",
+    "date": "2027-04-02",
+    "path": "articles/2027-04-02-kd-tree-nearest-neighbor/read.md",
+    "public_sha256": "c0ebf65fa4b67d2850006cf61cd405b84d17ce33260fa6f0fdc027771d86b5c5",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-05-compensated-summation",
     "title": "加了十次 1，计算结果却纹丝不动：浮点数补偿求和",
     "date": "2027-04-05",
