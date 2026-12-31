@@ -4230,6 +4230,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-25-iir-second-order-sections",
+    "title": "这个10阶低通滤波器，用float32实现时，为什么拆成五段后就不再失控？",
+    "date": "2027-03-25",
+    "path": "articles/2027-03-25-iir-second-order-sections/read.md",
+    "public_sha256": "49a84a4e89d16d535a8b3d3700e62b9c8d965d119add51b84a300dddd65e0ebc",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-29-bresenham-line",
     "title": "同一条斜线换个方向画，为什么像素可能不完全一样？",
     "date": "2027-03-29",

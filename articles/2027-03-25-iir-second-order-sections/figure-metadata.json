@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值实验/教学图",
+    "role": "同设计同输入实际512点输出绝对值，直接形式失稳和SOS衰减",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值实验/教学图",
+    "role": "原始SOS64频响，单独标设计截止点",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值实验/教学图",
+    "role": "512点单位冲激，前16样本展示",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值实验/教学图",
+    "role": "一阶单位冲激响应的精确数学模型",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值实验/教学图",
+    "role": "原始Butterworth设计复平面极点",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值实验/教学图",
+    "role": "直接形式分母展开系数绝对值",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值实验/教学图",
+    "role": "直接分母系数逐项舍入实际绝对误差",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值实验/教学图",
+    "role": "float32量化分母作为精确系数求根",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值实验/教学图",
+    "role": "两个极点集分别按半径排序，超过1不稳定",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值实验/教学图",
+    "role": "量化系数在90位十进制直接递推的冲激响应与float32运行",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值实验/教学图",
+    "role": "float64直接实现及高精度SOS与SOS64参考差异",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值实验/教学图",
+    "role": "5个实际二阶节串联代替10阶整段",
+    "width": 792,
+    "height": 374,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值实验/教学图",
+    "role": "每节float32精确系数求根以及单位圆局部",
+    "width": 792,
+    "height": 682,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值实验/教学图",
+    "role": "五个二阶节最大极点半径，纵轴截断突出稳定裕度",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值实验/教学图",
+    "role": "两个实际SOS实现前100样本的有符号响应",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值实验/教学图",
+    "role": "同一512点实验中SOS运行总差异与系数量化差异",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值实验/教学图",
+    "role": "20组实际分母float32根半径，橙表示越1、绿小于1",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  }
+]

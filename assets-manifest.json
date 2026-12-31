@@ -40630,6 +40630,106 @@
     "sha256": "b1310a341dede20bce5a71223e25317659bf734ed87bfe22e7a3a779a5b5ef5a"
   },
   {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/01.png",
+    "bytes": 66473,
+    "sha256": "21d491ecd5ab900c5c970fec921c64bc7e3799e9de64e796344be9954b38c08c"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/02.png",
+    "bytes": 51399,
+    "sha256": "5fb52671f19693106ceee0fb9ff29c8f100de7ca8e00e08a122ba8e660537270"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/03.png",
+    "bytes": 34277,
+    "sha256": "a56aede14ac4e0fa428efd85666c3577daf16653e5716d5638df42560735346c"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/04.png",
+    "bytes": 41998,
+    "sha256": "57a122f466c326df48cc3002265fe67ef904f10522c4b94fd3b84a58b2da0978"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/05.png",
+    "bytes": 47130,
+    "sha256": "160721c63731da8c2cd7817f1eff2accd352b525c17401744d56318b0ec99a5b"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/06.png",
+    "bytes": 50227,
+    "sha256": "70e6adbff0bae9f96ad0490d09c996e342195d229d3c293208ef63c768eefc08"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/07.png",
+    "bytes": 35818,
+    "sha256": "97ee790f778b4a1f2b8d028eb468222677f967a6bcb950db1f45a407895b9675"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/08.png",
+    "bytes": 47979,
+    "sha256": "f49907f424d86f7b6c5e40e942fc751ecb13ba2b2cbca7dfbce84fcf04f9434d"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/09.png",
+    "bytes": 56638,
+    "sha256": "34d1eb3c8674c92700ab2bbdae37f90786ab74797ab25b3e3c88d137e1870263"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/10.png",
+    "bytes": 68876,
+    "sha256": "ec952ab77ef227c551f9a33173ae90447bce5dcc28e4a681a37795b6b7509630"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/11.png",
+    "bytes": 84758,
+    "sha256": "633a9196b6d0d8aed05a26b69b59db36efd50c2fd9a0c7abd21f6dbe94bc0ea6"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/12.png",
+    "bytes": 17635,
+    "sha256": "3efd1850f34575924b27852fd86bb4fadbe90bff6a970ffdaedaa646638f1ba6"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/13.png",
+    "bytes": 46479,
+    "sha256": "9ece757371bf1039c717b0736cfb04820f8ad94b35a9b81a0a8116ee746b736d"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/14.png",
+    "bytes": 44514,
+    "sha256": "e96f986bf83022a64ecb8e544128951d6a0674bb0c7c6079430af99104b1b0e2"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/15.png",
+    "bytes": 68948,
+    "sha256": "4fcb688a2afffe0e203465dd7af140adc2f8018899db47dbe180ce411d884ab6"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/16.png",
+    "bytes": 92913,
+    "sha256": "8e4458d9e931e89084cd6a7c36e62e6d0ebcd069a8cfaf76657060cdb949f6b3"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/assets/17.png",
+    "bytes": 65961,
+    "sha256": "7ca652da260d80ae06c66f460adff6f937ce30374876ce998aad238f066fbf75"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/figure-metadata.json",
+    "bytes": 3627,
+    "sha256": "017da358c33303bcbc291d3c96d28824b37af2e2bd4459e1ad0784c7bfda8b24"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/reproduce.py",
+    "bytes": 11022,
+    "sha256": "fc93b0eb5916de423a78f79ff52031d77596bc6cb2cc6af99410425bd95a01a7"
+  },
+  {
+    "path": "articles/2027-03-25-iir-second-order-sections/results.json",
+    "bytes": 124473,
+    "sha256": "3ef34d38db51e04504c64630f9fa2823b0910ab47feca9f9dcec46c9b7da533e"
+  },
+  {
     "path": "articles/2027-03-29-bresenham-line/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
