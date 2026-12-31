@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创离散数值模型或示意",
+    "role": "有噪声的人工周期记录与已知无噪声参考",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创离散数值模型或示意",
+    "role": "实际滞后60时配对的两段重叠序列",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创离散数值模型或示意",
+    "role": "长度9整数重复序列的全部真实样本",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创离散数值模型或示意",
+    "role": "实际滞后3逐项乘积1或4与求和",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创离散数值模型或示意",
+    "role": "九点例全部非负滞后归一化自相关",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创离散数值模型或示意",
+    "role": "相同有噪声序列去均值前后自相关",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创离散数值模型或示意",
+    "role": "主记录已知搜索区间内的实际估计峰",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创离散数值模型或示意",
+    "role": "干净周期序列整数周期处峰值衰减",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创离散数值模型或示意",
+    "role": "依重叠长度修正的干净周期序列实际峰",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创离散数值模型或示意",
+    "role": "有限六点反例修正自相关末端超过1",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创离散数值模型或示意",
+    "role": "4点例精确线性与循环相关差别",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创离散数值模型或示意",
+    "role": "双脉冲每周期内存在半周期相似性的两种人工波形",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创离散数值模型或示意",
+    "role": "同一60格周期中半周与整周相关峰的实际反例",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创离散数值模型或示意",
+    "role": "等形脉冲真实最短周期30，不能只凭信号推断机械整转",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创离散数值模型或示意",
+    "role": "同一有噪声序列短截取与全记录自相关",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创离散数值模型或示意",
+    "role": "在单一均值消除后慢趋势仍改变相关",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创离散数值模型或示意",
+    "role": "固定滞后搜索区间下多次噪声试验的实算准确比",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创离散数值模型或示意",
+    "role": "各噪声幅度下实际峰值中位数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

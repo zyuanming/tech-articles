@@ -4460,6 +4460,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-14-autocorrelation-period",
+    "title": "一段有噪声的传感器记录，怎样让它自己告诉我们每隔多久重复一次？",
+    "date": "2027-04-14",
+    "path": "articles/2027-04-14-autocorrelation-period/read.md",
+    "public_sha256": "40fed2c8a8127b7c43e2e9f544d2039a63e5da1d388d375dcde3ac5f30be4f8c",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-19-tone-mapping",
     "title": "HDR 图像里仍有云的纹理，SDR 屏幕上却只剩一片白：色调映射",
     "date": "2027-04-19",

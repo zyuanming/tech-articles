@@ -42970,6 +42970,111 @@
     "sha256": "ff38a187c773826cae8998feeec0a7fe4a8fc8270de194050ce3338f8150b83c"
   },
   {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/01.png",
+    "bytes": 105142,
+    "sha256": "d54b34e764dffcf321f1f82ac86a88e153a76dda6ade5631a4b62b4224db4baa"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/02.png",
+    "bytes": 113296,
+    "sha256": "c354e710d13315120cf6c7b024c1c7da46e58ae5c997dcff3d0888a88f6c6d13"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/03.png",
+    "bytes": 25127,
+    "sha256": "03ecbf796a57dbe781e392952584aaa3698126ad3fecf87fb1efc7ea12b426c0"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/04.png",
+    "bytes": 23817,
+    "sha256": "25494b2a6a81dc9950b5d076b766a8ce4360bcea5d538ea8bc4aa2a31973f51a"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/05.png",
+    "bytes": 30874,
+    "sha256": "95dad5d17b4547ce12cb75d96763d53655fc50ccb773ba595ec6aa5eaedc357d"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/06.png",
+    "bytes": 68681,
+    "sha256": "6059a58db8ec51bb740e6f6d2b3ab2b176a071ef21bcfd7f4ddcf5524737ab8b"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/07.png",
+    "bytes": 64762,
+    "sha256": "cdb655772796e5ecd9db3196eab4bf692f5ca094934366a41bbc890c4ddd9ed8"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/08.png",
+    "bytes": 72552,
+    "sha256": "a7c8b7ea0647cebc02036a8f976af0532f55e637aa70e39221bdcb409470dfff"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/09.png",
+    "bytes": 65366,
+    "sha256": "aab8201311422c8e4499e2b5564509dbb25a76698ff9b6b71d5775e8c296a31b"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/10.png",
+    "bytes": 54504,
+    "sha256": "b39fd1c4332350ef4827c93f6eb66c9d702305d59bbb9f1ea8ab74272712c6c5"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/11.png",
+    "bytes": 32721,
+    "sha256": "60f383b59c7f1267c188b299c6a2d713d82d563655af81a92a1bdd273fd5b414"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/12.png",
+    "bytes": 66785,
+    "sha256": "056a77cfddc7e4902776c207b3fef6784d336c1efabf520afc5ca73cc74d6f3b"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/13.png",
+    "bytes": 82560,
+    "sha256": "4ad0cc44e071231d99801d93e47482cd5c64fdb1507a846ba2d8db6f2c8234ce"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/14.png",
+    "bytes": 61368,
+    "sha256": "46fc511993bbc7fea92d2bc49405bb5dd97db77dd051c972decc95f5c587a054"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/15.png",
+    "bytes": 72307,
+    "sha256": "44598542ae721818cd03b506fd8e29b0dbde69510a7cfd3d69203273ff33c08e"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/16.png",
+    "bytes": 75845,
+    "sha256": "02a32825a8df5bf6846a1d1103e70f6cdc1d20c9d7d0145ed54ae5c18c9b71ea"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/17.png",
+    "bytes": 62964,
+    "sha256": "33b3b4133730fedebd57fd78675907acc8bda1ee5befdb781daf55abe0fccd55"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/assets/18.png",
+    "bytes": 49993,
+    "sha256": "78ecf608099ecb38a9b0a359b583b631728fa79415ae76113cd5a7aab9c7182b"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/figure-metadata.json",
+    "bytes": 3890,
+    "sha256": "3a47f4574605961e261677961c353db6a6e74ab21b0aef550e5735dbbc5c27d5"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/reproduce.py",
+    "bytes": 11001,
+    "sha256": "d2adbca65d562ada26660151992bc4a0fd284a5f63f430ba561bdf1f42d8d42b"
+  },
+  {
+    "path": "articles/2027-04-14-autocorrelation-period/results.json",
+    "bytes": 24344,
+    "sha256": "ce53e3c39c0db4685bfb363d1b9e2c3cb98fb6cce1559acf30b801d7f418fe5f"
+  },
+  {
     "path": "articles/2027-04-19-tone-mapping/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
