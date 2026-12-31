@@ -42250,6 +42250,111 @@
     "sha256": "5b8cf99cfc8471158f8fe3b8655facf4ed40fb0d6f96ac8c568fcec9b1f65596"
   },
   {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/01.png",
+    "bytes": 44562,
+    "sha256": "459698050311886adfea9e3d9e52d24d0dc6606443730805bdf0573e544be677"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/02.png",
+    "bytes": 34067,
+    "sha256": "d0525a44e8ae8f90a321b878a6f2821e38f7442d766881c18351a50cbeaf2576"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/03.png",
+    "bytes": 28253,
+    "sha256": "4f9359d4dec036651fb429d88cbf7c20fb271a0c2aae8ebdaa1e047f316c4bba"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/04.png",
+    "bytes": 29730,
+    "sha256": "d55ac94e450f4bf1100bbc82ef30201e11e061a4bf7a9a6b7f111e521b0e945a"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/05.png",
+    "bytes": 31124,
+    "sha256": "7e72269ffb75ef528df54dc4f9037b5cd16e5f6f8f511d18f3662524e0a5a5cd"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/06.png",
+    "bytes": 23987,
+    "sha256": "4b34f037b88cdb4e976dd6e113cb040c296ebb911d2fcf898101ee29f2ab3a7e"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/07.png",
+    "bytes": 23137,
+    "sha256": "0ef0fa149fcf475d360e13329a8f6c152fcbc2ca0f1544667a3f867ea9c82516"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/08.png",
+    "bytes": 36614,
+    "sha256": "8f0c4a51469c0ac776bd8467bac237ee888ef86144fe61231d135b1244322116"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/09.png",
+    "bytes": 23687,
+    "sha256": "31e2f59bd8a4b86334c4b3a35c8addb4b206767955460aa8ff72830f59776d3d"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/10.png",
+    "bytes": 26807,
+    "sha256": "6f05f7f5c70c4bb69c31aeb5366ab551c1d331a1f48a25e43de3f139fb7d6c9f"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/11.png",
+    "bytes": 28852,
+    "sha256": "1659d8337557c2406cc9ab0909f11ad1fbe8548294465606a1f220f067c0bdeb"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/12.png",
+    "bytes": 34489,
+    "sha256": "82c079845ec34f23e04da5e67ada59bb84e9510700c284b177c0ea560bab16b8"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/13.png",
+    "bytes": 33582,
+    "sha256": "026223d85a645dfeea7df094b6d6abe75fe0916b8e9f276f17cd47cd5305477e"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/14.png",
+    "bytes": 34742,
+    "sha256": "b116b789849b02a59b659923555a0efc91d6d1588b8129a5963389d5dcd53c17"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/15.png",
+    "bytes": 35397,
+    "sha256": "883904305ee4f2c9f6e04a5ca45cf126e0244d8f547531e7de04b0891434f90c"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/16.png",
+    "bytes": 29170,
+    "sha256": "847cd17f9a7254ff7bbb396c225a3e9e63e94ff01e9e745c555c9067efeef3ff"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/17.png",
+    "bytes": 70635,
+    "sha256": "f44f7c0793eaa44015864ec182b5bd5c46c69678021e7ce778af15a795bc9159"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/assets/18.png",
+    "bytes": 25058,
+    "sha256": "4455f394952bd112e93b76cbdc7c88b7d8c5476fe974f9e3eac2e884a16290e3"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/figure-metadata.json",
+    "bytes": 3846,
+    "sha256": "4685df98da3368373eb91da599220615a046855f2fce80c5630e3805672dd3f7"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/reproduce.py",
+    "bytes": 11952,
+    "sha256": "54e52d80fa177b4470d589efe6e199e31da1fe33f71a1ec2d13f6620e69a186c"
+  },
+  {
+    "path": "articles/2027-04-08-pipeline-forwarding/results.json",
+    "bytes": 47265,
+    "sha256": "15ad1df6b1bebcafa2f0465564b507ba946f04428971b347cdb9a299d57750ab"
+  },
+  {
     "path": "articles/2027-04-12-low-discrepancy/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

@@ -4390,6 +4390,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-08-pipeline-forwarding",
+    "title": "上一条加法明明还没写回寄存器，CPU为什么已经能做下一条加法？",
+    "date": "2027-04-08",
+    "path": "articles/2027-04-08-pipeline-forwarding/read.md",
+    "public_sha256": "11b5c1dd9a6fcbe23b185df45875536181d47daca9d8b2eafe91aa132fd37c49",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-12-low-discrepancy",
     "title": "低差异序列：估算积分时，采样点分布均匀有什么好处？",
     "date": "2027-04-12",

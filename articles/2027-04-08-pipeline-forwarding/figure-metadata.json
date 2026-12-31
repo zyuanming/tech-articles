@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "同两条相依加法使用旁路前后的真实仿真时序",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "五级教学流水线各阶段的具体意义",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "独立指令理想填充与排空时序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "两条指令的数据流与具体数值",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "不处理RAW时提前读取旧值的具体反例",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "无旁路条件下译码保持和两周期暂停",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "同周期寄存器先写后读规则",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "EX产出被下一周期EX直接读取的旁路机制",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "依赖加法旁路后的无暂停时序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "LW地址计算和数据读取的不同阶段",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "load-use实际插入一个气泡",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "加载数据在该周期末才产生，下一周期才可旁路",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "独立加法填充load-use间隔后的实际零暂停时序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "重排独立指令使三条指令由8周期降为7周期",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "连续写x9时两份候选同时存在的真实时序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "旁路选择最近生产者而非较旧的匹配值",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "重复独立三指令块的仿真周期数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创程序仿真或结构示意",
+    "role": "x0硬连零不产生有效RAW的真实边界时序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

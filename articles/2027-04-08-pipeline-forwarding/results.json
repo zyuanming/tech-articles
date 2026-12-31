@@ -1,0 +1,2602 @@
+{
+  "codes": {
+    "independent": [
+      [
+        "ADD",
+        9,
+        1,
+        2
+      ],
+      [
+        "ADD",
+        10,
+        3,
+        4
+      ],
+      [
+        "ADD",
+        11,
+        5,
+        6
+      ]
+    ],
+    "dependent": [
+      [
+        "ADD",
+        9,
+        1,
+        2
+      ],
+      [
+        "ADD",
+        10,
+        9,
+        3
+      ]
+    ],
+    "load": [
+      [
+        "LW",
+        9,
+        31,
+        0
+      ],
+      [
+        "ADD",
+        10,
+        9,
+        3
+      ]
+    ],
+    "gap": [
+      [
+        "LW",
+        9,
+        31,
+        0
+      ],
+      [
+        "ADD",
+        11,
+        5,
+        6
+      ],
+      [
+        "ADD",
+        10,
+        9,
+        3
+      ]
+    ],
+    "newest": [
+      [
+        "ADD",
+        9,
+        1,
+        2
+      ],
+      [
+        "ADD",
+        9,
+        9,
+        3
+      ],
+      [
+        "ADD",
+        10,
+        9,
+        4
+      ]
+    ],
+    "original": [
+      [
+        "LW",
+        9,
+        31,
+        0
+      ],
+      [
+        "ADD",
+        10,
+        9,
+        3
+      ],
+      [
+        "ADD",
+        11,
+        5,
+        6
+      ]
+    ],
+    "zero": [
+      [
+        "ADD",
+        0,
+        1,
+        2
+      ],
+      [
+        "ADD",
+        10,
+        0,
+        3
+      ]
+    ]
+  },
+  "reg": [
+    0,
+    2,
+    3,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    100
+  ],
+  "mem": {
+    "100": 29,
+    "104": 41,
+    "108": 53,
+    "112": 67
+  },
+  "results": {
+    "independent": {
+      "plain": {
+        "cycles": 7,
+        "holds": 0,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          5,
+          18,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": 1,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 2,
+              "M": 1,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 2,
+              "W": 1
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 2
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              1,
+              2
+            ],
+            "values": [
+              2,
+              3
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 5,
+            "address": null
+          },
+          {
+            "cycle": 4,
+            "i": 1,
+            "source": [
+              3,
+              4
+            ],
+            "values": [
+              7,
+              11
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 18,
+            "address": null
+          },
+          {
+            "cycle": 5,
+            "i": 2,
+            "source": [
+              5,
+              6
+            ],
+            "values": [
+              13,
+              17
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 30,
+            "address": null
+          }
+        ]
+      },
+      "forward": {
+        "cycles": 7,
+        "holds": 0,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          5,
+          18,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": 1,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 2,
+              "M": 1,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 2,
+              "W": 1
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 2
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              1,
+              2
+            ],
+            "values": [
+              2,
+              3
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 5,
+            "address": null
+          },
+          {
+            "cycle": 4,
+            "i": 1,
+            "source": [
+              3,
+              4
+            ],
+            "values": [
+              7,
+              11
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 18,
+            "address": null
+          },
+          {
+            "cycle": 5,
+            "i": 2,
+            "source": [
+              5,
+              6
+            ],
+            "values": [
+              13,
+              17
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 30,
+            "address": null
+          }
+        ]
+      }
+    },
+    "dependent": {
+      "plain": {
+        "cycles": 8,
+        "holds": 2,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          5,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": null,
+              "M": 0,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": null,
+              "M": null,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 1,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 1,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 8,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 1
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              1,
+              2
+            ],
+            "values": [
+              2,
+              3
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 5,
+            "address": null
+          },
+          {
+            "cycle": 6,
+            "i": 1,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              5,
+              7
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 12,
+            "address": null
+          }
+        ]
+      },
+      "forward": {
+        "cycles": 6,
+        "holds": 0,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          5,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 1,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 1,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 1
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              1,
+              2
+            ],
+            "values": [
+              2,
+              3
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 5,
+            "address": null
+          },
+          {
+            "cycle": 4,
+            "i": 1,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              5,
+              7
+            ],
+            "routes": [
+              "E/M",
+              "RF"
+            ],
+            "result": 12,
+            "address": null
+          }
+        ]
+      }
+    },
+    "load": {
+      "plain": {
+        "cycles": 8,
+        "holds": 2,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          36,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": null,
+              "M": 0,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": null,
+              "M": null,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 1,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 1,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 8,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 1
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              31
+            ],
+            "values": [
+              100
+            ],
+            "routes": [
+              "RF"
+            ],
+            "result": null,
+            "address": 100
+          },
+          {
+            "cycle": 6,
+            "i": 1,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              29,
+              7
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 36,
+            "address": null
+          }
+        ]
+      },
+      "forward": {
+        "cycles": 7,
+        "holds": 1,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          36,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": null,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 1,
+              "M": null,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 1,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 1
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              31
+            ],
+            "values": [
+              100
+            ],
+            "routes": [
+              "RF"
+            ],
+            "result": null,
+            "address": 100
+          },
+          {
+            "cycle": 5,
+            "i": 1,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              29,
+              7
+            ],
+            "routes": [
+              "M/W",
+              "RF"
+            ],
+            "result": 36,
+            "address": null
+          }
+        ]
+      }
+    },
+    "gap": {
+      "plain": {
+        "cycles": 8,
+        "holds": 1,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          36,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": 1,
+              "M": 0,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": null,
+              "M": 1,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 2,
+              "M": null,
+              "W": 1
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 2,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 8,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 2
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              31
+            ],
+            "values": [
+              100
+            ],
+            "routes": [
+              "RF"
+            ],
+            "result": null,
+            "address": 100
+          },
+          {
+            "cycle": 4,
+            "i": 1,
+            "source": [
+              5,
+              6
+            ],
+            "values": [
+              13,
+              17
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 30,
+            "address": null
+          },
+          {
+            "cycle": 6,
+            "i": 2,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              29,
+              7
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 36,
+            "address": null
+          }
+        ]
+      },
+      "forward": {
+        "cycles": 7,
+        "holds": 0,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          36,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": 1,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 2,
+              "M": 1,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 2,
+              "W": 1
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 2
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              31
+            ],
+            "values": [
+              100
+            ],
+            "routes": [
+              "RF"
+            ],
+            "result": null,
+            "address": 100
+          },
+          {
+            "cycle": 4,
+            "i": 1,
+            "source": [
+              5,
+              6
+            ],
+            "values": [
+              13,
+              17
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 30,
+            "address": null
+          },
+          {
+            "cycle": 5,
+            "i": 2,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              29,
+              7
+            ],
+            "routes": [
+              "M/W",
+              "RF"
+            ],
+            "result": 36,
+            "address": null
+          }
+        ]
+      }
+    },
+    "newest": {
+      "plain": {
+        "cycles": 11,
+        "holds": 4,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          12,
+          23,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": null,
+              "M": 0,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": null,
+              "M": null,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": 1,
+              "M": null,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": null,
+              "M": 1,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 8,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": null,
+              "M": null,
+              "W": 1
+            },
+            "hold": false
+          },
+          {
+            "cycle": 9,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 2,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 10,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 2,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 11,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 2
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              1,
+              2
+            ],
+            "values": [
+              2,
+              3
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 5,
+            "address": null
+          },
+          {
+            "cycle": 6,
+            "i": 1,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              5,
+              7
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 12,
+            "address": null
+          },
+          {
+            "cycle": 9,
+            "i": 2,
+            "source": [
+              9,
+              4
+            ],
+            "values": [
+              12,
+              11
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 23,
+            "address": null
+          }
+        ]
+      },
+      "forward": {
+        "cycles": 7,
+        "holds": 0,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          12,
+          23,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": 1,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 2,
+              "M": 1,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 2,
+              "W": 1
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 2
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              1,
+              2
+            ],
+            "values": [
+              2,
+              3
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 5,
+            "address": null
+          },
+          {
+            "cycle": 4,
+            "i": 1,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              5,
+              7
+            ],
+            "routes": [
+              "E/M",
+              "RF"
+            ],
+            "result": 12,
+            "address": null
+          },
+          {
+            "cycle": 5,
+            "i": 2,
+            "source": [
+              9,
+              4
+            ],
+            "values": [
+              12,
+              11
+            ],
+            "routes": [
+              "E/M",
+              "RF"
+            ],
+            "result": 23,
+            "address": null
+          }
+        ]
+      }
+    },
+    "original": {
+      "plain": {
+        "cycles": 9,
+        "holds": 2,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          36,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": null,
+              "M": 0,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": null,
+              "M": null,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": 1,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 2,
+              "M": 1,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 8,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 2,
+              "W": 1
+            },
+            "hold": false
+          },
+          {
+            "cycle": 9,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 2
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              31
+            ],
+            "values": [
+              100
+            ],
+            "routes": [
+              "RF"
+            ],
+            "result": null,
+            "address": 100
+          },
+          {
+            "cycle": 6,
+            "i": 1,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              29,
+              7
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 36,
+            "address": null
+          },
+          {
+            "cycle": 7,
+            "i": 2,
+            "source": [
+              5,
+              6
+            ],
+            "values": [
+              13,
+              17
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 30,
+            "address": null
+          }
+        ]
+      },
+      "forward": {
+        "cycles": 8,
+        "holds": 1,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          29,
+          36,
+          30,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": true
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": 2,
+              "D": 1,
+              "E": null,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": 2,
+              "E": 1,
+              "M": null,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 2,
+              "M": 1,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 7,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 2,
+              "W": 1
+            },
+            "hold": false
+          },
+          {
+            "cycle": 8,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 2
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              31
+            ],
+            "values": [
+              100
+            ],
+            "routes": [
+              "RF"
+            ],
+            "result": null,
+            "address": 100
+          },
+          {
+            "cycle": 5,
+            "i": 1,
+            "source": [
+              9,
+              3
+            ],
+            "values": [
+              29,
+              7
+            ],
+            "routes": [
+              "M/W",
+              "RF"
+            ],
+            "result": 36,
+            "address": null
+          },
+          {
+            "cycle": 6,
+            "i": 2,
+            "source": [
+              5,
+              6
+            ],
+            "values": [
+              13,
+              17
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 30,
+            "address": null
+          }
+        ]
+      }
+    },
+    "zero": {
+      "plain": {
+        "cycles": 6,
+        "holds": 0,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 1,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 1,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 1
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              1,
+              2
+            ],
+            "values": [
+              2,
+              3
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 5,
+            "address": null
+          },
+          {
+            "cycle": 4,
+            "i": 1,
+            "source": [
+              0,
+              3
+            ],
+            "values": [
+              0,
+              7
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 7,
+            "address": null
+          }
+        ]
+      },
+      "forward": {
+        "cycles": 6,
+        "holds": 0,
+        "regs": [
+          0,
+          2,
+          3,
+          7,
+          11,
+          13,
+          17,
+          19,
+          23,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          100
+        ],
+        "trace": [
+          {
+            "cycle": 1,
+            "stages": {
+              "F": 0,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 2,
+            "stages": {
+              "F": 1,
+              "D": 0,
+              "E": null,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 3,
+            "stages": {
+              "F": null,
+              "D": 1,
+              "E": 0,
+              "M": null,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 4,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": 1,
+              "M": 0,
+              "W": null
+            },
+            "hold": false
+          },
+          {
+            "cycle": 5,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": 1,
+              "W": 0
+            },
+            "hold": false
+          },
+          {
+            "cycle": 6,
+            "stages": {
+              "F": null,
+              "D": null,
+              "E": null,
+              "M": null,
+              "W": 1
+            },
+            "hold": false
+          }
+        ],
+        "events": [
+          {
+            "cycle": 3,
+            "i": 0,
+            "source": [
+              1,
+              2
+            ],
+            "values": [
+              2,
+              3
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 5,
+            "address": null
+          },
+          {
+            "cycle": 4,
+            "i": 1,
+            "source": [
+              0,
+              3
+            ],
+            "values": [
+              0,
+              7
+            ],
+            "routes": [
+              "RF",
+              "RF"
+            ],
+            "result": 7,
+            "address": null
+          }
+        ]
+      }
+    }
+  },
+  "trials": 250,
+  "seed": 822,
+  "random_instructions": 5797,
+  "scale": [
+    {
+      "blocks": 1,
+      "instructions": 3,
+      "plain": 9,
+      "forward": 8,
+      "scheduled": 7
+    },
+    {
+      "blocks": 2,
+      "instructions": 6,
+      "plain": 14,
+      "forward": 12,
+      "scheduled": 10
+    },
+    {
+      "blocks": 4,
+      "instructions": 12,
+      "plain": 24,
+      "forward": 20,
+      "scheduled": 16
+    },
+    {
+      "blocks": 8,
+      "instructions": 24,
+      "plain": 44,
+      "forward": 36,
+      "scheduled": 28
+    },
+    {
+      "blocks": 16,
+      "instructions": 48,
+      "plain": 84,
+      "forward": 68,
+      "scheduled": 52
+    },
+    {
+      "blocks": 32,
+      "instructions": 96,
+      "plain": 164,
+      "forward": 132,
+      "scheduled": 100
+    }
+  ]
+}
