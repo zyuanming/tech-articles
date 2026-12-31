@@ -4260,6 +4260,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-28-ear-clipping",
+    "title": "凹多边形为什么不能随便从一个顶点连出一扇三角形？",
+    "date": "2027-03-28",
+    "path": "articles/2027-03-28-ear-clipping/read.md",
+    "public_sha256": "88940e348b8edbd8c167cacf39c99a694853be8fe64ec4bebf59bc5e5b07f1e6",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-29-bresenham-line",
     "title": "同一条斜线换个方向画，为什么像素可能不完全一样？",
     "date": "2027-03-29",

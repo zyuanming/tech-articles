@@ -40930,6 +40930,111 @@
     "sha256": "604e47eabcd766cd875fec28b10c0e1a3f182d36902c000c8bff80e45d1f683d"
   },
   {
+    "path": "articles/2027-03-28-ear-clipping/assets/01.png",
+    "bytes": 25307,
+    "sha256": "0e96ae77bb9b32c88ef372621dcb745a6ca201efd7c70d543012e8557b7516c4"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/02.png",
+    "bytes": 21406,
+    "sha256": "884a7f7d52cad1b4ae5e4f113fe0181ef7f686d5f832fa7b8f0c8207114cd29d"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/03.png",
+    "bytes": 24573,
+    "sha256": "5dbf67ec9931be171b479d8b5123b556aab86dc32f274efddc77a1b58ab029e1"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/04.png",
+    "bytes": 29391,
+    "sha256": "ee2fa3c8822dc9c30ebd28da5769ffe56d73e733e0aebee5b972263e5f98d3c6"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/05.png",
+    "bytes": 37307,
+    "sha256": "5a10d69b114f7ef8fdeefa438226923682b3b61c41a47ef7b4de1dd0b4b98d88"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/06.png",
+    "bytes": 23467,
+    "sha256": "b58efdfbfdf84b1b70bf6105b09f49a42a2eb09a5e752b05bf057a3ba9c2509a"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/07.png",
+    "bytes": 26715,
+    "sha256": "dbf3d75af721d6817f40a1fa25967cdbc235998492613543394cf0103e3da81a"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/08.png",
+    "bytes": 22261,
+    "sha256": "70984daff76f4928c670a92dab5d6629c241a3fc773694c6da487efa75da9556"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/09.png",
+    "bytes": 24481,
+    "sha256": "2f437601ddb7d6dfb4aba34d2af8bbdde5a027b737759688ec779f4b72145c71"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/10.png",
+    "bytes": 26306,
+    "sha256": "1f876471fe9dee2084c3e16cefbbb697a7d1deae76878b76dd69d141dc5c534c"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/11.png",
+    "bytes": 26924,
+    "sha256": "61c148fae51ca812d214f1206972f2b666dfec8a12e5d1c56f578f377c1efe12"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/12.png",
+    "bytes": 23973,
+    "sha256": "0957faadf9304bdd4e1ac69eec88921a4c2aa1bc1d628dcb7656b1b8f141608c"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/13.png",
+    "bytes": 23448,
+    "sha256": "a129bfa922b3309bc269acbe214c424a3e6efe0ed0129be5f4513f776aa2d9a5"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/14.png",
+    "bytes": 23726,
+    "sha256": "a1af69b3e6e8a59c8a7137c4dcbd1acd5829d60c0fb795888cff46da2715bfac"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/15.png",
+    "bytes": 31263,
+    "sha256": "0a59ba21e978f0f9a1b911cd6a715e5578a5c426f9b52f80540086b3c21193d4"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/16.png",
+    "bytes": 35707,
+    "sha256": "5554b515c2564eff2158688cdc16e59316f2bcc9aa7bf94da03f806c3bf5d769"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/17.png",
+    "bytes": 12377,
+    "sha256": "558964c882ad45b66d414fde93172e1233aadcdc5dad2afdd28be45be93c3703"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/assets/18.png",
+    "bytes": 14300,
+    "sha256": "24a230994b036b079ce558f570fdaa25e662e54f6e5d374c8f98d42a8c458f00"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/figure-metadata.json",
+    "bytes": 3867,
+    "sha256": "5dd8a72868ebb0ea5f62561b4ce4e5fe1566929b84519c7f019134ce45f8df10"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/reproduce.py",
+    "bytes": 12776,
+    "sha256": "907090ac0c06636d466d24f124454ed9608d49e0c34f742d0f1558c7641f7270"
+  },
+  {
+    "path": "articles/2027-03-28-ear-clipping/results.json",
+    "bytes": 99562,
+    "sha256": "17747f31e614ed57379fabcfee211cf5876456dead362ded5ca53ba653e6f710"
+  },
+  {
     "path": "articles/2027-03-29-bresenham-line/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

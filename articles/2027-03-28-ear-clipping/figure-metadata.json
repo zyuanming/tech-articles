@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创计算几何/教学图",
+    "role": "同一凹多边形扇形与耳切输出，颜色区分三角形",
+    "width": 792,
+    "height": 505,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创计算几何/教学图",
+    "role": "固定凹八边形原始边界、顶点编号",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创计算几何/教学图",
+    "role": "独立凸五边形的单顶点扇形合法示意",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创计算几何/教学图",
+    "role": "凹八边形中扇形的两个真实三角重叠及域外示意",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创计算几何/教学图",
+    "role": "扇形六个有向面积，负项抵消但不能代表几何覆盖",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创计算几何/教学图",
+    "role": "实际逆时针环局部叉积符号，绿凸橙凹",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创计算几何/教学图",
+    "role": "真实被其他顶点堵住的凸候选",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创计算几何/教学图",
+    "role": "独立点在三角形测试的内点外点示意",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创计算几何/教学图",
+    "role": "真实第一轮选择的耳三角形",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创计算几何/教学图",
+    "role": "首轮删点后的剩余七边形及被删顶点",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创计算几何/教学图",
+    "role": "第2次实际剪耳，前一轮剪下区域已不在剩余环内",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创计算几何/教学图",
+    "role": "第3次实际剪耳，前一轮剪下区域已不在剩余环内",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创计算几何/教学图",
+    "role": "第4次实际剪耳，前一轮剪下区域已不在剩余环内",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创计算几何/教学图",
+    "role": "第5次实际剪耳，前一轮剪下区域已不在剩余环内",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创计算几何/教学图",
+    "role": "实际耳切最终六个三角形几何分区",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创计算几何/教学图",
+    "role": "耳切三角形各自正面积，总和等于原八边形",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创计算几何/教学图",
+    "role": "实际1584个格点检查，边界灰、0白、1绿、2橙、3紫",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创计算几何/教学图",
+    "role": "本实现拒绝的三种明确输入",
+    "width": 792,
+    "height": 385,
+    "minimum_font_px": 23
+  }
+]
