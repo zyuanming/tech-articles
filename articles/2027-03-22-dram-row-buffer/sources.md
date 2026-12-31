@@ -1,0 +1,6 @@
+# 资料和许可
+
+- 真实照片 [RAM module SDRAM 1GiB.jpg](https://commons.wikimedia.org/wiki/File:RAM_module_SDRAM_1GiB.jpg)，Sassospicco，2006-06-12，自制照片，Commons 文件页描述 Crucial PC2700 1GiB DDR SDRAM，许可 [CC BY-SA 2.5 Generic](https://creativecommons.org/licenses/by-sa/2.5/)。下载当前原件 [原始JPEG](https://upload.wikimedia.org/wikipedia/commons/7/7c/RAM_module_SDRAM_1GiB.jpg)，2314×927、424771字节，SHA-1 313553b165d98bec7f7d75a8b89e9bd717b8b255 与文件页一致，SHA-256 0164a0ea4ea4c39ba39f800a9f1b89c460d77658f7a7cfa61803cdf74169038e。原件未作本地改动；不表示其历史版本没有修改。原照保留独立CC BY-SA 2.5许可。
+- UC San Diego CSE141 [DRAM lecture](https://cseweb.ucsd.edu/classes/sp13/cse141-a/Slides/S_DRAM.pdf)，支持 bank、行缓冲、按行激活及列访问的基本结构；本文未复制课程插图，也未将课件中的时间数字作为模型。
+- gem5 模拟器 [DRAMCtrl v20.0.0.3 source](https://doxygen.gem5.org/release/v20-0-0-3/dram__ctrl_8cc_source.html)，其中的 row hit/miss 状态及 precharge、activate、开放行策略是实际架构模型示例；[DRAMCtrl Class Reference](https://doxygen.gem5.org/release/v20-0-0-3/classDRAMCtrl.html) 展示控制器多种独立时序参数。本文的程序不是 gem5，也未复制其代码，而是原创的整数教学状态机。未声称与任一 JEDEC 代际、产品、实际 DRAM 地址映射、运行时间或机器性能一致。
+- 16张原创图皆由 reproduce.py 的抽象bank状态、模型命令计数或明确教学示意绘制。固定成本 ACT、READ、PRE 均4单位，仅读取且串行，不含真实物理时钟、刷新、最小激活时间、总线争用、并发等。70种行排列全枚举，均与换行次数公式吻合；NumPy 2.3.5。正文及程序经 AI 辅助生成并实际运行、原照保留许可，按库相应许可管理。

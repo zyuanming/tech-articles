@@ -4190,6 +4190,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-22-dram-row-buffer",
+    "title": "同样读取内存里的八个位置，只换访问顺序，为什么有时会更慢？",
+    "date": "2027-03-22",
+    "path": "articles/2027-03-22-dram-row-buffer/read.md",
+    "public_sha256": "1763e0e0211f088f3e1d0c1bb79b1064208a28562a1480f15bdd09dcbcc575c1",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-22-runge-phenomenon",
     "title": "等距插值点越来越多，为什么高次多项式反而可能在边缘振荡？龙格现象",
     "date": "2027-03-22",

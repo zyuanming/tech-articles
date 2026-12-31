@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 720,
+    "height": 400,
+    "role": "相同访问集合仅改变顺序，实际模型计数44/92",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "originals/photos/ram-module.jpg",
+    "width": 2314,
+    "height": 927,
+    "role": "实物DDR SDRAM模块及芯片封装",
+    "type": "真实授权原照",
+    "minimum_font_px": null
+  },
+  {
+    "path": "assets/03.png",
+    "width": 720,
+    "height": 430,
+    "role": "芯片内部多个逻辑bank示意，各自有当前活动行",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "width": 720,
+    "height": 480,
+    "role": "未打开行时的3×4逻辑单元及行缓冲",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "width": 720,
+    "height": 480,
+    "role": "ACT后第0行连接至感测缓冲，逻辑状态",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "width": 720,
+    "height": 480,
+    "role": "行已打开，选取第1列输出",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "width": 720,
+    "height": 480,
+    "role": "行命中时保持第0行打开，改读第3列",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "width": 720,
+    "height": 480,
+    "role": "PRE完成后bank返回可激活状态，不是实际电荷图",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "width": 720,
+    "height": 480,
+    "role": "换行后新行活动并选取目标列",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "width": 720,
+    "height": 400,
+    "role": "行命中、无活动行、行冲突的模型服务成本",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "width": 720,
+    "height": 409,
+    "role": "等多重集的行:列请求，仅顺序不同",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "width": 720,
+    "height": 440,
+    "role": "所有模型命令在串行时钟上的实际排布",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "width": 720,
+    "height": 480,
+    "role": "每次请求完成时的实际模拟累计代价",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "width": 720,
+    "height": 480,
+    "role": "相同READ数，ACT/PRE数不同",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "width": 720,
+    "height": 480,
+    "role": "四个0和四个1的70种行序列，按实际切换数归组",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "width": 720,
+    "height": 480,
+    "role": "抽象双bank交错读取保留各自活动行，无并行硬件假设",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "width": 720,
+    "height": 400,
+    "role": "同一分组请求使用关闭行策略时的末次读完和闭合尾部",
+    "type": "原创教学状态/时序模型图",
+    "minimum_font_px": 23
+  }
+]

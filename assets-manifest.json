@@ -40240,6 +40240,106 @@
     "sha256": "ba7adc9451bd6f479a3200213b73fab9b35be4fa607ee3771eac700cc63408f5"
   },
   {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/01.png",
+    "bytes": 26598,
+    "sha256": "083d3471019ac32998dd86e6da704d9fe62222a6640f24da3a0c0b1a34dcaae1"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/03.png",
+    "bytes": 24091,
+    "sha256": "ca36c87278cc749eec31bfaca4d492ff97a5f5d72bd8c9a5fb79a5c68ffb9527"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/04.png",
+    "bytes": 16956,
+    "sha256": "5a3866e145e19ab5a12aa5deb38b35681b030605c9229b42f7cef31aeb156b36"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/05.png",
+    "bytes": 16302,
+    "sha256": "f8cab73d31fc145f5fc5c3d2d7f3a682cef9c1f59440045128c760b7fc2d07d2"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/06.png",
+    "bytes": 19845,
+    "sha256": "bb4769b158ab1c9331c8f6a21866c128e8c1d8c3bbc88120bcb0504dc9c52c18"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/07.png",
+    "bytes": 19092,
+    "sha256": "4cd44dbbb152f555f0a84751dc9eb5334c56d804013c934cf2a43381d7c18c09"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/08.png",
+    "bytes": 26188,
+    "sha256": "c2e843d1a4df7cf1a201b000347f1daefe08d3ff95df77067da248065bc7030c"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/09.png",
+    "bytes": 19604,
+    "sha256": "ba796d4232ba3ec17e792d92175a444de666fb5339850d0298eed0c83a097423"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/10.png",
+    "bytes": 25941,
+    "sha256": "3087c336e9d28c5a06973829f9e9cee0810604e27785aef98acb966bcbe7e7f8"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/11.png",
+    "bytes": 30112,
+    "sha256": "d63964c14ed8cd79f9362a999bea2aa060a7e6e551220634d08f82339ef5491f"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/12.png",
+    "bytes": 29402,
+    "sha256": "4bc6188a091e4135ca433fc3f7ac27f029b4d0e11298abc547ecc84b6d99fb3c"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/13.png",
+    "bytes": 48073,
+    "sha256": "00758a606d2e2bd17e24702ad5f192ecac7afff0ec0eed7dd12bc37d3fef33f3"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/14.png",
+    "bytes": 34341,
+    "sha256": "10d01f38acb01e0d10fc33e738a52a45b0b4c394bbea057e73962ed218c9a8ca"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/15.png",
+    "bytes": 28215,
+    "sha256": "03e5576cd03adc40ad428017897dc8829c935d4f07204de24a98a8116b56a74e"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/16.png",
+    "bytes": 26406,
+    "sha256": "d0fefaebe09b5708f360d609394c613e7e06ff0ba6bd59a5c0ed6149e6f05318"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/assets/17.png",
+    "bytes": 32491,
+    "sha256": "13a93e58ed790e172f01dc4b299882cbfe428643988c4d9241cdee87dadb1b2d"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/figure-metadata.json",
+    "bytes": 3716,
+    "sha256": "cc176251f4b1850a0df5f84f2501c5c7525f3d0a3ef834563b43c7fe72e4d420"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/originals/photos/ram-module.jpg",
+    "bytes": 424771,
+    "sha256": "0164a0ea4ea4c39ba39f800a9f1b89c460d77658f7a7cfa61803cdf74169038e"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/reproduce.py",
+    "bytes": 10327,
+    "sha256": "d8e051d687fd91387130e77550a95c8de1834c0835611010b22451220d65a995"
+  },
+  {
+    "path": "articles/2027-03-22-dram-row-buffer/results.json",
+    "bytes": 10762,
+    "sha256": "5ac8eac580b93ebfdba09430231cf3885af3ec3cb232bd1fb5f2dd70d8921c54"
+  },
+  {
     "path": "articles/2027-03-22-runge-phenomenon/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
