@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "实际节点方程算出的四位DAC阶梯",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "完整电压模式梯DAC拓扑端接和每位支路",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "二进制位控制理想电压源的两个状态",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "置零源后最末端的并联等效电阻",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "递推等效阻值为何不随级数改变",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "两等阻源并联开路节点电压平均",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "最高位支路接4V其余0V的单比特权重",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "次高位与输出之间多一级减半",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "实际单位置1输出权重",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "1101时各实际节点电压由节点方程计算",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "1101的二进制电压贡献实际加和",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "实际理想码步随位数指数变化",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "对外等效源接同阻负载的实际分压",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "多个实际阻性负载的电压解",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "单一支路失配引发四位权重偏移",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "进位处实际非单调反例",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "八位梯网随机失配的实际最小码步分布",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创电路示意或节点方程计算",
+    "role": "有限位数理想满码输出接近但低于参考",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

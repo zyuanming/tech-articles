@@ -4410,6 +4410,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-10-r2r-dac",
+    "title": "只用两种阻值的电阻，怎么把二进制数字变成一格一格升高的电压？",
+    "date": "2027-04-10",
+    "path": "articles/2027-04-10-r2r-dac/read.md",
+    "public_sha256": "4779d8425bfe20ba37989169ec595007b62dd476dbc8d0d1da326a659a218817",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-12-low-discrepancy",
     "title": "低差异序列：估算积分时，采样点分布均匀有什么好处？",
     "date": "2027-04-12",
