@@ -41230,6 +41230,111 @@
     "sha256": "095f8f6ee169ee3fc3e48e14e31ef688d30d0dc06333c44d364571a4facc3136"
   },
   {
+    "path": "articles/2027-03-30-frequency-notch/assets/01.png",
+    "bytes": 110455,
+    "sha256": "2a11414f19339db55d45ad23de52c1ed14a2aaf87bd7e6ef7904407461933584"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/03.png",
+    "bytes": 62337,
+    "sha256": "ffea70cbbb085c275bbe5fdf0b274ef4eb783353d5579dff671d2ce2afb333e6"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/04.png",
+    "bytes": 53728,
+    "sha256": "c2249a2c8507fc5953ae9c83b32f14ea4f42de9ec83d1bc807b1e6daa33d5bed"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/05.png",
+    "bytes": 68120,
+    "sha256": "2b1c9fbbbb27fe62f771f947b15cccd14ff69411f6af5a7c00dc150f3faee180"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/06.png",
+    "bytes": 40631,
+    "sha256": "30f4497b14a95e716775aa05ed7c3d3156ea515a962f155c91dd0b1f86c7cf31"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/07.png",
+    "bytes": 71802,
+    "sha256": "7228fba0b999a5dfc2540b7508445e20cc197ea083a2e36dec2a5235a58b6091"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/08.png",
+    "bytes": 73219,
+    "sha256": "9fc4a2da833db2cbf666fd0e983e3d545997333d6d8767ddb947c78964153eb5"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/09.png",
+    "bytes": 27219,
+    "sha256": "c4c6c00dc9dc1febd39b5e3569336fb0ebe627a46fd861211eac245fee1d3dfc"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/10.png",
+    "bytes": 572034,
+    "sha256": "75229db4077c2ccd4e98dd7918196b1fa499130ef428d8588babd1626dc29f34"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/11.png",
+    "bytes": 63962,
+    "sha256": "df9efc385b488ea082310aace6e7d9c7630c3957e019db7f46f568219cffcdd1"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/12.png",
+    "bytes": 162939,
+    "sha256": "474d10008c34147ce43844cd51443d977ce167a98013b9d918f374eae892f93b"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/13.png",
+    "bytes": 27665,
+    "sha256": "bb348f1ddf283ed25f713b918024a9e8057d4d327fba50b5d63534441e8775d4"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/14.png",
+    "bytes": 51014,
+    "sha256": "0ba707ece0554501d2943dd004682dec8dbc2cc6ef901a55c23c7767606235d2"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/15.png",
+    "bytes": 61076,
+    "sha256": "217904c4de0360ebefd54f6adc82e8b242c1b4e2d10b7170b161689163cdda3d"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/16.png",
+    "bytes": 120970,
+    "sha256": "67556a25dc9f6104ccc6355e869e3af59d37a6f948e06e1b9c92f09b7fc3d50a"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/17.png",
+    "bytes": 74505,
+    "sha256": "58ecf3892e34456829081aa0682ebf66a552e693b314bf5ffb8b2810e94742ef"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/assets/18.png",
+    "bytes": 49046,
+    "sha256": "d5db6cfc61588c8d343f4e99ca99e19cac732a20d61419b03cd0cee4de8e1117"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/figure-metadata.json",
+    "bytes": 3884,
+    "sha256": "4464f659e3c1f4cf754558e412b11e19d72b0bc10024b8e6a958d29485fda8f6"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/originals/photos/lunar-rover.jpg",
+    "bytes": 263950,
+    "sha256": "8bb41fbb821f0cf32ecc9839972773b44035ea29fc7cf8b93d45ab08d4278a8e"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/reproduce.py",
+    "bytes": 10284,
+    "sha256": "82865631b4c50450344e4a97d1a347b582bb115af6cba3537ea69bb5c2f9697c"
+  },
+  {
+    "path": "articles/2027-03-30-frequency-notch/results.json",
+    "bytes": 2258,
+    "sha256": "b923b079182579a1781400042aa92c5ddfc7031ab1e375a70ff541f8a9d025ad"
+  },
+  {
     "path": "articles/2027-04-05-compensated-summation/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

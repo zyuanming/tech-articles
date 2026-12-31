@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创计算/教学图",
+    "role": "NASA月球车人工注入周期条纹与只去两格的结果",
+    "width": 792,
+    "height": 396,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "originals/photos/lunar-rover.jpg",
+    "width": 1280,
+    "height": 849,
+    "type": "NASA公版Commons当前版本（未本地修改）",
+    "role": "1971 Apollo 15 月球车真实照片AS15-88-11901",
+    "minimum_font_px": null
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创计算/教学图",
+    "role": "原照灰度、Lanczos缩放至256×170，数值压至.2-.8",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创计算/教学图",
+    "role": "单独显示已知二维正弦噪声，灰度0.5为零噪声",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创计算/教学图",
+    "role": "真实y=0截面前80像素上的17周期横向成分",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创计算/教学图",
+    "role": "纯噪声二维频谱，理论±(17,9)的两点",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创计算/教学图",
+    "role": "基准图频谱同一对位置标记，显示噪声频格原有真实信息",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创计算/教学图",
+    "role": "实际人工污染照片频谱与已知噪声频格",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创计算/教学图",
+    "role": "实际共轭配对硬陷波掩码，白保留黑清除",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创计算/教学图",
+    "role": "非对称单侧删除导致逆变换实际虚部，色条为有符号强度",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创计算/教学图",
+    "role": "噪声频格成对清除后重建的整张灰图",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创计算/教学图",
+    "role": "两种掩码实际有符号重建误差场，统一色阶",
+    "width": 792,
+    "height": 462,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创计算/教学图",
+    "role": "同一月球车局部，窄陷波和低通结果的真实细节对比",
+    "width": 792,
+    "height": 450,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创计算/教学图",
+    "role": "真实整数频格实验五种恢复方式RMSE",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创计算/教学图",
+    "role": "仅非整数频率噪声的频谱；圈为原整数频格",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创计算/教学图",
+    "role": "偏离整数频格的人工噪声，窄与宽陷波真实图片对比",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创计算/教学图",
+    "role": "实际硬半径3与软sigma2掩码穿峰截线",
+    "width": 792,
+    "height": 539,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创计算/教学图",
+    "role": "反例：真实希望保留的同频结构也被双点陷波清除",
+    "width": 792,
+    "height": 374,
+    "minimum_font_px": 23
+  }
+]

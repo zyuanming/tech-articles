@@ -4290,6 +4290,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-30-frequency-notch",
+    "title": "给照片叠上一层规则斜纹，为什么在频谱中删两个点就能让它消失？",
+    "date": "2027-03-30",
+    "path": "articles/2027-03-30-frequency-notch/read.md",
+    "public_sha256": "a48782a68350e2466e107b00e8db1878f660b59ddf3cc2b824383894f8d02349",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-05-compensated-summation",
     "title": "加了十次 1，计算结果却纹丝不动：浮点数补偿求和",
     "date": "2027-04-05",
