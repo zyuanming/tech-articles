@@ -42355,6 +42355,116 @@
     "sha256": "15ad1df6b1bebcafa2f0465564b507ba946f04428971b347cdb9a299d57750ab"
   },
   {
+    "path": "articles/2027-04-09-phase-correlation/assets/01.png",
+    "bytes": 61748,
+    "sha256": "3ead7d55a35a7111b32b1a89c674893c64800ed08fa33c33eb0f5ca96319a449"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/02.png",
+    "bytes": 43454,
+    "sha256": "b231eb578453ab57071833ee110e6b155246a74565b1dc30d82a7dc01a5c5ae2"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/03.png",
+    "bytes": 47140,
+    "sha256": "bf2ad5c21085027ab7ba16a60e62c9c624876b1f34d032328877b87ebc60f2c9"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/04.png",
+    "bytes": 73131,
+    "sha256": "5329573fb0ed284bb4ffc0ac693f6b68f49e35c28a48f6f6803bfe6556b2a9ec"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/05.png",
+    "bytes": 35345,
+    "sha256": "b44a8dc23cca4ac9ee0e8bea7bcf7b0e37f0bbf30e0504cd6a691e0b6f7bd00e"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/06.png",
+    "bytes": 43983,
+    "sha256": "379a8cfaaf7e4c91dc2b2a5e049380201384ca0b1667fa5826481f96705fff85"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/07.png",
+    "bytes": 47737,
+    "sha256": "3f7af1c1d13e5879c5acc060546b664a2885cd8a40ccf7412dd4e312110afbc1"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/08.png",
+    "bytes": 37143,
+    "sha256": "74be8a45a2cfd96754af62e62cc95ae93c2ffdfb7ea80c728fb110c9ba7552ae"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/09.png",
+    "bytes": 44608,
+    "sha256": "9dfb59cef3e37ad1b6a6ae8740c6313b5568a67db309b50652daea792a9ccaa3"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/10.png",
+    "bytes": 34577,
+    "sha256": "a162d798c5898e36cbff09ce880cef1e66c1226cc0ee3230f51e166e7e18504b"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/11.png",
+    "bytes": 50751,
+    "sha256": "e67c800a13ecebb08ccf3f5dc9a0946c687c48dfa3b34fe2fa8626e78bd893fe"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/12.png",
+    "bytes": 55709,
+    "sha256": "617ae1f8ed0c5225f4c677d5c1c7c20b75b829f21bb5a19c8915ce16fab164e4"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/13.png",
+    "bytes": 44321,
+    "sha256": "d42864447f4fe4a0e820bf641b210a856596cb967056ea19104a3ce2e7f54349"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/14.png",
+    "bytes": 110557,
+    "sha256": "61066004b7bc8401922889badf317f78a88c3ded31f09eac4bf57bd8995bc194"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/15.png",
+    "bytes": 35707,
+    "sha256": "4d07a83e0578ea15dfa5017c5edfe432541ee36d7ef497638c18a74ec7001586"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/16.png",
+    "bytes": 210255,
+    "sha256": "133d7bc111c6a355b1f71e1c3b1b35dc264d8129882d779e834a1a4f3d68818f"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/17.png",
+    "bytes": 59022,
+    "sha256": "b3a100850cb76e3b8d942a454892f734a9c9652c55f5eba4717e3828b1eccb34"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/assets/18.png",
+    "bytes": 58759,
+    "sha256": "11e71031bbf5fd787ca369675e33bd5ce06795d8525e740e2b0f18545b15ff8b"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/figure-metadata.json",
+    "bytes": 3887,
+    "sha256": "abb3034508a0e3187d6cffd92baae6d9559b5a3adb0dab6c71c1334a7d68d6ec"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/originals/photos/lunar-rover.jpg",
+    "bytes": 263950,
+    "sha256": "8bb41fbb821f0cf32ecc9839972773b44035ea29fc7cf8b93d45ab08d4278a8e"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/reproduce.py",
+    "bytes": 11347,
+    "sha256": "c78f3e7889a0e6c1736ea5bfcad34e013cd4130140e2383729192238a2b235fd"
+  },
+  {
+    "path": "articles/2027-04-09-phase-correlation/results.json",
+    "bytes": 5091,
+    "sha256": "8d5679102f564f47712605389763f875822fe85b1c2c31ecb3a9e3a9c5143890"
+  },
+  {
     "path": "articles/2027-04-12-low-discrepancy/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

@@ -4400,6 +4400,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-09-phase-correlation",
+    "title": "同一张照片错开了十几像素，怎样从傅里叶频谱里直接找到平移量？",
+    "date": "2027-04-09",
+    "path": "articles/2027-04-09-phase-correlation/read.md",
+    "public_sha256": "b7079392b6cc8b687dd7d4e9fa72a1baeb05fdc535790ef4b992c77982da7531",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-12-low-discrepancy",
     "title": "低差异序列：估算积分时，采样点分布均匀有什么好处？",
     "date": "2027-04-12",

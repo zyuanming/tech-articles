@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创程序计算或示意",
+    "role": "真实月球车照片与人工周期位移的首图现象",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "originals/photos/lunar-rover.jpg",
+    "type": "真实NASA公有领域原照",
+    "role": "真实拍摄对象和实验灰度来源",
+    "width": 1280,
+    "height": 849,
+    "minimum_font_px": null
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创程序计算或示意",
+    "role": "周期边界的实际小矩阵移位",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创程序计算或示意",
+    "role": "按已知位移逆移后的真实误差图",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创程序计算或示意",
+    "role": "频谱幅度相同无法直接辨移位的实算对照",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创程序计算或示意",
+    "role": "八点周期序列原始和位移单位脉冲",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创程序计算或示意",
+    "role": "在k=1具体复相位中消除共同原相位",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创程序计算或示意",
+    "role": "平移对应线性相位及主值折回",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创程序计算或示意",
+    "role": "八点例归一化交叉频谱逆变换的实际峰",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创程序计算或示意",
+    "role": "未做相位归一化的真实宽相关结果",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创程序计算或示意",
+    "role": "真实照片相位相关二维峰",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创程序计算或示意",
+    "role": "固定dy=-11的宽峰与尖峰量化剖面",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创程序计算或示意",
+    "role": "人工统一亮度与增益变换真实结果",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创程序计算或示意",
+    "role": "周期移位与非周期边缘填充的实际对照",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创程序计算或示意",
+    "role": "黑填补移位下实算相位相关表面",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创程序计算或示意",
+    "role": "非周期例加窗的实际峰值对比",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创程序计算或示意",
+    "role": "实际重复纹理产生等高多峰",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创程序计算或示意",
+    "role": "相同随机噪声随幅度变化的实际峰值",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创程序计算或示意",
+    "role": "人工分区运动的明确反例",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]
