@@ -4420,6 +4420,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-11-strong-components",
+    "title": "九个任务有六个卡住，为什么真正处在循环里的只有四个？",
+    "date": "2027-04-11",
+    "path": "articles/2027-04-11-strong-components/read.md",
+    "public_sha256": "ab1d2491ef0e578c86cac7ecda282f92bbb58a33fbf103e58d5b85e0ce50782d",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-12-low-discrepancy",
     "title": "低差异序列：估算积分时，采样点分布均匀有什么好处？",
     "date": "2027-04-12",

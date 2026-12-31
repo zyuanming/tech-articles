@@ -1,0 +1,324 @@
+{
+  "nodes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+  ],
+  "edges": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "C",
+      "D"
+    ],
+    [
+      "D",
+      "B"
+    ],
+    [
+      "D",
+      "E"
+    ],
+    [
+      "E",
+      "F"
+    ],
+    [
+      "G",
+      "F"
+    ],
+    [
+      "H",
+      "H"
+    ],
+    [
+      "H",
+      "F"
+    ]
+  ],
+  "order": [
+    "A",
+    "G",
+    "I"
+  ],
+  "remaining": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "H"
+  ],
+  "scc": [
+    [
+      "I"
+    ],
+    [
+      "H"
+    ],
+    [
+      "G"
+    ],
+    [
+      "A"
+    ],
+    [
+      "B",
+      "D",
+      "C"
+    ],
+    [
+      "E"
+    ],
+    [
+      "F"
+    ]
+  ],
+  "post": [
+    "F",
+    "E",
+    "D",
+    "C",
+    "B",
+    "A",
+    "G",
+    "H",
+    "I"
+  ],
+  "first_tree": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "C",
+      "D"
+    ],
+    [
+      "D",
+      "E"
+    ],
+    [
+      "E",
+      "F"
+    ]
+  ],
+  "first_events": [
+    [
+      "enter",
+      "A"
+    ],
+    [
+      "enter",
+      "B"
+    ],
+    [
+      "enter",
+      "C"
+    ],
+    [
+      "enter",
+      "D"
+    ],
+    [
+      "enter",
+      "E"
+    ],
+    [
+      "enter",
+      "F"
+    ],
+    [
+      "exit",
+      "F"
+    ],
+    [
+      "exit",
+      "E"
+    ],
+    [
+      "exit",
+      "D"
+    ],
+    [
+      "exit",
+      "C"
+    ],
+    [
+      "exit",
+      "B"
+    ],
+    [
+      "exit",
+      "A"
+    ],
+    [
+      "enter",
+      "G"
+    ],
+    [
+      "exit",
+      "G"
+    ],
+    [
+      "enter",
+      "H"
+    ],
+    [
+      "exit",
+      "H"
+    ],
+    [
+      "enter",
+      "I"
+    ],
+    [
+      "exit",
+      "I"
+    ]
+  ],
+  "second": [
+    {
+      "root": "I",
+      "visited": [
+        "I"
+      ]
+    },
+    {
+      "root": "H",
+      "visited": [
+        "H"
+      ]
+    },
+    {
+      "root": "G",
+      "visited": [
+        "G"
+      ]
+    },
+    {
+      "root": "A",
+      "visited": [
+        "A"
+      ]
+    },
+    {
+      "root": "B",
+      "visited": [
+        "B",
+        "D",
+        "C"
+      ]
+    },
+    {
+      "root": "E",
+      "visited": [
+        "E"
+      ]
+    },
+    {
+      "root": "F",
+      "visited": [
+        "F"
+      ]
+    }
+  ],
+  "condense": [
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      1,
+      6
+    ]
+  ],
+  "cycle_nodes": [
+    "B",
+    "C",
+    "D",
+    "H"
+  ],
+  "graphlib_reported_cycle": [
+    "B",
+    "C",
+    "D",
+    "B"
+  ],
+  "graphlib_done": [
+    "A",
+    "G",
+    "I"
+  ],
+  "repair_edges_removed": [
+    [
+      "D",
+      "B"
+    ],
+    [
+      "H",
+      "H"
+    ]
+  ],
+  "fixed_order": [
+    "A",
+    "G",
+    "H",
+    "I",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "fixed_actual": {
+    "A": 0,
+    "G": 0,
+    "H": 0,
+    "I": 0,
+    "B": 1,
+    "C": 2,
+    "D": 3,
+    "E": 4,
+    "F": 7
+  },
+  "fixed_orders_count": 378,
+  "fixed_order_samples": [
+    "ABCDEGHFI",
+    "IHGABCDEF"
+  ],
+  "trials": 260,
+  "random_seed": 412,
+  "pair_checks": 58427,
+  "edge_checks": 3259,
+  "dag_graphs": 149,
+  "cyclic_graphs": 111
+}

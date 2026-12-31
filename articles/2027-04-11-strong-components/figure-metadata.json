@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "主图实际可执行与环内或下游停滞区别",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "依赖箭头约定的三任务示意",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "Kahn队列耗尽后的残余子图",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "三环与单向下游路径对比",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "主图全81格实际有向可达矩阵",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "双向可达实际矩阵与SCC分组依据",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "单点SCC与真正自环的区别",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "实际第一次遍历的DFS树边",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "实际第一次DFS的完成顺序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "主图的实际反向图",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "第二遍DFS根节点访问顺序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "实际Kosaraju分量颜色展示",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "实际SCC缩点图及跨组边去重",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "SCC互达不要求直接双向边",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "重复边按集合归一的合法边界",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "明确删除D→B与H自环后实际DAG",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "修复图的两个真实不同合法排列与穷举计数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创图算法实际计算/结构示意",
+    "role": "随机图独立交叉验证的有环无环实际分组数量",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]
