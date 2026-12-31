@@ -4360,6 +4360,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-05-stft-time-frequency",
+    "title": "两段信号的傅里叶幅度谱一模一样，为什么还能看出频率变化的先后顺序？",
+    "date": "2027-04-05",
+    "path": "articles/2027-04-05-stft-time-frequency/read.md",
+    "public_sha256": "05ce01e8d6299a4db24bfbc996d63b5bedb4060e2d7e7742fad96f816c72260b",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-12-low-discrepancy",
     "title": "低差异序列：估算积分时，采样点分布均匀有什么好处？",
     "date": "2027-04-12",

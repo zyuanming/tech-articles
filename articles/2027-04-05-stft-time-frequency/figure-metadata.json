@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "全局傅里叶幅度相同的两条数值序列，实际短时频谱显示不同时间顺序",
+    "width": 792,
+    "height": 450,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "构造A的32/96频段及时间反转后的频段顺序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "全局FFT单边幅度逐格一致，无法仅由幅度识别顺序",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "L64 hop16：每窗0.25秒、相邻开始相差0.0625秒",
+    "width": 792,
+    "height": 407,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "实际周期型Hann权重64点，左端0，中部1，右端非严格0",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "A第一帧0..63样本Hann加窗FFT计算32Hz峰",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "A中心最接近2秒的真实混合帧频谱",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "A在64窗16hop无边界延拓的实际STFT",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "B完整逆序样本实际STFT",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "已知合成chirp及有时间门控的固定分量真值",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "真实chirp短窗64/FFT256/hop16时频图",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "同一chirp长窗256/FFT256/hop16时频图，共同色阶",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "32样本两频率40/44的短窗频谱，补零密采样仍单峰42Hz",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "长窗256点加同样4096 FFT的两个真实峰40和44",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "实际窗的连续频率响应；短窗第一零点±16Hz，长窗±2Hz",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "固定窗64/FFT256，仅改变实际hop的时频列采样密度",
+    "width": 792,
+    "height": 462,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "首末完整窗口、橙点表示实际记录的算术中心时间",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数值信号实验/教学图",
+    "role": "全部5组FFT与直接复指数矩阵的真实复系数验证计数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

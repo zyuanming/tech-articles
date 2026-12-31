@@ -41940,6 +41940,111 @@
     "sha256": "321ffdd79ae021a1b24a7c262035e0e38d1d040ee7139d1b71d4d91c56e1d03c"
   },
   {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/01.png",
+    "bytes": 33456,
+    "sha256": "e94a543aec1071501c8905a89650d01e2f9c4b8f9cca5d4d199b4c26d0f986e2"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/02.png",
+    "bytes": 36115,
+    "sha256": "6c3dd650bc652c30f7927f4cd623df01b944901d68e3da01d34b364e49c1dd6c"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/03.png",
+    "bytes": 58369,
+    "sha256": "eb65f5d02087920168a35dad6860083e3912cd028887f37374d78546a0aa57a6"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/04.png",
+    "bytes": 21402,
+    "sha256": "410833336bb8f3f980fc9b588b13a37ace436cf700659d8a3d2087e6549bf18f"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/05.png",
+    "bytes": 54379,
+    "sha256": "eeecda8c77b84c4747912f5b9a71857f45772a1591f33f99ae39e49408e888f4"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/06.png",
+    "bytes": 34788,
+    "sha256": "d710498dbd2c7a68d37c9c1bdbeafcc51171afb2d8b700b0089e816e79bd49ea"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/07.png",
+    "bytes": 56604,
+    "sha256": "0b1f3f2b7e8132e82c2338b5f1552e38bdcdbb501297649b55dce7ddafbd51ae"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/08.png",
+    "bytes": 44915,
+    "sha256": "d73db627fbe6192a4b263e9ee5ddbcc404ef89b71954f1c4e409ee4335ad8f5d"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/09.png",
+    "bytes": 48504,
+    "sha256": "8e8539e7b4cab8be181a1945243eac6638ee452eb5386c255070985c14d6dd51"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/10.png",
+    "bytes": 56483,
+    "sha256": "551afe98cd3c72667ca5ad7f912546b535be4e20c9a86a885d49dbaaa9e53b7c"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/11.png",
+    "bytes": 61078,
+    "sha256": "39c4ab4ffc15b916dd4e40e40e453c0ffd21cac785f75366c3b6cbed925a1c6f"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/12.png",
+    "bytes": 57992,
+    "sha256": "8f0318d8f4e4a65475642d54ac6b5fa4bfa8b3f14109b713c4f9610f674410f8"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/13.png",
+    "bytes": 59139,
+    "sha256": "13bf7ce5f3337afbfc4b7fdf4c4abc8ec47d553c63b6ac492de4a7a44de1c983"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/14.png",
+    "bytes": 53806,
+    "sha256": "cc97afb150fb92f5c524722ac627a959b057c2e8a38831b22f6a38963827614c"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/15.png",
+    "bytes": 74552,
+    "sha256": "289c4d8e22d3eb2397decb6ed6cb1798f2e8f2d615cbca3ea0f5acf0861cd12c"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/16.png",
+    "bytes": 43919,
+    "sha256": "9832073110d684c350e3538c1f13443826f755f767b416d4e304c48e7392fdd6"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/17.png",
+    "bytes": 25243,
+    "sha256": "3c5a41e5ef0a2fa09ca7b4cf19a2379908ab6833f2a43f33a7e797bb641912f5"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/assets/18.png",
+    "bytes": 51996,
+    "sha256": "d18a2316294e02fc831c35d189763ab41951dd04c1452716fb5a62713b91aa80"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/figure-metadata.json",
+    "bytes": 4051,
+    "sha256": "adac1cb3d605264b7430be8ecd0166d1edd20061e4a0d66c92cd843559922c0f"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/reproduce.py",
+    "bytes": 11618,
+    "sha256": "c96f96a9649d3db4f8d528a03ac9e4046cec32c2bfc9bbfd1ac3e8ef155c44ff"
+  },
+  {
+    "path": "articles/2027-04-05-stft-time-frequency/results.json",
+    "bytes": 3827,
+    "sha256": "afba77c9a321e01128eaba0ca01f6994397e0dce1d943ee5ba64d8ac16a96748"
+  },
+  {
     "path": "articles/2027-04-12-low-discrepancy/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
