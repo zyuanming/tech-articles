@@ -41645,6 +41645,111 @@
     "sha256": "2b35a520e2221356633764747d11935ddb4b8eb53f045b4dc4f3d159de07b11d"
   },
   {
+    "path": "articles/2027-04-03-histogram-equalization/assets/01.png",
+    "bytes": 53776,
+    "sha256": "dc355e575aa8dc208766a41d9fcb989f88e9308e2d1377c1cde4ac669874fa4f"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/03.png",
+    "bytes": 79747,
+    "sha256": "de3d3d14af5b35b7ffd2c418a7e4610e6fe5e630b55b8e09eac7751510d070ba"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/04.png",
+    "bytes": 38898,
+    "sha256": "4cf6cc18feae88fd6648cc6301b8e7a979e11b181d8771b031d9c3ac76655ce4"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/05.png",
+    "bytes": 55494,
+    "sha256": "a73d1c0bb4d8aa9732661d4197f1d31d02de3ed6ffcf6b7477125e1f7d0e27a5"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/06.png",
+    "bytes": 66503,
+    "sha256": "8a99ceadca4d8f46ea383fab3030e9cf90ee7fd9c700c53b09fe8fb053fc1d12"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/07.png",
+    "bytes": 147447,
+    "sha256": "e00a2a947b7beccec777cf043005c6365af05967313ee9d53255923c9c0f4c9c"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/08.png",
+    "bytes": 39333,
+    "sha256": "cb3a8e1f7bdfc64cd81f7fc1f87b9899adf2c76e712966bdef56693c7467e636"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/09.png",
+    "bytes": 45854,
+    "sha256": "90a38df106466b775daaa1579215c95d237113bb6dc3e22445884486c8dbab00"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/10.png",
+    "bytes": 19760,
+    "sha256": "fd15fd19a2ce5b42f9a64461f37f47da5ec27d8394c29219daa7e2750f6a8ffd"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/11.png",
+    "bytes": 18364,
+    "sha256": "f35ef539aacba863beba7aa6b3ed9e3d2c49641fb8f3c346a728f750d1fd64ad"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/12.png",
+    "bytes": 17180,
+    "sha256": "c0d3801f76e6fe79a7a37047ab465e44375c2c2583d44e44ae9836ed636adef2"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/13.png",
+    "bytes": 48262,
+    "sha256": "a1d80e967e9f9db5b7712f7b0a4dc256f33f2051f78d1d3b740729efa0e3ca00"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/14.png",
+    "bytes": 38112,
+    "sha256": "3785ffe88081039c4c9a679be746c04e4e1ad22374ca2b6b5b8fa131471cf926"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/15.png",
+    "bytes": 33224,
+    "sha256": "a8fbca7ffe5b0956895c6daf45125309c863028a88942a91ec3ca98f519ce59f"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/16.png",
+    "bytes": 54894,
+    "sha256": "78e2a0af84e29b10e8d36d275f5da383801ab7bbe72ab592582fe46a77c51d4a"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/17.png",
+    "bytes": 148183,
+    "sha256": "2b6612a5ae7de320e3a206ebda57756bea87d8ea6da7510ac139bf2112973312"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/assets/18.png",
+    "bytes": 50437,
+    "sha256": "6d3403c40cc23f68eca66bd2d9699cb4927e4a6b56b96e61bb9677084a2aa22b"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/figure-metadata.json",
+    "bytes": 4079,
+    "sha256": "8206a8446c5b91a89f131e43aeae6a6fa55cff25b57fe1d441d5a1686e7577a0"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/originals/photos/canyon-trail.jpg",
+    "bytes": 61838,
+    "sha256": "9e47800d711c10f6c66516a48d73cbe177e366e54075998f2b446268d88e81fd"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/reproduce.py",
+    "bytes": 11851,
+    "sha256": "d68b566dd0670f08b3074b1aec7c604f2af4b7739ab42ddfe5cb6420acc5a0af"
+  },
+  {
+    "path": "articles/2027-04-03-histogram-equalization/results.json",
+    "bytes": 326228,
+    "sha256": "75b7bc91c7ba1ad6b8a98231ff631d1015ef1f3a5767451ecba53ca719eade00"
+  },
+  {
     "path": "articles/2027-04-05-compensated-summation/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

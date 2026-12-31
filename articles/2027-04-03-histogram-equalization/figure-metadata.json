@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创直方图计算/教学图",
+    "role": "合成平坦暗区加±2整数波动，均衡后噪声变得明显",
+    "width": 792,
+    "height": 473,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "originals/photos/canyon-trail.jpg",
+    "width": 324,
+    "height": 432,
+    "type": "NPS公有领域Commons当前版本（未本地修改）",
+    "role": "锡安国家公园Canyon Overlook Trail真实照片",
+    "minimum_font_px": null
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创直方图计算/教学图",
+    "role": "真实NPS照片转灰缩放及40..87灰度域压缩",
+    "width": 792,
+    "height": 660,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创直方图计算/教学图",
+    "role": "实际低对比灰图256级输入直方图",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创直方图计算/教学图",
+    "role": "真实输入图像的CDF，橙线为第一非零箱累计比例",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创直方图计算/教学图",
+    "role": "真实图像均衡LUT与线性拉伸及恒等（局部40至83附近）",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创直方图计算/教学图",
+    "role": "真实压低对比图像的线性拉伸与全局均衡结果",
+    "width": 792,
+    "height": 682,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创直方图计算/教学图",
+    "role": "实际均衡后仍有空箱及不等频数的直方图",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创直方图计算/教学图",
+    "role": "精确3位小例频数和累计数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创直方图计算/教学图",
+    "role": "3位小例1→0、3→4、6→6、7→7的实际逐项变换",
+    "width": 792,
+    "height": 462,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创直方图计算/教学图",
+    "role": "常量分母为0时本实现保持原像素，不制造对比度",
+    "width": 792,
+    "height": 385,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创直方图计算/教学图",
+    "role": "合成洁净基准左半恒48、右半128至220渐变",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创直方图计算/教学图",
+    "role": "含噪合成图真实LUT暗区放大，五个相邻灰值被拉开",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创直方图计算/教学图",
+    "role": "固定噪图LUT分别作用洁净/带噪基准，暗区差值标准差",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创直方图计算/教学图",
+    "role": "同一暗部96×96像素局部，固定0..255灰度显示",
+    "width": 792,
+    "height": 473,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创直方图计算/教学图",
+    "role": "半强度LUT实际结果与完整均衡对比，非CLAHE",
+    "width": 792,
+    "height": 473,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创直方图计算/教学图",
+    "role": "相同灰度多重集而空间结构不同，产生完全同一个全局LUT",
+    "width": 792,
+    "height": 528,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创直方图计算/教学图",
+    "role": "简单分块单独均衡的三条实际LUT，仅说明局部方法差别，不是CLAHE",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

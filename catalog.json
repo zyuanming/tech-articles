@@ -4330,6 +4330,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-03-histogram-equalization",
+    "title": "直方图均衡拉开了暗处对比，为什么连原本看不清的噪声也被放大？",
+    "date": "2027-04-03",
+    "path": "articles/2027-04-03-histogram-equalization/read.md",
+    "public_sha256": "7c7f6ff77075349c25e4352f5471bb049455fa8c3b6366708fc941c6c0d4bb4d",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-05-compensated-summation",
     "title": "加了十次 1，计算结果却纹丝不动：浮点数补偿求和",
     "date": "2027-04-05",
