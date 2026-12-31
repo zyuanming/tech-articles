@@ -4430,6 +4430,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-12-color-difference",
+    "title": "两组RGB都增加了20，为什么算出的色差却不同？",
+    "date": "2027-04-12",
+    "path": "articles/2027-04-12-color-difference/read.md",
+    "public_sha256": "80072f37bb4e97650f1346bc5b880ab07725435ea9570affdddb36a749601db6",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-12-low-discrepancy",
     "title": "低差异序列：估算积分时，采样点分布均匀有什么好处？",
     "date": "2027-04-12",

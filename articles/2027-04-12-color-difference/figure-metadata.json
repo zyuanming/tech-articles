@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "首图等RGB差不同CIEDE2000的灰色对照",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "实际sRGB解码曲线",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "三种颜色原始编码同欧氏距离但色差不同",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "真实解码后两种色差指标的通道比较",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "固定RGB样本实际XYZ计算结果",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "D65白误用D50作归一化的实际错误",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "实际灰阶编码到L*的非线性关系",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "Lab色彩轴的方向示意，非固定L切片实际色域",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "首个彩色样本的三坐标差，供手算欧氏距离",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "全部236个等RGB差灰阶样本的实际色差",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "中性与高彩度样本的真实相同编码微调",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "实际高彩度样本CIEDE2000差分项",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "同目标两候选的真实ΔE76与ΔE00排序反转",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "同目标排序反例的实际指标量化",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "随机色块对真实指标分散关系",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "随机色块对实际两种Lab色差的关系",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "原作者测试数据34项实际数值误差",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创sRGB色块或色彩数学实算图",
+    "role": "同一白色因错混白点产生的虚假色差",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

@@ -1,0 +1,8 @@
+# 来源与复现
+
+- CIE, ISO/CIE 11664-6:2022(E)（取代2014版）, Colorimetry-Part 6: CIEDE2000 Colour-Difference Formula：<https://cie.co.at/publications/colorimetry-part-6-ciede2000-colour-difference-formula-1>。标准机构页面支持CIEDE2000为1976 Lab色差扩展、改进与感知色差相对大小的相关性；公式实现对照下列作者论文。
+- Gaurav Sharma, Wencheng Wu, Edul N. Dalal (2005), The CIEDE2000 Color-Difference Formula: Implementation Notes, Supplementary Test Data, and Mathematical Observations, Color Research and Application 30(1), 21–30. [作者的罗切斯特大学页面](https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/)，[论文PDF](https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/ciede2000noteCRNA.pdf)，[数字测试文件](https://www.hajim.rochester.edu/ece/sites/gsharma/ciede2000/dataNprograms/ciede2000testdata.txt)。实际下载的该文件 SHA256 44aebb39107128328add54fbef5ac8ee89909e50508f448a1580adea2058a4b8，34行有效数值数据，参考输出四位小数。文件用于验证，不随文章复制发布；验证论文作者的MATLAB/Excel代码未下载或复制。结果JSON仅含本篇计算及差值。
+- W3C CSS Color Module Level 4（2026-08-25 Candidate Recommendation Draft）：<https://www.w3.org/TR/2026/CRD-css-color-4-20260825/>。色彩转换章节支持sRGB解码曲线，线性sRGB到相对XYZ D65矩阵系数、D65/D50区别及Lab计算。CSS的Lab以D50参考白，故前述规范说明需要D65至D50色适应。本文故意保持D65 Lab而未实现CSS lab()，不能直接混用两者数字。
+- 18幅图均由本篇程序原创，明确使用定义的sRGB色块、数学图和实验数据，无第三方图片或者真实仪器测色；也无观察者视觉实验。色块以代码指定的sRGB通道渲染，实际显示感知依赖环境、显示器和颜色管理。随机种子237，1000对8位颜色；CIEDE2000参数kL=kC=kH=1，D65白点x=.3127,y=.329，XYZ的Y白=1；Lab转换使用明确定义的参考白。
+- 复现环境：Python 3.12.16、NumPy 2.3.5、Matplotlib 3.10.8、Pillow、Noto Sans CJK Regular。先从作者上面的链接下载数字测试文件保存到自行选择的路径，再运行 `python reproduce.py /path/to/ciede2000testdata.txt`。代码默认寻找本次验证所用临时文件，第三方原始测试文件不随稿提交。实际核对34项非官方CIE参考结果与四位小数精度（不等于标准认证），额外1000对输入对调验证。图像及正文原创，AI辅助写作、实验和审查，遵循仓库 LICENSE-CONTENT。
+- 413篇查重：未找到CIELAB、ΔE76或CIEDE2000核心条目，旧sRGB平均文章聚焦线性化混合，HSV色相文章聚焦环插值，HDR色调映射也非相近色度评价。本文核心为D65 Lab与颜色差异公式、相近颜色排序反例及数值测试。
