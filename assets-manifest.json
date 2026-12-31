@@ -42145,6 +42145,111 @@
     "sha256": "c1773bfde61891cb03f9ffb258098290a102886139f71c2c584b030d512c1867"
   },
   {
+    "path": "articles/2027-04-07-rdp-polyline/assets/01.png",
+    "bytes": 55371,
+    "sha256": "f407e483f1ed56d6f95a78893782ccf6e04f02b6bdee48be6d46828da2f4bec9"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/02.png",
+    "bytes": 43332,
+    "sha256": "e8a9eda68cf47e53ded20dfda0e96dbc050c1223ef24af6ab02020bbd9d07261"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/03.png",
+    "bytes": 56385,
+    "sha256": "7ba2d8b45f328b6c193ddf13389a12bf224c9c7c1033aaf0542e36c336143ad0"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/04.png",
+    "bytes": 37009,
+    "sha256": "4493f49a2c8536a01ec4a2932b97589252dcfea07010d413860f2f7af3b35837"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/05.png",
+    "bytes": 24340,
+    "sha256": "ef7c7475e8edb5677302c9c8ea027addf00cd79dace90507870f9a2206925167"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/06.png",
+    "bytes": 20611,
+    "sha256": "1d2ee0bc4bf12a60feea102ca8c8803008b38e676996042e8a686bec4a18b876"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/07.png",
+    "bytes": 40649,
+    "sha256": "053d247f52e50ffec8262a0f0b473f6639c6232bde082fc97d4eddb9779957e1"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/08.png",
+    "bytes": 50142,
+    "sha256": "593b92172a0a2331d22b2052df63694c114be3bfbd08de81244b27a78844136a"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/09.png",
+    "bytes": 52566,
+    "sha256": "0c41ac997aee939eb1b82ec4cad8846d8341adf1792e4aa5776ab59fd0b48d81"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/10.png",
+    "bytes": 36600,
+    "sha256": "2a3926bd0a508d75f46995d9e08915dfc7e2940858128dcf87fa0fbc1053c93f"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/11.png",
+    "bytes": 33037,
+    "sha256": "8a23aadb01877929ea7d6bd3951148dbbab04824ca89f6c41df6ca5bd5028cd5"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/12.png",
+    "bytes": 53669,
+    "sha256": "0e4ae610bf7837d9ce25d92e05fdf5647d01041270d01416842ed2e8c3cc373c"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/13.png",
+    "bytes": 62464,
+    "sha256": "0d1e24cdee9efc9a576cc684f65d748ece4c9a2b0350f280a4b61cf0b68a6562"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/14.png",
+    "bytes": 53644,
+    "sha256": "fcf87eb4bbdb022f097ee4ea42ce1fd9db8429483f480076f61beceb36dc1970"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/15.png",
+    "bytes": 28014,
+    "sha256": "58f4b69b275e415c0780d7d9b61a4bcd90a0172f268efa71ad775d7141dc6bf7"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/16.png",
+    "bytes": 28062,
+    "sha256": "7b000fb3d83ec979243dc45363fa518badce7bf93f82243c792827e49eb51b38"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/17.png",
+    "bytes": 30321,
+    "sha256": "0add8d4b249409b54f5df4615e1ef1c576fe962d40c26b8c8ec921c3babf1ab8"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/assets/18.png",
+    "bytes": 55270,
+    "sha256": "d2c77f2009545bf891710529f8f58fa09fa3b14852dbb7ecff84cd68b08ba2fc"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/figure-metadata.json",
+    "bytes": 3671,
+    "sha256": "7371a63f20e396a09ff6fe1f2844214aa79f7ad4610d2398dda59753ec1f0019"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/reproduce.py",
+    "bytes": 10660,
+    "sha256": "e957eb6cb54710fa18b4bfe448ad19ce05f344322053e461de46a5f057d6e34c"
+  },
+  {
+    "path": "articles/2027-04-07-rdp-polyline/results.json",
+    "bytes": 8233,
+    "sha256": "5b8cf99cfc8471158f8fe3b8655facf4ed40fb0d6f96ac8c568fcec9b1f65596"
+  },
+  {
     "path": "articles/2027-04-12-low-discrepancy/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

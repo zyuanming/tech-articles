@@ -4380,6 +4380,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-07-rdp-polyline",
+    "title": "241个点的路线，删到只剩12个，为什么看起来还是原来的样子？",
+    "date": "2027-04-07",
+    "path": "articles/2027-04-07-rdp-polyline/read.md",
+    "public_sha256": "231475f0565d75f733f3ed94258a639e4ddfe9d037ae37fb857ec56041bfe777",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-12-low-discrepancy",
     "title": "低差异序列：估算积分时，采样点分布均匀有什么好处？",
     "date": "2027-04-12",

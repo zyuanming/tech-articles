@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创程序计算或示意",
+    "role": "同一人工轨迹简化前后形状实际叠合",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创程序计算或示意",
+    "role": "放大规则采样局部说明每个顶点与折线边",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创程序计算或示意",
+    "role": "相同保留点数下等间隔抽取实际形状",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创程序计算或示意",
+    "role": "固定九点例的第一根候选弦",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创程序计算或示意",
+    "role": "代入投影参数得到垂足和距离",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创程序计算或示意",
+    "role": "无限直线与有限线段距离反例",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创程序计算或示意",
+    "role": "逐点距离最大值与分割位置",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创程序计算或示意",
+    "role": "第一次分裂后的左右候选线段",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创程序计算或示意",
+    "role": "递归搜索中接受的子段和被拒绝的弦",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创程序计算或示意",
+    "role": "九点小例的真实最终结果",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创程序计算或示意",
+    "role": "凸胶囊包含端点则包含原折线边的连续误差保证",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创程序计算或示意",
+    "role": "多个真实容差下的保留点数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创程序计算或示意",
+    "role": "同一人工轨迹各容差下误差实算",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创程序计算或示意",
+    "role": "大容差导致的真实形状损失",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创程序计算或示意",
+    "role": "简化线满足容差但与另一条线新增交叉",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创程序计算或示意",
+    "role": "实际非最优反例的RDP输出",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创程序计算或示意",
+    "role": "同输入同容差约束下的最少顶点动态规划方案",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创程序计算或示意",
+    "role": "特定零容差锯齿的实际检查次数增长",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]
