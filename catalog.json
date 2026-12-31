@@ -4240,6 +4240,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-26-vector-display",
+    "title": "有一种老式显示器，不是逐行扫描，而是直接把线画出来",
+    "date": "2027-03-26",
+    "path": "articles/2027-03-26-vector-display/read.md",
+    "public_sha256": "2eaac92ab42df79db60f30ecd6f0e356afb19d363e0eb02d768e307d84e209cd",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-29-bresenham-line",
     "title": "同一条斜线换个方向画，为什么像素可能不完全一样？",
     "date": "2027-03-29",

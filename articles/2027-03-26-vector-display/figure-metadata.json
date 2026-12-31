@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创几何/时间模型图",
+    "role": "同一屋形的连续目标轨迹与13×9教学格点采样结果，不是假实拍",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "originals/photos/vectrex.jpg",
+    "width": 2480,
+    "height": 3100,
+    "role": "真实Vectrex控制台及手柄，屏幕未显示画面",
+    "type": "CC授权Commons当前版本（未作本地改动）",
+    "minimum_font_px": null
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创几何/时间模型图",
+    "role": "教学逐行扫描方向以及行回扫虚线（不计入时间）",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创几何/时间模型图",
+    "role": "实际117访问中绿点亮、灰背景，亮点数由距离判定",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创几何/时间模型图",
+    "role": "五条发光轨迹的几何顺序",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创几何/时间模型图",
+    "role": "屋顶第一段4-3-5斜线，坐标随时间线性变化",
+    "width": 792,
+    "height": 528,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创几何/时间模型图",
+    "role": "五条描线的实际模型时间，灰=固定开销，绿=移动发光",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创几何/时间模型图",
+    "role": "相同抽象时间单位下模型矢量周期与117格光栅访问",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创几何/时间模型图",
+    "role": "两条线之间与返回初始点，橙虚线为不发光移动",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创几何/时间模型图",
+    "role": "四项操作含返回起点的实际模型用时",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创几何/时间模型图",
+    "role": "原创几何字形A与L线段示意，不是历史设备字体",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创几何/时间模型图",
+    "role": "实际生成1至32条横线后模型循环时长，与固定扫描比较",
+    "width": 792,
+    "height": 572,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创几何/时间模型图",
+    "role": "任意设定tau=30的指数亮度模型，非历史荧光粉测量",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创几何/时间模型图",
+    "role": "固定点在4/16线周期重访下，理想化重置衰减曲线",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创几何/时间模型图",
+    "role": "实际周期代入指数模型得到的重访前亮度",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创几何/时间模型图",
+    "role": "存储管普通模式写入与整屏擦除的教学示意",
+    "width": 792,
+    "height": 450,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创几何/时间模型图",
+    "role": "13×9棋盘，59亮格的密集离散图像作为光栅优势的教学反例",
+    "width": 792,
+    "height": 638,
+    "minimum_font_px": 23
+  }
+]

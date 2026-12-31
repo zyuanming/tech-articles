@@ -1,0 +1,7 @@
+# 来源与复现
+
+- [Computer History Museum: Vectrex](https://www.computerhistory.org/revolution/artifact/210/873)：说明家用机内置矢量CRT、与连接电视的其他主机不同。实际配图 [Vectrex-Console-Set.jpg](https://commons.wikimedia.org/wiki/File:Vectrex-Console-Set.jpg)，Evan-Amos，2011-12-19，CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/），下载 https://upload.wikimedia.org/wikipedia/commons/7/7a/Vectrex-Console-Set.jpg ，原始2480×3100、2262882 bytes、SHA1 905f99b85c17cd4aafb8dd5720440cfed8f5fd0c（与Commons API一致），下载的Commons当前版本未作本地改动（Commons历史版本含亮度处理记录）；屏幕未显示画面，没有第三方游戏画面。
+- [Computer History Museum: IBM 2250 graphics station](https://www.computerhistory.org/revolution/input-output/14/346/1875)：1024×1024端点网格，多向量时可能出现闪烁。
+- [DEC VT11 Graphic Display Processor, Dec 1973](https://www.bitsavers.org/pdf/dec/graphics/VT11/DEC-11-HVTGA-A-D_VT11_Graphic_Display_Processor_Dec73.pdf)：第1章简介、第2.2.9节数据字/显示模式；说明矢量、点及字符模式。史料仅链接，未转载页图或文本。
+- [Computer History Museum: Tektronix 4012](https://www.computerhistory.org/revolution/input-output/14/349/1826)：4010类存储管及通常全屏擦除；[Tektronix PLOT 10 Terminal Control System User's Manual, Nov 1981](https://www.bitsavers.org/pdf/tektronix/plot10/070-2241-00_Plot_10_Terminal_Control_System_Users_Manual_Nov81.pdf) 第5.2节Normal Z-axis与Enabled Write Through Mode；[Computer History Museum 1984 exhibit text, p61](https://tcm.computerhistory.org/CHMfiles/Exhibit%20Text%201984.pdf#page=61) 对DVST描画及存储擦除机制的描述。
+- 所有其余16幅图均为原创教具和程序实际计算结果。运行 `python reproduce.py`，需要NumPy、Matplotlib、Pillow和Noto Sans CJK。坐标、速度、指令准备时间、像素规则及荧光亮度模型均为明确的教学假设，不是历史机器模拟或真实性能/物理测量；不包含真实游戏画面、音乐或音频。
