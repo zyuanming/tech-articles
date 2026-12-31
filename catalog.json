@@ -4210,6 +4210,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-23-inverse-image-warp",
+    "title": "把照片旋转时，为什么逐个搬动像素反而会留下成千上万个小洞？",
+    "date": "2027-03-23",
+    "path": "articles/2027-03-23-inverse-image-warp/read.md",
+    "public_sha256": "78cc87836298fd0c1778389ea63877fc7f51969e7b88d3e80523cf24934dceb6",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-29-bresenham-line",
     "title": "同一条斜线换个方向画，为什么像素可能不完全一样？",
     "date": "2027-03-29",

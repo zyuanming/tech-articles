@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 792,
+    "height": 473,
+    "role": "真实NASA照片旋转，前向写入与逆查同一画布；粉色标出空洞",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "originals/photos/earth-apollo17.jpg",
+    "width": 512,
+    "height": 507,
+    "role": "NASA Apollo 17 原始公开照片",
+    "type": "真实公版原照",
+    "minimum_font_px": null
+  },
+  {
+    "path": "assets/03.png",
+    "width": 792,
+    "height": 572,
+    "role": "像素中心和连续覆盖方格的约定",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/04.png",
+    "width": 792,
+    "height": 572,
+    "role": "2倍放大并平移0.5；源中心落在半整数并四舍五入写目标",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/05.png",
+    "width": 792,
+    "height": 792,
+    "role": "7×7源变14×14，147空洞直接显示",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/06.png",
+    "width": 792,
+    "height": 792,
+    "role": "逆查最近邻放大填满196格",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/07.png",
+    "width": 792,
+    "height": 572,
+    "role": "目标左上四格逆查位置-0.25,+0.25，最近邻均为源(0,0)",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/08.png",
+    "width": 792,
+    "height": 572,
+    "role": "7×7格点的有理旋转连续点与落格结果",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/09.png",
+    "width": 792,
+    "height": 572,
+    "role": "旋转7×7格子实际占用次数，粉色内部空洞，金色多写",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/10.png",
+    "width": 792,
+    "height": 572,
+    "role": "7×7缩为0.5倍，目标格写入次数，展示重叠",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/11.png",
+    "width": 792,
+    "height": 792,
+    "role": "真实照片旋转前向落格，展示完整空洞分布",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/12.png",
+    "width": 792,
+    "height": 792,
+    "role": "真实照片反向最近邻结果，支持域内无空洞",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/13.png",
+    "width": 792,
+    "height": 572,
+    "role": "反查亚像素点(0.25,0.4)与四个灰值邻居",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/14.png",
+    "width": 792,
+    "height": 484,
+    "role": "真实旋转照片相同坐标40×40局部，比较两种反查插值",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/15.png",
+    "width": 792,
+    "height": 715,
+    "role": "逆查有效支持域绿色、内部未写粉红、外部误入金色、画布背景深灰",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/16.png",
+    "width": 792,
+    "height": 505,
+    "role": "可逆旋转与退化投影，面积及逆矩阵条件",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  },
+  {
+    "path": "assets/17.png",
+    "width": 792,
+    "height": 495,
+    "role": "实际280×280旋转实验按支持域统计",
+    "type": "原创计算实验/教学图",
+    "minimum_font_px": 24
+  }
+]

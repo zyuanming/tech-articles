@@ -40435,6 +40435,106 @@
     "sha256": "9ae41a366fc89fcda790c26b7f1bbcd58ec22fa5c3849aaaf998ffa96437cf86"
   },
   {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/01.png",
+    "bytes": 197627,
+    "sha256": "50099f3e11dda4e2167b30786804c8d4a2dde0beddcc971915705bce9020aa41"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/03.png",
+    "bytes": 28984,
+    "sha256": "b8d6552b15241f5d66b37bcdb3e653f639ab219f4e37cef7242a39c12aa80e91"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/04.png",
+    "bytes": 30636,
+    "sha256": "2a80b357c60a80c947ef6ebceba0650a82fc4ae8d1a79c3c61396bb7204cbd64"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/05.png",
+    "bytes": 15971,
+    "sha256": "b2dc6ad492b1acac5cdb5722137f9f9f427462a0d1b15f3e197bcd46d53093f6"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/06.png",
+    "bytes": 15728,
+    "sha256": "ff57337f4b9cf39586796ddf6bee46446ab47dd715bf058dffc2afab187b6fe6"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/07.png",
+    "bytes": 44021,
+    "sha256": "7e77a994ff9d18586bbe9cd4afbc0965fc1805c5f4c153846e4d68c1dbaae4f6"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/08.png",
+    "bytes": 70525,
+    "sha256": "9da2aa9257089ec8c900f4d227b23881c7ba67ed8ebf478139356449a5562e0a"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/09.png",
+    "bytes": 32152,
+    "sha256": "5ec80008a60942fe693a895b3d987cecf1b26170c2cccaefc141662ca3a81305"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/10.png",
+    "bytes": 29599,
+    "sha256": "9b163f8337cdab26c973213affb1003361539f24e3b85fb2d67ef082a7a0a079"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/11.png",
+    "bytes": 165171,
+    "sha256": "7f48c832d6bd177bd4a37ebb63d61b88fbe9b7085e590d600ac3e10e2341800a"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/12.png",
+    "bytes": 147704,
+    "sha256": "04e0c8eb423fe7ac1c2cf509f2280d7036723a302c153ba19d7b4ddba279d04f"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/13.png",
+    "bytes": 24049,
+    "sha256": "65e753e1ba8de5aab5a0378f96a9e9762218da981b88a95dae028a6b1a0194d9"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/14.png",
+    "bytes": 25177,
+    "sha256": "175a20e13222ae436f04dc1a9c1f232f329268ebe18fe4b09bb10f7c54a2a767"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/15.png",
+    "bytes": 23837,
+    "sha256": "24c18f464d053d522f7d3cc95a50ae371832ce4c6cedddcac23dd6b617230295"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/16.png",
+    "bytes": 31309,
+    "sha256": "14db569061cecabbf533029a10e0acb9227aba0b4945418199ea5a77f24fe9cb"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/assets/17.png",
+    "bytes": 43790,
+    "sha256": "2c52bc8230eaaf524f35298ab424ce8c1fc4d2b435280b73951381871d710618"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/figure-metadata.json",
+    "bytes": 3715,
+    "sha256": "403e1104d16f361944b26f3f2fd6e27c4d44000d9779e0105ad20cf368b7b3b3"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/originals/photos/earth-apollo17.jpg",
+    "bytes": 45846,
+    "sha256": "a48278513a38768ff92247972e60bc873eb361a8527cb8686a3e19c3ae1bdf9d"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/reproduce.py",
+    "bytes": 10880,
+    "sha256": "ee089abe102019e13fb069c8d9d79553251c0c6c4baf95c6e5279e127f78644a"
+  },
+  {
+    "path": "articles/2027-03-23-inverse-image-warp/results.json",
+    "bytes": 4129,
+    "sha256": "e0fb243f947c718e15dc2cbc1d1463e7833a4080c3bf32164fcba32914ca60cf"
+  },
+  {
     "path": "articles/2027-03-29-bresenham-line/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
