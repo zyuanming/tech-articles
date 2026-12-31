@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创程序计算或结构示意",
+    "role": "首图展示完全相同几何的两份数据表示",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创程序计算或结构示意",
+    "role": "固定正方形的角和两个三角形",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创程序计算或结构示意",
+    "role": "逐三角形展开六条记录",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创程序计算或结构示意",
+    "role": "实际字典和从零开始的索引序列",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创程序计算或结构示意",
+    "role": "一个索引选择位置法线纹理的全记录",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创程序计算或结构示意",
+    "role": "比较真实32字节记录及16位索引的数组字节",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创程序计算或结构示意",
+    "role": "4×4方格的实际三角网格和顶点数量",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创程序计算或结构示意",
+    "role": "实算网格顶点记录数随网格扩大变化",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创程序计算或结构示意",
+    "role": "字节比例与共享率的精确盈亏线",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创程序计算或结构示意",
+    "role": "同一立方体位置连接三个可见面",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创程序计算或结构示意",
+    "role": "立方体角点三组实际不同法线属性",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创程序计算或结构示意",
+    "role": "真实构造的36/24/8记录数量及错误方案",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创程序计算或结构示意",
+    "role": "同一灯光下实际每角点的点积亮度对比",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创程序计算或结构示意",
+    "role": "两相邻平面使用各自UV坐标",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创程序计算或结构示意",
+    "role": "接缝一维UV端点的不连续性",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创程序计算或结构示意",
+    "role": "用实际三角形重心插值展示错误UV",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创程序计算或结构示意",
+    "role": "16位到32位索引的实际内存变化",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

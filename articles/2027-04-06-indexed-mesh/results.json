@@ -1,0 +1,221 @@
+{
+  "quad": {
+    "vertices": 4,
+    "corners": 6,
+    "flat_bytes": 192,
+    "vertex_bytes": 128,
+    "index_bytes": 12,
+    "indexed_bytes": 140
+  },
+  "quad_indices": [
+    0,
+    1,
+    2,
+    0,
+    2,
+    3
+  ],
+  "grids": {
+    "1": {
+      "vertices": 4,
+      "corners": 6,
+      "flat_bytes": 192,
+      "vertex_bytes": 128,
+      "index_bytes": 12,
+      "indexed_bytes": 140
+    },
+    "2": {
+      "vertices": 9,
+      "corners": 24,
+      "flat_bytes": 768,
+      "vertex_bytes": 288,
+      "index_bytes": 48,
+      "indexed_bytes": 336
+    },
+    "4": {
+      "vertices": 25,
+      "corners": 96,
+      "flat_bytes": 3072,
+      "vertex_bytes": 800,
+      "index_bytes": 192,
+      "indexed_bytes": 992
+    },
+    "8": {
+      "vertices": 81,
+      "corners": 384,
+      "flat_bytes": 12288,
+      "vertex_bytes": 2592,
+      "index_bytes": 768,
+      "indexed_bytes": 3360
+    },
+    "16": {
+      "vertices": 289,
+      "corners": 1536,
+      "flat_bytes": 49152,
+      "vertex_bytes": 9248,
+      "index_bytes": 3072,
+      "indexed_bytes": 12320
+    },
+    "32": {
+      "vertices": 1089,
+      "corners": 6144,
+      "flat_bytes": 196608,
+      "vertex_bytes": 34848,
+      "index_bytes": 12288,
+      "indexed_bytes": 47136
+    },
+    "64": {
+      "vertices": 4225,
+      "corners": 24576,
+      "flat_bytes": 786432,
+      "vertex_bytes": 135200,
+      "index_bytes": 49152,
+      "indexed_bytes": 184352
+    },
+    "128": {
+      "vertices": 16641,
+      "corners": 98304,
+      "flat_bytes": 3145728,
+      "vertex_bytes": 532512,
+      "index_bytes": 196608,
+      "indexed_bytes": 729120
+    },
+    "255": {
+      "vertices": 65536,
+      "corners": 390150,
+      "flat_bytes": 12484800,
+      "vertex_bytes": 2097152,
+      "index_bytes": 780300,
+      "indexed_bytes": 2877452
+    },
+    "256": {
+      "vertices": 66049,
+      "corners": 393216,
+      "flat_bytes": 12582912,
+      "vertex_bytes": 2113568,
+      "index_bytes": 1572864,
+      "indexed_bytes": 3686432
+    },
+    "512": {
+      "vertices": 263169,
+      "corners": 1572864,
+      "flat_bytes": 50331648,
+      "vertex_bytes": 8421408,
+      "index_bytes": 6291456,
+      "indexed_bytes": 14712864
+    }
+  },
+  "cube": {
+    "vertices": 24,
+    "corners": 36,
+    "flat_bytes": 1152,
+    "vertex_bytes": 768,
+    "index_bytes": 72,
+    "indexed_bytes": 840
+  },
+  "cube_position_only": {
+    "vertices": 8,
+    "corners": 36,
+    "flat_bytes": 1152,
+    "vertex_bytes": 256,
+    "index_bytes": 72,
+    "indexed_bytes": 328
+  },
+  "cube_wrong_normal_corners": 24,
+  "cube_correct_light": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5345224838248488,
+    0.5345224838248488,
+    0.5345224838248488,
+    0.5345224838248488,
+    0.5345224838248488,
+    0.5345224838248488,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.2672612419124244,
+    0.2672612419124244,
+    0.2672612419124244,
+    0.2672612419124244,
+    0.2672612419124244,
+    0.2672612419124244
+  ],
+  "cube_wrong_light": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.0,
+    0.0,
+    0.8017837257372732,
+    0.0,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.0,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.0,
+    0.8017837257372732,
+    0.0,
+    0.0,
+    0.8017837257372732,
+    0.8017837257372732,
+    0.0,
+    0.8017837257372732,
+    0.0,
+    0.0,
+    0.0,
+    0.8017837257372732,
+    0.0,
+    0.8017837257372732,
+    0.8017837257372732
+  ],
+  "cube_wrong_light_corners": 18,
+  "seam": {
+    "vertices": 8,
+    "corners": 12,
+    "flat_bytes": 384,
+    "vertex_bytes": 256,
+    "index_bytes": 24,
+    "indexed_bytes": 280
+  },
+  "seam_position_only_vertices": 6,
+  "uv_expected": [
+    0.6666666865348816,
+    0.3333333432674408
+  ],
+  "uv_wrong": [
+    1.0,
+    0.3333333432674408
+  ],
+  "random_tests": 150,
+  "seed": 928
+}

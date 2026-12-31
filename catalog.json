@@ -4370,6 +4370,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-06-indexed-mesh",
+    "title": "一个立方体明明只有八个角，为什么游戏模型经常要存二十四个顶点？",
+    "date": "2027-04-06",
+    "path": "articles/2027-04-06-indexed-mesh/read.md",
+    "public_sha256": "7a02b60dc404900c79ef1e4d8702db288618a6de5125fa98f3213a42a2d85ec7",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-12-low-discrepancy",
     "title": "低差异序列：估算积分时，采样点分布均匀有什么好处？",
     "date": "2027-04-12",
