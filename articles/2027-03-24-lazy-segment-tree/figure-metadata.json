@@ -1,0 +1,130 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创程序计算/教学图",
+    "role": "实际整段更新的访问节点数与逐格修改数",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创程序计算/教学图",
+    "role": "原数组、待查半开区间与索引",
+    "width": 792,
+    "height": 341,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创程序计算/教学图",
+    "role": "初始线段树每个区间的和",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创程序计算/教学图",
+    "role": "实际区间查询命中的完整覆盖节点",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创程序计算/教学图",
+    "role": "全区间加3后的数学真值，供比对",
+    "width": 792,
+    "height": 341,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创程序计算/教学图",
+    "role": "整段加3后实际树快照，根总和及延迟标记",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创程序计算/教学图",
+    "role": "仅执行根push后的实际中间快照",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创程序计算/教学图",
+    "role": "局部查询后实际节点状态，蓝访问橙标记优先",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创程序计算/教学图",
+    "role": "区间赋值后的实际逻辑数列",
+    "width": 792,
+    "height": 341,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创程序计算/教学图",
+    "role": "赋值后真实延迟状态，旧子节点可暂不变",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创程序计算/教学图",
+    "role": "右半段减1后的逻辑数组及受影响位置",
+    "width": 792,
+    "height": 341,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创程序计算/教学图",
+    "role": "两种顺序应用赋值与加法的实际标量结果",
+    "width": 792,
+    "height": 462,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创程序计算/教学图",
+    "role": "仿射标记按新函数∘旧函数组合的四种准确情况",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创程序计算/教学图",
+    "role": "非2次幂长度7，实际递归区间和展示不均匀分裂",
+    "width": 792,
+    "height": 594,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创程序计算/教学图",
+    "role": "12000次随机操作中各长度列表处理元素与树访问数的均值",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创程序计算/教学图",
+    "role": "实际从8至65536的全区间与近全区间访问次数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

@@ -4220,6 +4220,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-24-lazy-segment-tree",
+    "title": "给65536个数同时加5，为什么线段树可以只访问一个节点？",
+    "date": "2027-03-24",
+    "path": "articles/2027-03-24-lazy-segment-tree/read.md",
+    "public_sha256": "c3465809a1de5af8a5ff0d99872f399fbaee774223cd72c97865cef46c23022c",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-29-bresenham-line",
     "title": "同一条斜线换个方向画，为什么像素可能不完全一样？",
     "date": "2027-03-29",
