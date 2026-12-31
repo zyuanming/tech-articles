@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创几何计算或结构示意",
+    "role": "六个实际AABB视锥分类俯视投影",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创几何计算或结构示意",
+    "role": "真实三维截锥与六平面几何",
+    "width": 792,
+    "height": 550,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创几何计算或结构示意",
+    "role": "俯视平面与近远裁量范围",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创几何计算或结构示意",
+    "role": "单个右侧平面内向符号和无限延长",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创几何计算或结构示意",
+    "role": "固定B盒xz投影的最小最大角坐标",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创几何计算或结构示意",
+    "role": "实际B盒八个三维角的右面函数值",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创几何计算或结构示意",
+    "role": "正负支撑角的真实投影与函数极值",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创几何计算或结构示意",
+    "role": "右面法向各分量对应最大值角选择规则",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创几何计算或结构示意",
+    "role": "单平面三态分类实际相对位置",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创几何计算或结构示意",
+    "role": "B盒对全部六平面实际最小最大值",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创几何计算或结构示意",
+    "role": "C盒完全位于右侧面的外半空间",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创几何计算或结构示意",
+    "role": "巨大盒无角在视锥内却包含整个视锥体",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创几何计算或结构示意",
+    "role": "同一候选盒不同点分别通过单平面却整体不交反例",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创几何计算或结构示意",
+    "role": "E盒的深度区间交集为空",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创几何计算或结构示意",
+    "role": "边界接触的严格不等式反例",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创几何计算或结构示意",
+    "role": "随机1800盒实际三态分类结果",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创几何计算或结构示意",
+    "role": "精确交集判据识别候选中的误报",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创几何计算或结构示意",
+    "role": "固定平面顺序实际提前退出的检查次数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]

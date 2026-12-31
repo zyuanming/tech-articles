@@ -4450,6 +4450,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-04-13-frustum-aabb",
+    "title": "游戏相机剔除包围盒，为什么每个平面只算两个角就能保守判断？",
+    "date": "2027-04-13",
+    "path": "articles/2027-04-13-frustum-aabb/read.md",
+    "public_sha256": "8284e35deb81694d5de81640eafa1806e3decfe86d063db7d6e64ad984bcdb33",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-19-tone-mapping",
     "title": "HDR 图像里仍有云的纹理，SDR 屏幕上却只剩一片白：色调映射",
     "date": "2027-04-19",

@@ -42865,6 +42865,111 @@
     "sha256": "569c71ff6e0c29bd1e0aae3e68b8917316cedbb4296f665bbd5e6d520a15aa88"
   },
   {
+    "path": "articles/2027-04-13-frustum-aabb/assets/01.png",
+    "bytes": 43437,
+    "sha256": "c11fce9b8f3f65c77da9e93f570efa73ae5e7c184d9ebf433dca8703374c99c1"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/02.png",
+    "bytes": 81385,
+    "sha256": "112fc8f213c31f9c00086c95fb39856f738588a37a343e1bd2b23187bdc107f5"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/03.png",
+    "bytes": 35703,
+    "sha256": "815103bb455908e62da2da5bd1dfa58958629a7877c7f10d72d5371cc681334f"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/04.png",
+    "bytes": 33809,
+    "sha256": "baf26d1e175194dd41723ff7c61c67b90b37e27a4afaae73502c77a2739df686"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/05.png",
+    "bytes": 34469,
+    "sha256": "b99da31c06a822e7ff0b353484c4fa658bd2c65f5703da0419a7cf4a5de57f72"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/06.png",
+    "bytes": 28449,
+    "sha256": "ce27656a36edd8e2f354b74ec9a3cbdc95c4cc7fdd989ed8678ca89b2b56fd78"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/07.png",
+    "bytes": 32968,
+    "sha256": "8c0c93dfddc8a295fead04cc8c26038f4139200ed79332c7a350ceee848d8c59"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/08.png",
+    "bytes": 25155,
+    "sha256": "5f633fadf6e1ecffcbd6414195d58014f55e5804840d061e1f405f879b2c3dac"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/09.png",
+    "bytes": 24421,
+    "sha256": "a3a76eb64097f4d43e4138e1e3ec1a44de327e6dfe3c39d00b5a780ac76053a2"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/10.png",
+    "bytes": 29595,
+    "sha256": "9b9fd29cea6725cc003b6e5433066ee7c2d0e6853a760ed3b2eb083c7931af85"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/11.png",
+    "bytes": 34529,
+    "sha256": "30d80688f526312cb5f1b6c1923ce6fc980f9e35d1ebc3daeaac35654c7df466"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/12.png",
+    "bytes": 29680,
+    "sha256": "f3ce0b19c0ed9067723f8e133232a887ac01951dc2b3740d610525fcc257789d"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/13.png",
+    "bytes": 38148,
+    "sha256": "3d66c85cc3724c179663018e6adc981eafeeffe13a2bc15156acaa6a10586e4e"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/14.png",
+    "bytes": 34770,
+    "sha256": "2424ef9f95f207cd38e013368d0d69d51aace48db7694fb803851d7b4314bcc1"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/15.png",
+    "bytes": 31922,
+    "sha256": "9a5b96756567a12a1321c838e6f9e4d01abfc0d34a6791c9a0189525444702e6"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/16.png",
+    "bytes": 36719,
+    "sha256": "7508dabcc1273d8053da4c9b2d7b2019a15611c9bdf9895090cdc3a5fdf64406"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/17.png",
+    "bytes": 31420,
+    "sha256": "63bae2c8d90337edbe3ef48ff30a6591124c106380e19645d250e063caf172f1"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/assets/18.png",
+    "bytes": 42933,
+    "sha256": "54fb4ae97a7af2141a76586d9390cd1ffecf50d1d2c4c8bd91cbe9337a064ead"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/figure-metadata.json",
+    "bytes": 3761,
+    "sha256": "4299d3dc4c67853173e6d2f2583c1e65819f5ca3d13b13f1e7eecc9ed406c36f"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/reproduce.py",
+    "bytes": 11626,
+    "sha256": "09f7c3c6e178221289c60327a0e1d47d751cc19a590d43647b556fc53ce64650"
+  },
+  {
+    "path": "articles/2027-04-13-frustum-aabb/results.json",
+    "bytes": 427265,
+    "sha256": "ff38a187c773826cae8998feeec0a7fe4a8fc8270de194050ce3338f8150b83c"
+  },
+  {
     "path": "articles/2027-04-19-tone-mapping/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"
