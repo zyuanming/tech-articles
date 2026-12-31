@@ -39845,6 +39845,101 @@
     "sha256": "0901eb5f39362b9b62b61acbbe1e5582464146a078f54b2c201228cbc69f4e11"
   },
   {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/01.png",
+    "bytes": 53893,
+    "sha256": "1b31f30eeee065cf9d9f10c9b3088b41e188524b80ee3867e75ba6ed71eb6d79"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/02.png",
+    "bytes": 23890,
+    "sha256": "5984837466a6202d66bfc13bdce3d7830f0ac1d8f3de05a57756e2c07e5ab738"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/03.png",
+    "bytes": 24698,
+    "sha256": "c970cfc8450491ad5ccc8c770eab8818bdde4c8dd0eaf1878994f91e113db6f7"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/04.png",
+    "bytes": 25809,
+    "sha256": "a9eb2c44d3259886cea25f6f0180649912907cc663c60dacbf0c1eb8140bc689"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/05.png",
+    "bytes": 63000,
+    "sha256": "11c3527ffb3c163ca7181fc64b324fc520da6022ee6fb2aac351d1efb34ac005"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/06.png",
+    "bytes": 30860,
+    "sha256": "5e2c7571c973291efc78eda9ed2fb8378c42a213a79b3fc7698a593fede88934"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/07.png",
+    "bytes": 27119,
+    "sha256": "78564e5d13438381be2686d1d23c469d6251123e10ecef6fd9cf77365207ca67"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/08.png",
+    "bytes": 58984,
+    "sha256": "a5d3b3bd8569af06552116e39d66515e68c9708e3ac6e3c560b2ba2d4cf44056"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/09.png",
+    "bytes": 24210,
+    "sha256": "adc9d63a18f1faa68dd1e5265b306f02855e7290e2d5130e51e0883a20782e75"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/10.png",
+    "bytes": 27665,
+    "sha256": "c7151c971ea14839d6e291058989de638354f850a9a2813440aa4db86e1e9f98"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/11.png",
+    "bytes": 22730,
+    "sha256": "b237e9770dfad731147c2edd3dca601012c41120ee269a0e733f8eaa714bf481"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/12.png",
+    "bytes": 34302,
+    "sha256": "8c9c45f896e5be30d0deb6aa63e0e4c019b171077f68ee00632b5283c3113dd7"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/13.png",
+    "bytes": 41641,
+    "sha256": "df3d567b722fd9aab6fb3386b2de77063d90259b5b9471c4da18dc39c44880e7"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/14.png",
+    "bytes": 54488,
+    "sha256": "314c19c8870c70045e272a333936bcdb0f013fbfb3518f3e5047c6565ed94b54"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/15.png",
+    "bytes": 39222,
+    "sha256": "ca9a04d0bf43c427b049d23fd6b15b0abe051c15598318377b9752c37e3bcc9f"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/assets/16.png",
+    "bytes": 26779,
+    "sha256": "1b103b41e97a8585d13a7a1efe2833999848c50011d267cabd53fa4037933889"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/figure-metadata.json",
+    "bytes": 3046,
+    "sha256": "7511f55868dd061382f67ae7510db0dc9dc8ffa18f6d7b663e4f9dc935cdbc1e"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/reproduce.py",
+    "bytes": 8985,
+    "sha256": "023e57cafaa691e5f2a23c2938e5aa2d87e68cdf16a82371d785073ebfbe593c"
+  },
+  {
+    "path": "articles/2027-03-18-polyphase-resampling/results.json",
+    "bytes": 3111,
+    "sha256": "1060dbd444c4c28d3902fdd3f21bf2275c743c4e3aebc1bc8b6431b21df4e5fa"
+  },
+  {
     "path": "articles/2027-03-22-runge-phenomenon/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

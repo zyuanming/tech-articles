@@ -1,0 +1,130 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "实算两个48→44.1 kHz输出重合"
+  },
+  {
+    "path": "assets/02.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "3/2重采样的双时基对齐"
+  },
+  {
+    "path": "assets/03.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "插零并非物理新采样"
+  },
+  {
+    "path": "assets/04.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "有限长教学卷积核"
+  },
+  {
+    "path": "assets/05.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "叠加四个输入的平移核贡献"
+  },
+  {
+    "path": "assets/06.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "高采样率的完整卷积与保留格"
+  },
+  {
+    "path": "assets/07.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "只取非零输入对应的权重乘积"
+  },
+  {
+    "path": "assets/08.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "三相系数排列"
+  },
+  {
+    "path": "assets/09.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "相位索引2m mod3周期"
+  },
+  {
+    "path": "assets/10.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "输入范围检查而非越界或环绕"
+  },
+  {
+    "path": "assets/11.png",
+    "width": 720,
+    "height": 440,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "真实采样率比与中间理论时钟，对数轴"
+  },
+  {
+    "path": "assets/12.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "展示实际滤波器响应和新Nyquist边界"
+  },
+  {
+    "path": "assets/13.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "用真实输出的最小二乘拟合检验混叠分量"
+  },
+  {
+    "path": "assets/14.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "逐点差验证而非只比绘图"
+  },
+  {
+    "path": "assets/15.png",
+    "width": 720,
+    "height": 430,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "内部满窗乘积计数，不是时钟性能"
+  },
+  {
+    "path": "assets/16.png",
+    "width": 720,
+    "height": 480,
+    "minimum_font_px": 23,
+    "type": "原创数值计算图",
+    "role": "真实系数不必各相完全等长"
+  }
+]

@@ -4150,6 +4150,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-18-polyphase-resampling",
+    "title": "48 kHz 转成 44.1 kHz，为什么不必真的先变成 7056 kHz？",
+    "date": "2027-03-18",
+    "path": "articles/2027-03-18-polyphase-resampling/read.md",
+    "public_sha256": "d0b6c00ffe4c42001d9e78d1068ad806443a447febd8bb79953dcf6982da60a4",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-22-runge-phenomenon",
     "title": "等距插值点越来越多，为什么高次多项式反而可能在边缘振荡？龙格现象",
     "date": "2027-03-22",
