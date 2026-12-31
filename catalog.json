@@ -4250,6 +4250,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-27-monotone-pchip",
+    "title": "明明五个数据点都在上升，为什么自然三次样条反而往下掉了？",
+    "date": "2027-03-27",
+    "path": "articles/2027-03-27-monotone-pchip/read.md",
+    "public_sha256": "89db4f472eb3ac09f55f52413febcfc559fb96aac626aa6facd5363b76060a69",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-29-bresenham-line",
     "title": "同一条斜线换个方向画，为什么像素可能不完全一样？",
     "date": "2027-03-29",

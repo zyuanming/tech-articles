@@ -40830,6 +40830,106 @@
     "sha256": "25f867026141f8ea3fe0792237e2e91653371759d94144698adb911557cb36a5"
   },
   {
+    "path": "articles/2027-03-27-monotone-pchip/assets/01.png",
+    "bytes": 56541,
+    "sha256": "e85990a78e97e0ce69189c17b48aef7650da4707036b6192eff425c1e73af483"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/02.png",
+    "bytes": 41765,
+    "sha256": "d4772972fb1c4706f52c2f226b7aa5601dcd820149cf444a7214596c726dfa6f"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/03.png",
+    "bytes": 61270,
+    "sha256": "389702676d777c90520165792463d78c0f78397669cd2aa80b07da6722d9d462"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/04.png",
+    "bytes": 59642,
+    "sha256": "ea9f86f904ecbb017f198652d5464595d0201b27c8fe71f088aaab04fc645d94"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/05.png",
+    "bytes": 51091,
+    "sha256": "c1e703b63f5ff716261f93e1c07498cc961c9010bae5bca9bf4a5d76203fce9e"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/06.png",
+    "bytes": 37683,
+    "sha256": "d399f28b90ac81ee9f7c4225f01cd4c5fd7497fc4218702be77e30814ed823b0"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/07.png",
+    "bytes": 36192,
+    "sha256": "d950b7329bf79271906f9856d05d9fdf1a9e6c17f3e6af585946f3d94cb27114"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/08.png",
+    "bytes": 36240,
+    "sha256": "df0800ef48a6eda0fbb16215f37c8c15c0cc636b6526590c384350ff7853d367"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/09.png",
+    "bytes": 67262,
+    "sha256": "4d5b19d6c929f348861d097850c5212b2f4680c2214dcabcf1ed334f8e08a978"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/10.png",
+    "bytes": 49524,
+    "sha256": "a5deef6e08014281760b88c34371bb701d377fc42bd63580878c7efbf1df3b60"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/11.png",
+    "bytes": 42422,
+    "sha256": "ad9532bd6011aa5464805b072aebe4c57bb34c656c25d26b310c1860d2aa73bb"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/12.png",
+    "bytes": 50418,
+    "sha256": "dc9ee70de2883edd23810b941d6369ee98eb41ad5929d348e670eaa5e4a3b492"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/13.png",
+    "bytes": 79439,
+    "sha256": "7a2396c541efc166339b8f788a378e469f8e0bb436938734f055128d95f285e8"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/14.png",
+    "bytes": 37743,
+    "sha256": "c0cac789a4ccb8a60ffc26880c86d0d7983ee94369834e0e2108459b47c01fd1"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/15.png",
+    "bytes": 38090,
+    "sha256": "2b834917b785f00f2da680fc1e02446e1d28bf6540a470ca950480963dd5b7d6"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/16.png",
+    "bytes": 34920,
+    "sha256": "4109e6ae0948790a887ab17eb2e5353d61ce3bf63322abddf9e279c60d90179d"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/assets/17.png",
+    "bytes": 62058,
+    "sha256": "14d577d41a97d28746a7aa6a678630decead7b2aaa3fab9ee4240b02df3f6d0c"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/figure-metadata.json",
+    "bytes": 3869,
+    "sha256": "8cb78c1aa8df0f6a30a69db1d51d8de61787a260e1a0b4bdcd087c8e090ac66f"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/reproduce.py",
+    "bytes": 13061,
+    "sha256": "46e42ceb97dbba74bb6864a969b4526ded08dfcf1580d8bbca4853cb0e7ecb88"
+  },
+  {
+    "path": "articles/2027-03-27-monotone-pchip/results.json",
+    "bytes": 3353,
+    "sha256": "604e47eabcd766cd875fec28b10c0e1a3f182d36902c000c8bff80e45d1f683d"
+  },
+  {
     "path": "articles/2027-03-29-bresenham-line/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

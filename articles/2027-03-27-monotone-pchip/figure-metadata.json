@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "同一单调表格数据两种实际插值的逆向下跌对照",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "合成单调标定表与具体五个样本，折线作为参照",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "两个缓慢上升区间的端点值范围与自然样条实际越界",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "实际两种曲线导数，显示自然样条负斜率区间",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "独立平台表[0,1,1,2]上自然样条过冲与PCHIP保持平坦",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "实际四段割线斜率1、.05、.025、.9，与非等间距有关",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "相邻斜率1和.05时两种平均值的真实差异",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "节点x=2左右间隔1、2及对应加权调和公式的几何来源",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "左端一侧估算斜率1.475，并非首段割线1",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "实际[1,2]段Hermite，端点切线决定曲形",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "PCHIP节点x=2的连续一阶导数",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "实际PCHIP在x=2的二阶导数左右变化",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "正方形[0,3]²四角的归一化导数均非负",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "非全局单调的独立数据示例；拐点斜率为零、平台保持平坦",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "精确有理二次导数区间极值检查的实际样本分类",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "实际PCHIP默认外推在数据范围外不受保单调保证",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值实验/几何教学图",
+    "role": "九节点修改x=4一个样本后的两种插值改变量，PCHIP在[0,2]和[6,8]无变化",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  }
+]
