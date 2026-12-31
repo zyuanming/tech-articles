@@ -1,0 +1,6 @@
+# 资料及素材权利
+
+- Pedro F. Felzenszwalb and Daniel P. Huttenlocher, [Distance Transforms of Sampled Functions](https://cs.brown.edu/people/pfelzens/papers/dt-final.pdf), Theory of Computing 8(19), pp. 415–428, 2012。第2节支持平方欧氏距离变换的下包络算法与逐轴分解（第3、4节讨论其他距离）。本文自行推导、实现并画图，不复制原论文图或代码。
+- [SciPy 1.17.0 distance_transform_edt](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.ndimage.distance_transform_edt.html)，支持0值目标、真实欧氏距离与可选 sampling 的接口定义；本文有明确种子才用它交叉核验，无种子时自行定义∞，不推断该库无种子时的默认行为。
+- 公有领域扫描：[Wikimedia Commons 文件页](https://commons.wikimedia.org/wiki/File:First_letter_on_a_typewriter_1829.jpg)，1924年 *Michigan History* Volume 8 p.414刊载1829年信件复制图，上传者 Doug Coldwell，文件页标 [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)。Commons 文件历史将当前版本标作 cleaner image；本文不主张作者字段与落款一致。原件在本库相邻文章 2027-03-14-binary-morphology/originals/photos/typewriter-letter.jpg，SHA-256 a36c310b21925d2d13b408d89cae69ebaf3491f46bf331fe4b7b44f4a8c7b81e，对应原件说明见 [来源](../2027-03-14-binary-morphology/sources.md)。本篇不另存一份原照片，使用 Pillow 灰度裁剪 [22,215,290,263)，阈值<120，assets/01.png、14.png、15.png 为真实衍生图，保留原材料公有领域身份。
+- 其余14张图均为原创数值实验图或数学解释图，不含其他外部素材。环境 NumPy 2.3.5、SciPy 1.17.0；固定随机种子20270321；一维交界采用 Fraction 精确有理数计算。全部60随机图及真实扫描图均与逐种子暴力参考和SciPy核验相合。操作计数不是性能测量。正文、代码与原创图经 AI 辅助生成并实际执行，按仓库许可管理。

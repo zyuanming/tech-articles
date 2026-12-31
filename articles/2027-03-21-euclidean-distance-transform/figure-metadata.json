@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 720,
+    "height": 420,
+    "role": "真实扫描裁剪与计算的欧氏距离图",
+    "type": "公有领域原件的真实处理结果",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "width": 720,
+    "height": 480,
+    "role": "合成种子布局，像素中心整数坐标",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "width": 720,
+    "height": 480,
+    "role": "查询(4,3)三种平方距离，候选为10、2、20",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "width": 720,
+    "height": 550,
+    "role": "暴力到最近目标平方距离，精确整数",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "width": 720,
+    "height": 450,
+    "role": "圆盘与曼哈顿菱形不同，非路径规划",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "width": 720,
+    "height": 480,
+    "role": "无权种子2和8对应抛物线下包络",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "width": 720,
+    "height": 480,
+    "role": "两曲线交点35/6，带权而非仅几何中点",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "width": 720,
+    "height": 480,
+    "role": "旧候选4对1起点35/6，但对7终点7/3，整个区间无效",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "width": 720,
+    "height": 480,
+    "role": "四个候选最终保留1、7、10，逐整数查询，阶梯仅连接整数查询",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "width": 720,
+    "height": 550,
+    "role": "每行横向平方距离，没有种子的行为∞",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "width": 720,
+    "height": 480,
+    "role": "列4仅1、2、4行有限代价16、9、1，其他为∞",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "width": 720,
+    "height": 480,
+    "role": "列4加权抛物线，下包络在y3取2",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "width": 720,
+    "height": 520,
+    "role": "平方距离开方后的实际二维图，橙色目标点",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "width": 720,
+    "height": 340,
+    "role": "真实扫描的阈值掩膜",
+    "type": "公有领域原件真实处理结果",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "width": 720,
+    "height": 400,
+    "role": "对同一精确距离图阈值化产生两个圆盘邻域",
+    "type": "公有领域原件真实处理结果",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "width": 720,
+    "height": 480,
+    "role": "固定24×24实际计数，所计操作不同非性能",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "width": 720,
+    "height": 440,
+    "role": "边外不补种子时的角点距离与无目标∞边界",
+    "type": "原创实算图",
+    "minimum_font_px": 23
+  }
+]

@@ -40140,6 +40140,106 @@
     "sha256": "b7468b0799706b6eb2d4d8c8435504c8df6ca100e53b1caf4bc30bb648331ecd"
   },
   {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/01.png",
+    "bytes": 60027,
+    "sha256": "eea14df448f05df4cdfefaba374f4d5beecd9ada82080270f86a5d0b6425629a"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/02.png",
+    "bytes": 24252,
+    "sha256": "50fa40ea3d92166967df3b2a736a5db45d3bf6011e6f52f05af528ed1f9d03aa"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/03.png",
+    "bytes": 27050,
+    "sha256": "278d1615a75efb944eda80207253c83d803bab7b307483faaa3fddc5894b8db9"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/04.png",
+    "bytes": 42590,
+    "sha256": "4815bf359a38e26821037abbfe702f7656dfe237f2c7e0fbe2e00ac00d7d3888"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/05.png",
+    "bytes": 8923,
+    "sha256": "4b9c14d738870979b03a9e4f42a1c5319713e7b3f427450c0504594c8404a58a"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/06.png",
+    "bytes": 46120,
+    "sha256": "3d485cff1381eb00b538cbb8f84a8467fae999d5f7fa7714dd5776c3bce47331"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/07.png",
+    "bytes": 50118,
+    "sha256": "a1e6a237d69745c5ac70ebe6baf30ea5e7fd50040e51537a1b74daa253c9f281"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/08.png",
+    "bytes": 60408,
+    "sha256": "a223521a1523cd2b45247252b1f6ab17cb8b9795f33308fd316607c0473951a2"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/09.png",
+    "bytes": 26075,
+    "sha256": "7799c16e0ef5839d81a20d296fa90b6b0258e34e79c8ff578c315e5e1e70e675"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/10.png",
+    "bytes": 41346,
+    "sha256": "3e611cf643e712430756874a8aa27a56cb4136d4195e985d09446523a59ba4c6"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/11.png",
+    "bytes": 25938,
+    "sha256": "5fd5ff854698979d8ce20b1e5c9be71e5f3713c8c191c84374dde6e606efee91"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/12.png",
+    "bytes": 48137,
+    "sha256": "e402c299d2ad3cc1c24ff2dc6f2fde0a00ad94e42330f1146fe3c62e7946dd94"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/13.png",
+    "bytes": 26255,
+    "sha256": "4fac73c2d8d1972b41978d223226918bc98b5257f8e24e3a7e5cee269513fcca"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/14.png",
+    "bytes": 12484,
+    "sha256": "0fa40b7210fe0cd276ec9e0411ca658613f6f7dfc3fd2e61cf951a17434f19bc"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/15.png",
+    "bytes": 14188,
+    "sha256": "450c24746e41ae910f99e75a4a3f40e74abedcb33b2322b0714eeb96e528f1bd"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/16.png",
+    "bytes": 53219,
+    "sha256": "052b635ea6f358c8515ab102229660076a3050fe16130c171423447d6ab6f632"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/assets/17.png",
+    "bytes": 13949,
+    "sha256": "7dbf04356d303fbf49e37085fc57effb0a080a9c17756016f490ef7a1ea8ac68"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/figure-metadata.json",
+    "bytes": 3458,
+    "sha256": "e541179d9009f92bdd917dbcffa0ac54fe8b2d12d6842ae732dde7df0adf1e34"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/reproduce.py",
+    "bytes": 12116,
+    "sha256": "a4411fb2c063badc3d9be0e1edf2a413aceab4ead2b67e7ca9b8ab714559de6f"
+  },
+  {
+    "path": "articles/2027-03-21-euclidean-distance-transform/results.json",
+    "bytes": 3326,
+    "sha256": "ba7adc9451bd6f479a3200213b73fab9b35be4fa607ee3771eac700cc63408f5"
+  },
+  {
     "path": "articles/2027-03-22-runge-phenomenon/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

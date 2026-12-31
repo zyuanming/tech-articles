@@ -4180,6 +4180,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-21-euclidean-distance-transform",
+    "title": "给一张黑白图的每个像素找最近黑点，为什么只扫行与列就够了？",
+    "date": "2027-03-21",
+    "path": "articles/2027-03-21-euclidean-distance-transform/read.md",
+    "public_sha256": "2612af28218895030fb498d44242c0a4212e3d7d740cfcd7b86118f64ae76c45",
+    "images": 17,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-22-runge-phenomenon",
     "title": "等距插值点越来越多，为什么高次多项式反而可能在边缘振荡？龙格现象",
     "date": "2027-03-22",
