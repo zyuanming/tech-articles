@@ -39940,6 +39940,101 @@
     "sha256": "1060dbd444c4c28d3902fdd3f21bf2275c743c4e3aebc1bc8b6431b21df4e5fa"
   },
   {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/01.png",
+    "bytes": 62022,
+    "sha256": "1299eb0eaed28388b13018f5c7cc3915bf50bd36a549247c6b7f73054d00ed1f"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/02.png",
+    "bytes": 44802,
+    "sha256": "4a2d6286fd43fe7913fb7e6805b73f44ce21604c53cf51eccdbe18f7406e7aae"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/03.png",
+    "bytes": 33019,
+    "sha256": "179ac9416ac59bd41cc083fcdbb0f924c7af58a81303ed1682893fc24fdfa15d"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/04.png",
+    "bytes": 46108,
+    "sha256": "91268477d1a1873a0d86b07505b21b4d2b7afe2bc10ba01c2c0c26c401e76fb7"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/05.png",
+    "bytes": 18836,
+    "sha256": "22e424709697d89d58fa1180affc8c16c145e47454c05fab03dfe3d45357a27b"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/06.png",
+    "bytes": 18147,
+    "sha256": "f71f0d9ecf195742d2a2204f72546685172042b764ec7d4a826bc184583619d2"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/07.png",
+    "bytes": 24601,
+    "sha256": "442cb815dfbcc586666a9f08d60ea7dcf5b29218c4032c11a670b2e7b26db88d"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/08.png",
+    "bytes": 24538,
+    "sha256": "c484c285e0649665d063fb28f8cb9e0a3b304fa11dac71fa4baedfdc4a8026ad"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/09.png",
+    "bytes": 23041,
+    "sha256": "bff9fe34fc8a0f524b92fbcaf1524c07220ca7ba7e3946929bb18acdcc81943e"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/10.png",
+    "bytes": 23373,
+    "sha256": "d344c880adf89ae5bee8c6b97273064e3c025ba078dd12876729a8ae80344c00"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/11.png",
+    "bytes": 27085,
+    "sha256": "1deb88e839f901476811bc7cb77dd288ef698069bafaa60aea0cf7f170660b53"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/12.png",
+    "bytes": 52656,
+    "sha256": "3e1464d24866a692cc5da4fbb99207ed77282ac2d1960706b1ae86862ba53e3c"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/13.png",
+    "bytes": 33055,
+    "sha256": "4dffb6c2dfe8d8983c57dd1d2b2fe7fd2171c70e331a4e1261a5680caba7df86"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/14.png",
+    "bytes": 52571,
+    "sha256": "38e685df03d9d7b6c1c86938db73761dc4ec315c4059b8d51cdd7e6e7d4cc0f3"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/15.png",
+    "bytes": 237170,
+    "sha256": "e6e833a8c2cad3a319bf2c6572080fa29add5b4e2b2524ea75d2e754837e028a"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/assets/16.png",
+    "bytes": 29235,
+    "sha256": "5abbe5cb75820e820bd50feb7d34a74e12a81e3e01d0d70c7a4d6b837fa98d3b"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/figure-metadata.json",
+    "bytes": 3317,
+    "sha256": "15e992055e445b3f39153b1b932fecb4529262919abd2846b3d24327c6c28e02"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/reproduce.py",
+    "bytes": 10653,
+    "sha256": "1cf40a7942bfae48417a6729d921b1a12641bba8b39c766b421c13b0820e171c"
+  },
+  {
+    "path": "articles/2027-03-19-octahedral-normal-encoding/results.json",
+    "bytes": 1682,
+    "sha256": "3c2c1890840e834287657757e2afd3c3aa2e0768f19c5dcd899a319cb33991a2"
+  },
+  {
     "path": "articles/2027-03-22-runge-phenomenon/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

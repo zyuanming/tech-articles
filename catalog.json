@@ -4160,6 +4160,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-19-octahedral-normal-encoding",
+    "title": "一条三维法线有三个分量，为什么只用两个字节就能近似表示整个球面的方向？",
+    "date": "2027-03-19",
+    "path": "articles/2027-03-19-octahedral-normal-encoding/read.md",
+    "public_sha256": "269e81e28e9b7556f72b06ab875f5f7b3e5e2805982ae018583922f645aee288",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-22-runge-phenomenon",
     "title": "等距插值点越来越多，为什么高次多项式反而可能在边缘振荡？龙格现象",
     "date": "2027-03-22",

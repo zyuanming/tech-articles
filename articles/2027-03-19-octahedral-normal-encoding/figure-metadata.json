@@ -1,0 +1,130 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 720,
+    "height": 440,
+    "role": "实际CPU球面着色对照，同16位预算",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "width": 720,
+    "height": 480,
+    "role": "二维剖面示例：长度固定，只记录方向",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "width": 720,
+    "height": 480,
+    "role": "上下半球同投影的反例剖面",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "width": 720,
+    "height": 480,
+    "role": "L1投影的二维切片，蓝点至边界",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "width": 720,
+    "height": 480,
+    "role": "z>=0未经折叠直接占中央菱形",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "width": 720,
+    "height": 480,
+    "role": "四角区域是折叠的下半球，四角同南极",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "width": 720,
+    "height": 480,
+    "role": "贯穿例(2,1,±2)/3编码后的真实位置",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "width": 720,
+    "height": 480,
+    "role": "下半球正象限关于u+v=1反射",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "width": 720,
+    "height": 480,
+    "role": "解码反射后真实中间坐标(0.4,0.2,-0.4)",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "width": 720,
+    "height": 480,
+    "role": "3+3位网格放大示意，实际实验用8+8位",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "width": 720,
+    "height": 480,
+    "role": "贯穿两点的真实量化恢复角误差",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "width": 720,
+    "height": 480,
+    "role": "65536近均匀方向的实测CDF",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "width": 720,
+    "height": 480,
+    "role": "采样平均/最大，不冒称严格全局最坏",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "width": 720,
+    "height": 480,
+    "role": "按原球面高度分20带统计",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "width": 720,
+    "height": 459,
+    "role": "同一软件着色器以未量化方向为参考的误差图",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "width": 720,
+    "height": 480,
+    "role": "接缝反例：两近南极方向在编码平面相距远",
+    "type": "原创数值模型或实算图",
+    "minimum_font_px": 23
+  }
+]
