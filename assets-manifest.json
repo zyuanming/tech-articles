@@ -41335,6 +41335,111 @@
     "sha256": "b923b079182579a1781400042aa92c5ddfc7031ab1e375a70ff541f8a9d025ad"
   },
   {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/01.png",
+    "bytes": 36108,
+    "sha256": "2492ac2de93feb568edbf650c178137b5df9ab8dfaf4445a06f45506161397e7"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/02.png",
+    "bytes": 27127,
+    "sha256": "72c8726af7b4b9c49fa17e7e8a1c32e04f88dc9acfe3d56a02a4476e071b320a"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/03.png",
+    "bytes": 18155,
+    "sha256": "b9eb84724e24a4a6c3a5a8a79584c1087a644b94549773a6e3267ccedc4a5c8b"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/04.png",
+    "bytes": 25882,
+    "sha256": "dfa354616b82d3eab7c85aeebff5faa12ede0fb700246e60a9f549d3b0ad53dc"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/05.png",
+    "bytes": 29800,
+    "sha256": "888cdbbd128ee4bd4b3754effd1bc9a0464a6592001b44e6e9a89c430a5cec05"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/06.png",
+    "bytes": 22352,
+    "sha256": "f0a4d7cb03d187b1b385fcab93c7a2785ddc6f41655a9c77d3dff45e99ba5345"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/07.png",
+    "bytes": 20646,
+    "sha256": "933451dbfc17e5e5761bdd1aa6b6ae0effd52413ac5bd9fd8535b4de5b07146b"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/08.png",
+    "bytes": 23350,
+    "sha256": "8a9f4f61c4ed61ae30fc39ade21c0ad59e5536691bbc6590b1f1622aa3606f4f"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/09.png",
+    "bytes": 39578,
+    "sha256": "c84badd8fb20476248b1e6434d81bc7b321365a558aaed4b1ff257917ad604c5"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/10.png",
+    "bytes": 20256,
+    "sha256": "fc12f745cd0beb57ee21d241ebe7d1783b2b015c266c5b88b2f100e5978240ed"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/11.png",
+    "bytes": 38007,
+    "sha256": "ded1083e78075648b0cfd22a488f6c5b6b0d26daf04a9b3642fce02b94191e6f"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/12.png",
+    "bytes": 41447,
+    "sha256": "4dead486b1cf2b8bd18361b67ef580dde9d108e3bf3209371fbc95a2c41ad32f"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/13.png",
+    "bytes": 40016,
+    "sha256": "af9cb492dc6ceefd94964b70ab237bf60130f5ac5207f77795282af2727c5c40"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/14.png",
+    "bytes": 59177,
+    "sha256": "77425a6cd64eeaa02a12e7c3196272f5da58d6e10f8f80b2c0631d4104e929d0"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/15.png",
+    "bytes": 43755,
+    "sha256": "744f07b2a3a676d54c9151a7cbc38af6c1a6c58ae1a62f61dbeb6b342f417a0f"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/16.png",
+    "bytes": 19210,
+    "sha256": "ff80fb8a339ba8e94c58df9efdc4dcc1e785d9dbb08586245b9e58837e4cb2d8"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/17.png",
+    "bytes": 36247,
+    "sha256": "18056a1ef431d0b221d6ed10a4e64c41860e412b74d28202a6227982891a3340"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/assets/18.png",
+    "bytes": 31796,
+    "sha256": "2bdffa86bf67eb525c7d413dce5057b5da69fc5c55d83ccb1779b1097899e8ff"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/figure-metadata.json",
+    "bytes": 4075,
+    "sha256": "9b9c1cccbc7098f10240a1fa7fb880d14927067a8f4d96cea414e1204287d617"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/reproduce.py",
+    "bytes": 13600,
+    "sha256": "41c131d2be8ba049b1e7433895fc6fbdf19458519232235406659d6d0fdb0e45"
+  },
+  {
+    "path": "articles/2027-03-31-csr-sparse-matrix/results.json",
+    "bytes": 35126,
+    "sha256": "3971673414136fe73bf5e410c085c78fb16d8ce055d7f14c1dc003029aff7e74"
+  },
+  {
     "path": "articles/2027-04-05-compensated-summation/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

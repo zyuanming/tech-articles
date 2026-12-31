@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "实际float64/32位索引5×6示例字节数，排除对象开销",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "5×6原始矩阵及行列从0编号",
+    "width": 792,
+    "height": 605,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "按行压缩出的七个data数值，颜色表示来源行",
+    "width": 792,
+    "height": 352,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "两个平行数组同一下标分别对应值及列号",
+    "width": 792,
+    "height": 450,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "行在压缩data中的开始/结束边界，行1空段",
+    "width": 792,
+    "height": 473,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "实际行指针[0,2,2,5,6,7]及重复边界解释",
+    "width": 792,
+    "height": 407,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "从indptr得出第2行对应三项及列索引",
+    "width": 792,
+    "height": 418,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "第2行三项依据实际indices聚集向量x[0],x[3],x[5]",
+    "width": 792,
+    "height": 462,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "第2行实际乘积10、28、-6及累加值32",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "实际矩阵向量乘积[-13,0,32,12,30]",
+    "width": 792,
+    "height": 385,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "直接密集逐格算法与实际CSR例程的乘法次数，不是耗时",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "SciPy真实原始CSR经排序、合并重复、显式零删除，各格列号:值",
+    "width": 792,
+    "height": 528,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "空行插入9后实际压缩数组及指针变化（橙新项、蓝已有项）",
+    "width": 792,
+    "height": 495,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "1000×1000实建不同k的CSR raw nbytes及稠密值数组模型",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "固定float64、int32下密度50%/100%的实际CSR字节与dense/COO模型",
+    "width": 792,
+    "height": 528,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "同shape和nnz的两组矩阵，但实际行内列索引间隔24 vs248",
+    "width": 792,
+    "height": 450,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "180组随机含零维矩阵的实际输出核对及空行数量",
+    "width": 792,
+    "height": 517,
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创稀疏矩阵实验/教学图",
+    "role": "原创5点无向图、实际邻接矩阵，孤立点4空行",
+    "width": 792,
+    "height": 484,
+    "minimum_font_px": 23
+  }
+]

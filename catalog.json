@@ -4300,6 +4300,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-31-csr-sparse-matrix",
+    "title": "一张几乎全是零的矩阵，为什么压缩存储反而需要三个数组？",
+    "date": "2027-03-31",
+    "path": "articles/2027-03-31-csr-sparse-matrix/read.md",
+    "public_sha256": "b1e407fd34df9a087b382dcc6f0100ba9a90c05179aba6363d9300882d7629ef",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-04-05-compensated-summation",
     "title": "加了十次 1，计算结果却纹丝不动：浮点数补偿求和",
     "date": "2027-04-05",

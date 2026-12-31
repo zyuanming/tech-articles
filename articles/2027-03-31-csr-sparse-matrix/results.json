@@ -1,0 +1,2097 @@
+{
+  "scipy": "1.17.0",
+  "A": [
+    [
+      0.0,
+      3.0,
+      0.0,
+      0.0,
+      -2.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0,
+      0.0,
+      7.0,
+      0.0,
+      -1.0
+    ],
+    [
+      0.0,
+      0.0,
+      4.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      6.0,
+      0.0
+    ]
+  ],
+  "x": [
+    2.0,
+    -1.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0
+  ],
+  "data": [
+    3.0,
+    -2.0,
+    5.0,
+    7.0,
+    -1.0,
+    4.0,
+    6.0
+  ],
+  "indices": [
+    1,
+    4,
+    0,
+    3,
+    5,
+    2,
+    4
+  ],
+  "indptr": [
+    0,
+    2,
+    2,
+    5,
+    6,
+    7
+  ],
+  "y": [
+    -13.0,
+    0.0,
+    32.0,
+    12.0,
+    30.0
+  ],
+  "trace": [
+    [
+      [
+        0,
+        1,
+        3.0,
+        -1.0,
+        -3.0,
+        -3.0
+      ],
+      [
+        1,
+        4,
+        -2.0,
+        5.0,
+        -10.0,
+        -13.0
+      ]
+    ],
+    [],
+    [
+      [
+        2,
+        0,
+        5.0,
+        2.0,
+        10.0,
+        10.0
+      ],
+      [
+        3,
+        3,
+        7.0,
+        4.0,
+        28.0,
+        38.0
+      ],
+      [
+        4,
+        5,
+        -1.0,
+        6.0,
+        -6.0,
+        32.0
+      ]
+    ],
+    [
+      [
+        5,
+        2,
+        4.0,
+        3.0,
+        12.0,
+        12.0
+      ]
+    ],
+    [
+      [
+        6,
+        4,
+        6.0,
+        5.0,
+        30.0,
+        30.0
+      ]
+    ]
+  ],
+  "ops": 7,
+  "bytes": {
+    "dense": 240,
+    "data": 56,
+    "indices": 28,
+    "indptr": 24
+  },
+  "raw_stages": {
+    "raw": {
+      "data": [
+        2.0,
+        5.0,
+        -2.0,
+        0.0
+      ],
+      "indices": [
+        3,
+        1,
+        3,
+        0
+      ],
+      "indptr": [
+        0,
+        4
+      ],
+      "nnz": 4,
+      "canonical": false,
+      "dense": [
+        [
+          0.0,
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "sorted": {
+      "data": [
+        0.0,
+        5.0,
+        2.0,
+        -2.0
+      ],
+      "indices": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "indptr": [
+        0,
+        4
+      ],
+      "nnz": 4,
+      "canonical": false,
+      "dense": [
+        [
+          0.0,
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "merged": {
+      "data": [
+        0.0,
+        5.0,
+        0.0
+      ],
+      "indices": [
+        0,
+        1,
+        3
+      ],
+      "indptr": [
+        0,
+        3
+      ],
+      "nnz": 3,
+      "canonical": true,
+      "dense": [
+        [
+          0.0,
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "zero_removed": {
+      "data": [
+        5.0
+      ],
+      "indices": [
+        1
+      ],
+      "indptr": [
+        0,
+        1
+      ],
+      "nnz": 1,
+      "canonical": true,
+      "dense": [
+        [
+          0.0,
+          5.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "insert": {
+    "data": [
+      3.0,
+      -2.0,
+      9.0,
+      5.0,
+      7.0,
+      -1.0,
+      4.0,
+      6.0
+    ],
+    "indices": [
+      1,
+      4,
+      2,
+      0,
+      3,
+      5,
+      2,
+      4
+    ],
+    "indptr": [
+      0,
+      2,
+      3,
+      6,
+      7,
+      8
+    ]
+  },
+  "sweep": [
+    {
+      "nnz": 0,
+      "density": 0.0,
+      "csr": 4004,
+      "dense": 8000000,
+      "coo": 0,
+      "multiplications": 0,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 1000,
+      "density": 0.001,
+      "csr": 16004,
+      "dense": 8000000,
+      "coo": 16000,
+      "multiplications": 1000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 10000,
+      "density": 0.01,
+      "csr": 124004,
+      "dense": 8000000,
+      "coo": 160000,
+      "multiplications": 10000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 50000,
+      "density": 0.05,
+      "csr": 604004,
+      "dense": 8000000,
+      "coo": 800000,
+      "multiplications": 50000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 100000,
+      "density": 0.1,
+      "csr": 1204004,
+      "dense": 8000000,
+      "coo": 1600000,
+      "multiplications": 100000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 250000,
+      "density": 0.25,
+      "csr": 3004004,
+      "dense": 8000000,
+      "coo": 4000000,
+      "multiplications": 250000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 500000,
+      "density": 0.5,
+      "csr": 6004004,
+      "dense": 8000000,
+      "coo": 8000000,
+      "multiplications": 500000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 650000,
+      "density": 0.65,
+      "csr": 7804004,
+      "dense": 8000000,
+      "coo": 10400000,
+      "multiplications": 650000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 666000,
+      "density": 0.666,
+      "csr": 7996004,
+      "dense": 8000000,
+      "coo": 10656000,
+      "multiplications": 666000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 750000,
+      "density": 0.75,
+      "csr": 9004004,
+      "dense": 8000000,
+      "coo": 12000000,
+      "multiplications": 750000,
+      "dense_mult": 1000000
+    },
+    {
+      "nnz": 1000000,
+      "density": 1.0,
+      "csr": 12004004,
+      "dense": 8000000,
+      "coo": 16000000,
+      "multiplications": 1000000,
+      "dense_mult": 1000000
+    }
+  ],
+  "dist": [
+    {
+      "nnz": 32,
+      "within_row_adjacent_index_gap": 24
+    },
+    {
+      "nnz": 32,
+      "within_row_adjacent_index_gap": 248
+    }
+  ],
+  "random": [
+    {
+      "rows": 8,
+      "cols": 12,
+      "prob": 1.0,
+      "nnz": 96,
+      "empty_rows": 0,
+      "output_checks": 8,
+      "multiply_count": 96
+    },
+    {
+      "rows": 6,
+      "cols": 2,
+      "prob": 0.08,
+      "nnz": 0,
+      "empty_rows": 6,
+      "output_checks": 6,
+      "multiply_count": 0
+    },
+    {
+      "rows": 12,
+      "cols": 8,
+      "prob": 0.35,
+      "nnz": 34,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 34
+    },
+    {
+      "rows": 16,
+      "cols": 16,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 16,
+      "output_checks": 16,
+      "multiply_count": 0
+    },
+    {
+      "rows": 5,
+      "cols": 20,
+      "prob": 0.08,
+      "nnz": 7,
+      "empty_rows": 0,
+      "output_checks": 5,
+      "multiply_count": 7
+    },
+    {
+      "rows": 13,
+      "cols": 9,
+      "prob": 1.0,
+      "nnz": 117,
+      "empty_rows": 0,
+      "output_checks": 13,
+      "multiply_count": 117
+    },
+    {
+      "rows": 12,
+      "cols": 5,
+      "prob": 1.0,
+      "nnz": 60,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 60
+    },
+    {
+      "rows": 19,
+      "cols": 19,
+      "prob": 1.0,
+      "nnz": 361,
+      "empty_rows": 0,
+      "output_checks": 19,
+      "multiply_count": 361
+    },
+    {
+      "rows": 19,
+      "cols": 8,
+      "prob": 0.8,
+      "nnz": 115,
+      "empty_rows": 0,
+      "output_checks": 19,
+      "multiply_count": 115
+    },
+    {
+      "rows": 18,
+      "cols": 6,
+      "prob": 0.8,
+      "nnz": 92,
+      "empty_rows": 0,
+      "output_checks": 18,
+      "multiply_count": 92
+    },
+    {
+      "rows": 10,
+      "cols": 3,
+      "prob": 1.0,
+      "nnz": 30,
+      "empty_rows": 0,
+      "output_checks": 10,
+      "multiply_count": 30
+    },
+    {
+      "rows": 0,
+      "cols": 11,
+      "prob": 0.35,
+      "nnz": 0,
+      "empty_rows": 0,
+      "output_checks": 0,
+      "multiply_count": 0
+    },
+    {
+      "rows": 4,
+      "cols": 7,
+      "prob": 0.35,
+      "nnz": 12,
+      "empty_rows": 0,
+      "output_checks": 4,
+      "multiply_count": 12
+    },
+    {
+      "rows": 17,
+      "cols": 8,
+      "prob": 0.35,
+      "nnz": 45,
+      "empty_rows": 0,
+      "output_checks": 17,
+      "multiply_count": 45
+    },
+    {
+      "rows": 15,
+      "cols": 10,
+      "prob": 0.08,
+      "nnz": 19,
+      "empty_rows": 3,
+      "output_checks": 15,
+      "multiply_count": 19
+    },
+    {
+      "rows": 7,
+      "cols": 4,
+      "prob": 0.8,
+      "nnz": 21,
+      "empty_rows": 0,
+      "output_checks": 7,
+      "multiply_count": 21
+    },
+    {
+      "rows": 6,
+      "cols": 8,
+      "prob": 1.0,
+      "nnz": 48,
+      "empty_rows": 0,
+      "output_checks": 6,
+      "multiply_count": 48
+    },
+    {
+      "rows": 5,
+      "cols": 13,
+      "prob": 1.0,
+      "nnz": 65,
+      "empty_rows": 0,
+      "output_checks": 5,
+      "multiply_count": 65
+    },
+    {
+      "rows": 17,
+      "cols": 13,
+      "prob": 0.8,
+      "nnz": 173,
+      "empty_rows": 0,
+      "output_checks": 17,
+      "multiply_count": 173
+    },
+    {
+      "rows": 15,
+      "cols": 18,
+      "prob": 0.08,
+      "nnz": 17,
+      "empty_rows": 5,
+      "output_checks": 15,
+      "multiply_count": 17
+    },
+    {
+      "rows": 9,
+      "cols": 15,
+      "prob": 1.0,
+      "nnz": 135,
+      "empty_rows": 0,
+      "output_checks": 9,
+      "multiply_count": 135
+    },
+    {
+      "rows": 20,
+      "cols": 3,
+      "prob": 0.35,
+      "nnz": 25,
+      "empty_rows": 3,
+      "output_checks": 20,
+      "multiply_count": 25
+    },
+    {
+      "rows": 19,
+      "cols": 11,
+      "prob": 0.08,
+      "nnz": 20,
+      "empty_rows": 4,
+      "output_checks": 19,
+      "multiply_count": 20
+    },
+    {
+      "rows": 2,
+      "cols": 17,
+      "prob": 1.0,
+      "nnz": 34,
+      "empty_rows": 0,
+      "output_checks": 2,
+      "multiply_count": 34
+    },
+    {
+      "rows": 1,
+      "cols": 0,
+      "prob": 0.08,
+      "nnz": 0,
+      "empty_rows": 1,
+      "output_checks": 1,
+      "multiply_count": 0
+    },
+    {
+      "rows": 10,
+      "cols": 20,
+      "prob": 1.0,
+      "nnz": 200,
+      "empty_rows": 0,
+      "output_checks": 10,
+      "multiply_count": 200
+    },
+    {
+      "rows": 1,
+      "cols": 3,
+      "prob": 1.0,
+      "nnz": 3,
+      "empty_rows": 0,
+      "output_checks": 1,
+      "multiply_count": 3
+    },
+    {
+      "rows": 14,
+      "cols": 8,
+      "prob": 0.35,
+      "nnz": 27,
+      "empty_rows": 2,
+      "output_checks": 14,
+      "multiply_count": 27
+    },
+    {
+      "rows": 2,
+      "cols": 13,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 2,
+      "output_checks": 2,
+      "multiply_count": 0
+    },
+    {
+      "rows": 10,
+      "cols": 7,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 10,
+      "output_checks": 10,
+      "multiply_count": 0
+    },
+    {
+      "rows": 9,
+      "cols": 8,
+      "prob": 0.8,
+      "nnz": 57,
+      "empty_rows": 0,
+      "output_checks": 9,
+      "multiply_count": 57
+    },
+    {
+      "rows": 2,
+      "cols": 14,
+      "prob": 0.08,
+      "nnz": 3,
+      "empty_rows": 0,
+      "output_checks": 2,
+      "multiply_count": 3
+    },
+    {
+      "rows": 12,
+      "cols": 11,
+      "prob": 1.0,
+      "nnz": 132,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 132
+    },
+    {
+      "rows": 18,
+      "cols": 12,
+      "prob": 1.0,
+      "nnz": 216,
+      "empty_rows": 0,
+      "output_checks": 18,
+      "multiply_count": 216
+    },
+    {
+      "rows": 19,
+      "cols": 14,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 19,
+      "output_checks": 19,
+      "multiply_count": 0
+    },
+    {
+      "rows": 5,
+      "cols": 3,
+      "prob": 0.35,
+      "nnz": 6,
+      "empty_rows": 1,
+      "output_checks": 5,
+      "multiply_count": 6
+    },
+    {
+      "rows": 1,
+      "cols": 10,
+      "prob": 0.08,
+      "nnz": 0,
+      "empty_rows": 1,
+      "output_checks": 1,
+      "multiply_count": 0
+    },
+    {
+      "rows": 9,
+      "cols": 12,
+      "prob": 1.0,
+      "nnz": 108,
+      "empty_rows": 0,
+      "output_checks": 9,
+      "multiply_count": 108
+    },
+    {
+      "rows": 4,
+      "cols": 10,
+      "prob": 0.35,
+      "nnz": 15,
+      "empty_rows": 0,
+      "output_checks": 4,
+      "multiply_count": 15
+    },
+    {
+      "rows": 20,
+      "cols": 1,
+      "prob": 0.35,
+      "nnz": 6,
+      "empty_rows": 14,
+      "output_checks": 20,
+      "multiply_count": 6
+    },
+    {
+      "rows": 19,
+      "cols": 7,
+      "prob": 1.0,
+      "nnz": 133,
+      "empty_rows": 0,
+      "output_checks": 19,
+      "multiply_count": 133
+    },
+    {
+      "rows": 19,
+      "cols": 7,
+      "prob": 0.08,
+      "nnz": 11,
+      "empty_rows": 11,
+      "output_checks": 19,
+      "multiply_count": 11
+    },
+    {
+      "rows": 15,
+      "cols": 3,
+      "prob": 0.35,
+      "nnz": 11,
+      "empty_rows": 5,
+      "output_checks": 15,
+      "multiply_count": 11
+    },
+    {
+      "rows": 3,
+      "cols": 0,
+      "prob": 0.35,
+      "nnz": 0,
+      "empty_rows": 3,
+      "output_checks": 3,
+      "multiply_count": 0
+    },
+    {
+      "rows": 14,
+      "cols": 5,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 14,
+      "output_checks": 14,
+      "multiply_count": 0
+    },
+    {
+      "rows": 4,
+      "cols": 18,
+      "prob": 0.8,
+      "nnz": 59,
+      "empty_rows": 0,
+      "output_checks": 4,
+      "multiply_count": 59
+    },
+    {
+      "rows": 6,
+      "cols": 8,
+      "prob": 0.08,
+      "nnz": 5,
+      "empty_rows": 2,
+      "output_checks": 6,
+      "multiply_count": 5
+    },
+    {
+      "rows": 1,
+      "cols": 7,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 1,
+      "output_checks": 1,
+      "multiply_count": 0
+    },
+    {
+      "rows": 1,
+      "cols": 2,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 1,
+      "output_checks": 1,
+      "multiply_count": 0
+    },
+    {
+      "rows": 20,
+      "cols": 7,
+      "prob": 0.08,
+      "nnz": 7,
+      "empty_rows": 14,
+      "output_checks": 20,
+      "multiply_count": 7
+    },
+    {
+      "rows": 0,
+      "cols": 11,
+      "prob": 1.0,
+      "nnz": 0,
+      "empty_rows": 0,
+      "output_checks": 0,
+      "multiply_count": 0
+    },
+    {
+      "rows": 11,
+      "cols": 0,
+      "prob": 0.08,
+      "nnz": 0,
+      "empty_rows": 11,
+      "output_checks": 11,
+      "multiply_count": 0
+    },
+    {
+      "rows": 1,
+      "cols": 10,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 1,
+      "output_checks": 1,
+      "multiply_count": 0
+    },
+    {
+      "rows": 7,
+      "cols": 19,
+      "prob": 0.35,
+      "nnz": 34,
+      "empty_rows": 0,
+      "output_checks": 7,
+      "multiply_count": 34
+    },
+    {
+      "rows": 11,
+      "cols": 7,
+      "prob": 1.0,
+      "nnz": 77,
+      "empty_rows": 0,
+      "output_checks": 11,
+      "multiply_count": 77
+    },
+    {
+      "rows": 12,
+      "cols": 8,
+      "prob": 1.0,
+      "nnz": 96,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 96
+    },
+    {
+      "rows": 12,
+      "cols": 5,
+      "prob": 1.0,
+      "nnz": 60,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 60
+    },
+    {
+      "rows": 0,
+      "cols": 20,
+      "prob": 0.35,
+      "nnz": 0,
+      "empty_rows": 0,
+      "output_checks": 0,
+      "multiply_count": 0
+    },
+    {
+      "rows": 10,
+      "cols": 1,
+      "prob": 0.35,
+      "nnz": 3,
+      "empty_rows": 7,
+      "output_checks": 10,
+      "multiply_count": 3
+    },
+    {
+      "rows": 11,
+      "cols": 19,
+      "prob": 0.8,
+      "nnz": 176,
+      "empty_rows": 0,
+      "output_checks": 11,
+      "multiply_count": 176
+    },
+    {
+      "rows": 9,
+      "cols": 7,
+      "prob": 0.08,
+      "nnz": 3,
+      "empty_rows": 7,
+      "output_checks": 9,
+      "multiply_count": 3
+    },
+    {
+      "rows": 9,
+      "cols": 15,
+      "prob": 0.08,
+      "nnz": 13,
+      "empty_rows": 2,
+      "output_checks": 9,
+      "multiply_count": 13
+    },
+    {
+      "rows": 2,
+      "cols": 4,
+      "prob": 0.8,
+      "nnz": 6,
+      "empty_rows": 0,
+      "output_checks": 2,
+      "multiply_count": 6
+    },
+    {
+      "rows": 12,
+      "cols": 9,
+      "prob": 1.0,
+      "nnz": 108,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 108
+    },
+    {
+      "rows": 17,
+      "cols": 4,
+      "prob": 0.8,
+      "nnz": 54,
+      "empty_rows": 0,
+      "output_checks": 17,
+      "multiply_count": 54
+    },
+    {
+      "rows": 3,
+      "cols": 4,
+      "prob": 0.35,
+      "nnz": 6,
+      "empty_rows": 0,
+      "output_checks": 3,
+      "multiply_count": 6
+    },
+    {
+      "rows": 13,
+      "cols": 10,
+      "prob": 0.08,
+      "nnz": 10,
+      "empty_rows": 6,
+      "output_checks": 13,
+      "multiply_count": 10
+    },
+    {
+      "rows": 4,
+      "cols": 3,
+      "prob": 0.08,
+      "nnz": 0,
+      "empty_rows": 4,
+      "output_checks": 4,
+      "multiply_count": 0
+    },
+    {
+      "rows": 1,
+      "cols": 20,
+      "prob": 0.8,
+      "nnz": 17,
+      "empty_rows": 0,
+      "output_checks": 1,
+      "multiply_count": 17
+    },
+    {
+      "rows": 2,
+      "cols": 16,
+      "prob": 0.08,
+      "nnz": 1,
+      "empty_rows": 1,
+      "output_checks": 2,
+      "multiply_count": 1
+    },
+    {
+      "rows": 6,
+      "cols": 14,
+      "prob": 0.8,
+      "nnz": 65,
+      "empty_rows": 0,
+      "output_checks": 6,
+      "multiply_count": 65
+    },
+    {
+      "rows": 8,
+      "cols": 2,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 8,
+      "output_checks": 8,
+      "multiply_count": 0
+    },
+    {
+      "rows": 18,
+      "cols": 11,
+      "prob": 0.8,
+      "nnz": 165,
+      "empty_rows": 0,
+      "output_checks": 18,
+      "multiply_count": 165
+    },
+    {
+      "rows": 1,
+      "cols": 18,
+      "prob": 1.0,
+      "nnz": 18,
+      "empty_rows": 0,
+      "output_checks": 1,
+      "multiply_count": 18
+    },
+    {
+      "rows": 20,
+      "cols": 19,
+      "prob": 0.08,
+      "nnz": 30,
+      "empty_rows": 5,
+      "output_checks": 20,
+      "multiply_count": 30
+    },
+    {
+      "rows": 18,
+      "cols": 18,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 18,
+      "output_checks": 18,
+      "multiply_count": 0
+    },
+    {
+      "rows": 10,
+      "cols": 0,
+      "prob": 1.0,
+      "nnz": 0,
+      "empty_rows": 10,
+      "output_checks": 10,
+      "multiply_count": 0
+    },
+    {
+      "rows": 5,
+      "cols": 17,
+      "prob": 0.35,
+      "nnz": 36,
+      "empty_rows": 0,
+      "output_checks": 5,
+      "multiply_count": 36
+    },
+    {
+      "rows": 6,
+      "cols": 15,
+      "prob": 0.8,
+      "nnz": 76,
+      "empty_rows": 0,
+      "output_checks": 6,
+      "multiply_count": 76
+    },
+    {
+      "rows": 14,
+      "cols": 3,
+      "prob": 1.0,
+      "nnz": 42,
+      "empty_rows": 0,
+      "output_checks": 14,
+      "multiply_count": 42
+    },
+    {
+      "rows": 14,
+      "cols": 4,
+      "prob": 0.08,
+      "nnz": 3,
+      "empty_rows": 11,
+      "output_checks": 14,
+      "multiply_count": 3
+    },
+    {
+      "rows": 20,
+      "cols": 10,
+      "prob": 0.35,
+      "nnz": 69,
+      "empty_rows": 1,
+      "output_checks": 20,
+      "multiply_count": 69
+    },
+    {
+      "rows": 7,
+      "cols": 16,
+      "prob": 0.08,
+      "nnz": 7,
+      "empty_rows": 3,
+      "output_checks": 7,
+      "multiply_count": 7
+    },
+    {
+      "rows": 13,
+      "cols": 10,
+      "prob": 0.35,
+      "nnz": 49,
+      "empty_rows": 0,
+      "output_checks": 13,
+      "multiply_count": 49
+    },
+    {
+      "rows": 10,
+      "cols": 2,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 10,
+      "output_checks": 10,
+      "multiply_count": 0
+    },
+    {
+      "rows": 5,
+      "cols": 17,
+      "prob": 0.35,
+      "nnz": 31,
+      "empty_rows": 0,
+      "output_checks": 5,
+      "multiply_count": 31
+    },
+    {
+      "rows": 4,
+      "cols": 17,
+      "prob": 1.0,
+      "nnz": 68,
+      "empty_rows": 0,
+      "output_checks": 4,
+      "multiply_count": 68
+    },
+    {
+      "rows": 12,
+      "cols": 1,
+      "prob": 1.0,
+      "nnz": 12,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 12
+    },
+    {
+      "rows": 10,
+      "cols": 10,
+      "prob": 1.0,
+      "nnz": 100,
+      "empty_rows": 0,
+      "output_checks": 10,
+      "multiply_count": 100
+    },
+    {
+      "rows": 5,
+      "cols": 2,
+      "prob": 1.0,
+      "nnz": 10,
+      "empty_rows": 0,
+      "output_checks": 5,
+      "multiply_count": 10
+    },
+    {
+      "rows": 9,
+      "cols": 19,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 9,
+      "output_checks": 9,
+      "multiply_count": 0
+    },
+    {
+      "rows": 3,
+      "cols": 11,
+      "prob": 1.0,
+      "nnz": 33,
+      "empty_rows": 0,
+      "output_checks": 3,
+      "multiply_count": 33
+    },
+    {
+      "rows": 16,
+      "cols": 20,
+      "prob": 0.35,
+      "nnz": 127,
+      "empty_rows": 0,
+      "output_checks": 16,
+      "multiply_count": 127
+    },
+    {
+      "rows": 20,
+      "cols": 6,
+      "prob": 0.35,
+      "nnz": 30,
+      "empty_rows": 1,
+      "output_checks": 20,
+      "multiply_count": 30
+    },
+    {
+      "rows": 12,
+      "cols": 7,
+      "prob": 1.0,
+      "nnz": 84,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 84
+    },
+    {
+      "rows": 17,
+      "cols": 3,
+      "prob": 0.35,
+      "nnz": 15,
+      "empty_rows": 5,
+      "output_checks": 17,
+      "multiply_count": 15
+    },
+    {
+      "rows": 12,
+      "cols": 9,
+      "prob": 0.8,
+      "nnz": 91,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 91
+    },
+    {
+      "rows": 10,
+      "cols": 13,
+      "prob": 0.35,
+      "nnz": 50,
+      "empty_rows": 0,
+      "output_checks": 10,
+      "multiply_count": 50
+    },
+    {
+      "rows": 13,
+      "cols": 5,
+      "prob": 0.8,
+      "nnz": 51,
+      "empty_rows": 0,
+      "output_checks": 13,
+      "multiply_count": 51
+    },
+    {
+      "rows": 11,
+      "cols": 10,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 11,
+      "output_checks": 11,
+      "multiply_count": 0
+    },
+    {
+      "rows": 17,
+      "cols": 17,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 17,
+      "output_checks": 17,
+      "multiply_count": 0
+    },
+    {
+      "rows": 11,
+      "cols": 10,
+      "prob": 0.08,
+      "nnz": 7,
+      "empty_rows": 4,
+      "output_checks": 11,
+      "multiply_count": 7
+    },
+    {
+      "rows": 20,
+      "cols": 13,
+      "prob": 0.8,
+      "nnz": 212,
+      "empty_rows": 0,
+      "output_checks": 20,
+      "multiply_count": 212
+    },
+    {
+      "rows": 5,
+      "cols": 9,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 5,
+      "output_checks": 5,
+      "multiply_count": 0
+    },
+    {
+      "rows": 10,
+      "cols": 5,
+      "prob": 1.0,
+      "nnz": 50,
+      "empty_rows": 0,
+      "output_checks": 10,
+      "multiply_count": 50
+    },
+    {
+      "rows": 5,
+      "cols": 7,
+      "prob": 0.08,
+      "nnz": 2,
+      "empty_rows": 3,
+      "output_checks": 5,
+      "multiply_count": 2
+    },
+    {
+      "rows": 12,
+      "cols": 12,
+      "prob": 1.0,
+      "nnz": 144,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 144
+    },
+    {
+      "rows": 17,
+      "cols": 16,
+      "prob": 1.0,
+      "nnz": 272,
+      "empty_rows": 0,
+      "output_checks": 17,
+      "multiply_count": 272
+    },
+    {
+      "rows": 14,
+      "cols": 6,
+      "prob": 0.08,
+      "nnz": 4,
+      "empty_rows": 11,
+      "output_checks": 14,
+      "multiply_count": 4
+    },
+    {
+      "rows": 16,
+      "cols": 15,
+      "prob": 0.8,
+      "nnz": 194,
+      "empty_rows": 0,
+      "output_checks": 16,
+      "multiply_count": 194
+    },
+    {
+      "rows": 10,
+      "cols": 18,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 10,
+      "output_checks": 10,
+      "multiply_count": 0
+    },
+    {
+      "rows": 14,
+      "cols": 9,
+      "prob": 0.08,
+      "nnz": 8,
+      "empty_rows": 8,
+      "output_checks": 14,
+      "multiply_count": 8
+    },
+    {
+      "rows": 8,
+      "cols": 11,
+      "prob": 1.0,
+      "nnz": 88,
+      "empty_rows": 0,
+      "output_checks": 8,
+      "multiply_count": 88
+    },
+    {
+      "rows": 18,
+      "cols": 19,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 18,
+      "output_checks": 18,
+      "multiply_count": 0
+    },
+    {
+      "rows": 19,
+      "cols": 5,
+      "prob": 0.35,
+      "nnz": 25,
+      "empty_rows": 3,
+      "output_checks": 19,
+      "multiply_count": 25
+    },
+    {
+      "rows": 20,
+      "cols": 9,
+      "prob": 1.0,
+      "nnz": 180,
+      "empty_rows": 0,
+      "output_checks": 20,
+      "multiply_count": 180
+    },
+    {
+      "rows": 14,
+      "cols": 19,
+      "prob": 0.35,
+      "nnz": 92,
+      "empty_rows": 0,
+      "output_checks": 14,
+      "multiply_count": 92
+    },
+    {
+      "rows": 10,
+      "cols": 3,
+      "prob": 1.0,
+      "nnz": 30,
+      "empty_rows": 0,
+      "output_checks": 10,
+      "multiply_count": 30
+    },
+    {
+      "rows": 16,
+      "cols": 2,
+      "prob": 1.0,
+      "nnz": 32,
+      "empty_rows": 0,
+      "output_checks": 16,
+      "multiply_count": 32
+    },
+    {
+      "rows": 7,
+      "cols": 0,
+      "prob": 0.35,
+      "nnz": 0,
+      "empty_rows": 7,
+      "output_checks": 7,
+      "multiply_count": 0
+    },
+    {
+      "rows": 7,
+      "cols": 0,
+      "prob": 0.35,
+      "nnz": 0,
+      "empty_rows": 7,
+      "output_checks": 7,
+      "multiply_count": 0
+    },
+    {
+      "rows": 8,
+      "cols": 12,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 8,
+      "output_checks": 8,
+      "multiply_count": 0
+    },
+    {
+      "rows": 19,
+      "cols": 5,
+      "prob": 1.0,
+      "nnz": 95,
+      "empty_rows": 0,
+      "output_checks": 19,
+      "multiply_count": 95
+    },
+    {
+      "rows": 13,
+      "cols": 8,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 13,
+      "output_checks": 13,
+      "multiply_count": 0
+    },
+    {
+      "rows": 11,
+      "cols": 10,
+      "prob": 0.08,
+      "nnz": 11,
+      "empty_rows": 6,
+      "output_checks": 11,
+      "multiply_count": 11
+    },
+    {
+      "rows": 4,
+      "cols": 0,
+      "prob": 1.0,
+      "nnz": 0,
+      "empty_rows": 4,
+      "output_checks": 4,
+      "multiply_count": 0
+    },
+    {
+      "rows": 13,
+      "cols": 4,
+      "prob": 0.08,
+      "nnz": 2,
+      "empty_rows": 11,
+      "output_checks": 13,
+      "multiply_count": 2
+    },
+    {
+      "rows": 18,
+      "cols": 15,
+      "prob": 0.8,
+      "nnz": 216,
+      "empty_rows": 0,
+      "output_checks": 18,
+      "multiply_count": 216
+    },
+    {
+      "rows": 13,
+      "cols": 10,
+      "prob": 0.35,
+      "nnz": 58,
+      "empty_rows": 0,
+      "output_checks": 13,
+      "multiply_count": 58
+    },
+    {
+      "rows": 4,
+      "cols": 8,
+      "prob": 1.0,
+      "nnz": 32,
+      "empty_rows": 0,
+      "output_checks": 4,
+      "multiply_count": 32
+    },
+    {
+      "rows": 18,
+      "cols": 2,
+      "prob": 1.0,
+      "nnz": 36,
+      "empty_rows": 0,
+      "output_checks": 18,
+      "multiply_count": 36
+    },
+    {
+      "rows": 12,
+      "cols": 12,
+      "prob": 0.8,
+      "nnz": 110,
+      "empty_rows": 0,
+      "output_checks": 12,
+      "multiply_count": 110
+    },
+    {
+      "rows": 20,
+      "cols": 3,
+      "prob": 1.0,
+      "nnz": 60,
+      "empty_rows": 0,
+      "output_checks": 20,
+      "multiply_count": 60
+    },
+    {
+      "rows": 7,
+      "cols": 3,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 7,
+      "output_checks": 7,
+      "multiply_count": 0
+    },
+    {
+      "rows": 11,
+      "cols": 17,
+      "prob": 0.8,
+      "nnz": 155,
+      "empty_rows": 0,
+      "output_checks": 11,
+      "multiply_count": 155
+    },
+    {
+      "rows": 6,
+      "cols": 5,
+      "prob": 0.35,
+      "nnz": 9,
+      "empty_rows": 0,
+      "output_checks": 6,
+      "multiply_count": 9
+    },
+    {
+      "rows": 18,
+      "cols": 2,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 18,
+      "output_checks": 18,
+      "multiply_count": 0
+    },
+    {
+      "rows": 13,
+      "cols": 15,
+      "prob": 0.08,
+      "nnz": 16,
+      "empty_rows": 4,
+      "output_checks": 13,
+      "multiply_count": 16
+    },
+    {
+      "rows": 0,
+      "cols": 17,
+      "prob": 0.35,
+      "nnz": 0,
+      "empty_rows": 0,
+      "output_checks": 0,
+      "multiply_count": 0
+    },
+    {
+      "rows": 19,
+      "cols": 19,
+      "prob": 0.35,
+      "nnz": 140,
+      "empty_rows": 0,
+      "output_checks": 19,
+      "multiply_count": 140
+    },
+    {
+      "rows": 13,
+      "cols": 2,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 13,
+      "output_checks": 13,
+      "multiply_count": 0
+    },
+    {
+      "rows": 20,
+      "cols": 10,
+      "prob": 0.8,
+      "nnz": 160,
+      "empty_rows": 0,
+      "output_checks": 20,
+      "multiply_count": 160
+    },
+    {
+      "rows": 10,
+      "cols": 16,
+      "prob": 0.35,
+      "nnz": 70,
+      "empty_rows": 0,
+      "output_checks": 10,
+      "multiply_count": 70
+    },
+    {
+      "rows": 13,
+      "cols": 10,
+      "prob": 0.35,
+      "nnz": 42,
+      "empty_rows": 0,
+      "output_checks": 13,
+      "multiply_count": 42
+    },
+    {
+      "rows": 14,
+      "cols": 7,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 14,
+      "output_checks": 14,
+      "multiply_count": 0
+    },
+    {
+      "rows": 7,
+      "cols": 16,
+      "prob": 0.08,
+      "nnz": 14,
+      "empty_rows": 0,
+      "output_checks": 7,
+      "multiply_count": 14
+    },
+    {
+      "rows": 15,
+      "cols": 0,
+      "prob": 0.8,
+      "nnz": 0,
+      "empty_rows": 15,
+      "output_checks": 15,
+      "multiply_count": 0
+    },
+    {
+      "rows": 16,
+      "cols": 7,
+      "prob": 0.35,
+      "nnz": 39,
+      "empty_rows": 1,
+      "output_checks": 16,
+      "multiply_count": 39
+    },
+    {
+      "rows": 13,
+      "cols": 9,
+      "prob": 1.0,
+      "nnz": 117,
+      "empty_rows": 0,
+      "output_checks": 13,
+      "multiply_count": 117
+    },
+    {
+      "rows": 20,
+      "cols": 11,
+      "prob": 0.08,
+      "nnz": 26,
+      "empty_rows": 5,
+      "output_checks": 20,
+      "multiply_count": 26
+    },
+    {
+      "rows": 4,
+      "cols": 14,
+      "prob": 0.8,
+      "nnz": 42,
+      "empty_rows": 0,
+      "output_checks": 4,
+      "multiply_count": 42
+    },
+    {
+      "rows": 10,
+      "cols": 10,
+      "prob": 1.0,
+      "nnz": 100,
+      "empty_rows": 0,
+      "output_checks": 10,
+      "multiply_count": 100
+    },
+    {
+      "rows": 0,
+      "cols": 16,
+      "prob": 0.35,
+      "nnz": 0,
+      "empty_rows": 0,
+      "output_checks": 0,
+      "multiply_count": 0
+    },
+    {
+      "rows": 15,
+      "cols": 14,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 15,
+      "output_checks": 15,
+      "multiply_count": 0
+    },
+    {
+      "rows": 19,
+      "cols": 0,
+      "prob": 0.08,
+      "nnz": 0,
+      "empty_rows": 19,
+      "output_checks": 19,
+      "multiply_count": 0
+    },
+    {
+      "rows": 8,
+      "cols": 11,
+      "prob": 0.8,
+      "nnz": 65,
+      "empty_rows": 0,
+      "output_checks": 8,
+      "multiply_count": 65
+    },
+    {
+      "rows": 4,
+      "cols": 8,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 4,
+      "output_checks": 4,
+      "multiply_count": 0
+    },
+    {
+      "rows": 1,
+      "cols": 6,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 1,
+      "output_checks": 1,
+      "multiply_count": 0
+    },
+    {
+      "rows": 13,
+      "cols": 10,
+      "prob": 0.8,
+      "nnz": 100,
+      "empty_rows": 0,
+      "output_checks": 13,
+      "multiply_count": 100
+    },
+    {
+      "rows": 5,
+      "cols": 7,
+      "prob": 1.0,
+      "nnz": 35,
+      "empty_rows": 0,
+      "output_checks": 5,
+      "multiply_count": 35
+    },
+    {
+      "rows": 4,
+      "cols": 19,
+      "prob": 0.08,
+      "nnz": 7,
+      "empty_rows": 1,
+      "output_checks": 4,
+      "multiply_count": 7
+    },
+    {
+      "rows": 2,
+      "cols": 0,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 2,
+      "output_checks": 2,
+      "multiply_count": 0
+    },
+    {
+      "rows": 9,
+      "cols": 15,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 9,
+      "output_checks": 9,
+      "multiply_count": 0
+    },
+    {
+      "rows": 16,
+      "cols": 4,
+      "prob": 0.35,
+      "nnz": 18,
+      "empty_rows": 5,
+      "output_checks": 16,
+      "multiply_count": 18
+    },
+    {
+      "rows": 1,
+      "cols": 4,
+      "prob": 0.35,
+      "nnz": 1,
+      "empty_rows": 0,
+      "output_checks": 1,
+      "multiply_count": 1
+    },
+    {
+      "rows": 9,
+      "cols": 6,
+      "prob": 1.0,
+      "nnz": 54,
+      "empty_rows": 0,
+      "output_checks": 9,
+      "multiply_count": 54
+    },
+    {
+      "rows": 17,
+      "cols": 7,
+      "prob": 0.08,
+      "nnz": 5,
+      "empty_rows": 13,
+      "output_checks": 17,
+      "multiply_count": 5
+    },
+    {
+      "rows": 8,
+      "cols": 6,
+      "prob": 1.0,
+      "nnz": 48,
+      "empty_rows": 0,
+      "output_checks": 8,
+      "multiply_count": 48
+    },
+    {
+      "rows": 15,
+      "cols": 1,
+      "prob": 0.8,
+      "nnz": 14,
+      "empty_rows": 1,
+      "output_checks": 15,
+      "multiply_count": 14
+    },
+    {
+      "rows": 12,
+      "cols": 20,
+      "prob": 0.08,
+      "nnz": 13,
+      "empty_rows": 4,
+      "output_checks": 12,
+      "multiply_count": 13
+    },
+    {
+      "rows": 18,
+      "cols": 10,
+      "prob": 0.35,
+      "nnz": 75,
+      "empty_rows": 0,
+      "output_checks": 18,
+      "multiply_count": 75
+    },
+    {
+      "rows": 2,
+      "cols": 3,
+      "prob": 0.8,
+      "nnz": 4,
+      "empty_rows": 0,
+      "output_checks": 2,
+      "multiply_count": 4
+    },
+    {
+      "rows": 15,
+      "cols": 15,
+      "prob": 0.8,
+      "nnz": 178,
+      "empty_rows": 0,
+      "output_checks": 15,
+      "multiply_count": 178
+    },
+    {
+      "rows": 9,
+      "cols": 5,
+      "prob": 0.35,
+      "nnz": 16,
+      "empty_rows": 1,
+      "output_checks": 9,
+      "multiply_count": 16
+    },
+    {
+      "rows": 2,
+      "cols": 17,
+      "prob": 0.35,
+      "nnz": 14,
+      "empty_rows": 0,
+      "output_checks": 2,
+      "multiply_count": 14
+    },
+    {
+      "rows": 7,
+      "cols": 16,
+      "prob": 0.08,
+      "nnz": 8,
+      "empty_rows": 2,
+      "output_checks": 7,
+      "multiply_count": 8
+    },
+    {
+      "rows": 16,
+      "cols": 5,
+      "prob": 0.8,
+      "nnz": 59,
+      "empty_rows": 0,
+      "output_checks": 16,
+      "multiply_count": 59
+    },
+    {
+      "rows": 8,
+      "cols": 0,
+      "prob": 0.08,
+      "nnz": 0,
+      "empty_rows": 8,
+      "output_checks": 8,
+      "multiply_count": 0
+    },
+    {
+      "rows": 10,
+      "cols": 17,
+      "prob": 0,
+      "nnz": 0,
+      "empty_rows": 10,
+      "output_checks": 10,
+      "multiply_count": 0
+    },
+    {
+      "rows": 8,
+      "cols": 16,
+      "prob": 0.8,
+      "nnz": 100,
+      "empty_rows": 0,
+      "output_checks": 8,
+      "multiply_count": 100
+    }
+  ],
+  "seed": 20270331,
+  "graph": {
+    "matrix": [
+      [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "data": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "indices": [
+      1,
+      2,
+      0,
+      0,
+      3,
+      2
+    ],
+    "indptr": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      6
+    ]
+  }
+}
