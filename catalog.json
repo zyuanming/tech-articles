@@ -4170,6 +4170,16 @@
     "related_versions": []
   },
   {
+    "id": "2027-03-20-struct-padding",
+    "title": "同样的四个 C 字段，为什么只换个顺序就从24字节变成16字节？",
+    "date": "2027-03-20",
+    "path": "articles/2027-03-20-struct-padding/read.md",
+    "public_sha256": "a0531b8b3e3de36b3a30ba033d41fdfcde0c0a232e6dec196710c3841ae493d3",
+    "images": 16,
+    "status": "archived_article",
+    "related_versions": []
+  },
+  {
     "id": "2027-03-22-runge-phenomenon",
     "title": "等距插值点越来越多，为什么高次多项式反而可能在边缘振荡？龙格现象",
     "date": "2027-03-22",

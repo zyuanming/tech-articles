@@ -1,0 +1,353 @@
+{
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "target": "x86_64-linux-gnu",
+  "platform": "Linux x86_64",
+  "sizes": {
+    "T": 1,
+    "I": 8,
+    "F": 2,
+    "C": 4
+  },
+  "alignments": {
+    "T": 1,
+    "I": 8,
+    "F": 2,
+    "C": 4
+  },
+  "records": {
+    "TIFC": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 0,
+        "I": 8,
+        "F": 16,
+        "C": 20
+      }
+    },
+    "TICF": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 0,
+        "I": 8,
+        "F": 20,
+        "C": 16
+      }
+    },
+    "TFIC": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 0,
+        "I": 8,
+        "F": 2,
+        "C": 16
+      }
+    },
+    "TFCI": {
+      "size": 16,
+      "align": 8,
+      "offsets": {
+        "T": 0,
+        "I": 8,
+        "F": 2,
+        "C": 4
+      }
+    },
+    "TCIF": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 0,
+        "I": 8,
+        "F": 16,
+        "C": 4
+      }
+    },
+    "TCFI": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 0,
+        "I": 16,
+        "F": 8,
+        "C": 4
+      }
+    },
+    "ITFC": {
+      "size": 16,
+      "align": 8,
+      "offsets": {
+        "T": 8,
+        "I": 0,
+        "F": 10,
+        "C": 12
+      }
+    },
+    "ITCF": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 8,
+        "I": 0,
+        "F": 16,
+        "C": 12
+      }
+    },
+    "IFTC": {
+      "size": 16,
+      "align": 8,
+      "offsets": {
+        "T": 10,
+        "I": 0,
+        "F": 8,
+        "C": 12
+      }
+    },
+    "IFCT": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 16,
+        "I": 0,
+        "F": 8,
+        "C": 12
+      }
+    },
+    "ICTF": {
+      "size": 16,
+      "align": 8,
+      "offsets": {
+        "T": 12,
+        "I": 0,
+        "F": 14,
+        "C": 8
+      }
+    },
+    "ICFT": {
+      "size": 16,
+      "align": 8,
+      "offsets": {
+        "T": 14,
+        "I": 0,
+        "F": 12,
+        "C": 8
+      }
+    },
+    "FTIC": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 2,
+        "I": 8,
+        "F": 0,
+        "C": 16
+      }
+    },
+    "FTCI": {
+      "size": 16,
+      "align": 8,
+      "offsets": {
+        "T": 2,
+        "I": 8,
+        "F": 0,
+        "C": 4
+      }
+    },
+    "FITC": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 16,
+        "I": 8,
+        "F": 0,
+        "C": 20
+      }
+    },
+    "FICT": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 20,
+        "I": 8,
+        "F": 0,
+        "C": 16
+      }
+    },
+    "FCTI": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 8,
+        "I": 16,
+        "F": 0,
+        "C": 4
+      }
+    },
+    "FCIT": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 16,
+        "I": 8,
+        "F": 0,
+        "C": 4
+      }
+    },
+    "CTIF": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 4,
+        "I": 8,
+        "F": 16,
+        "C": 0
+      }
+    },
+    "CTFI": {
+      "size": 16,
+      "align": 8,
+      "offsets": {
+        "T": 4,
+        "I": 8,
+        "F": 6,
+        "C": 0
+      }
+    },
+    "CITF": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 16,
+        "I": 8,
+        "F": 18,
+        "C": 0
+      }
+    },
+    "CIFT": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 18,
+        "I": 8,
+        "F": 16,
+        "C": 0
+      }
+    },
+    "CFTI": {
+      "size": 16,
+      "align": 8,
+      "offsets": {
+        "T": 6,
+        "I": 8,
+        "F": 4,
+        "C": 0
+      }
+    },
+    "CFIT": {
+      "size": 24,
+      "align": 8,
+      "offsets": {
+        "T": 16,
+        "I": 8,
+        "F": 4,
+        "C": 0
+      }
+    }
+  },
+  "special": {
+    "CHAR_BIT": [
+      8
+    ],
+    "ARRAY_TYPE": [
+      3,
+      1
+    ],
+    "ARRAY": [
+      192,
+      128,
+      24,
+      16
+    ],
+    "INNER": [
+      16,
+      8,
+      0,
+      8
+    ],
+    "OUTER": [
+      32,
+      8,
+      0,
+      8,
+      24
+    ],
+    "OUTER2": [
+      24,
+      8,
+      18,
+      0,
+      16
+    ],
+    "PACK": [
+      15,
+      1,
+      0,
+      1,
+      9,
+      11
+    ],
+    "WIRE": [
+      "12",
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "9a",
+      "bc",
+      "de",
+      "ad",
+      "be",
+      "ef"
+    ]
+  },
+  "counts": {
+    "16": 8,
+    "24": 16
+  },
+  "group_counts": [
+    [
+      4,
+      2
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      4,
+      2
+    ]
+  ],
+  "cache_line_model_id_lines": {
+    "TIFC": [
+      0,
+      1,
+      2
+    ],
+    "ICFT": [
+      0,
+      1
+    ]
+  },
+  "other_optimal": "TFCI"
+}

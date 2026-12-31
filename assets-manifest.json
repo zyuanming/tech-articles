@@ -40035,6 +40035,111 @@
     "sha256": "3c2c1890840e834287657757e2afd3c3aa2e0768f19c5dcd899a319cb33991a2"
   },
   {
+    "path": "articles/2027-03-20-struct-padding/assets/01.png",
+    "bytes": 21772,
+    "sha256": "baf4ffefea8851836a9f7e05f33917b19dcb82b6e687b7f5e6104f5072e876d3"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/02.png",
+    "bytes": 23418,
+    "sha256": "b034fca649af3cfc100f9933c601fc6040dc56e195d9705a75fb267efe01fe3e"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/03.png",
+    "bytes": 23306,
+    "sha256": "854d7b475a5a344fa405b01526cb0195adbe724be16c87dead1ec61d0662b912"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/04.png",
+    "bytes": 17059,
+    "sha256": "73e919ec77f78c9b46be12b071c0b3223642ebaaf3b73b2a2143ee31184ba017"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/05.png",
+    "bytes": 19530,
+    "sha256": "01bf03d7d33e5457f5e3101a6fea901f69d705d16d714943dd5b874130698a7f"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/06.png",
+    "bytes": 18852,
+    "sha256": "ea5efdd844330412f3a88da22eb7266c683b92856aa27777942814e1bb3d6f12"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/07.png",
+    "bytes": 24018,
+    "sha256": "603fbc1363653b38babd33f5c52ff08e367864d5a61cb0325f281dd5b70047b7"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/08.png",
+    "bytes": 30067,
+    "sha256": "25023368f912feb13668bb4d7519a5d0d35f2591819d22f7da9240897366504f"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/09.png",
+    "bytes": 28070,
+    "sha256": "77bf8e6080c88b74653627e37e45f1a8f038b3ff26d177bd162a798c7c44ccac"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/10.png",
+    "bytes": 19626,
+    "sha256": "9bf9a22363e64a9b8a880343e716232173f25957d807b16ebc5b9a11704975e8"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/11.png",
+    "bytes": 25287,
+    "sha256": "9710e1ad4fb0de6ebf601a8601cad79907e03f52b9e6fde0f934d645d088d33a"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/12.png",
+    "bytes": 26717,
+    "sha256": "aa741ba8fd9848b607d4164d5648e2891d9aaa29a8a6c4805055d735d889843a"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/13.png",
+    "bytes": 31824,
+    "sha256": "c03458ac215faa4053df056b7605e269c5ca53e29eef9b113e425b242048bb29"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/14.png",
+    "bytes": 34262,
+    "sha256": "5dc60229c3baed18a16a3cb7763c5d836722122426ff33b36447eb203eeebaff"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/15.png",
+    "bytes": 25535,
+    "sha256": "c1996805b183009afd4937523d68788cd7b102eb92e9322b08fc31fbf264870e"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/assets/16.png",
+    "bytes": 23084,
+    "sha256": "e70358bb7c04680fe9ad6b7f8663cc99d4e482da792398fcdd18a67c425ea62f"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/compiler-output.txt",
+    "bytes": 772,
+    "sha256": "50a3dd85461345fb80d8dfcf101013125612cf2599f2e165db9bdf4215431415"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/figure-metadata.json",
+    "bytes": 3629,
+    "sha256": "0d61cb8dd60e3abce87e7e78c48b0cac7e3838daaedc9470a057056835ecd28b"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/layout.c",
+    "bytes": 8732,
+    "sha256": "d5ee271df75a7d5a9e88711d7750c5d105e4bd4f25259c46541b57a2b051c0fc"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/reproduce.py",
+    "bytes": 13228,
+    "sha256": "c1c7c0106cf4b441b4483ad99d59f9a189bf563c30dcee3f8ad29fdff7fccf8f"
+  },
+  {
+    "path": "articles/2027-03-20-struct-padding/results.json",
+    "bytes": 4795,
+    "sha256": "b7468b0799706b6eb2d4d8c8435504c8df6ca100e53b1caf4bc30bb648331ecd"
+  },
+  {
     "path": "articles/2027-03-22-runge-phenomenon/LICENSE-CODE.txt",
     "bytes": 1083,
     "sha256": "2f2bddcc318c80b68093d0542d1e849bd0ddfd45defb8a280c817a3630948b5f"

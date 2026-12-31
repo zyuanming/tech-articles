@@ -1,0 +1,130 @@
+[
+  {
+    "path": "assets/01.png",
+    "width": 720,
+    "height": 400,
+    "role": "实际C结构体两种字段顺序与字节布局",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/02.png",
+    "width": 720,
+    "height": 480,
+    "role": "实际sizeof与_Alignof，3字节数组反例",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/03.png",
+    "width": 720,
+    "height": 370,
+    "role": "8对齐的候选位置",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/04.png",
+    "width": 720,
+    "height": 370,
+    "role": "TIFC第一次实际内部填充",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/05.png",
+    "width": 720,
+    "height": 360,
+    "role": "F后C对齐的内部间隙",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/06.png",
+    "width": 720,
+    "height": 360,
+    "role": "优化布局的尾填充保证整体8字节对齐",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/07.png",
+    "width": 720,
+    "height": 400,
+    "role": "同一字段总长的填充开销",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/08.png",
+    "width": 720,
+    "height": 530,
+    "role": "全部排列sizeof的离散结果",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/09.png",
+    "width": 720,
+    "height": 480,
+    "role": "大成员位置与实际大小关系",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/10.png",
+    "width": 720,
+    "height": 400,
+    "role": "另一种实际16字节布局，非降序唯一",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/11.png",
+    "width": 720,
+    "height": 420,
+    "role": "真实sizeof步长用于数组，含尾填充",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/12.png",
+    "width": 720,
+    "height": 430,
+    "role": "64B行模型下8元素跨3行与2行",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/13.png",
+    "width": 720,
+    "height": 480,
+    "role": "仅访问每个id起点所在行的理论行数",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/14.png",
+    "width": 720,
+    "height": 450,
+    "role": "实际内层布局和外层重排，内层尾填充仍在",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/15.png",
+    "width": 720,
+    "height": 380,
+    "role": "GCC packed实际15字节但id起点不满足默认8对齐",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  },
+  {
+    "path": "assets/16.png",
+    "width": 720,
+    "height": 420,
+    "role": "实际C程序逐字段大端序列化得到15字节，两顺序相同",
+    "type": "原创编译实测数据示意或明确教学模型",
+    "minimum_font_px": 23
+  }
+]
