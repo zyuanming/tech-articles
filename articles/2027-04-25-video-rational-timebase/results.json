@@ -1,0 +1,110 @@
+{
+  "python": "3.12.16",
+  "rate": "30000/1001",
+  "frame_duration": "1001/30000",
+  "hour_ideal_frame_intervals": "108000000/1001",
+  "complete_frames": 107892,
+  "starts_before_hour": 107893,
+  "first_boundary_after_hour": "108000893/30000",
+  "last_complete_boundary": "8999991/2500",
+  "fixed600_end": "17982/5",
+  "rounded_29_97_end": "3600",
+  "fixed_error": "-8991/2500",
+  "decimal_error": "9/2500",
+  "binary64_error_seconds": {
+    "repeated_add": -1.8840240954887124e-09,
+    "direct_product": 4.4892658479511736e-13
+  },
+  "fixed20_count": 105734,
+  "variable21_count": 2158,
+  "absolute_end_ticks": 2159998,
+  "absolute_end_error": "1/3750",
+  "max_abs_error": "1/1200",
+  "boundary_checks": 107893,
+  "signed_rounding": [
+    [
+      "-3/2",
+      -2,
+      -1,
+      -1,
+      -2
+    ],
+    [
+      "-6/5",
+      -2,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      "6/5",
+      1,
+      2,
+      1,
+      1
+    ],
+    [
+      "3/2",
+      1,
+      2,
+      1,
+      2
+    ]
+  ],
+  "integer_oracle": 8000,
+  "rational_oracle": 4000,
+  "df_labels_checked": 107893,
+  "trim_cases": 1000,
+  "df_one_minute": 1800,
+  "df_ten_minute": 17982,
+  "df_one_hour": 107892,
+  "concat": {
+    "segment_exact": "1001/1200",
+    "segment_tick": 501,
+    "separate_total": 1002,
+    "absolute_total": 1001
+  },
+  "scales": {
+    "600": {
+      "video_2997": "1001/50",
+      "video_23976": "1001/40",
+      "audio_48k": "1/80",
+      "audio_44k1": "2/147"
+    },
+    "24000": {
+      "video_2997": "4004/5",
+      "video_23976": "1001",
+      "audio_48k": "1/2",
+      "audio_44k1": "80/147"
+    },
+    "30000": {
+      "video_2997": "1001",
+      "video_23976": "5005/4",
+      "audio_48k": "5/8",
+      "audio_44k1": "100/147"
+    },
+    "90000": {
+      "video_2997": "3003",
+      "video_23976": "15015/4",
+      "audio_48k": "15/8",
+      "audio_44k1": "100/49"
+    },
+    "240000": {
+      "video_2997": "8008",
+      "video_23976": "10010",
+      "audio_48k": "5",
+      "audio_44k1": "800/147"
+    },
+    "35280000": {
+      "video_2997": "1177176",
+      "video_23976": "1471470",
+      "audio_48k": "735",
+      "audio_44k1": "800"
+    }
+  },
+  "overflow": {
+    "input": 4000000000000000000,
+    "intermediate": 240000000000000000000000,
+    "result": 8000000000000000000
+  }
+}

@@ -4548,5 +4548,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-04-25-video-rational-timebase",
+    "title": "29.97帧的视频，为什么不能按30帧来算时间？",
+    "date": "2027-04-25",
+    "path": "articles/2027-04-25-video-rational-timebase/read.md",
+    "public_sha256": "17a88278ddfca0c0f8f4d121f5f6ff1080f5894d4ae15fd860633e3a95caacac",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

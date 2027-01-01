@@ -43910,6 +43910,121 @@
     "sha256": "34f67887592051ac6c41bebc9ad06e46ba33d45666580779444ce573807a0fc9"
   },
   {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/01.png",
+    "bytes": 49475,
+    "sha256": "20762f7d919f2d085734c8d4cc1f499ff5193dffbf95274a0488a8a7f9ee146a"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/02.png",
+    "bytes": 29678,
+    "sha256": "996cfb6c5c85ffd86989446e94a4e68f4b4e00addd36015964f80dd49eb69e52"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/03.png",
+    "bytes": 21361,
+    "sha256": "10aac3f5f30b267c8857f3833c7077b3a5d7f41786a803c3b068ae44400ad6d6"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/04.png",
+    "bytes": 36399,
+    "sha256": "aab8dd0f3d447a4c3b9392c1e57da47e92730ca20355be4f63de287acfae1fae"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/05.png",
+    "bytes": 39117,
+    "sha256": "45389744453ff5149970b0533d3e55419ec2231fb356faf83d73d7ac39620de8"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/06.png",
+    "bytes": 42941,
+    "sha256": "e9b77bded9f6235392343c10fc44f8875dd9bb14021d0f7cd9ce85e004de46be"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/07.png",
+    "bytes": 32957,
+    "sha256": "66002cbe5a1f821e77877c6f2079d2d7087e9acf5f39d4ab505206ac876fb6d0"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/08.png",
+    "bytes": 28147,
+    "sha256": "04c82b5b65d9d1eb02b13b038822b41ba74d5a87616dfee1fd68f1b1670228dc"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/09.png",
+    "bytes": 30175,
+    "sha256": "dc31a2dec5219f3ff858da43609fdedaf7a0c21fd43022313ce33b4ffbf44910"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/10.png",
+    "bytes": 31979,
+    "sha256": "edfa6c81e9c72c1ca966d2d3921a6508d86a9a3a5dbd3b4754abb170968c64da"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/11.png",
+    "bytes": 47174,
+    "sha256": "7d613d6297e37324011477743c8d015cb0338559bd6750629a33b9a66664d6d6"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/12.png",
+    "bytes": 41947,
+    "sha256": "ed8299cda1b9618bc96ad98feb1f1a4c8118689dd67035941505e5fee49b1454"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/13.png",
+    "bytes": 48021,
+    "sha256": "ed2192119e9beb5fcbe318319d20274681eb4ad1b203d0c2ddf6551358d45754"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/14.png",
+    "bytes": 38769,
+    "sha256": "d5b4e0a00e0afb5b8a36fa07c2e670ddd91d7cf703a227261b1431c1c1a5312a"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/15.png",
+    "bytes": 50432,
+    "sha256": "e570ff692020bdb23cc6940aae852386f4e0195ba4cdc77b8fa60e9b5297be3c"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/16.png",
+    "bytes": 40316,
+    "sha256": "21ee4bdfc7c9a69dd4193c382ee1f9405f6f8c8dc4f828e6c59227ebde50d2ea"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/17.png",
+    "bytes": 37933,
+    "sha256": "1c7e2c3d2428f41d0566bdfb0b597f95f1d0f1fd1595cce4e9678d19347e7a86"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/18.png",
+    "bytes": 31149,
+    "sha256": "813fd8620776298dd0b8b362a6d08f955f48edb38d1a6de76ffd897178fb569a"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/19.png",
+    "bytes": 27919,
+    "sha256": "bc25e1da753a2d6275d50c509cb423a2f5c64755ce6c0771d90700ed13986481"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/assets/20.png",
+    "bytes": 55330,
+    "sha256": "4006673ba34893b7e2be474c078519711a9dc6cfe84465e6c3ae7d42a8b51f09"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/figure-metadata.json",
+    "bytes": 4336,
+    "sha256": "5a2e3b39b2104892bad9b404bf69837ffa8f95cb4b3503e524b6b98257448773"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/reproduce.py",
+    "bytes": 15846,
+    "sha256": "48ea9eae2b22d98c71348cf9cff613b21fae28ac9f16ac2c2b339c1471b4696e"
+  },
+  {
+    "path": "articles/2027-04-25-video-rational-timebase/results.json",
+    "bytes": 2287,
+    "sha256": "1796fb37987a96a684c6d251d68715f9f4316154ac58b6ee0f2917eff29a3d62"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同帧数下精确速率、整数30及小数近似的终点",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 460,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "role": "整数帧率与两个有理帧率的准确周期",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "role": "首帧索引0、三个呈现区间与末端时刻",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 410,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "role": "600刻度下NTSC帧周期位于整数tick间",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 580,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "role": "600刻度对常见整帧率和分数帧率的适配",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 460,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "role": "绝对时间量化保持边界与改变相邻tick间距",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "role": "固定tick累积误差实算趋势",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 505,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "role": "绝对时间舍入误差的有界锯齿形",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 505,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "role": "正负及半格数的四种精确舍入",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 480,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "role": "转换到粗尺度和整除尺度的区别",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 460,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "role": "半开剪辑范围与完整帧/部分帧的区别",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 500,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "role": "两段量化误差相加导致一格长期偏差",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 485,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "role": "共同时间尺度下三种精确单位间隔",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "role": "有理数转换的中间整数溢出反例",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 460,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "role": "整小时落在相邻帧边界之间",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 460,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "role": "丢帧时码分钟边界只跳过标签",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 460,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "role": "非丢帧编号与丢帧编号的时码小时对照",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 460,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "role": "不等帧持续时间的VFR时间轴",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "role": "重排列的示意时戳与两种顺序",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 450,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "role": "实际独立复算与合法时码校验数量",
+    "type": "原创教学示意或精确数值计算",
+    "width": 960,
+    "height": 615,
+    "minimum_font_px": 34
+  }
+]
