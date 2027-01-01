@@ -4788,5 +4788,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-19-sparse-table-range-minimum",
+    "title": "查询一个范围里的最小值，为什么两段重叠也能立刻得到答案？",
+    "date": "2027-05-19",
+    "path": "articles/2027-05-19-sparse-table-range-minimum/read.md",
+    "public_sha256": "5f3e60149c49aed788e75aa643cefb53df13a6a99f6107473bde53a76a8eb6f5",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

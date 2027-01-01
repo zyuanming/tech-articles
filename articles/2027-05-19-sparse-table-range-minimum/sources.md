@@ -1,0 +1,7 @@
+# 来源、查重与实验
+
+- Jeff Erickson, University of Illinois [Data Structures: Range-Minimum Queries](https://jeffe.cs.illinois.edu/teaching/225H/notes/RMQ-LCA.pdf)，作者课程讲义支持范围最小位置查询、Sparse Lookup Table的2幂长度及两个可能重叠区间的构造、O(n log n)空间和更复杂的常数时间方案。本篇原创示例、代码与图，未复制讲义图。
+- Sepehr Assadi [CS860 Lecture 1](https://sepehr.assadi.info/courses/cs860-w24/Lectures/lec1.pdf)，半开区间2幂覆盖、预处理与复杂度的推导。CMU [15-451 LCA/RMQ lecture notes](https://www.cs.cmu.edu/~15451-s15/LectureNotes/lecture26/LCA-RMQ.pdf)，支持保存最小元素位置、重叠覆盖与常数查询。
+- Michael A. Bender、Martín Farach-Colton (2000), [The LCA Problem Revisited](https://www3.cs.stonybrook.edu/~bender/newpub/BenderFa00-lca.pdf)，[会议论文 DOI](https://doi.org/10.1007/10719839_9)，原论文RMQ与更复杂的线性预处理/常数查询思想。以及2017原始算法实践研究 [Practical Range Minimum Queries Revisited](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.SEA.2017.12)，作为理论边界，不冒称本文实现该高阶结构或测得其性能。
+- 20原创图，全部为固定整数与人工时间线模型、原创结构和实际计数；无真实用户图像、硬件基准或外部图。AI辅助查重、研究、撰写和原创数值绘图；Python、NumPy、Matplotlib、Pillow实际执行。穷举长度0到8的{-1,0,1}，随机种子530生成220组和7组特殊数组；10068组、334216个查询和267736个表项由独立直接扫描核对，4非法数据、7非法区间与快照测试。六种容量16到16384各500查询，记录实际直接比较与候选选择次数；紧凑uint32索引负载为理论4字节×实际格数，不声称Python实际占用。模拟时间线由确定性正弦与人工局部降低组成。
+- 核心去重：开稿447篇，[Fenwick树](../2026-10-12-fenwick-binary-ledger/read.md)关注动态点修改和前缀/区间和；[懒标记线段树](../2027-03-24-lazy-segment-tree/read.md)关注整段动态加法与树节点覆盖。本文关注静态RMQ、2幂长度的递推、两段可重叠的幂等性质、最早位置、内存及更新边界，未重复旧核心。前置知识为数组下标与整数幂，读者能手算四层表和端点查询；不能据此推出所有RMQ的最优空间、任意大整数常数代价、视频图像分析或实际机器时间。

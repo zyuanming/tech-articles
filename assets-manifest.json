@@ -46680,6 +46680,121 @@
     "sha256": "a3bc7fac6179b794ea9513d60ec66ebc650a638d9984a9ab2fcde9143310beee"
   },
   {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/01.png",
+    "bytes": 48736,
+    "sha256": "23cfcf0394fa6fdd4dfc2b6fd6b41bf6ec3bb990097aba5bf69745dd262111dc"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/02.png",
+    "bytes": 30020,
+    "sha256": "21afff376f5cb5deb14682cb53312130ba5bec4fbe82b85a3291eef77a5bb0ee"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/03.png",
+    "bytes": 40388,
+    "sha256": "3aee370a89119ab486be6d333ccc658dd28ec3b04882782b5393303aeb4d9ae3"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/04.png",
+    "bytes": 28927,
+    "sha256": "9300cc2f1ad8849e80e0238d5766910a3d9bce3ecd07b49d58ba17a20e64c39f"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/05.png",
+    "bytes": 38184,
+    "sha256": "e9297fd0cb0dee82cf5683e892955fed5d9e17c537f756e70b592f0c5e669a8e"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/06.png",
+    "bytes": 34737,
+    "sha256": "581ce476f6f601aaf35b19ad181f5fc9e0f1fb25a29f2320a5142d4b84f91bc6"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/07.png",
+    "bytes": 33001,
+    "sha256": "3d164388eb03dc1c6486debb7a1871f4ba82d1e342669646b47f43e375e4b351"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/08.png",
+    "bytes": 42180,
+    "sha256": "e1cce95332b968c322293aa281c8cf4104cb71b677910d0c9ce458efaa471c43"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/09.png",
+    "bytes": 33611,
+    "sha256": "b9935962309e7b7b65857bea832754ff05176d56372b9582cc1ce8aa83b12e2f"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/10.png",
+    "bytes": 38272,
+    "sha256": "cda6938bd16415b81202a70fe4d5ca9fe3e895823d675ba2756acd042364c247"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/11.png",
+    "bytes": 17982,
+    "sha256": "274535af860b59922f30322ca583cb9b09fe2c1c25841baa64b18fea91ddbdee"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/12.png",
+    "bytes": 32971,
+    "sha256": "b6a88079505b5ce01b29a08ac336c287f44aa7f301fcd3c01c7ea0aef73702f2"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/13.png",
+    "bytes": 32951,
+    "sha256": "884ed82531baf7c077293ff400c663f70632377d08ce029723e37cabec9abfce"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/14.png",
+    "bytes": 27807,
+    "sha256": "4f18c85904c9953851b84fca626ca6aa426d448db3e315f71c95022b10d1a3d4"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/15.png",
+    "bytes": 105831,
+    "sha256": "619d6e128db37a12bd01dd4bae08405fff418120a4ae64d45de138f2e76cf5e6"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/16.png",
+    "bytes": 86879,
+    "sha256": "943b0460aecfdc4e98f4c95ba9b5906aa26854d644084801d33ee92913c47264"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/17.png",
+    "bytes": 86640,
+    "sha256": "9a2282e1137eb0be64b8ed886d476b0122eec00092ac3fe5de3d7e437ca7ed2c"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/18.png",
+    "bytes": 108353,
+    "sha256": "14e622ed783069a540f6e808aa8475cfcdb304b20defa32e4e2e74f126c4fb9a"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/19.png",
+    "bytes": 36025,
+    "sha256": "ecfdb10f152c9ec9f0f3c5a078b6ee65b8c40d9a754f13ab6b82a066184d35eb"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/assets/20.png",
+    "bytes": 95381,
+    "sha256": "684a7fe6fa48e5ae8bb22b6a27a7a9fcecb476f2a81e4a59034a132a4dece4c3"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/figure-metadata.json",
+    "bytes": 4340,
+    "sha256": "8abc85c624ce662e5ccfa5621cef32e1cd470b4de0a72ff034d93168e681bbc4"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/reproduce.py",
+    "bytes": 16833,
+    "sha256": "72912747829b00dd6ec943d37cef40976991847c207f1d46816c95ab3b7444f7"
+  },
+  {
+    "path": "articles/2027-05-19-sparse-table-range-minimum/results.json",
+    "bytes": 7372,
+    "sha256": "c603c7762e463fd2bb30c7aa74d4ec4e053955bf6367016abc4d41b8821ac159"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

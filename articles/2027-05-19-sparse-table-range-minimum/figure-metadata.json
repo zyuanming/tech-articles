@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "贯穿主例固定时间线数据和实际范围最小",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "半开区间包含与排除边界",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "所有区间预存的三角形数量",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 765,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "仅存以2的幂为长度的段",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "DP第0层存索引而非重复值",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 532,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "长度2格与原数组相邻重叠",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 540,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "长度4的递推与并列索引",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "真实全部四层最小值表与非法尾格",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "整数对数层级阶梯",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "主查询两长度4段覆盖7项",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 615,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "长度为幂与接近两倍时的覆盖边界",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "重复最小值确定性索引",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 540,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "非幂等加法不可直接重叠",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "普通稀疏表亦可非重叠拼接",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "真实稀疏表格数对比理论全表",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 765,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "实际查询比较与候选选择次数",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "实际样本平均与建表成本的取舍",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "修改一项后各表格实际受影响情况与四个旧新值索引",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 1110,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "线段树动态更新与稀疏表不同",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "实际模拟时间线查询的三个局部最小值",
+    "type": "原创数组算法示意和真实操作计数",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  }
+]
