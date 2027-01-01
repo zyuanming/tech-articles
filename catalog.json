@@ -4968,5 +4968,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-06-minhash-jaccard",
+    "title": "几百万篇文章里找重复内容，为什么只比较几十个数字就能有线索？",
+    "date": "2027-06-06",
+    "path": "articles/2027-06-06-minhash-jaccard/read.md",
+    "public_sha256": "b1b5e60411ec24bc659d80ec38c964d8cef34642ea19152085a7efc77c5d432a",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

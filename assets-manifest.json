@@ -48690,6 +48690,116 @@
     "sha256": "9f434de484fff3228d5ff2ca37497f453c7354e284684cffd98e40bb78439c4f"
   },
   {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/01.png",
+    "bytes": 58698,
+    "sha256": "17ef4658c1545fcc673efffd80bdae2dd5500b2760f508f0f80ca6146dfe48c9"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/02.png",
+    "bytes": 47569,
+    "sha256": "554c6ec3396d22a03fa6b12e1c0d998d17073e4af23248204901164ba9634bba"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/03.png",
+    "bytes": 54017,
+    "sha256": "acc1fcf3d6b18ca64338168891a794a1732efac19a9fbc62d84ad63072bdc8f7"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/04.png",
+    "bytes": 49259,
+    "sha256": "6a8c3ec016d3e452ca59430f92016daa9af7c22d25244188d671e3b55b869a48"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/05.png",
+    "bytes": 57058,
+    "sha256": "4eec752d5ace09d6efb6186b188b93450585a85a5f1975bb89cad2b12cbc1b48"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/06.png",
+    "bytes": 77358,
+    "sha256": "9ccac57a02c2a04c8de9cb33d6bb169c669f9a81650194aa37ed8efc1b164cc3"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/07.png",
+    "bytes": 55525,
+    "sha256": "b947364e1182f2974ec77dd8739de0a962f76bc8f47a6da2ed0effa4a2bf3de0"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/08.png",
+    "bytes": 70769,
+    "sha256": "163f045dd32e649ed4b55c342adf7b0b861408a3b065220b7a566a6453c3263a"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/09.png",
+    "bytes": 47456,
+    "sha256": "32e436a570867e1d3c68253f68ce3bad3830231ec1e8f89bba6050e94290b82b"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/10.png",
+    "bytes": 54508,
+    "sha256": "2396e97461960fd9afee32cae0d5872f32cf796720842712f4815f90c8275804"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/11.png",
+    "bytes": 61464,
+    "sha256": "15a52729e711b93ecfab4fe6e33d4897c1543a87c2c542b17cb8ad33ab991d1a"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/12.png",
+    "bytes": 50574,
+    "sha256": "b9281fdb644014cd9d076b4a51fa52522da41d053af37e721e578f80b8d5d003"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/13.png",
+    "bytes": 53820,
+    "sha256": "7db0930b1e0aa77ebe11e0105bf624d66485ddfc405e6c5d4c4031b5ace19948"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/14.png",
+    "bytes": 52899,
+    "sha256": "6ab255d0071c9620e428854f62d7368be0d66b3459274cc05a2c993268107da9"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/15.png",
+    "bytes": 57151,
+    "sha256": "e6fdb2798a476d508001d19564fd6c8bba5852f114920c3c32a1a5d193c91119"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/16.png",
+    "bytes": 55418,
+    "sha256": "ec4f4707fa4a536fcb5021bcf3e7f882c477f0eb8128458acad4b66fa85169aa"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/17.png",
+    "bytes": 62262,
+    "sha256": "acc1d6668f9fd41010c0d802ed50f59ac7a87da1c83b663303c024afe5ebbce8"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/18.png",
+    "bytes": 68041,
+    "sha256": "ed1547c691d39b1c4b194556bd573fad080776c79264efab1f823c78d1f461f4"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/assets/19.png",
+    "bytes": 52793,
+    "sha256": "fba0a129df3174ec72355064e9c46044214687332af1a62e9af70a38f6dea85d"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/figure-metadata.json",
+    "bytes": 3911,
+    "sha256": "8cf50c076c04b7de8cae73906c379893c9be0b1805c5195b5ddb6d0b2485478b"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/reproduce.py",
+    "bytes": 19696,
+    "sha256": "b8f505a57463863768ff3a4f7c544dcc4431c9ae96bdc15aa1183ed0476470f2"
+  },
+  {
+    "path": "articles/2027-06-06-minhash-jaccard/results.json",
+    "bytes": 28314,
+    "sha256": "d651761835c5573011cb9c00f826b2b44e72e37d86aa60164dd4375bb161b129"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

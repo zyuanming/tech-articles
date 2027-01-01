@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "原创短句拆为局部词序特征",
+    "width": 960,
+    "height": 577,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "集合交并和Jaccard实际手算",
+    "width": 960,
+    "height": 724,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "普通集合忽略重复与顺序的反例",
+    "width": 960,
+    "height": 663,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "实际共同随机秩表及MinHash最小值",
+    "width": 960,
+    "height": 724,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "MinHash碰撞概率等于Jaccard的证明分情况",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "八份真实排列下的签名估计",
+    "width": 960,
+    "height": 815,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "不同随机家族不可比的反例",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "实际估计均方根误差与理论标准误",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "实际重复估计的共同尺度直方图",
+    "width": 960,
+    "height": 764,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "理论标准误关于真实相似度的曲线",
+    "width": 960,
+    "height": 984,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "真实穷举的有限排列族非minwise反例",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "实际取模哈希碰撞反例",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "空集合和非空的哨兵边界",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "实际八格签名分为四个两格带并判定候选",
+    "width": 960,
+    "height": 651,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "带匹配及至少一带匹配的理论概率",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "两种分带策略的理论S曲线",
+    "width": 960,
+    "height": 930,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "实际五类相似度的两种候选命中数",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "真实候选误报和漏报及精确复筛数量",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创MinHash数学及实算图",
+    "role": "实际并集签名的逐格最小合并恒等式",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  }
+]
