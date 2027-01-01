@@ -11,6 +11,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    outputs:
+      pages_deployable: ${{ steps.pages_size.outputs.deployable }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
@@ -28,11 +30,28 @@ jobs:
         with:
           name: reading-site-qa
           path: qa-artifacts
+      - name: Check published-site size limit
+        id: pages_size
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          total = sum(p.stat().st_size for p in Path('_site').rglob('*') if p.is_file())
+          limit = 1_000_000_000
+          deployable = total <= limit
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+              output.write(f'deployable={str(deployable).lower()}\n')
+          print(f'Published site: {total:,} bytes; limit {limit:,} bytes')
+          if not deployable:
+              print('::warning::Site exceeds GitHub Pages published-site limit; deployment skipped, canonical articles and assets preserved.')
+          PY
       - uses: actions/upload-pages-artifact@v4
+        if: steps.pages_size.outputs.deployable == 'true'
         with:
           path: _site
   deploy:
     needs: build
+    if: needs.build.outputs.pages_deployable == 'true'
     runs-on: ubuntu-latest
     permissions:
       pages: write
