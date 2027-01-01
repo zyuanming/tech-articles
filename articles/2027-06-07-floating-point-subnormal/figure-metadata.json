@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "相邻正规数精确差需要次正规区的开头悬念",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "小格式位字段与一次正规数解码",
+    "width": 960,
+    "height": 499,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "正规四尾数的具体解码",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "无subnormal的正数网格假设",
+    "width": 960,
+    "height": 529,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "实际次正规位字段与隐藏位",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "含次正规值的实际连续网格",
+    "width": 960,
+    "height": 529,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "实际0附近相邻间隔相对当前值比例",
+    "width": 960,
+    "height": 699,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "四个中点含0及最小正规数边界的实际舍入",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "同等绝对误差而相对误差不同的实算",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "两个正规数的位字段和精确次正规差",
+    "width": 960,
+    "height": 684,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "实读float32三种关键位模式及指数",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "实读float64关键值、真实字段和指数",
+    "width": 960,
+    "height": 620,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "实际float32相邻正规数相减得次正规位模式",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "实际float32下溢和最终归零的反例",
+    "width": 960,
+    "height": 504,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "输入置零与输出置零的不同操作层",
+    "width": 960,
+    "height": 748,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "实际模型FTZ/DAZ四种模式运算对照",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "实际正负零位模式与比较语义",
+    "width": 960,
+    "height": 498,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "真实格式渐进精度与最小非零有效位",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创浮点数数学及实算图",
+    "role": "独立精确参考与实际浮点观察的验证覆盖",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  }
+]

@@ -1,0 +1,10 @@
+# 出处、实验及图像范围
+
+- IEEE SA，[IEEE Standard for Floating-Point Arithmetic](https://standards.ieee.org/ieee/754/6210/)，官方公开标准范围说明。本文不摘录受限标准正文；binary32、binary64位格式及有限值计算由下面公开技术文档交叉支持，未将六位教学模型冒称标准。
+- David Goldberg, 1991, [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://docs.oracle.com/cd/E19957-01/806-3568/ncg_goldberg.html)（Oracle公开收录的作者原论文重印）。支持渐进下溢、次正规值、浮点间距及临近零的数值算法性质。本文自建六位模型、图与算例，不复用原论文图表或大段原文。
+- Oracle Solaris Studio 12.4 Numerical Computation Guide，[IEEE single format](https://docs.oracle.com/cd/E37069_01/html/E39019/z4000ac019178.html)、[IEEE formats](https://docs.oracle.com/cd/E77782_01/html/E77791/z4000ac019878.html)、[IEEE arithmetic rounding](https://docs.oracle.com/cd/E37069_01/html/E39019/z4000ac019127.html)、[underflow](https://docs.oracle.com/cd/E37069_01/html/E39019/z4000ac019677.html)。支持字段、偏置、隐含有效位、就近取偶与渐进下溢概念；本文独立推导图表。
+- Intel [Set FTZ and DAZ Flags](https://www.intel.com/content/www/us/en/docs/fortran-compiler/developer-guide-reference/2023-1/set-the-ftz-and-daz-flags.html)、[ftz, Qftz](https://www.intel.com/content/www/us/en/docs/dpcpp-cpp-compiler/developer-reference/2024-0/ftz-qftz.html) 官方资料，用于区分次正规输入视作零和结果清零、编译/指令配置限制。本文仅在六位格式中实现简化输入/输出变换，不读取、修改处理器控制寄存器，不复现异常/有符号零规则或硬件性能。
+- NumPy [finfo](https://numpy.org/doc/stable/reference/generated/numpy.finfo.html)、[nextafter](https://numpy.org/doc/stable/reference/generated/numpy.nextafter.html) 官方文档用于最小正规/次正规与向相邻值移动的API。实际Python 3.12.16、NumPy 2.3.5、x86_64的位模式与运算记录在results.json；不冒称任意平台、编译器、硬件或控制模式结果一致。
+- 19幅图均原创模型或实际计算结果，无外部素材。六位模型为S1/E3/F2、偏置3；E=0时无隐藏1、固定缩放指数−2，E=7特殊值不处理；精确有理数编码采用就近取偶，有限结果超界拒绝；Fraction只能表示数学零，额外的negative_zero参数限定正负零编码。非负符号码28种、含符号位共56种（两零码）；有理数网格3585点、各相邻中点及两侧81点，独立候选枚举核查；固定种子20270102，两实际格式各800对随机近门槛正位模式（1600次算术、1600次精确解码核对）、8个舍入中点、各500个跨指数域随机有限位模式，另有两种格式各两次NumPy under='raise'诊断（精确次正规正常、不精确零抛异常），不读硬件标志；13非法输入拒绝及合法NumPy整数回归。程序真实执行，结果与图元信息记录于reproduce.py、results.json、figure-metadata.json。AI辅助写作、研究与绘图。
+- 核对466篇旧catalog，相比旧0.1+0.2、浮点移动标尺、补偿求和以及Adam极小梯度的下溢边界，核心为IEEE二进制最小正规门槛下的subnormal编码、固定绝对网格、逐级相对精度以及模式差别。读者可手算位字段、相邻减法与中点舍入，不能从教学模式推广出实机性能、完整异常语义或任意精度运算正确性。
+

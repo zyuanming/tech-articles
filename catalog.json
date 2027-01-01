@@ -4978,5 +4978,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-07-floating-point-subnormal",
+    "title": "浮点数已经到了最小的指数，为什么还能继续变小？",
+    "date": "2027-06-07",
+    "path": "articles/2027-06-07-floating-point-subnormal/read.md",
+    "public_sha256": "75b539eba59257c4f77a3b43c57618a318658fcaf77da24ab7a4f3e6503a3cef",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

@@ -48800,6 +48800,116 @@
     "sha256": "d651761835c5573011cb9c00f826b2b44e72e37d86aa60164dd4375bb161b129"
   },
   {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/01.png",
+    "bytes": 83656,
+    "sha256": "1d92fb0178b667c40e077034fff998544197de21852da3aede12cdb77f82d1ec"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/02.png",
+    "bytes": 55757,
+    "sha256": "2e6d5baa641f616378df5c9a37ada4ca7224bbdf693210a090f12072b75a638c"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/03.png",
+    "bytes": 56265,
+    "sha256": "0dda43ddd05f0b0e955968fd6d652c32459d72d06b7743c9381f20634fa4e4e9"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/04.png",
+    "bytes": 51787,
+    "sha256": "d746740374ad4bcc27453ddf6bbb8b0e4fdd290a20a362e5ff5729ac06a61149"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/05.png",
+    "bytes": 51929,
+    "sha256": "9a1b91a34ad2a574d49f1c537b8669d3206d03034dcb15b8ad20f81b0b617a36"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/06.png",
+    "bytes": 46416,
+    "sha256": "26a6836a12cf5d4bbb8762f1fd1ae970fa253632b99024983b3e106c07a38274"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/07.png",
+    "bytes": 71262,
+    "sha256": "fc4d2761bb3097a6d616f7f4411ae0b09f80c86b248a82bae07c984e70b4887f"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/08.png",
+    "bytes": 65142,
+    "sha256": "8cdfe873de351f997d62903e7a15d1762a2f4407e90550bc25cc4b5ef9298c41"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/09.png",
+    "bytes": 53043,
+    "sha256": "8455af0860f229dc12b372c8d323ea0ae0e4047a4e46e95da6f65b1f02791901"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/10.png",
+    "bytes": 68400,
+    "sha256": "d94d635f2bb34c016e238f6faf801ec4166fc59f70d24145d025132be02b8d4b"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/11.png",
+    "bytes": 75740,
+    "sha256": "0377d78c349939e8e0b9a909cfcba28f2a603556ee725295d6bbc98ca81f97e5"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/12.png",
+    "bytes": 76633,
+    "sha256": "1aca95d333122b3a08fd7820d4b9d663827e8f8e8d98649e020246d598c01059"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/13.png",
+    "bytes": 61742,
+    "sha256": "31d9c849887e7adb623c57d9cf7ada4eb245028f5929416050f3fa19be276ceb"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/14.png",
+    "bytes": 72369,
+    "sha256": "777d9fc798050708eb6e8b415546c2b39e85c18badf59fe6408ab015f2aae05f"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/15.png",
+    "bytes": 78405,
+    "sha256": "55c361534d5b51d250126d8d8b33a47b879e8bdf65b775463825efa2f256dbed"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/16.png",
+    "bytes": 54212,
+    "sha256": "002e352067a76967b29fef7a28154ec256dbb73e06aa456801498a2e259c55c9"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/17.png",
+    "bytes": 57696,
+    "sha256": "ae8c0e8568fcf9656d459e2d9b3e21def536eb58178e64109f659292fc551098"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/18.png",
+    "bytes": 78295,
+    "sha256": "21ec009250f8cf6306201696f702a14feb4d29938d1d9e8a4bf51374ff355f33"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/assets/19.png",
+    "bytes": 93072,
+    "sha256": "e0e490698a66c1828b6800503982e0c28490b1cff972a37dd209d71c1dbd51e4"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/figure-metadata.json",
+    "bytes": 4004,
+    "sha256": "8ed734c9b283aeba944a6d248e69ff3aa8dbd156783be5a8e8b5bdfaf8205e1c"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/reproduce.py",
+    "bytes": 19539,
+    "sha256": "3df06d7236a25f5f83ccc571f1fafe10c3e6ee58e16f596c6ad18a787af9e484"
+  },
+  {
+    "path": "articles/2027-06-07-floating-point-subnormal/results.json",
+    "bytes": 4941,
+    "sha256": "57583b83e1feeaca15511efb5a94c3bddd8828bf894ff0e1f32127ee366009ba"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
