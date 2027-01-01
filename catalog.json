@@ -4888,5 +4888,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-29-integer-wavelet-lifting",
+    "title": "一张照片拆成轮廓和细节之后，怎样把原来每个像素都精确拼回来？JPEG 2000的整数小波变换",
+    "date": "2027-05-29",
+    "path": "articles/2027-05-29-integer-wavelet-lifting/read.md",
+    "public_sha256": "558af2f0813410c5779cc478741d896e58683c4a9460c0ac57cfd59b20adf931",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

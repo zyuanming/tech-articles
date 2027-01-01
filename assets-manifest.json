@@ -47805,6 +47805,116 @@
     "sha256": "b6d614d76565f4cb235dd1095b2c2a41fca948673f93a63d966e0358799e30d4"
   },
   {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/01.png",
+    "bytes": 500516,
+    "sha256": "d42993c9fc82e1ab6a579aaffd41080f048fe9a6d22dd866eb92d164fedfb9f0"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/02.png",
+    "bytes": 375798,
+    "sha256": "39d9c092f909d76f443dccb4c6293e1560c348dc1abfdcc2270b3bccb1ff40db"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/03.png",
+    "bytes": 45511,
+    "sha256": "16feeead17eb2e455ebbe7e8343177be8b05b829402592e5fcdb516c7d2e2c1e"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/04.png",
+    "bytes": 46321,
+    "sha256": "fee014208e3df050000dc4daab87f1d7c01de15695d21a64113ee68a3f79a4ad"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/05.png",
+    "bytes": 44934,
+    "sha256": "793ebba09b86ebeaaa33f5e4a9cd5b3b3aef4e7dfe87578f8ea323b8d7bf9935"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/06.png",
+    "bytes": 38160,
+    "sha256": "0828ed23175adda60a0c0abf6349515383304e47d538e5a2d567f05400e6cf58"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/07.png",
+    "bytes": 45854,
+    "sha256": "0d18b68c9e952f130510f2de93314b91c3078ac6c1efb0b6ef93f841db2aea3a"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/08.png",
+    "bytes": 33738,
+    "sha256": "2dee435a804033f5b5adf4ab445de9d729fb6a4a6a9481f3910875f1dced369b"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/09.png",
+    "bytes": 50964,
+    "sha256": "b6ff6c035d07e011189ea8c03308f9bbc3f0e5792b5721ddee0cd11f89c27588"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/10.png",
+    "bytes": 51708,
+    "sha256": "16b1f1b8e709d35e5c1e5f54c1830e165f83b758e1cabba4aa522f9a614cc188"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/11.png",
+    "bytes": 59756,
+    "sha256": "69b3ebcde1b888b8583edebeedac208e14aaefb0531a7452fd70bb1359b9d2a2"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/12.png",
+    "bytes": 56435,
+    "sha256": "7e24c62481fb0c110c847cbba8f2da64435258c5f473c6eaf40f560e306bc7e8"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/13.png",
+    "bytes": 40244,
+    "sha256": "a8c3e7cd4c7178b6c698fc318e5b9f03da32ac6ad386e4e72e6f7b320df64734"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/14.png",
+    "bytes": 582839,
+    "sha256": "57adbf8ddd277d4fbf15b58b894d9d24dbee2990464a947e16217132a7fee7b4"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/15.png",
+    "bytes": 571190,
+    "sha256": "52c09a8157459b9950022ad6b154016ab0c5c3671e39cdbb957c6b9aa31493e4"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/16.png",
+    "bytes": 239229,
+    "sha256": "e34f1f4c2c4dc1db91c8496eb4028762a27c10aa6af053aaae9fd222e53906ee"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/17.png",
+    "bytes": 80133,
+    "sha256": "64cf18da99600a3aeb67b7a25c353a50902e258d26d66e77befd4dcfd56955c8"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/18.png",
+    "bytes": 363957,
+    "sha256": "9f813415e0f8948023123c04dd21728986d7724e6ae0d5cc138222f9f42c2a15"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/assets/19.png",
+    "bytes": 324989,
+    "sha256": "756b01e41ca5657fa05d0601b2a1ecf936a322e865e129d219db081c10d58f03"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/figure-metadata.json",
+    "bytes": 3624,
+    "sha256": "08f669f9b6af062da92eacf9f0f553ddeb83518b92699506fc77feb419fc62bd"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/reproduce.py",
+    "bytes": 14623,
+    "sha256": "6abeb9bdd238bda1c56e08c9a659ebb22d3489deb63f39c632e74bc583b35144"
+  },
+  {
+    "path": "articles/2027-05-29-integer-wavelet-lifting/results.json",
+    "bytes": 3852,
+    "sha256": "f2babbab249b696eeb287d4b4a6f8deb616a515c969a6aae8ac02fbb9ace83ad"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

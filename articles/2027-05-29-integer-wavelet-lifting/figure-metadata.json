@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "公有领域照片衍生/原创数值图",
+    "role": "真实公有领域照片和实际输入",
+    "width": 960,
+    "height": 899,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "公有领域照片衍生/原创数值图",
+    "role": "真实低频和一种高频系数视觉区别",
+    "width": 960,
+    "height": 726,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创计算图",
+    "role": "实际贯穿八元素奇偶拆分",
+    "width": 960,
+    "height": 669,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创计算图",
+    "role": "预测均值、端点镜像的每个实际计算",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创计算图",
+    "role": "实际四个带符号预测残差",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创计算图",
+    "role": "实际更新量和左端点镜像",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创计算图",
+    "role": "实际系数存储总数不变",
+    "width": 960,
+    "height": 669,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创计算图",
+    "role": "逆更新还原偶样本",
+    "width": 960,
+    "height": 516,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创计算图",
+    "role": "逆预测及原样本无损恢复",
+    "width": 960,
+    "height": 671,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创计算图",
+    "role": "负数整除错误的示范",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创计算图",
+    "role": "奇数和单元素边界真实处理",
+    "width": 960,
+    "height": 624,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创计算图",
+    "role": "同一4×4格实际行变换",
+    "width": 960,
+    "height": 1154,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创计算图",
+    "role": "4×4实际列变换后的四块",
+    "width": 960,
+    "height": 808,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "公有领域照片衍生/原创数值图",
+    "role": "真实四子带及奇数宽高",
+    "width": 960,
+    "height": 1082,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "公有领域照片衍生/原创数值图",
+    "role": "真实三级小波打包结构",
+    "width": 960,
+    "height": 954,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "公有领域照片衍生/原创数值图",
+    "role": "真实图像三级逆变换逐点相等",
+    "width": 960,
+    "height": 671,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创计算图",
+    "role": "实际系数分布和经验熵",
+    "width": 960,
+    "height": 626,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "公有领域照片衍生/原创数值图",
+    "role": "丢失细节后真实重建照片",
+    "width": 960,
+    "height": 671,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "公有领域照片衍生/原创数值图",
+    "role": "实际逐点误差分布反例",
+    "width": 960,
+    "height": 899,
+    "minimum_font_px": 34
+  }
+]
