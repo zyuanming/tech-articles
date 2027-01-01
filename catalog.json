@@ -4728,5 +4728,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-13-bezier-arc-length-traversal",
+    "title": "同样每帧把t增加一点，为什么沿贝塞尔路径移动，物体却时快时慢？",
+    "date": "2027-05-13",
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/read.md",
+    "public_sha256": "d7dd1ac5e8430e0aec7934ae45d4e308e67a7eeafd1921cee0ebbf8278c1fa66",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

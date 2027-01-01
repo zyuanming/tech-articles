@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同一条Bezier路径等参数与等弧长位置",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "x=8t³的等参数与等距离点",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "直线参数速度非恒定的解析曲线",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "三次曲线的控制点、位置及局部切向方向",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "主曲线真实参数速度随t变化",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "几何弧长和弦长的区别示意",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "速度积分等于弧长",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "累计弧长单调而非线性",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "粗查表节点及连续弧长关系",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "查表给初值后实际迭代修正的局部差别",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "主曲线等t/查表/修正的每段独立真实弧长",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "等弧长不等于端点欧氏距离相同",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "六种表大小的实际误差比较",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "独立弧长上下界随细分层数收紧",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "实际尖点曲线及速度为零的反例",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 1005,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "复合路径两段真实曲线及零长接点的等路程标点",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "分段路径全局弧长与局部参数的切换",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "随机曲线独立积分验证的误差散点",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "三种路径的归一化里程到参数映射",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "解析直线独立反解校验及每个位置误差",
+    "type": "原创Bezier几何及真实数值积分图",
+    "width": 960,
+    "height": 1020,
+    "minimum_font_px": 33
+  }
+]

@@ -45980,6 +45980,121 @@
     "sha256": "b4ddcab07b5972a1e2b66dcb87f92e785265db411f0bae154553d82c3910603d"
   },
   {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/01.png",
+    "bytes": 76796,
+    "sha256": "3bf31bdcbbd56a190405a390992ddebae6744a8c2de36648a25df399e6e2f2a4"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/02.png",
+    "bytes": 36345,
+    "sha256": "85d2f08f411ad5a6acb6ed32ab99743618a64d3e2006d9a51da59bcdc6eb7bc8"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/03.png",
+    "bytes": 65116,
+    "sha256": "1789f7fc893ca2887015de9c5267920efde6241031381adab2ea4da15b050972"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/04.png",
+    "bytes": 50634,
+    "sha256": "f34e3f515a9ea4be1675bc1a671cfa7d94082670eea495d3a0cbc4332f3671dc"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/05.png",
+    "bytes": 64873,
+    "sha256": "58d2ab49c595ea4e69f441bbb909f45e2f6e47d75b2f87e02e3b529542baf434"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/06.png",
+    "bytes": 52292,
+    "sha256": "326dc3e66f3443238becf98c8634b16384db3a725e6b430155230486b943fe3e"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/07.png",
+    "bytes": 56312,
+    "sha256": "d302720fd7418c278cd37c8aeb53d934f6f349518072cd3c8134b94a35f4a23f"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/08.png",
+    "bytes": 65457,
+    "sha256": "47786aa723d45243373a7f1515e3edf1145a4bd97fbb80777a3c5b7dec6d0277"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/09.png",
+    "bytes": 61948,
+    "sha256": "81d6662b690ef0b2fcbfffe5f81960b0aaab16f6677aa6c3e9dbc6c08729695a"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/10.png",
+    "bytes": 88632,
+    "sha256": "c0978d3855918b5f360ad3b8a40848b17029e1fc8483ac1075ed2821b4b7c834"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/11.png",
+    "bytes": 68403,
+    "sha256": "c8be72c315b268ae83a3960dd0142147c327454f9f4f00f077f8c2c8485c3c14"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/12.png",
+    "bytes": 61727,
+    "sha256": "3f30290ff43240769bb3424bf22d439faa9c365072449e295064a9b493667f03"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/13.png",
+    "bytes": 72118,
+    "sha256": "be391ab520c43cc25c806243d1870ec375d6bff830a7c019e9e06bae3e5fbd68"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/14.png",
+    "bytes": 69647,
+    "sha256": "7b3824dfb37bf9762be68fb6147d3b8a7cbcbfa47fa8672ad285fa3ab51696a6"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/15.png",
+    "bytes": 85172,
+    "sha256": "9528f09c17268e58f4ae8636395a103bbc726bebf3173da3da7490f54cfd6c25"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/16.png",
+    "bytes": 58321,
+    "sha256": "0ccfc1ee0a18767fdbbdc3bd52bc518ae7d62e33c054f2cb51618ae025963ce6"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/17.png",
+    "bytes": 75923,
+    "sha256": "5dac34dbaaebf0642d67013cb74501f138607f9dfd9d2ab1fd5f697cf1176b5a"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/18.png",
+    "bytes": 59212,
+    "sha256": "b1dd59b0141d68a26ab73eb4ba71e91c590ff8f4d561b0023d5ab4de8a3e5aa2"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/19.png",
+    "bytes": 90924,
+    "sha256": "f3ca5e3c3ebd0d5dca94f7b9f45497f8ee4ab87be9ca6180c1fefa9b09fec0b6"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/assets/20.png",
+    "bytes": 108144,
+    "sha256": "a8ff941e9a4f24ae8f95fcc56c4a894e7801bda19f114c9c1fc1165f3747c676"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/figure-metadata.json",
+    "bytes": 4365,
+    "sha256": "4d705b0a1e8e9b8167135eda8bd6a63d63e94b3a482d798d872539335a5d9225"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/reproduce.py",
+    "bytes": 18239,
+    "sha256": "93d7bb617b7e3251fd943de75e570db26814bf31c75a0307ae70727adb92a896"
+  },
+  {
+    "path": "articles/2027-05-13-bezier-arc-length-traversal/results.json",
+    "bytes": 15522,
+    "sha256": "0665ce56ccd2aa36eb7fb7f260366998cec3cf844cc82b7b01d986ba3b26e811"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
