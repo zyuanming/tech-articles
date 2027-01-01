@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值实验或手算示意",
+    "role": "同均值但不同帧抖动的计算实例",
+    "width": 960,
+    "height": 756,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值实验或手算示意",
+    "role": "同五个帧时间围绕均值的实际偏差和平方",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值实验或手算示意",
+    "role": "两点均值增量的数轴",
+    "width": 960,
+    "height": 444,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值实验或手算示意",
+    "role": "第四点到来时均值只向新点移动四分之一",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值实验或手算示意",
+    "role": "旧三点中心移动后平方和增加真实6.75",
+    "width": 960,
+    "height": 590,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值实验或手算示意",
+    "role": "M2增量等价于前后两个偏差的乘积",
+    "width": 960,
+    "height": 617,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值实验或手算示意",
+    "role": "五帧Welford状态与总体方差的逐步演算",
+    "width": 960,
+    "height": 629,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值实验或手算示意",
+    "role": "总体/样本方差分母与标准差单位",
+    "width": 960,
+    "height": 480,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值实验或手算示意",
+    "role": "同一组数加大常量后精确方差不变",
+    "width": 960,
+    "height": 698,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值实验或手算示意",
+    "role": "实际大偏置均方减平方的灾难性抵消",
+    "width": 960,
+    "height": 550,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值实验或手算示意",
+    "role": "多偏置尺度下的真实float64算法对照",
+    "width": 960,
+    "height": 772,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值实验或手算示意",
+    "role": "binary64相邻间距及输入量化反例",
+    "width": 960,
+    "height": 692,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值实验或手算示意",
+    "role": "Welford自身均值舍入和顺序敏感的反例",
+    "width": 960,
+    "height": 478,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值实验或手算示意",
+    "role": "两组原数据、均值与组内平方和",
+    "width": 960,
+    "height": 376,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值实验或手算示意",
+    "role": "实际两组Chan合并的组间校正分解",
+    "width": 960,
+    "height": 739,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值实验或手算示意",
+    "role": "模拟180帧多分块串并行合并实算",
+    "width": 960,
+    "height": 623,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值实验或手算示意",
+    "role": "前90低耗时后90高耗时累计与窗口均值",
+    "width": 960,
+    "height": 751,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数值实验或手算示意",
+    "role": "负载变化后的历史方差与局部方差真实差异",
+    "width": 960,
+    "height": 751,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数值实验或手算示意",
+    "role": "有理数独立oracle与有限浮点误差实测",
+    "width": 960,
+    "height": 617,
+    "minimum_font_px": 34
+  }
+]

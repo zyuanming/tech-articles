@@ -4828,5 +4828,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-23-welford-online-variance",
+    "title": "连续监测帧耗时，不保存全部数据怎么计算方差？Welford 在线算法",
+    "date": "2027-05-23",
+    "path": "articles/2027-05-23-welford-online-variance/read.md",
+    "public_sha256": "e8498e4f750749282fc464958b20d5c576fae5ad03aefe6d3f75935db9e1765e",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

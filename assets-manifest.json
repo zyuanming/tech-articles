@@ -47125,6 +47125,116 @@
     "sha256": "6960f217a9a66c8a1a5c578f6f0cc5067ed5b1775dc8f58b9e3881150727840e"
   },
   {
+    "path": "articles/2027-05-23-welford-online-variance/assets/01.png",
+    "bytes": 54782,
+    "sha256": "2888f1b5482edf841d853fec2c95e27a0a10623242d12d4fda391d21ba64e2b5"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/02.png",
+    "bytes": 39366,
+    "sha256": "3186fe27df1711ce385c8e555611aa0b46f3b5bb3eceab4913818febae3dee43"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/03.png",
+    "bytes": 37010,
+    "sha256": "298af4188d0439938401976797165bb67f39ed334f87671a06714dac4bd96ddc"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/04.png",
+    "bytes": 44808,
+    "sha256": "c6f99501f24bceb30cf02ef718af3e49c7a24e055b7bbf93eacea8610fee19d3"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/05.png",
+    "bytes": 38444,
+    "sha256": "4b8c7a3072773b71e0baf823b49cdb0c410198e135de7c812b0ff12efa511a29"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/06.png",
+    "bytes": 59179,
+    "sha256": "08ce2e9245657854da425d3f38b257b75dfb3eb8eff08bb96e13e51c5374ddbf"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/07.png",
+    "bytes": 39758,
+    "sha256": "2866d97d166101d0371475d9a2932ba1d37dd2f092f24d1324a2acfcf584cee7"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/08.png",
+    "bytes": 46800,
+    "sha256": "e3816b44870acebd31805251a25ee8462bfb8f04fde1c0e95cf8f8a5e16a4ad0"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/09.png",
+    "bytes": 58124,
+    "sha256": "83c9678434541f55b58f2764be1ffd9e059e0ed395fe2b585d7b6850d5b0a809"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/10.png",
+    "bytes": 64506,
+    "sha256": "898f23e57bcc0df4f641f5476e7d0f350ad50fc38d1462c112d0094488dc3582"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/11.png",
+    "bytes": 57933,
+    "sha256": "54e0e2b3d870e58b1b8c17cca08fba1e5118cca6509254b54108f2593050a12a"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/12.png",
+    "bytes": 51565,
+    "sha256": "66d1a6eafa822ef87a3f7b0b4c423f849e103a26ca59a4f6c4c4e8e24d353a05"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/13.png",
+    "bytes": 53034,
+    "sha256": "8a75fd7a48d16812d40e9fef0591bed2fced7a4697d422cda7b9b699a10622b1"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/14.png",
+    "bytes": 30325,
+    "sha256": "56149a50ba0d5cd523c29b5eaedc6c6c53fd12c4ce011a1515604e00961ecf07"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/15.png",
+    "bytes": 58762,
+    "sha256": "f46d658cfb16d39e32e3b44e631c67df4c24323aeffab9ea4666014bc3cfc056"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/16.png",
+    "bytes": 53766,
+    "sha256": "8adee060af42b65fec142c6d0600bf08e4e76e23a1b233c6e5dbd554daf64a9e"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/17.png",
+    "bytes": 54780,
+    "sha256": "47b11ba3379e4a294826e9294f38b42d8f9e877adb7d568db4fd8055e8844255"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/18.png",
+    "bytes": 58260,
+    "sha256": "b8da292d4daee09b74d2e743952f33edbcf48a08ea7ba055433efcdaabd3b8b6"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/assets/19.png",
+    "bytes": 82293,
+    "sha256": "5b8e2f5e8b84865314ccdd15d17ec7e7df279eb422364dc2ac1dce1ce79a97de"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/figure-metadata.json",
+    "bytes": 4029,
+    "sha256": "32139447342a399ae6447d065a7483bacadabffde32b31efa7c6e342179b59a5"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/reproduce.py",
+    "bytes": 15730,
+    "sha256": "3636496c915d73519d5f25c2d20884187445ac7eb7b367464c4b0ca24442198b"
+  },
+  {
+    "path": "articles/2027-05-23-welford-online-variance/results.json",
+    "bytes": 3985,
+    "sha256": "6feff08974d93ecdcce913a095c1f4f540d9294269f69a1f963398e9ad7704fa"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
