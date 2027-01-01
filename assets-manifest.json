@@ -49140,6 +49140,116 @@
     "sha256": "391985b79e20b72a4cb1f3c014422a67c572832a46f9ab974e4db16ceff5180d"
   },
   {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/01.png",
+    "bytes": 47458,
+    "sha256": "858197ecfbb1f89ac3dbfc260d90180ae26b48b22e70c75dd828a47f4321adea"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/02.png",
+    "bytes": 70765,
+    "sha256": "7a08e20658572af79f5255ddf16ab43a3464f6f8953939dc290e744e7c5c3b0b"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/03.png",
+    "bytes": 65089,
+    "sha256": "b9099e0b450fadce73a3dde0070ae62412de03e77e05256f664e709117f7f3c9"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/04.png",
+    "bytes": 60670,
+    "sha256": "a41881d7a3d95c85c5302bfa21c28013dd8fda5445acf047b415268594752e0c"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/05.png",
+    "bytes": 37362,
+    "sha256": "12cc2a049cdc1783f79bc8cb88769265240ef07f157a81749528db0caa8a88c6"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/06.png",
+    "bytes": 61606,
+    "sha256": "47d3c7dec5e6e3bc9645ee2087152ccb4db1d70fa04593a7d2a65c9836539140"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/07.png",
+    "bytes": 66892,
+    "sha256": "e32932adceff5685b2f5472db7b450509375d7b0157c1e6b84d6fb51a518dce2"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/08.png",
+    "bytes": 85012,
+    "sha256": "505a3e5264a7e4f6a922720c2ff4bdc720e050ccbfa3949a30bc96473ac0cb95"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/09.png",
+    "bytes": 74446,
+    "sha256": "087959ebe0d448e19cfb0c3b0832f57669b87b08113add87930703e04e523bb2"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/10.png",
+    "bytes": 69538,
+    "sha256": "2b996bad77e4bc2254b5044af6e3502918cab7c4005c6684caea624166ad5e10"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/11.png",
+    "bytes": 69930,
+    "sha256": "a5c21d03b7363e7f395629c17c43c95b466f201fbf26103c00db336a7535721a"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/12.png",
+    "bytes": 47489,
+    "sha256": "6bdc98ef29a0f2eb97248d150c7257186a0e28c997dc12d412791123250c21a3"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/13.png",
+    "bytes": 71473,
+    "sha256": "7408779dcd34d23bfcad133e676ac769e81d20c8bb67043e2b9d17383bbe1029"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/14.png",
+    "bytes": 70463,
+    "sha256": "c2abf8f30752f4ab95a0a97930d6bbc7f211899973060f4cd0b525ca59ecc644"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/15.png",
+    "bytes": 74244,
+    "sha256": "36cc19c2ebf8de07507d702ca8ab59a1bb2954054e837f1b0a4f2a1e7fd3f6c4"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/16.png",
+    "bytes": 91219,
+    "sha256": "9c1ac1da7192dc2c0a8d4546bc62336f7a288d0a0dfe67cf8aeec69f135d47fd"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/17.png",
+    "bytes": 78075,
+    "sha256": "b7423e2ba7df822b670047c6c1364b3891350f8ee1dd6985ff1eaf5f9f872423"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/18.png",
+    "bytes": 52060,
+    "sha256": "a65b4baaab3171fc9298fa745ae9ed6469cc748435b42e3ab7441440e8ac1a47"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/assets/19.png",
+    "bytes": 87101,
+    "sha256": "744aefa3982b5a5960216296dcac9b1526790213a6d0b94fd48de19294ba309b"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/figure-metadata.json",
+    "bytes": 3992,
+    "sha256": "cc68c6f705073cf0c5464e19b6ce4b574ddd29be0c25732211d4528b42eb46a2"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/reproduce.py",
+    "bytes": 22484,
+    "sha256": "6eacd3b500dd60bdbaf6a126405f8a27b8e7420456082ab1998e0b109c615935"
+  },
+  {
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/results.json",
+    "bytes": 5008,
+    "sha256": "a0394c01219780b5885637ede29f01e78382a2dcfb39e3ddabc68e6fed29138f"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

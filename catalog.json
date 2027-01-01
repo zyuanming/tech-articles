@@ -5008,5 +5008,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-10-tile-based-rendering-bandwidth",
+    "title": "手机GPU为什么常把屏幕切成一小块一小块来画？",
+    "date": "2027-06-10",
+    "path": "articles/2027-06-10-tile-based-rendering-bandwidth/read.md",
+    "public_sha256": "bf58d9ea1b7a472b5117c52fe4af9a6d12d371c5eca50fc0e2bf3ea0ea0aa853",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

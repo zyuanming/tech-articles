@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "同一真实渲染结果及tile划分",
+    "width": 960,
+    "height": 766,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "同一模型两个附件容量",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "四个实际绘制矩形区域与深度",
+    "width": 960,
+    "height": 1204,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "实际四个tile的命令桶",
+    "width": 960,
+    "height": 1014,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "同一4×4 tile四个实际渲染阶段",
+    "width": 960,
+    "height": 1218,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "一个实际重叠像素的深度测试及透明不写深度",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "重叠像素实际RGBA8混合运算",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "覆盖与深度通过次数的实际空间图",
+    "width": 960,
+    "height": 1107,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "实际场景无缓存外部附件流量计数",
+    "width": 960,
+    "height": 577,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "清除并只存颜色的实际tile逻辑附件流量",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "三种render pass load初值语义",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "实际两pass部分覆盖保留与未定义反例",
+    "width": 960,
+    "height": 766,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "同一实际场景两种store选择的流量",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "Metal临时深度附件与普通最终纹理的区别",
+    "width": 960,
+    "height": 599,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "1080p理想有效附件容量及60帧带宽示例",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "中间附件跨pass保留的完整有效载荷",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "不同tile边长与样本数的逻辑局部存储",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "非整倍数边界tile的实际尺寸及逻辑载荷",
+    "width": 960,
+    "height": 904,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创GPU渲染教学及实算图",
+    "role": "随机场景独立pixel oracle和边界测试",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  }
+]

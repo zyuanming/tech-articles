@@ -1,0 +1,416 @@
+{
+  "frame": [
+    8,
+    8
+  ],
+  "tile": 4,
+  "draws": [
+    [
+      0,
+      0,
+      8,
+      8,
+      8,
+      36,
+      100,
+      150,
+      255
+    ],
+    [
+      1,
+      1,
+      6,
+      6,
+      4,
+      220,
+      80,
+      50,
+      255
+    ],
+    [
+      3,
+      0,
+      8,
+      4,
+      6,
+      65,
+      170,
+      120,
+      255
+    ],
+    [
+      2,
+      3,
+      4,
+      8,
+      2,
+      240,
+      215,
+      70,
+      128
+    ]
+  ],
+  "tiles": [
+    {
+      "rect": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "draws": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "rect": [
+        4,
+        0,
+        8,
+        4
+      ],
+      "draws": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "rect": [
+        0,
+        4,
+        4,
+        8
+      ],
+      "draws": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "rect": [
+        4,
+        4,
+        8,
+        8
+      ],
+      "draws": [
+        0,
+        1
+      ]
+    }
+  ],
+  "stats": {
+    "tests": 119,
+    "opaque_pass": 100,
+    "transparent_pass": 10,
+    "depth_fail": 9,
+    "load_color": 0,
+    "load_depth": 0,
+    "store_color": 256,
+    "store_depth": 0,
+    "logical_attachment_external_bytes": 256
+  },
+  "direct_uncached": {
+    "clear": 512,
+    "depth_reads": 476,
+    "opaque_writes": 800,
+    "blend_reads_writes": 80,
+    "total": 1868
+  },
+  "both_stored": {
+    "tests": 119,
+    "opaque_pass": 100,
+    "transparent_pass": 10,
+    "depth_fail": 9,
+    "load_color": 0,
+    "load_depth": 0,
+    "store_color": 256,
+    "store_depth": 256,
+    "logical_attachment_external_bytes": 512
+  },
+  "coverage": [
+    [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "passed": [
+    [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "second_pass": {
+    "load": {
+      "tests": 9,
+      "opaque_pass": 9,
+      "transparent_pass": 0,
+      "depth_fail": 0,
+      "load_color": 256,
+      "load_depth": 0,
+      "store_color": 256,
+      "store_depth": 0,
+      "logical_attachment_external_bytes": 512
+    },
+    "dontCare": {
+      "tests": 9,
+      "opaque_pass": 9,
+      "transparent_pass": 0,
+      "depth_fail": 0,
+      "load_color": 0,
+      "load_depth": 0,
+      "store_color": 256,
+      "store_depth": 0,
+      "logical_attachment_external_bytes": 256
+    },
+    "undefined_pixels": 55
+  },
+  "edge_partial": {
+    "bins": [
+      {
+        "rect": [
+          0,
+          0,
+          4,
+          4
+        ],
+        "draws": [
+          0
+        ]
+      },
+      {
+        "rect": [
+          4,
+          0,
+          8,
+          4
+        ],
+        "draws": [
+          0
+        ]
+      },
+      {
+        "rect": [
+          8,
+          0,
+          9,
+          4
+        ],
+        "draws": [
+          0
+        ]
+      },
+      {
+        "rect": [
+          0,
+          4,
+          4,
+          7
+        ],
+        "draws": [
+          0
+        ]
+      },
+      {
+        "rect": [
+          4,
+          4,
+          8,
+          7
+        ],
+        "draws": [
+          0
+        ]
+      },
+      {
+        "rect": [
+          8,
+          4,
+          9,
+          7
+        ],
+        "draws": [
+          0
+        ]
+      }
+    ],
+    "stats": {
+      "tests": 63,
+      "opaque_pass": 63,
+      "transparent_pass": 0,
+      "depth_fail": 0,
+      "load_color": 0,
+      "load_depth": 0,
+      "store_color": 252,
+      "store_depth": 0,
+      "logical_attachment_external_bytes": 252
+    }
+  },
+  "oracle": {
+    "scenes": 200,
+    "passes": 400,
+    "pixels": 12818,
+    "invalid_rejected": 13,
+    "unsigned_valid": true,
+    "memoryless_equivalent": true,
+    "complete_dontCare_overwrite": true,
+    "depth_load_differs_from_clear": true
+  }
+}
