@@ -48910,6 +48910,121 @@
     "sha256": "57583b83e1feeaca15511efb5a94c3bddd8828bf894ff0e1f32127ee366009ba"
   },
   {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/01.png",
+    "bytes": 69671,
+    "sha256": "80884b8e2a589d8951a332af48eedef54ebb58490b6e630fe7a488e32dbadc7b"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/02.png",
+    "bytes": 412124,
+    "sha256": "7c0198422f28550b1ee53a7f2421cf6cf99d9ac089adf9ed9baccf39314685b6"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/03.png",
+    "bytes": 43678,
+    "sha256": "068189c99a067611289398ac4f61791e348e4c7e8f34f679c1c6aab9c0d05f8d"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/04.png",
+    "bytes": 61318,
+    "sha256": "9a578a6a63717cf5b1855e1189f0616bd873a02c5ba8a9f0cf0d79791d02f686"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/05.png",
+    "bytes": 55451,
+    "sha256": "37ba672ed9e5033cbb6116ba0af981ef21b8ebe40bd3f81217124849f66d7413"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/06.png",
+    "bytes": 58987,
+    "sha256": "79fb5b52aefdf38f62b5ee06b88a78aaf8495bd6e7e2d722e1eee6c643504a54"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/07.png",
+    "bytes": 60656,
+    "sha256": "59986800a4126450688faee03ee7fc6a967de3035f7e85aced5fceecbafb8067"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/08.png",
+    "bytes": 42854,
+    "sha256": "191222759fce7b66142a456d85d8120e35f59cb6f049cf82fec791605861fffe"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/09.png",
+    "bytes": 62818,
+    "sha256": "86e3a814698f0e969a0f0a1684d47ac96b85198445f27bd66d91e419c0cbd7c4"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/10.png",
+    "bytes": 65769,
+    "sha256": "1ffc10c28f1f3c250d88b6b56b471d161e3234ef97d737c50710ed991af77517"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/11.png",
+    "bytes": 64025,
+    "sha256": "8285843ef0fe4cba85f1869e3ef5a78c9af5f3568f97127cc98310a2fb77d7fa"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/12.png",
+    "bytes": 61898,
+    "sha256": "45c25fa5148b74a654b087d7605f6545ff6d2aa24fd09412ad3d1627cff32fe6"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/13.png",
+    "bytes": 117018,
+    "sha256": "1ed27159964cc87ba83087d7ca1a2fd75e735be3d32139216b44a4c15be6d8a5"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/14.png",
+    "bytes": 119630,
+    "sha256": "cc5c9516d730ce6a034c4800599316403ad9df7d332121f57e7ec5f448d8e1a4"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/15.png",
+    "bytes": 55818,
+    "sha256": "46151da2851cfebe61887dc421045667b9620a56cae3b5106c1a4cf2655c4de6"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/16.png",
+    "bytes": 85592,
+    "sha256": "d3d2993efe31179f5ab53d177a01054ac7a22a7985bf2fda0752764f5489fc63"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/17.png",
+    "bytes": 71626,
+    "sha256": "f6b702cecbb8e73c7dbd3ffe0b50800796bc561aa88672902a84638f7cc070f9"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/18.png",
+    "bytes": 63839,
+    "sha256": "42e7567a45a365788d645616cc774acc0dab352b4a1c6967c01eb8377c4e6711"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/assets/19.png",
+    "bytes": 67883,
+    "sha256": "5f717a2fa3eb3f4d3cf7086dddd0201d579376c61f22dee23b97c45c5c1b008d"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/figure-metadata.json",
+    "bytes": 4108,
+    "sha256": "45ce92fba80b57cd17b062e0a7875c04273512097bd4a396e95d89659cb6a803"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/originals/photos/canyon-trail.jpg",
+    "bytes": 61838,
+    "sha256": "9e47800d711c10f6c66516a48d73cbe177e366e54075998f2b446268d88e81fd"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/reproduce.py",
+    "bytes": 19890,
+    "sha256": "01d71148e61ed24f0723876c27ffd995a4761336972eac32c429478bfd6b6be3"
+  },
+  {
+    "path": "articles/2027-06-08-nonlocal-means-denoising/results.json",
+    "bytes": 3103,
+    "sha256": "8fd0da47497820bac03afe4e76894c2e286770d45b698b6bc4e43b70492fe865"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

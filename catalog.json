@@ -4988,5 +4988,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-08-nonlocal-means-denoising",
+    "title": "照片去噪时，为什么还要找远处相似的纹理？",
+    "date": "2027-06-08",
+    "path": "articles/2027-06-08-nonlocal-means-denoising/read.md",
+    "public_sha256": "16b5f9d6166c5d7886e3df3aa3ac56c69949094a56d8eda39ab4b52771408e93",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

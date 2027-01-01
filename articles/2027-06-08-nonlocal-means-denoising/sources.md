@@ -1,0 +1,10 @@
+# 出处、原图与实验范围
+
+- Antoni Buades, Bartomeu Coll, Jean-Michel Morel, [A Non-Local Algorithm for Image Denoising](https://ieeexplore.ieee.org/abstract/document/1467423/authors), CVPR 2005；[作者论文原文存档](https://csc320.yani.ai/readings/Buades_CVPR2005.pdf)。支持非局部相似小块/加权像素估计及与局部滤波比较的基本思想。原文采用高斯加权的小块距离等约定，本文使用均匀均方距离与自权重1的有限搜索教学规则，不冒称逐位复现原论文。
+- Buades, Coll, Morel, [Non-Local Means Denoising](https://www.ipol.im/pub/art/2011/bcm_nlm/), Image Processing On Line, 2011，作者公开研究与实现说明。用于小块邻域相似性、噪声尺度与实际方法变体的背景；本文独立实现，未复制论文图、IPOL代码或其输入照片。
+- [OpenCV 4.13.0 Denoising](https://docs.opencv.org/4.13.0/d1/d79/group__photo__denoise.html)，官方fastNlMeansDenoising说明。支持模板窗口、搜索窗口及滤波强度选择、快速实际实现用途。本文程序不是OpenCV的优化实现，灰度单位0至1，参数不可简单混同。
+- [Canyon Overlook Trail NPS.jpg](https://commons.wikimedia.org/wiki/File:Canyon_Overlook_Trail_NPS.jpg)，National Park Service，2005-02-09，犹他州Zion National Park，PD-USGov-NPS（美国联邦政府职务作品，Commons明确标示美国公有领域）；[原JPEG](https://upload.wikimedia.org/wikipedia/commons/7/7e/Canyon_Overlook_Trail_NPS.jpg)。原件宽324×高432，61838B，SHA1 715af180dffeca5a9bff1b53e7acf0364c3c8468，与Commons页面公开SHA1一致。复用本库2027-04-03-histogram-equalization已核实的原始字节，新稿originals/photos/canyon-trail.jpg复制原件不改动。图02完整彩色展示（JPEG解码/按比例显示），图13–15从同一原件Pillow灰度转换、Lanczos缩放至96×128、人工加噪、滤波及局部裁切。图16部分数据同源。所有实际照片衍生保留NPS与公版身份；无伪实拍、无外部个人数据。
+- 全19幅正文图有独立职责，除公版照片及其计算衍生外，其余为原创数学示意或实际人工数据计算。人工8×8四级方块模板重复为48×64，灰度0至1；另为33×33背景0.4、孤立中心点0.6/细线0.52。图像加噪种子17、σ=.08为裁剪之前的独立高斯随机噪声（输出clip至[0,1]），照片不声称绝对无噪声，不是相机测量。噪声距离实验种子333，5000对9项未裁剪同信号独立噪声。所有对照方法使用同一带噪输入、固定整体灰度范围；高斯σ=1像素、中值3×3、反射边界；NLM均匀patch3×3、搜索17×17、自权重1、指数exp(−d/h²)、候选中心仅原图合法像素、patch越界反射不重复边沿。PSNR基于0至1码值域参考图，不作实机性能、全局调参或视觉总排名。
+- 复现环境Python 3.12.16、NumPy 2.3.5、SciPy 1.17.0、Pillow 13.0.0。固定种子20270102的36种小图尺寸×5组参数共180组、2205输出像素独立标量循环校验，最大绝对误差约6.66e−16；28非法输入拒绝包括本平台扩展精度极小负值及略大于1的值、5数组子类与5个h浮点端点回归；5个合法h边界及NumPy有符号/无符号整数半径回归通过。全量指标见results.json，脚本reproduce.py、figure-metadata.json含图身份、尺寸及职责。AI辅助选题、研究、原创写作与绘图，计算真实执行。
+- 核对467篇旧目录，相邻旧高斯/中值/双边/Wiener/泊松等分别关注固定局部平滑、秩统计、中心值判断或频域/梯度域问题；本篇讨论结构patch距离、非局部候选平均及噪声与不匹配纹理的影响。读者可独立计算距离、权重、归一中心估计；不能推出实机或任意图上的最佳参数、真实医学细节还原。
+

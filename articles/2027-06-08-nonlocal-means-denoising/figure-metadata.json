@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "真实重复纹理的原始、噪声、高斯和NLM对照",
+    "width": 960,
+    "height": 1006,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "真实PD原照片对象与身份",
+    "width": 960,
+    "height": 1089,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "真实周期纹理上跨空间与紧邻候选的位置",
+    "width": 960,
+    "height": 771,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "手算patch相同中心不同结构反例",
+    "width": 960,
+    "height": 883,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "真实手算patch均方距离",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "指数核随距离和h变化的真实函数曲线",
+    "width": 960,
+    "height": 984,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "实际候选中心值、权重、归一与加权结果",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "搜索窗口和patch窗口空间几何",
+    "width": 960,
+    "height": 895,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "真实NLM搜索窗口及对应相似权重图",
+    "width": 960,
+    "height": 821,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "边界反射小块的三种具体取值",
+    "width": 960,
+    "height": 727,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "实际模拟噪声的patch距离偏置",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "实际三种h的重复纹理重建反例",
+    "width": 960,
+    "height": 1004,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "真实PD照片转灰及人工加噪输入",
+    "width": 960,
+    "height": 907,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "同一真实照片上高斯、中值、NLM计算结果",
+    "width": 960,
+    "height": 1498,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "同一真实岩层局部像素细节对照",
+    "width": 960,
+    "height": 880,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "两类实际输入多个算法及h的PSNR",
+    "width": 960,
+    "height": 693,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "真实搜索范围与周期结构的效果对比",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "真实孤立纹理误平均与细节损失反例",
+    "width": 960,
+    "height": 1273,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创非局部均值教学及实算图",
+    "role": "朴素计算的具体复杂度单位示例",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  }
+]
