@@ -44370,6 +44370,121 @@
     "sha256": "0eff98383eb2eafffdaabf74c6a1872ce1983a3791a21a25bb9b59709fb4188a"
   },
   {
+    "path": "articles/2027-04-29-bilateral-filter/assets/01.png",
+    "bytes": 278304,
+    "sha256": "83c4e7763921b969d8e0c04f6f53b0a14141adec963339308b345673f748ef9d"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/02.png",
+    "bytes": 409000,
+    "sha256": "4dc065810d45e7b6cfb524bb4f08f06c9c0e364da68da8eb20c4c1b0f96eb02a"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/03.png",
+    "bytes": 50473,
+    "sha256": "8e816226044e554b510cf0264518cc93748576770f3b5fd5a7e42c8f8665bc04"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/04.png",
+    "bytes": 48661,
+    "sha256": "d161e2c5600f9ac564f5cefb3254e1b00c397b334fd283a5fcf28b10876bc79a"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/05.png",
+    "bytes": 52207,
+    "sha256": "7e0a59fd7c3eca5707003b386fa8f63e3a1b8c4c06d2180e6b66877934860f82"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/06.png",
+    "bytes": 55550,
+    "sha256": "b3bd9384d6a6dee21195728d5f7a781c86e3cec801d15773556c0f1402a96fe6"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/07.png",
+    "bytes": 27998,
+    "sha256": "43567909c9815043ba49833e7250bc94709670715be77d15be58fe1a204e8e4f"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/08.png",
+    "bytes": 77224,
+    "sha256": "387176fab54557fd4d9857573cd6e96121b8d58ac4c3e97b599f337978065e8b"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/09.png",
+    "bytes": 78202,
+    "sha256": "f57f5623bb9985d70905ccebac2837258bc1951e7f096900a73094ee683fa17e"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/10.png",
+    "bytes": 79612,
+    "sha256": "e027a84350eff7122f48b52d43adc1debd0286e76657d4c5c1fecbacdb1a4604"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/11.png",
+    "bytes": 381047,
+    "sha256": "2a812284751d3cfe96394d79af862e5d25111edadb9ccdd5ed4b007e295b3fa0"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/12.png",
+    "bytes": 84794,
+    "sha256": "25dddd07e04ac75306a2f1f06ff228dfae12762b60683e505ab61864f336334a"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/13.png",
+    "bytes": 101546,
+    "sha256": "2183f5be723d2a41f4a4a5ff66ea57a4d0e03335a42ddd349a8219c0c6080e00"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/14.png",
+    "bytes": 422589,
+    "sha256": "6f97dfc3381de830abfa681400f05b53cf51d20a18d1a9d6692499320180d433"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/15.png",
+    "bytes": 48188,
+    "sha256": "53b41e6074da5a22fdad0789d3aeedf3b4dcee4b9a652dec60df84dcdfd0d859"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/16.png",
+    "bytes": 65739,
+    "sha256": "db07bf96eb8954b186b894e5259df90ad8da20876ed2cdfa3d2f6dbaccbbc8e4"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/17.png",
+    "bytes": 75053,
+    "sha256": "4da755fa72f2079f6ce7fff7fa395c6fec001750f7506d7d4d7f3cb0eb545e44"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/18.png",
+    "bytes": 93811,
+    "sha256": "e440596f0f1b36e9e819c6617a35b9fbb40edc5c1d06ede4ccc4ab135536a6c1"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/19.png",
+    "bytes": 31551,
+    "sha256": "0410bb0207aed40ebf9b29dd149133246ada7adabfdeb59a48c668148f2efe5a"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/assets/20.png",
+    "bytes": 69139,
+    "sha256": "46745fd307da9756559c4f273fd3d0e0e578c1e07bdd483d0f6e5b4f66f509a5"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/figure-metadata.json",
+    "bytes": 4558,
+    "sha256": "7048820235e8cbff22d35c4f9af9ae36371d985141ff01e702b74d4c39d04ca0"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/reproduce.py",
+    "bytes": 15204,
+    "sha256": "f699cd4cd3241782ee0ee9b6dcbde564448eddfc1791bcef5a7cd319d43bf5df"
+  },
+  {
+    "path": "articles/2027-04-29-bilateral-filter/results.json",
+    "bytes": 5784,
+    "sha256": "6cec37e465ebcbfa8487869ce6f13b757a70763cc800c871ed83688a08953c9f"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

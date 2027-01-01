@@ -1,0 +1,8 @@
+# 来源与复现
+
+- Carlo Tomasi、Roberto Manduchi (1998), [Bilateral Filtering for Gray and Color Images](https://users.cs.duke.edu/~tomasi/papers/tomasi/tomasiIccv98.pdf)，ICCV 1998，[Duke出版记录](https://scholars.duke.edu/publication/802410)、[IEEE出版记录](https://ieeexplore.ieee.org/document/710815)。原始论文支持空间接近度/值域相似度结合、非线性及彩色空间的讨论。本文所有手算、实验和图原创，不转载论文图片。
+- OpenCV 4.13.0 [Image Filtering / bilateralFilter](https://docs.opencv.org/4.13.0/d4/d86/group__imgproc__filter.html)和[Smoothing Images](https://docs.opencv.org/4.13.0/d4/d13/tutorial_py_filtering.html)：支持sigmaSpace/sigmaColor尺度和滤波性质。本文独立定义正方形窗口、灰度浮点和symmetric延拓，没有实测OpenCV性能或保证输出逐字节等价。
+- SciPy [Multidimensional image processing](https://docs.scipy.org/doc/scipy/tutorial/ndimage.html)支持reflect的半像素对称意义；NumPy [pad](https://numpy.org/doc/stable/reference/generated/numpy.pad.html)支持symmetric扩展。直接循环oracle独立按索引折返，不调用库的padding。
+- 公版真实照片：National Park Service, [Canyon Overlook Trail NPS.jpg](https://commons.wikimedia.org/wiki/File:Canyon_Overlook_Trail_NPS.jpg)，2005-02-09，美国锡安国家公园，PD-USGov-NPS，[原始JPEG](https://upload.wikimedia.org/wikipedia/commons/7/7e/Canyon_Overlook_Trail_NPS.jpg)，324×432、SHA1 715af180dffeca5a9bff1b53e7acf0364c3c8468。沿用本库已校验[原件](../2027-04-03-histogram-equalization/originals/photos/canyon-trail.jpg)，本次程序再次核实哈希。图1、2、11、14、15派生于原照，Pillow L灰度编码转换、裁剪/人工加噪/滤波或误差值计算；不冒称原照片中真实相机噪声，不修改原件。图20的oracle附加测试含原照加噪裁片。
+- 20幅原创计算图；Python3.12.16、NumPy、Pillow、Matplotlib、Noto Sans CJK。人工噪声固定随机种子611（顺序先照片后阶梯），独立数值测试种子612，所有结果见results.json。AI辅助研究、撰写及绘图，程序实跑。图示同一明确编码灰度尺度并非光学线性光强；不推断通用最优参数、相机实测或GPU/CPU性能。
+- 开稿427篇catalog查重：已有可分离高斯模糊、中值滤波、Sobel/Scharr、Harris与金字塔融合等。本文核心是双重自适应权重、归一化及噪声/边缘权衡，非整图固定卷积或仅计算边缘。前置知识为数组/加权平均；读后可手算五像素、验证空间和灰度尺度、复现人工噪声及弱边/强脉冲反例；不扩展为真实传感器降噪或工业联合双边实现。

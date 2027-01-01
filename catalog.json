@@ -4588,5 +4588,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-04-29-bilateral-filter",
+    "title": "给照片降噪，怎样尽量不把清晰的轮廓一起抹掉？",
+    "date": "2027-04-29",
+    "path": "articles/2027-04-29-bilateral-filter/read.md",
+    "public_sha256": "1a9ad1ccf1a32f58f3017b2fbebd41dbff8b502c073cb9adf6ac1b0c8854868e",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

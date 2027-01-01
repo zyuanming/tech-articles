@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "真实照片同一裁剪的参考、人工加噪与滤波实际效果",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 1035,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "原照片与实验裁剪定位",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "跨越明暗边界的一维手算输入",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "距离相同的左右像素得到相同空间权重",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "灰度差抑制跨边缘的像素权重",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "归一化之后的实际加权平均贡献",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "同一空间核在不同中心灰度处形成不同二维有效权重（同色阶）",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "平坦噪声与明确阶梯边界的合成对照",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "沿x列平均观察跨界过渡宽度和幅度",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "平坦区恢复误差与边缘跳变分开测量",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 1110,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "真实照片改变值域尺度参数的六种输出",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "同一灰度差在三种值域尺度下的实际权重",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "仅改变空间尺度时的平坦区-边缘指标",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "真实照片的参考误差图，统一颜色范围",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "照片整体、参考低梯度、高梯度区域的真实误差",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "孤立亮脉冲反例的真实中心行",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "无噪弱边缘的保留限制",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "理想和错位指导图的联合双边实际结果",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "reflect边界的具体下标和镜像扩展",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 450,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "独立逐像素标量oracle实际试验覆盖",
+    "type": "原照裁剪/人工实验或原创计算示意",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  }
+]
