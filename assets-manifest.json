@@ -43685,6 +43685,116 @@
     "sha256": "a4fc5705c91a2a1463df072084f2c58827a1fb0573ddd028940736f20df51a76"
   },
   {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/01.png",
+    "bytes": 30320,
+    "sha256": "3c9b852ab1a81ce491d5a888b3fc97e913fec13d981fb7e3b873e87bf7d031ed"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/02.png",
+    "bytes": 23558,
+    "sha256": "81a060f3f723c904801f067eca814c2e8711a94e62a9b82fc39f396574fd751c"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/03.png",
+    "bytes": 32632,
+    "sha256": "8c04dffd005e3ae7a822b05314ce3dfb607c18de584ee14d75ce046dae9b2bf5"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/04.png",
+    "bytes": 22604,
+    "sha256": "61f3518107edb0bfc01cb98e6c49ecf6c7e85d8aa2c389c2b392615ca12485eb"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/05.png",
+    "bytes": 27158,
+    "sha256": "284377fdc5d41f10b789ac2075e478aeabe8a36181f9f897c41c981fe2508c16"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/06.png",
+    "bytes": 36928,
+    "sha256": "6699f3e359746fabff60ba68be5fa89ed87dc4d1efef96aaab3aa4f3c13dc79b"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/07.png",
+    "bytes": 34697,
+    "sha256": "3f9360de1f32253cc9444988d114bbcc3975da23b072f8657f38fde06a79146d"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/08.png",
+    "bytes": 38828,
+    "sha256": "034a04218aa48de3db065b405c4c41c22bca75f0a42fa868d34a19c3bbc2d910"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/09.png",
+    "bytes": 43631,
+    "sha256": "da76f4f36a686f75afcbc9e1c2538ee43f6d93a00e98933eb0f6b957a66057d1"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/10.png",
+    "bytes": 40869,
+    "sha256": "bb3ab308244fe55bf3de0b017132efccd047ce77b8969f990346bd112a84d91b"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/11.png",
+    "bytes": 48459,
+    "sha256": "61d99f997025c006ccb6119a791b4b282d5e4f384bfa753a4d4ebdceb91ee1bc"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/12.png",
+    "bytes": 36977,
+    "sha256": "249d771ff568584078315a6835f3355c576e1d8d652fa4328ef9373bffc40c5c"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/13.png",
+    "bytes": 27289,
+    "sha256": "b307b6d61bffb776f413bc541da45325f6815bc483e09844d67a5b0bcf549a88"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/14.png",
+    "bytes": 48035,
+    "sha256": "34014da26c7535cde0e399fe2489f0ed9ce784a5232e2baf211530a14044e0c4"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/15.png",
+    "bytes": 49183,
+    "sha256": "916697ddf82bcc70f45086d5bdd5757017d9d5c5aa4699f12f70f755ec2b1a7e"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/16.png",
+    "bytes": 27841,
+    "sha256": "38831d60089aa726153c770e8d3a0684332edccc8abfb808bb121046ff2f8c6e"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/17.png",
+    "bytes": 40229,
+    "sha256": "5a46a6c8326e5d4e436fb4f1fe6269b7e3b38074f2cc5edad0fc98b9897da05f"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/18.png",
+    "bytes": 56403,
+    "sha256": "1f4235ab98070e724ba5346edb1e308ddaff14815302ea134cb75b9e47786857"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/assets/19.png",
+    "bytes": 58814,
+    "sha256": "4ad208546682b3d09604f8795bb2facd08d327eea7a97356412aacce05d49b84"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/figure-metadata.json",
+    "bytes": 3910,
+    "sha256": "d6c569e6e23cb0ef6be903d345ed48a23a635db802e54468b9ab8156db53095b"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/reproduce.py",
+    "bytes": 13529,
+    "sha256": "a7962c1678387539c8518dac375047135c804199495d63e8cc6bf40a305d49c5"
+  },
+  {
+    "path": "articles/2027-04-23-parallel-prefix-scan/results.json",
+    "bytes": 3633,
+    "sha256": "db4bec22dfda48280a3f44ab456918f455e5d42380c72ac9cf27c12c09a87210"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

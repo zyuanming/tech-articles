@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "紧凑化的具体输入及目标输出",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 380,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "role": "并行过滤谓词产生标记数组",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 350,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "role": "独占前缀和给出前面已保留对象数",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 450,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "role": "并行scatter的唯一紧凑化输出位置",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 435,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "role": "顺序实现的依赖链",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 380,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "role": "Hillis–Steele各轮实际数组内容",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "role": "同轮读取刚写值产生的错误反例",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 435,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "role": "具体输入规模下work和span的区别",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "role": "上扫阶段数组状态和写入区间端点",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "role": "从根向左右孩子分发外部前缀",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 450,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "role": "下扫阶段的每轮实际状态",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 590,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "role": "补单位元与截断原长度",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 410,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "role": "非交换字符串连接证明操作数顺序重要",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "role": "实际binary64改变运算结合次序的反例",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 435,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "role": "分块扫描输入及各块局部前缀",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 635,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "role": "对块总数做第二次独占扫描",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 420,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "role": "跨块补偿得到全局独占前缀",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 635,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "role": "1024元素实算操作数量和模型轮数",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "role": "实际独立oracle验证覆盖的输入组数",
+    "type": "原创程序实验或教学示意",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 34
+  }
+]

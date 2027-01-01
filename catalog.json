@@ -4528,5 +4528,15 @@
     "images": 18,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-04-23-parallel-prefix-scan",
+    "title": "同时筛选一万个游戏物体，各线程怎么知道结果该写到哪一格？",
+    "date": "2027-04-23",
+    "path": "articles/2027-04-23-parallel-prefix-scan/read.md",
+    "public_sha256": "7f3f4d7c95c466a50a8181dea62bba03835c5f6670dbf795946d7df3edeed690",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

@@ -1,0 +1,343 @@
+{
+  "python": "3.12.16",
+  "flags": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0
+  ],
+  "exclusive": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    3,
+    3,
+    4
+  ],
+  "compacted": [
+    "A",
+    "C",
+    "D",
+    "G"
+  ],
+  "hillis": [
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      2,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      3,
+      2,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4
+    ]
+  ],
+  "hillis_work": 17,
+  "upsweep": [
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      3,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      3,
+      0,
+      0,
+      1,
+      4
+    ]
+  ],
+  "downsweep": [
+    [
+      1,
+      1,
+      1,
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      3
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      3,
+      1,
+      3
+    ],
+    [
+      0,
+      1,
+      1,
+      2,
+      3,
+      3,
+      3,
+      4
+    ]
+  ],
+  "blelloch_work": 14,
+  "total": 4,
+  "wrong_in_place": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "padding_input": [
+    1,
+    0,
+    1,
+    1,
+    0
+  ],
+  "padding_up": [
+    [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      3,
+      0,
+      0,
+      0,
+      3
+    ]
+  ],
+  "padding_exclusive": [
+    0,
+    1,
+    1,
+    2,
+    3
+  ],
+  "block_input": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "block_local": [
+    [
+      0,
+      1,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "block_totals": [
+    3,
+    1,
+    2
+  ],
+  "block_prefix": [
+    0,
+    3,
+    4
+  ],
+  "block_global": [
+    0,
+    1,
+    1,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    5
+  ],
+  "float_input": [
+    1e+16,
+    1.0,
+    -1e+16,
+    1.0,
+    0.0
+  ],
+  "float_sequential": [
+    0.0,
+    1e+16,
+    1e+16,
+    0.0,
+    1.0
+  ],
+  "float_tree": [
+    0,
+    1e+16,
+    1e+16,
+    0.0,
+    0.0
+  ],
+  "work": [
+    {
+      "n": 8,
+      "sequential_work": 7,
+      "sequential_rounds": 7,
+      "hillis_work": 17,
+      "hillis_rounds": 3,
+      "blelloch_work": 14,
+      "blelloch_rounds": 6
+    },
+    {
+      "n": 32,
+      "sequential_work": 31,
+      "sequential_rounds": 31,
+      "hillis_work": 129,
+      "hillis_rounds": 5,
+      "blelloch_work": 62,
+      "blelloch_rounds": 10
+    },
+    {
+      "n": 128,
+      "sequential_work": 127,
+      "sequential_rounds": 127,
+      "hillis_work": 769,
+      "hillis_rounds": 7,
+      "blelloch_work": 254,
+      "blelloch_rounds": 14
+    },
+    {
+      "n": 1024,
+      "sequential_work": 1023,
+      "sequential_rounds": 1023,
+      "hillis_work": 9217,
+      "hillis_rounds": 10,
+      "blelloch_work": 2046,
+      "blelloch_rounds": 20
+    }
+  ],
+  "checks": {
+    "flag_cases": 2047,
+    "flag_prefixes": 18434,
+    "compaction_cases": 2047,
+    "block_cases": 8188,
+    "integer_cases": 500,
+    "integer_prefixes": 65599,
+    "string_cases": 100,
+    "string_prefixes": 1488,
+    "matrix_cases": 100,
+    "matrix_prefixes": 1601
+  }
+}
