@@ -4518,5 +4518,15 @@
     "images": 17,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-04-22-laplacian-pyramid-blending",
+    "title": "拼接两张明暗不同的照片，怎样让接缝不显眼，又保住细节？",
+    "date": "2027-04-22",
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/read.md",
+    "public_sha256": "e2670a5796e38f5d4ea802b599fcd47ee34ee176cc423813e77c7da8f8556b13",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

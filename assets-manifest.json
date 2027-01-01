@@ -43580,6 +43580,111 @@
     "sha256": "5095feffeaac38d3c9201d6ceb854656e431248a14bfd5130908e6fb96b1343b"
   },
   {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/01.png",
+    "bytes": 454086,
+    "sha256": "94200c1e95de705bb28a09f8f1d2bf4655fd032eaa633ac61d8593e7f5474e0d"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/02.png",
+    "bytes": 688875,
+    "sha256": "e226a0e0021d0821cbb8e2018368d546582d8ded7721d8440036c3c0fdc83c3f"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/03.png",
+    "bytes": 74094,
+    "sha256": "4c0cbb8768558a84b8752bcc269f0f89a28eeb5bf39ef23b7cffe62367d05ff5"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/04.png",
+    "bytes": 45592,
+    "sha256": "f71953258c2ed47ca853ec5711855f7899ca1ebd56b7aa142e747ef56f674721"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/05.png",
+    "bytes": 49392,
+    "sha256": "f1d711985cd797d68dc9f9b9bbd32a0b885cb21204f9641e9914c495db5287e6"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/06.png",
+    "bytes": 57916,
+    "sha256": "b35cf4cd57b833d0c1b7ef859d9755962a10622f64a5ecf44e52c5a3405a1232"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/07.png",
+    "bytes": 484548,
+    "sha256": "807db67b50115c49e4672dd04354cc6b91d619ebaf05c65a5c0341d45d7a60a9"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/08.png",
+    "bytes": 238983,
+    "sha256": "d17643c5247565a9fe7faec822ad5fd903f47ddbecd614d9d87efa110617362c"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/09.png",
+    "bytes": 378677,
+    "sha256": "a1fc483d7861492a0f9d91bf67a92345ee1717bf220300f9252e8a6691045ee0"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/10.png",
+    "bytes": 61272,
+    "sha256": "7d5fe4f774518b84af94b36afc53ca1039eef9ad7e9d89a213a3b379b30ce93b"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/11.png",
+    "bytes": 74585,
+    "sha256": "f1da4cc2db22110bf9fe69d9b57308e4994ed7df71e1e0b9523866d767d6e3dd"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/12.png",
+    "bytes": 473148,
+    "sha256": "1b7a1c1a7fc1430ccc79ce60007f93c863d184b01f44688183967233d8bd319a"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/13.png",
+    "bytes": 480673,
+    "sha256": "e42627c5313b675a49cd0208513a65ea1c37f7a0c25be842d3475d8d9ce53ce0"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/14.png",
+    "bytes": 92689,
+    "sha256": "50bf62985f9de5152168ffd6248d6343b73bef279d2093f68bfb14567848973b"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/15.png",
+    "bytes": 446893,
+    "sha256": "868f695ff27653199c674c14775398c4690f62ebce0e51ce2a6479f32c31b894"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/16.png",
+    "bytes": 130276,
+    "sha256": "2beaf956c9caf2e52a2cc580271afadcb3872bf6a3089f1c89bc236e5615cdfe"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/17.png",
+    "bytes": 69967,
+    "sha256": "6fe313cef47ed941d4298b9f20a5ff4e07e10c2fb820100bd72323509f102f91"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/assets/18.png",
+    "bytes": 64507,
+    "sha256": "00df4f78ba28bf80f4bd0651d710fa81a2bc7cdd55aabc808808ec16f4479281"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/figure-metadata.json",
+    "bytes": 4253,
+    "sha256": "97af609bc8eac8247a87a10792f25a02ae46710d2bcf265815b25349a3d94c2a"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/reproduce.py",
+    "bytes": 13434,
+    "sha256": "0f3108f935df4d1b2c26aa225b09afb22d231279fbb12bf6d50ace73631e723d"
+  },
+  {
+    "path": "articles/2027-04-22-laplacian-pyramid-blending/results.json",
+    "bytes": 2207,
+    "sha256": "a4fc5705c91a2a1463df072084f2c58827a1fb0573ddd028940736f20df51a76"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

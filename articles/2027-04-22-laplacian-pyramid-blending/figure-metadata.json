@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "同一真实纹理的人工曝光差三种融合结果局部",
+    "width": 960,
+    "height": 1200,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "同一公版照片人工生成的两份严格对齐输入",
+    "width": 960,
+    "height": 765,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "硬切与不同宽度线性羽化的权重定义",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "一维降采样保留偶数位置的实际数值",
+    "width": 960,
+    "height": 1020,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "插值扩展与带符号的一维残差",
+    "width": 960,
+    "height": 1020,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "两次降采样后从粗层无损重建原输入",
+    "width": 960,
+    "height": 1020,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "真实图像高斯金字塔中的粗细层级",
+    "width": 960,
+    "height": 1140,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "同一色阶下的带符号拉普拉斯亮度残差",
+    "width": 960,
+    "height": 1200,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "真实输入A的残差重建校验",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "各尺度掩膜在统一原图坐标下的过渡宽度",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "同层同点的实际带符号残差加权",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "逐层扩展加回混合残差的真实图像",
+    "width": 960,
+    "height": 1110,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "宽羽化与多频段融合全图视觉对照",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "真实纹理列平均亮度曲线揭示接缝",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "减少或增加融合层数时的实际接缝差异",
+    "width": 960,
+    "height": 1200,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "低频基线差与反相高频纹理冲突的对照",
+    "width": 960,
+    "height": 1065,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "纯低频常量差：不同层数对最大相邻跳变的实测",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创程序实验图（部分含公版照片派生）",
+    "role": "两条错位人工亮线，混合不等于配准",
+    "width": 960,
+    "height": 1830,
+    "minimum_font_px": 33
+  }
+]

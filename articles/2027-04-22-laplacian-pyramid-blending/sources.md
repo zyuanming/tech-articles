@@ -1,0 +1,9 @@
+# 来源、查重与实验说明
+
+- Peter J. Burt、Edward H. Adelson (1983), [The Laplacian Pyramid as a Compact Image Code](https://persci.mit.edu/pub_abstracts/pyramid83_abs.html)，IEEE Transactions on Communications 31(4), 532–540，[原论文](https://cs.nyu.edu/~fergus/teaching/comp_photo/readings/BurtAdelson1983-LaplacianPyramid.pdf)。支持多尺度预测、残差与重建思想。
+- 同两位作者 (1983), [A Multiresolution Spline with Application to Image Mosaics](https://persci.mit.edu/pub_abstracts/spline83_abs.html)，ACM Transactions on Graphics 2(4), 217–236，DOI 10.1145/245.247，[原论文](https://ai.stanford.edu/~kosecka/burt-adelson-spline83.pdf)。支持按频带尺度使用不同过渡区的图像融合。本文三点核、边缘重复、双线性扩展及掩膜定义自行选取，不是复刻论文特定生成核，也不使用原论文附图。
+- [OpenCV 4.13.0 Image Pyramids](https://docs.opencv.org/4.13.0/dc/dff/tutorial_py_pyramids.html)支持高斯层、拉普拉斯层、逐级扩展和融合原理；其pyrDown/pyrUp不同于本文独立定义的三点权重与线性扩展。未使用官方图片/代码。
+- [W3C Specification of sRGB](https://www.w3.org/Graphics/Color/srgb)及[相对亮度定义](https://www.w3.org/TR/WCAG21/relative-luminance.html)支持sRGB非线性与线性转换及亮度加权。假设原图sRGB解码，不代表相机传感器线性数据。
+- 真实公版照片：National Park Service, [Canyon Overlook Trail NPS.jpg](https://commons.wikimedia.org/wiki/File:Canyon_Overlook_Trail_NPS.jpg)，2005-02-09，PD-USGov-NPS，[原件](https://upload.wikimedia.org/wikipedia/commons/7/7e/Canyon_Overlook_Trail_NPS.jpg)，324×432、SHA1 715af180dffeca5a9bff1b53e7acf0364c3c8468。沿用此前已核验的[同仓库原件](../2027-04-03-histogram-equalization/originals/photos/canyon-trail.jpg)，本次运行重新校验哈希。图1、2、7、8、9、11、12、13、14、15是基于原照人工曝光变换、融合、裁图、残差显示或亮度数值计算，并非两次真实曝光。其余图为实际数值、原创示意和人工信号。没有复制第三方论文附图。
+- 实际程序以Python/NumPy/SciPy/Pillow/Matplotlib运行，所有运算为float64。固定81组随机阵列种子173，真实照片与合成例的边界、层数、掩膜及结果可在程序和results.json查看。不是商业图像软件基准，不提供实测真实全景对齐或质量保证。AI辅助研究、撰写和绘图，程序实际执行。
+- 核心去重：开稿时420篇catalog，已有高斯模糊、频谱/FFT、短时傅里叶、图像金字塔相关mipmap纹理预滤波、相位相关与图像几何变换等；本文专门讨论不同尺度残差分解/重建和掩膜融合，不是普通平滑、频谱计算、时频或纹理预滤波。前置仅数组/加权平均；贯穿五格例可手算，读者可复现混合反例。不能推出任意图像拼接去重影或算法在真实软件的性能。
