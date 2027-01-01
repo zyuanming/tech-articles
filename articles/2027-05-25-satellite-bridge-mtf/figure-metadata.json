@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "公有领域USGS原照等比显示",
+    "role": "真实Landsat8完整公开展示场景",
+    "width": 960,
+    "height": 858,
+    "minimum_font_px": 36
+  },
+  {
+    "path": "assets/02.png",
+    "type": "公有领域USGS原照裁切",
+    "role": "真实主桥局部，保留背景差异",
+    "width": 960,
+    "height": 1399,
+    "minimum_font_px": 39
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "统一采样晶格但有效响应不同",
+    "width": 960,
+    "height": 832,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "横截方向的距离坐标与垂直距离区别",
+    "width": 960,
+    "height": 1118,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "单位面积高斯线扩散函数与理想线位置",
+    "width": 960,
+    "height": 839,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "轴对齐四行的实际采样强度完全重复",
+    "width": 960,
+    "height": 610,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "斜线x=y/4与整数像元中心逐行错位",
+    "width": 960,
+    "height": 905,
+    "minimum_font_px": 36
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "实际x0四行坐标与亮度手算输入",
+    "width": 960,
+    "height": 603,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "四相位散点按实际距离排序归并",
+    "width": 960,
+    "height": 945,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "相同已知模型用整像元和四分之一相位重建误差",
+    "width": 960,
+    "height": 888,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "真实高斯半峰宽几何定义与数值",
+    "width": 960,
+    "height": 775,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "条宽贡献与真实响应卷积示意",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "不同矩形条宽卷积后的实际峰值归一化响应",
+    "width": 960,
+    "height": 945,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "宽0至2实际卷积半高全宽定量及独立积分",
+    "width": 960,
+    "height": 670,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "独立三点离散LSF的可手算傅里叶幅值",
+    "width": 960,
+    "height": 938,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "面积归一化LSF实际傅里叶积分与解析式对照",
+    "width": 960,
+    "height": 768,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "方向性模糊的二维模型及两方向LSF",
+    "width": 960,
+    "height": 1409,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "改变背景条件的实际散点及独立扣背景对照",
+    "width": 960,
+    "height": 1314,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数值模拟或几何示意",
+    "role": "人工锐化后表观FWHM改变及负旁瓣",
+    "width": 960,
+    "height": 897,
+    "minimum_font_px": 34
+  }
+]

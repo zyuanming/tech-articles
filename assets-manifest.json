@@ -47355,6 +47355,121 @@
     "sha256": "72b5e00b708d8e9637413742670f3c5bd7f5a929b620b50f3270779c1f7bb2f2"
   },
   {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/01.png",
+    "bytes": 470421,
+    "sha256": "c88e2941c6303c8a628a4a9f4eb36b8db7585e6d136e296d982e2d107cbfebfb"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/02.png",
+    "bytes": 361593,
+    "sha256": "8e1488200c42e1993793be0e1d29070f4b76fbc5e2a3fd8f13c9f14337c584fb"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/03.png",
+    "bytes": 58418,
+    "sha256": "cfd1f7c5bcc9431303845b5dec767660809e95ef4906689024b617d73666df2e"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/04.png",
+    "bytes": 55524,
+    "sha256": "89eaf768ec838228fc4f01090db0edfc34c100c6ccbc6e2a32d22b676eaf6492"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/05.png",
+    "bytes": 66876,
+    "sha256": "f8554e410de2375d4d748096d9420509f33085f759c9275f01e04da3f4774924"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/06.png",
+    "bytes": 58494,
+    "sha256": "c67e2c2c848d58ce19335349332aa9a126cb73da5dc69a5c8c0729a0e60656e4"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/07.png",
+    "bytes": 51548,
+    "sha256": "09cb9460f75cb00cd8cdf259d597d9a885eaebb6dfaa6471c9258758d16e3f10"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/08.png",
+    "bytes": 47907,
+    "sha256": "4b3b9f6a20ed7fde1bf19b02dfaa7acfd1d32c140b58ddea90f1f2e0776601f0"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/09.png",
+    "bytes": 78907,
+    "sha256": "ab2d483d6436130a7c8973cb7068163fca9b08c907bfdd097ab00c7892453281"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/10.png",
+    "bytes": 67736,
+    "sha256": "8a1dbd471619e0fbeef069cf7259ffd52ef2f1cc20fd3c207aa85cd9417a12fd"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/11.png",
+    "bytes": 48757,
+    "sha256": "fcedaf070dffee51106a025b2f364f90863fbc1934d3900d3b1180433ace8aab"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/12.png",
+    "bytes": 55321,
+    "sha256": "f9de38a2824fa66b85b37f435653956dc45a490bbfa106cac26d7037ec52ae41"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/13.png",
+    "bytes": 68355,
+    "sha256": "a6cc5a8c0f26d73b3cce81a3b37d4417fb2036481aa5ba739fe8677f71fa413d"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/14.png",
+    "bytes": 75971,
+    "sha256": "40703a7acdbe63fad7acee167afbcf72ba2ebbad5ff0d158987e1ae079d1fe1e"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/15.png",
+    "bytes": 57516,
+    "sha256": "48e1d798d9882514006628742a67bca2ef673903d95213bd5743c75cfff28624"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/16.png",
+    "bytes": 54403,
+    "sha256": "c0daf460c6e388b2bb675740db9745c4f373ecbfe3e7a2183818b1714e4f24c1"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/17.png",
+    "bytes": 87473,
+    "sha256": "5bbd4a421571da27ca2010b57bc64bb9eab9a755df66b2111a0ae87a17713fae"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/18.png",
+    "bytes": 83093,
+    "sha256": "62f971344b95e4c58e91098cff8fcbd2a910aeb6d367267d9f5c61a69cb3fcf8"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/assets/19.png",
+    "bytes": 75864,
+    "sha256": "3418ae4ce7a0c10ca270762ce00ec8426ce879087e825a782968dfcfb59806a8"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/figure-metadata.json",
+    "bytes": 4051,
+    "sha256": "1833ef9f1d746fe6798f673b2b9b2a9095c83547c1c0ab558894ae4b8f49dfb7"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/originals/photos/PontchartrainPan.jpg",
+    "bytes": 5892806,
+    "sha256": "5c304182a51908b46c79a0f0bef41b1c6eb5ed3f8aba60b36c050266e5ba9609"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/reproduce.py",
+    "bytes": 17764,
+    "sha256": "9555543de399adb68e9c42e60b2dc5d767ddc29eb5bda99b375195dcfbb7abe9"
+  },
+  {
+    "path": "articles/2027-05-25-satellite-bridge-mtf/results.json",
+    "bytes": 4979,
+    "sha256": "503ea98118c0afe1e31b79029a3636b7dfa5d391234477fac3f74885a2eba1a2"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
