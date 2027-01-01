@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "首次展示同一输入无限额与扫描线限制实际结果",
+    "width": 960,
+    "height": 936,
+    "minimum_font_px": 39
+  },
+  {
+    "path": "assets/02.png",
+    "type": "公有领域原照等比展示",
+    "role": "真实北美版NES主机和手柄",
+    "width": 960,
+    "height": 748,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "全画面坐标与单条扫描线的空间关系",
+    "width": 960,
+    "height": 919,
+    "minimum_font_px": 39
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "64项主OAM容量与九条用例",
+    "width": 960,
+    "height": 814,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "第九条具体OAM字节字段与存储Y",
+    "width": 960,
+    "height": 608,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "NTSC普通渲染扫描线43评估下一扫描线44",
+    "width": 960,
+    "height": 602,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "具体13条扫描线与九个精灵的垂直资格矩阵",
+    "width": 960,
+    "height": 1172,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "实际第44行的32字节次OAM复制教学表",
+    "width": 960,
+    "height": 948,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "8个与9个完全同高度的实际模型对照",
+    "width": 960,
+    "height": 586,
+    "minimum_font_px": 36
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "具体横向间距192与独立不重叠仍超行限",
+    "width": 960,
+    "height": 492,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "垂直错位选中与漏选四行的真实矩阵",
+    "width": 960,
+    "height": 1242,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "边界行手算与真实半截像素结果",
+    "width": 960,
+    "height": 1016,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "透明条目与直接移除的选择结果差异",
+    "width": 960,
+    "height": 520,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "原创图样一行的2-bit图块位平面与透明",
+    "width": 960,
+    "height": 446,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "选中后的普通精灵像素优先与透明孔",
+    "width": 960,
+    "height": 1574,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "逐帧循环OAM排序的实际九帧选择",
+    "width": 960,
+    "height": 869,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "固定和轮转的每精灵九帧可见计数",
+    "width": 960,
+    "height": 949,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "复合16x16物体的逐行槽数量和实际遗漏",
+    "width": 960,
+    "height": 609,
+    "minimum_font_px": 36
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "实际漏画区域与独立软件碰撞框",
+    "width": 960,
+    "height": 1193,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创几何及硬件选择教学模型",
+    "role": "sprite-to-background优先级不等同OAM顺序",
+    "width": 960,
+    "height": 1572,
+    "minimum_font_px": 34
+  }
+]

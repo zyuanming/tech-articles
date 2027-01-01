@@ -47235,6 +47235,126 @@
     "sha256": "6feff08974d93ecdcce913a095c1f4f540d9294269f69a1f963398e9ad7704fa"
   },
   {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/01.png",
+    "bytes": 55116,
+    "sha256": "7849bc3ed70900333a227ef1ba8321449cdb2f428ae7a8b97885c03ad38b5d4b"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/02.png",
+    "bytes": 240509,
+    "sha256": "a882f2105c5044c6f7eefc29d487fbfccc9200c49340a02399499e37d933d39a"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/03.png",
+    "bytes": 42366,
+    "sha256": "4e086e3e92da3ad9d3729560ce4cb6ded23c365580067a21d47e6f92b0640ab6"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/04.png",
+    "bytes": 86666,
+    "sha256": "eab46bd9fb47d082f8d2d6d01e2c3699fcf0f81735b5a1537a85384697feca30"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/05.png",
+    "bytes": 51088,
+    "sha256": "dd1d6ac1b32edd3cf619e6ededcf4c760f5ce5a499c3c40713305202a5f0a7c0"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/06.png",
+    "bytes": 78784,
+    "sha256": "fca4119e3e66b7d8440ed486056feefb5623faf2629b4acf9ff80951f22e904c"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/07.png",
+    "bytes": 63773,
+    "sha256": "0249fd9d7a747865cde1da96a6396cc3348643f9c3a71d5a9bc3cb30f7c7f738"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/08.png",
+    "bytes": 82821,
+    "sha256": "6686daed664618d9ca575488e19b128bc7dd507316202a9a4847be480295f6d5"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/09.png",
+    "bytes": 64336,
+    "sha256": "2482574f01ca3c66119f08472f148dcd68fa96c5a3ef2d9025b8bc934d2b132d"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/10.png",
+    "bytes": 55011,
+    "sha256": "f8aef77832bbcbe7bdb2eedff34afd7e12d3ddfa0390e547cfd1c3b26b7e786a"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/11.png",
+    "bytes": 78914,
+    "sha256": "af4131a97d9d193b1c98ca9a539f45ccfd0406822b06940b5663140171eeb1a4"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/12.png",
+    "bytes": 58364,
+    "sha256": "ea3a89bc3f21280a44ef892174bf0513465ea8e1962260274b8d2246bdc38520"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/13.png",
+    "bytes": 57513,
+    "sha256": "75d428dbc06d264e9e869e6376d2dda1422364c047a20b6518c5f2180868fbf8"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/14.png",
+    "bytes": 49292,
+    "sha256": "e7e05002024db8638f7053c45b3f1d9f8c6146acdf34af83df867afdbde5e026"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/15.png",
+    "bytes": 98413,
+    "sha256": "666927cbfcda9c737a3749416862c079886e8393bbb452370ce5dfea79b2308e"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/16.png",
+    "bytes": 61489,
+    "sha256": "9910c4b7d93b5d93165f48c879108947d895be30c6c4d315ef27d8968905ce1e"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/17.png",
+    "bytes": 71124,
+    "sha256": "b1a7ed30a8f8907bdbf540491e595365e81c9ae4013c285daf77f929e741017b"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/18.png",
+    "bytes": 68532,
+    "sha256": "1a29042ff7e0141dd9ddb527663c0c5130715a5be889e28da2f9b44c52a997f4"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/19.png",
+    "bytes": 68846,
+    "sha256": "d31f5d9e1f98d952b25cd08db36ca526b21c37a32ab3dae8ddfe8316d673da91"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/assets/20.png",
+    "bytes": 102759,
+    "sha256": "6ab289a75ca5d97e335c26d212f550f50d463ec30468e51d4422f5a63377ac42"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/figure-metadata.json",
+    "bytes": 4368,
+    "sha256": "0b287e1696e4ba5b769b44f0b323813d95e5c3246a65b3f9a2524fa8a1735f98"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/originals/photos/nes-console-set.jpg",
+    "bytes": 3042449,
+    "sha256": "107254c2682fc3ae5f18dc35c7d8661711f4cd4e76931033538da19e4b22a17b"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/reproduce.py",
+    "bytes": 20829,
+    "sha256": "9746739d020bf673d440ba3425a0c78346a5bf5026d00caa8d66742e34fa42c5"
+  },
+  {
+    "path": "articles/2027-05-24-nes-sprite-scanline/results.json",
+    "bytes": 4927,
+    "sha256": "72b5e00b708d8e9637413742670f3c5bd7f5a929b620b50f3270779c1f7bb2f2"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
