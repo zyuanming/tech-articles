@@ -47585,6 +47585,116 @@
     "sha256": "8cfe63699be18cb2cf1c52b9822e0b8d89f92f400d726efd173d883838d5bf84"
   },
   {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/01.png",
+    "bytes": 44400,
+    "sha256": "d1d3e88405dece63b00257939ac29fa8fac50b5abc21465f3d48c49597289b77"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/02.png",
+    "bytes": 48597,
+    "sha256": "daf834eb27a85c5addcae21bc7366c935974bcc442df985b0783237809c138c9"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/03.png",
+    "bytes": 38526,
+    "sha256": "9724c17f07cd4346951eb92368cd110e71080b2f04d20df7d7395a32710fb3bd"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/04.png",
+    "bytes": 67009,
+    "sha256": "522c89abab8fbb5795c878ade830e6abdf1f4db0d007d449dfd7b9b9e3a3b984"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/05.png",
+    "bytes": 54233,
+    "sha256": "d34c08f88faa753d37e3ffee3f1f1bbb733c6edff82a56e6404bfecfaabf00fc"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/06.png",
+    "bytes": 36059,
+    "sha256": "9fe40a15da7ddc99529a998195b0d3854ef9b9b1c6ced4ddb0d82b64ca371a00"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/07.png",
+    "bytes": 46138,
+    "sha256": "45ec26ba93bfd7853790b23f5ff47d5e64fe2e34e78897b2a1e2d546f5fb4ec2"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/08.png",
+    "bytes": 61088,
+    "sha256": "4deb10e5bb8519c5bd183e9c24d8a99aad3968a7cbe701bdfb3954fef99fad3c"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/09.png",
+    "bytes": 62917,
+    "sha256": "ae3acded018b9000c82732d905dde64ad456852a136304a658df7d89082327f6"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/10.png",
+    "bytes": 45273,
+    "sha256": "783a4a2c233c10adc093c3fe094cc6d5879efedfe9060136c3deb26a16a6ac0b"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/11.png",
+    "bytes": 57717,
+    "sha256": "fd0473a79057f336b29472a91e76f6e86ecd04152df048f2d8c84f70027c2ef3"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/12.png",
+    "bytes": 78832,
+    "sha256": "184c9b9e6500f8f6f7c2d36bd96dcb004b7f3bb96b6942feb76c08d406a51e01"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/13.png",
+    "bytes": 59013,
+    "sha256": "868a7e68f9ecc5fa87c09706163f63c9c6b40df3eb2d65c0d29177e23a11cc26"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/14.png",
+    "bytes": 47959,
+    "sha256": "4185e1420a2e590423765ffecdaf6ba402ce04c1a0b67b2ee744c5cdb324999a"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/15.png",
+    "bytes": 51543,
+    "sha256": "d4029afed265b22c328eeea5571f78f627a8a963d48770cf777daeff7386cd12"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/16.png",
+    "bytes": 55859,
+    "sha256": "dcaa5050c624e3f8e2c44bef915108c734bf606e199024e155f7bb6d02427abc"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/17.png",
+    "bytes": 59434,
+    "sha256": "4b99ebacd534abe65cd7654fc1cb1851c2eb332f9e9ed7803ca1d64b54c1092a"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/18.png",
+    "bytes": 58411,
+    "sha256": "fe7263f4b33178c0e612a819338a5373cadaeacf4517f516dbd781fc3bba29b8"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/assets/19.png",
+    "bytes": 69246,
+    "sha256": "0786040715b37009fe0a2fa1cad3a48138b1fbba0c7b8a79f31c1829fe1fa91d"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/figure-metadata.json",
+    "bytes": 3472,
+    "sha256": "741a16366fcfa723ff982c4eda76e545ecdd8c77fba82edf6f0414052b01525a"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/reproduce.py",
+    "bytes": 13534,
+    "sha256": "e4c918c0996172322ab2f99711c85f44c5fa6fbd4a8ffb248d02755d5946fb04"
+  },
+  {
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/results.json",
+    "bytes": 4920,
+    "sha256": "d03103c09dceb4cbc621f8b625d20933478f6554278f2c9823cc464eb4ded4a2"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

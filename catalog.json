@@ -4868,5 +4868,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-27-savitzky-golay-smoothing",
+    "title": "测量曲线里有个尖尖的峰，怎样降噪又不把峰顶削平？Savitzky–Golay 滤波",
+    "date": "2027-05-27",
+    "path": "articles/2027-05-27-savitzky-golay-smoothing/read.md",
+    "public_sha256": "374be15db2b88cc1fa46a66ce1b8e7a34170b1556e6004575dada936f9d11189",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

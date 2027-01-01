@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创计算图",
+    "role": "固定种子模拟测量的原始曲线",
+    "width": 960,
+    "height": 957,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创计算图",
+    "role": "实算峰顶变化对照",
+    "width": 960,
+    "height": 1013,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创计算图",
+    "role": "贯穿手算窗口的实际值和相对索引",
+    "width": 960,
+    "height": 463,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创计算图",
+    "role": "最小二乘拟合曲线与测量及真值",
+    "width": 960,
+    "height": 1013,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创计算图",
+    "role": "实际残差和拟合目标逐点分解",
+    "width": 960,
+    "height": 658,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创计算图",
+    "role": "正规方程所需幂次和",
+    "width": 960,
+    "height": 668,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创计算图",
+    "role": "实际平滑核的符号、次序及归一化",
+    "width": 960,
+    "height": 518,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创计算图",
+    "role": "贯穿例直接点积计算",
+    "width": 960,
+    "height": 713,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创计算图",
+    "role": "实际矩条件与不保证四次再现",
+    "width": 960,
+    "height": 713,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创计算图",
+    "role": "两个导数系数和符号方向",
+    "width": 960,
+    "height": 518,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创计算图",
+    "role": "峰附近导数真实数值比较",
+    "width": 960,
+    "height": 1013,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创计算图",
+    "role": "不同窗口及移动平均真实MSE",
+    "width": 960,
+    "height": 1069,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创计算图",
+    "role": "无噪峰值偏差拆开噪声影响",
+    "width": 960,
+    "height": 668,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创计算图",
+    "role": "白噪方差增益对照",
+    "width": 960,
+    "height": 631,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创计算图",
+    "role": "实际阶跃过冲反例",
+    "width": 960,
+    "height": 1013,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创计算图",
+    "role": "频率响应通带与旁瓣差别",
+    "width": 960,
+    "height": 1013,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创计算图",
+    "role": "端点处理的实际差别",
+    "width": 960,
+    "height": 723,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创计算图",
+    "role": "不等距实际权重及数值误差",
+    "width": 960,
+    "height": 713,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创计算图",
+    "role": "中心离线滤波与在线等待的区别",
+    "width": 960,
+    "height": 583,
+    "minimum_font_px": 34
+  }
+]
