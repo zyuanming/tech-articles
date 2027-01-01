@@ -49800,6 +49800,116 @@
     "sha256": "5151de5b38a2c527a358c08e643845e05167cd226c897795474df13e7c5b6eaf"
   },
   {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/01.png",
+    "bytes": 58083,
+    "sha256": "146b9600d8a71460b1faa2c475ced40d062b2ccbdc39eb86d0a4d23ea2baacf4"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/02.png",
+    "bytes": 43382,
+    "sha256": "4d4867f0514e61dcee36096ca1b9c55ac92dd7b994758cf87920207e7e4f2876"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/03.png",
+    "bytes": 55675,
+    "sha256": "126552aee9db6165f7ff37295d7be8b4fe0321bb02b243f9b48f5e9ca5f263e5"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/04.png",
+    "bytes": 49880,
+    "sha256": "ce46b265769e84cdf2a9bababff9cae8cf0c01298cb4fe868d8150b178ec8267"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/05.png",
+    "bytes": 54601,
+    "sha256": "f22c54dde01ea90af8da217db6b4077e3ff64bac40fc257875fc04125c6c9e70"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/06.png",
+    "bytes": 52442,
+    "sha256": "e19791db13c2a5f3487f52eef4fd7d22e38d6606660c65f5489b2c5c7224ddb4"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/07.png",
+    "bytes": 50982,
+    "sha256": "2a34a22f848b9c161b45e15901a48f0368c4951d306cd5631170d228494c3f18"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/08.png",
+    "bytes": 32543,
+    "sha256": "28d406336c9f9a57bddb7c551f948e8b4339590bf5428c75824f7bc091f79c23"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/09.png",
+    "bytes": 38656,
+    "sha256": "4c4acb7f6a59c9ede626236f4b5588483b803b271ea405d291d8c59017d2c8d5"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/10.png",
+    "bytes": 27790,
+    "sha256": "a547920264cf99be4b0bf0b2ff19f650b0d833d3b62e9762c15328dbc6488099"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/11.png",
+    "bytes": 43860,
+    "sha256": "b3792d5edde4128db9b061804991db57f06b728570a2becf9b104dae12ab6070"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/12.png",
+    "bytes": 61971,
+    "sha256": "d5df43b8c4c8a58ed5fc922c353f643332fa361efba218e98dfa81e60ed9490b"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/13.png",
+    "bytes": 50757,
+    "sha256": "e8a032195c5e6c987a0ecc165f0dc00edf6e6291baa6f186d7173f215be24a8b"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/14.png",
+    "bytes": 88580,
+    "sha256": "529afb8aa14248472ce8806e3fffd65a982568a0a55a3dea7c0301e2ce0d8d94"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/15.png",
+    "bytes": 48402,
+    "sha256": "4b5dd25f285c9aff2b7fc27dc9aa8fcee00245cfcf0f4f686a317310c867e7eb"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/16.png",
+    "bytes": 57740,
+    "sha256": "8e331aa6e2ced48613a2b73d73047f8fd8b4da9c9bf3a973d30cbe78012a6f9a"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/17.png",
+    "bytes": 85077,
+    "sha256": "122d7bc0bed75ab06730ea3f01bb0bbe33b880208568e687753b6071e00679a4"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/18.png",
+    "bytes": 61445,
+    "sha256": "f0c01d3137426e0c42c114760d1ee17ed08311cc41d5781577f20ae70b79f05d"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/assets/19.png",
+    "bytes": 90886,
+    "sha256": "0ac854ddbf789b7e612a17db09d055952424b61c4ece541b4d0133f762328a9b"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/figure-metadata.json",
+    "bytes": 3886,
+    "sha256": "0e6ff0c26b3c03793fab83ec6167845d028d6fefa613077e52a202cd8defdc18"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/reproduce.py",
+    "bytes": 17016,
+    "sha256": "f7720d23b03f359bdf7238b175f82ac9d44f66f3fe9fd278aa45e7321495ba7f"
+  },
+  {
+    "path": "articles/2027-06-16-finite-element-heat-conduction/results.json",
+    "bytes": 5041,
+    "sha256": "040357336cd5acf71faa82231affe4c9263e1ff7d5b37a439591c7ee76e1d21c"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

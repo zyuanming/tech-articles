@@ -5068,5 +5068,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-16-finite-element-heat-conduction",
+    "title": "一根导热棒中间的温度不知道，为什么几个小矩阵就能算出来？",
+    "date": "2027-06-16",
+    "path": "articles/2027-06-16-finite-element-heat-conduction/read.md",
+    "public_sha256": "ca07dc87ff64c9e8d2021245e15ab4594dae68c15d96d6a763ec4dcf3163d5de",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

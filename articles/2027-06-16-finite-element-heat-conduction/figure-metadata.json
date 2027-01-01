@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "真实手例杆温度",
+    "width": 960,
+    "height": 1005,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "能量守恒微段",
+    "width": 960,
+    "height": 631,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "独立热阻手算参考",
+    "width": 960,
+    "height": 581,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "相邻线性单元及共享节点",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "线性形状函数",
+    "width": 960,
+    "height": 773,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "全局帽形函数与边界",
+    "width": 960,
+    "height": 773,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "从强式到弱式",
+    "width": 960,
+    "height": 437,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "局部导热矩阵",
+    "width": 960,
+    "height": 458,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "实际全局矩阵",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "消元手算",
+    "width": 960,
+    "height": 379,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "真实无源界面热流",
+    "width": 960,
+    "height": 458,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "实际受热杆内抛物线与离散结果",
+    "width": 960,
+    "height": 773,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "实际均匀热源节点载荷",
+    "width": 960,
+    "height": 653,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "实际L2与能量误差收敛",
+    "width": 960,
+    "height": 783,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "热源时精确与离散热流",
+    "width": 960,
+    "height": 773,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "界面不对齐的实际单元",
+    "width": 960,
+    "height": 611,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "未对齐界面的实际错误",
+    "width": 960,
+    "height": 947,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "非均匀材料和热源实际节点值",
+    "width": 960,
+    "height": 718,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创稳态导热有限元实算及教学图",
+    "role": "两种独立参考和能量平衡验证",
+    "width": 960,
+    "height": 725,
+    "minimum_font_px": 32
+  }
+]
