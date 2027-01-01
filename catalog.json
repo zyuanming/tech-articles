@@ -4608,5 +4608,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-01-phase-vocoder",
+    "title": "把信号的时间拉长，为什么不一定要让它的振荡频率一起变低？",
+    "date": "2027-05-01",
+    "path": "articles/2027-05-01-phase-vocoder/read.md",
+    "public_sha256": "49ac1dfb371b95d19e396ca33c2b916d28a115d5142f9ff7c5191a93d73a1963",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

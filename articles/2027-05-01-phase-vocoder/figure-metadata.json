@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同一数学正弦的时长改变和局部周期对照",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 1110,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "采样率相同而采样点数和总时长增加",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 525,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "数学时间缩放导致周期同比增加",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "相邻分析窗相互重叠并移动128点",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "相位模2π的复平面几何意义",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "主值包装的折线与歧义",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "单bin预期推进、真实推进与剩余相位",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "相位差频率歧义与可恢复范围",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "真实440Hz非bin中心的相位差频率估计",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "固定频率的相位随样本时间而非帧序号推进",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "直接移动分析帧的相位干涉实际反例",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 870,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "实际窗平方和并非总为常量，但目标范围均为正",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 1005,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "标准重叠相加复原原数组的逐样本舍入误差",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "实际中部片段频谱及峰位置的独立核对",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "实际双频信号保留两处峰值的对照",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 1170,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "局部RMS比较直接移动与相位累积的幅度稳定性",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "单样本脉冲的时间扩展反例",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "瞬态能量分散的实际累计能量",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "中心窗补边、固定帧数与明确输出长度",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "独立复指数直接DFT和任意长度往返实验结果",
+    "type": "原创数学数值与静态示意",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  }
+]

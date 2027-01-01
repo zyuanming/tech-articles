@@ -1,0 +1,82 @@
+{
+  "fs": 8000,
+  "N": 512,
+  "Ha": 128,
+  "Hs": 192,
+  "input_samples": 8192,
+  "output_samples": 12288,
+  "frames": 65,
+  "frequencies": [
+    {
+      "zero_cross_hz": 439.9997566970226,
+      "fft_peak_hz": 440.0000011491812
+    },
+    {
+      "zero_cross_hz": 293.33324100347505,
+      "fft_peak_hz": 293.33333242116805
+    },
+    {
+      "zero_cross_hz": 440.0031474238189,
+      "fft_peak_hz": 440.00000013823046
+    },
+    {
+      "zero_cross_hz": 460.0741839330528,
+      "fft_peak_hz": 459.9999854648922
+    }
+  ],
+  "dual_hz": [
+    [
+      440.000001160876,
+      1029.9999943421903
+    ],
+    [
+      293.33333242860374,
+      686.6666771073158
+    ],
+    [
+      440.0000001400822,
+      1029.999988715719
+    ]
+  ],
+  "bin28_nominal_hz": 437.5,
+  "bin28_estimate_interior_mean_hz": 440.0000002899696,
+  "bin28_estimate_interior_max_error_hz": 4.351885763753671e-06,
+  "identity_max_error": 6.661338147750939e-16,
+  "pv_identity_max_error": 3.0416641427777336e-13,
+  "den_Ha": [
+    1.25,
+    1.5000000000000007
+  ],
+  "den_Hs": [
+    0.9559067370684531,
+    1.0428932188134525
+  ],
+  "pulse": {
+    "input": {
+      "peak_sample": 4000,
+      "peak_abs": 1.0,
+      "energy": 1.0,
+      "q05_sample": 4000,
+      "q95_sample": 4000,
+      "q90_width_samples": 0
+    },
+    "pv": {
+      "peak_sample": 5952,
+      "peak_abs": 0.45613765329809736,
+      "energy": 0.8118679300519067,
+      "q05_sample": 5792,
+      "q95_sample": 6208,
+      "q90_width_samples": 416
+    },
+    "scaled_input_index": 6000
+  },
+  "oracle": {
+    "phase_cases": 240,
+    "phase_max_rad_per_sample_error": 8.881784197001252e-16,
+    "identity_cases": 42,
+    "identity_samples": 2076,
+    "identity_max_abs_error": 1.3322676295501878e-15,
+    "pv_identity_max_abs_error": 9.681144774731365e-14,
+    "invalid_rejected": 8
+  }
+}
