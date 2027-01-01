@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "实际无损灰度栅格输入及压缩负载",
+    "width": 960,
+    "height": 1048,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "实际初始字节字典示例，未发送它",
+    "width": 960,
+    "height": 624,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "完整ABABABA的贪心解析边界与码序列",
+    "width": 960,
+    "height": 435,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "首次两次失配的输出、建词和待续字节",
+    "width": 960,
+    "height": 657,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "命中已有词与首次未知更长词的区别",
+    "width": 960,
+    "height": 484,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "最后一个缓存词的EOF刷新行为",
+    "width": 960,
+    "height": 459,
+    "minimum_font_px": 39
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "真实固定12位大端位流与8位字节边界",
+    "width": 960,
+    "height": 795,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "解码端第一码例外与第二码补建AB",
+    "width": 960,
+    "height": 485,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "解码后建BA以及已恢复的四字节",
+    "width": 960,
+    "height": 563,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "未知码等于next时的KwKwK推导",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "两端每个码之后建词的时间偏移",
+    "width": 960,
+    "height": 560,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "实际单字节重复串的连续KwKwK案例",
+    "width": 960,
+    "height": 699,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "前缀编号及尾字节字典结构",
+    "width": 960,
+    "height": 702,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "同长度重复和随机输入的实际字节分布",
+    "width": 960,
+    "height": 1670,
+    "minimum_font_px": 36
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "带八字节头部的六类输入真实压缩比例",
+    "width": 960,
+    "height": 935,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "真实图像原件与其灰度像素的不同压缩口径",
+    "width": 960,
+    "height": 1098,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "同长度两类输入实际字典增长和满表冻结",
+    "width": 960,
+    "height": 715,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "满字典遇分布转移时独立重置块的实际对照",
+    "width": 960,
+    "height": 544,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "单码实际位流、长度头部与填充的意义",
+    "width": 960,
+    "height": 623,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创教学图或实际程序结果",
+    "role": "手工GIF89a位流经Pillow解码的格式对照",
+    "width": 960,
+    "height": 921,
+    "minimum_font_px": 35
+  }
+]

@@ -1,0 +1,10 @@
+# 出处、素材与实验范围
+
+- Terry A. Welch, [A Technique for High-Performance Data Compression](https://doi.org/10.1109/MC.1984.1659158), IEEE Computer 17(6), 8–19, 1984 年 6 月；[Duke 大学保存的原论文](https://courses.cs.duke.edu/spring03/cps296.5/papers/welch_1984_technique_for.pdf)。支持贪心解析、逐步自适应词表、可由解码端重建的词条等历史和机制。本文为独立构造的教学格式，不复用原论文图、数据或文字。
+- CompuServe, [Graphics Interchange Format, Version 89a（1990-07-31）](https://www.w3.org/Graphics/GIF/spec-gif89a.txt)，首页的 deferred clear code 说明及 Appendix F：LZW minimum code size，Clear、End of Information、首个动态词条编号、3–12 位变宽、低位先打包、数据子块。本文自行构造一个 42 字节、7×1、非交错 GIF89a 文件，以 Pillow 实际解码验证索引序列。并未实现通用标准 GIF 编码器，也没用规范附图。
+- [TIFF 6.0 Specification, Section 13: LZW Compression](https://www.itu.int/itudoc/itu-t/com16/tiff-fx/docs/tiff6.pdf)，支持 TIFF 的 LZW 使用情况，未将 TIFF/GIF 的格式规则归为算法唯一规则。
+- [RFC 4464, section on LZW](https://www.rfc-editor.org/rfc/rfc4464.html)，可供比对字符串表的编码、解码机制。本文采用自己的固定 12 位高位优先字节流、八字节原长度头部、满表冻结，不宣称符合 RFC 中的具体线协议。
+- 图 16 真实照片：United States Coast Guard, [USCGJones Point 2.jpg](https://commons.wikimedia.org/w/index.php?title=File:USCGJones_Point_2.jpg&oldid=1318388919)，1961-10-09 档案记录，修复前美国弗吉尼亚州 Alexandria 的 Jones Point 灯塔；美国联邦政府作品，[PD-USGov-USCG](https://commons.wikimedia.org/wiki/Template:PD-USGov-USCG)，公有领域。[JPEG 原件](https://upload.wikimedia.org/wikipedia/commons/2/29/USCGJones_Point_2.jpg) 801×617、SHA-1 c7392271a3d198a7fbf5f428ac310adb322b1a93，沿用库内[未经修改的原文件](../2027-03-09-sobel-scharr/originals/photos/jones-point.jpg)，脚本核验实际字节后转 8 位灰度作另一输入。图 16 为灰度转换后的原照与本文实际字节计数的组合，未生成伪实拍。其他 19 幅图为原创教学示意或实际程序结果，包括图 20 用内存中的真实微型 7×1 GIF 实际解码后得到的像素。
+- 实验范围：NumPy 2.3.5、Pillow，实际运行固定模型的代码流、位打包、压缩及解压；六种输入完整往返；9841 个短三元字节串穷举、500 个不同容量和字母表的随机输入，与独立最长词编码器比较；5 个非法输入拒绝。代码、完整结果及每幅图用途见 reproduce.py、results.json 和 figure-metadata.json。字典容量、位宽和头部均是教学口径，不能外推成标准 GIF 压缩率或硬件性能。分块重置的块边界从外部已知，没有假装将两个变长流裸拼接后能自动分块。AI 辅助研究、撰写与绘图；所有数值由程序实际运行。
+- 开稿时核对 450 篇 catalog：旧有 LZ77 滑窗（2026-11-02-lz77-sliding-window）、Huffman 前缀码（2027-01-31-huffman-prefix）、BWT 可逆聚簇（2026-10-24-bwt-reversible-clustering）；未见 LZW 字典状态同步、编号滞后及特殊未定义码的独立主题。读者从字节和十六进制基础出发，以 ABABABA 实际完成压缩、12 位打包、解压推导与边界检查，不宣称普适压缩率或完整生产文件格式。
+

@@ -1,0 +1,305 @@
+{
+  "versions": {
+    "numpy": "2.3.5",
+    "pillow": "13.0.0"
+  },
+  "toy": {
+    "input": "ABABABA",
+    "codes": [
+      65,
+      66,
+      256,
+      258
+    ],
+    "packed_hex": "041042100102",
+    "payload_bytes": 6,
+    "encoder": [
+      {
+        "pos": 0,
+        "w": "",
+        "byte": "A",
+        "test": "A",
+        "hit": true
+      },
+      {
+        "pos": 1,
+        "w": "A",
+        "byte": "B",
+        "test": "AB",
+        "hit": false,
+        "emit": 65,
+        "add": [
+          256,
+          "AB"
+        ],
+        "next": 257
+      },
+      {
+        "pos": 2,
+        "w": "B",
+        "byte": "A",
+        "test": "BA",
+        "hit": false,
+        "emit": 66,
+        "add": [
+          257,
+          "BA"
+        ],
+        "next": 258
+      },
+      {
+        "pos": 3,
+        "w": "A",
+        "byte": "B",
+        "test": "AB",
+        "hit": true
+      },
+      {
+        "pos": 4,
+        "w": "AB",
+        "byte": "A",
+        "test": "ABA",
+        "hit": false,
+        "emit": 256,
+        "add": [
+          258,
+          "ABA"
+        ],
+        "next": 259
+      },
+      {
+        "pos": 5,
+        "w": "A",
+        "byte": "B",
+        "test": "AB",
+        "hit": true
+      },
+      {
+        "pos": 6,
+        "w": "AB",
+        "byte": "A",
+        "test": "ABA",
+        "hit": true
+      },
+      {
+        "pos": 7,
+        "w": "ABA",
+        "flush": true,
+        "emit": 258,
+        "next": 259
+      }
+    ],
+    "decoder": [
+      {
+        "code": 65,
+        "entry": "A",
+        "special": false,
+        "add": null,
+        "next": 256
+      },
+      {
+        "code": 66,
+        "entry": "B",
+        "special": false,
+        "add": [
+          256,
+          "AB"
+        ],
+        "next": 257
+      },
+      {
+        "code": 256,
+        "entry": "AB",
+        "special": false,
+        "add": [
+          257,
+          "BA"
+        ],
+        "next": 258
+      },
+      {
+        "code": 258,
+        "entry": "ABA",
+        "special": true,
+        "add": [
+          258,
+          "ABA"
+        ],
+        "next": 259
+      }
+    ]
+  },
+  "datasets": {
+    "tile": {
+      "input_bytes": 16384,
+      "codes": 930,
+      "payload_bytes": 1395,
+      "total_bytes": 1403,
+      "payload_ratio_percent": 8.514404296875,
+      "total_ratio_percent": 8.563232421875,
+      "sha256": "750c672809c46d837274b4b8e94324ea37dee02b41f206cdc58655cd8e5124cc",
+      "final_dict": 1185,
+      "full_at": null
+    },
+    "repeat": {
+      "input_bytes": 65536,
+      "codes": 1072,
+      "payload_bytes": 1608,
+      "total_bytes": 1616,
+      "payload_ratio_percent": 2.45361328125,
+      "total_ratio_percent": 2.4658203125,
+      "sha256": "fad9320387cd1e6f9c5bfcd9d2f71c0d6d88371e7c0c773598f7bfcb37d5c30b",
+      "final_dict": 1327,
+      "full_at": null
+    },
+    "structured": {
+      "input_bytes": 66000,
+      "codes": 10674,
+      "payload_bytes": 16011,
+      "total_bytes": 16019,
+      "payload_ratio_percent": 24.259090909090908,
+      "total_ratio_percent": 24.27121212121212,
+      "sha256": "5c4c723b2cd8f651401d834b3e2ac860b2cb5c5325a8c3a4e9a5b19b242710db",
+      "final_dict": 4096,
+      "full_at": 23650
+    },
+    "random": {
+      "input_bytes": 65536,
+      "codes": 62056,
+      "payload_bytes": 93084,
+      "total_bytes": 93092,
+      "payload_ratio_percent": 142.034912109375,
+      "total_ratio_percent": 142.047119140625,
+      "sha256": "1477f72ee27b87872929254c80f7501b201dcc960fa50a7276710a43cf8114f0",
+      "final_dict": 4096,
+      "full_at": 3956
+    },
+    "photo_raw": {
+      "input_bytes": 494217,
+      "codes": 321998,
+      "payload_bytes": 482997,
+      "total_bytes": 483005,
+      "payload_ratio_percent": 97.72974219826513,
+      "total_ratio_percent": 97.73136092040541,
+      "sha256": "eddb5b3860c7b4dc72d51dae46155cf66126f4e642622fb6899e655511a385f5",
+      "final_dict": 4096,
+      "full_at": 16614
+    },
+    "photo_jpeg": {
+      "input_bytes": 59447,
+      "codes": 54408,
+      "payload_bytes": 81612,
+      "total_bytes": 81620,
+      "payload_ratio_percent": 137.2853129678537,
+      "total_ratio_percent": 137.298770333238,
+      "sha256": "b0ebffcd7493662d2e4e409069eac08bf6f471bf41a7d7d0562e64e56a304dd9",
+      "final_dict": 4096,
+      "full_at": 4301
+    }
+  },
+  "photo_shape": [
+    617,
+    801
+  ],
+  "repeated_A": {
+    "codes": [
+      65,
+      256,
+      257,
+      258,
+      259
+    ],
+    "decoder": [
+      {
+        "code": 65,
+        "entry": "A",
+        "special": false,
+        "add": null,
+        "next": 256
+      },
+      {
+        "code": 256,
+        "entry": "AA",
+        "special": true,
+        "add": [
+          256,
+          "AA"
+        ],
+        "next": 257
+      },
+      {
+        "code": 257,
+        "entry": "AAA",
+        "special": true,
+        "add": [
+          257,
+          "AAA"
+        ],
+        "next": 258
+      },
+      {
+        "code": 258,
+        "entry": "AAAA",
+        "special": true,
+        "add": [
+          258,
+          "AAAA"
+        ],
+        "next": 259
+      },
+      {
+        "code": 259,
+        "entry": "AAAAA",
+        "special": true,
+        "add": [
+          259,
+          "AAAAA"
+        ],
+        "next": 260
+      }
+    ]
+  },
+  "reset_experiment": {
+    "seed": 777,
+    "phase1_bytes": 8192,
+    "phase2_bytes": 16384,
+    "one_block_bytes": 35297,
+    "two_block_bytes": 11271,
+    "first_table_size": 4096
+  },
+  "gif": {
+    "min_code_size": 2,
+    "codes": [
+      4,
+      0,
+      1,
+      6,
+      8,
+      5
+    ],
+    "widths": [
+      3,
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "payload_hex": "448c05",
+    "gif_bytes": 42,
+    "pixels": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "tests": {
+    "exhaustive_ternary_length_0_8": 9841,
+    "random_cases": 500,
+    "malformed_rejected": 5
+  }
+}

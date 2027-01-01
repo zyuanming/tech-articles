@@ -4818,5 +4818,15 @@
     "images": 18,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-22-lzw-dictionary",
+    "title": "LZW压缩不保存字典，解压时怎么知道新编号代表什么？",
+    "date": "2027-05-22",
+    "path": "articles/2027-05-22-lzw-dictionary/read.md",
+    "public_sha256": "f0a9a1e19a0ece7f21627b22cef2c50a808feca4f1b98cf7388e65d17f476ecb",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
