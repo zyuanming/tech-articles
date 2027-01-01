@@ -45060,6 +45060,121 @@
     "sha256": "a1e3792055df3613cc77f30c6dd91dd568be3bb720fd9f240123d9006ce96127"
   },
   {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/01.png",
+    "bytes": 44981,
+    "sha256": "f7b7c5079fdce97d731778914a1365d1b24f054944e3d6a56ca3ed8f7f222914"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/02.png",
+    "bytes": 79613,
+    "sha256": "10d658ba6e05f2545b2ff0f90645952c2eeb7dac25127b1347db3ba63ef7ca86"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/03.png",
+    "bytes": 36701,
+    "sha256": "fac841767c3bf38ee4d6d42ec213a13461391dc458c8295637da4b40dd2aac2b"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/04.png",
+    "bytes": 31938,
+    "sha256": "3014d87fad33811ededcdb347925233cb54c4cfaf8bfaea7aead20d9a0695351"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/05.png",
+    "bytes": 82048,
+    "sha256": "4da1f26bd269027f41c0c08bd87422c9dea31261843e316987b501c5c7f7a853"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/06.png",
+    "bytes": 23737,
+    "sha256": "59c4d8efee3237e64d75e8f5db669c752732a7e91ca65f63f334083fa15d8d90"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/07.png",
+    "bytes": 79197,
+    "sha256": "b7d83b129e5aef6c9bcf1e3365b53e6a1b1adb615bd9bfdaff5eedd562dcc3a4"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/08.png",
+    "bytes": 41122,
+    "sha256": "d8d3986e1acfa8f9e3ffe08e80ec3a85589f578809668e224274e2e5145b65f9"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/09.png",
+    "bytes": 131402,
+    "sha256": "0655eb75a8113ae60aa5c3800e00184670d73354f6a0da73ff372bbd46d84e5f"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/10.png",
+    "bytes": 39022,
+    "sha256": "6601cd544226d3835664e455a951e715f4e778accb97f3ef44ae00a913d2616a"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/11.png",
+    "bytes": 31062,
+    "sha256": "414e43d961b03a0876547441132eee628d9c129b2a2e6e35953cf069b1c0e9d6"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/12.png",
+    "bytes": 62049,
+    "sha256": "91484256209bc08034a79f3a50a8201ad653c6551846edfc0281421abb003988"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/13.png",
+    "bytes": 78210,
+    "sha256": "0b28fbae63c5193a18ba1cefb35d60a1fd65019555493b2c1bf777f68991b29d"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/14.png",
+    "bytes": 67148,
+    "sha256": "369011ee5720a3f3c262cc2e744c074dcf064bca07de3c07d714f59b536d0271"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/15.png",
+    "bytes": 29478,
+    "sha256": "bf447801a3ba40605a3dfdd78ec2113a262487f7985d0932f8e128b1745f271c"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/16.png",
+    "bytes": 145657,
+    "sha256": "3423cfa7d4785c6b4942418f191d3981d92134ef3a12bde94035ff40e28e972c"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/17.png",
+    "bytes": 19323,
+    "sha256": "42347ece66988602ebec2a40bf9f408650ec790a5ff95c972618b7dcb4195ee4"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/18.png",
+    "bytes": 18202,
+    "sha256": "223b8f5641d75f4ce94aefaea5b74f76141a8f40eb66b71227a8c5adc54bd060"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/19.png",
+    "bytes": 51998,
+    "sha256": "930a239e135f1f2cec27702ef7b230f0db30443a0900823195b95dc6459f37f4"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/assets/20.png",
+    "bytes": 62377,
+    "sha256": "87b6f911b7ebaa2ef56396275a3c4645d41be7055bc74129b4726358ee64b0cc"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/figure-metadata.json",
+    "bytes": 4416,
+    "sha256": "72b05e274a6cd1b8c303ea619a27e87f00239db6f70567e240f6a51a8d8d2357"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/reproduce.py",
+    "bytes": 15025,
+    "sha256": "5747de1e7bde888450b48159f2ef05b849e69c0b95de4ab7095a10c5452146d5"
+  },
+  {
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/results.json",
+    "bytes": 25299,
+    "sha256": "0015b1f17a63c51bf5260c13710dc406cc47bd48f07caac47722b9467af89b95"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

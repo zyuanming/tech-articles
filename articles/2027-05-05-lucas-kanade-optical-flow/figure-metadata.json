@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同一人工纹理的独立采样帧及对应窗口",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 615,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "实际帧在相同像素中心的亮度曲线",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "用于估计共享二维平移的441像素窗口",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "同一亮度携带的运动位置约束",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "实际纹理的局部函数与一阶切线近似",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "孔径问题：纯竖纹只能确定横向分量",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "手算梯度方程的三条约束直线",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "三个梯度方程汇总的实际正规矩阵和右端项",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "手算最小二乘二次误差曲面等高线",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "实际21×21窗口内两个空间梯度分布",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "实际时间差分图与两空间梯度配对",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "平坦、单方向纹理、二维纹理的实际条件对照",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "主例一次法和迭代后的实际二维偏移位置",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 885,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "迭代位移误差随步骤的实际变化",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "实际人工纹理对齐前与重新采样后",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 540,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "不同已知位移下的实际误差曲线",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 1095,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "同一几何位移但改变亮度的反例",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "人工局部覆盖违反亮度对应假设",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "三种实验的实际迭代误差对照",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "独立SVD和人工已知位移验证",
+    "type": "原创人工纹理与实际数学计算图",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  }
+]

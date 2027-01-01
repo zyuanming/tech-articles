@@ -4648,5 +4648,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-05-lucas-kanade-optical-flow",
+    "title": "两帧里同一块纹理只移动了不到一个像素，怎样从灰度变化算出位移？",
+    "date": "2027-05-05",
+    "path": "articles/2027-05-05-lucas-kanade-optical-flow/read.md",
+    "public_sha256": "7671f770282b3ecb6a464d477c52977ae0894e0a868dfdbf5da1020cc1537d92",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
