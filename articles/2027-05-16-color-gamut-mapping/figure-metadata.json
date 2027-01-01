@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "两种映射导出同一原始渐变",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "同样编码三数的真实sRGB可显示差异",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "共同传递曲线",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "两套原色色度角点与共同白点",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 840,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "xy丢掉亮度尺度的具体示例",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "由红色原色xy得到XYZ方向",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "三列矩阵相加重建D65白",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "两空间原色亮度系数",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "真实超范围线性通道",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "纯红两种可显示映射颜色及Y",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "收缩路径三通道约束",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "手算红色允许的t",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "渐变输出通道数值",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "渐变亮度实测",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "不同原色方向的两种实际输出",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "真实原色及映射xy轨迹",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 975,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "线性P3切片的真实越界分布",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "全网格亮度误差分布",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "反例：另一指标更偏爱裁剪",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "转换和重贴标签的区别",
+    "type": "原创色度计算与sRGB展示示意",
+    "width": 960,
+    "height": 795,
+    "minimum_font_px": 33
+  }
+]

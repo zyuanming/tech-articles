@@ -4758,5 +4758,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-16-color-gamut-mapping",
+    "title": "同样三个RGB数为什么会显示成不同颜色？从Display P3转到sRGB时又该怎么办？",
+    "date": "2027-05-16",
+    "path": "articles/2027-05-16-color-gamut-mapping/read.md",
+    "public_sha256": "ca714ad30777c2f8a2732879d01c84322786792c9a3117aa4b5c2f5ca564059b",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

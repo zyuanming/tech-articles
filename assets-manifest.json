@@ -46325,6 +46325,121 @@
     "sha256": "f825c2ad448a04a004a4fe82ca46be6ca4ac4fa401f0a53fad8f1de4006ef8cb"
   },
   {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/01.png",
+    "bytes": 34876,
+    "sha256": "c2488821604a621da1dc8f4d509f96fa48673a33a26cc352093cb570f2a11c19"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/02.png",
+    "bytes": 30799,
+    "sha256": "9bc740a393efcc6b0e6b9a35d69bf11ad21cb405fc2bee754af6b4f15fc55a39"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/03.png",
+    "bytes": 62061,
+    "sha256": "c971eb996b37129e421b813b7bdbe2576965b63546d60b99f7c8d77a7ba88e34"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/04.png",
+    "bytes": 83218,
+    "sha256": "d7b7376b440d17ade204485cba8a731968ffffed46b071f8064d83d1a2e25ba6"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/05.png",
+    "bytes": 37116,
+    "sha256": "01b7fc7127348b721f0c195c1ea9e313d1f3992e750b54c8f197b52df3415799"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/06.png",
+    "bytes": 31476,
+    "sha256": "ee20b501b7c13b8c9b7180261e7e120f36ea9b5ab6953c7485c3d16a933b67d9"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/07.png",
+    "bytes": 32129,
+    "sha256": "def4eadb0e908ad2fd6a1e24dde886ef7e9f514f1c4329b5637befa0d1399f13"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/08.png",
+    "bytes": 36872,
+    "sha256": "418c2768fc4fad158df48ae268e4db3b74d18f377ee55b425290f00e2c7627ba"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/09.png",
+    "bytes": 42321,
+    "sha256": "404f1ed9e5f7ffc62bfb4adcf81a3cc049b42dfc6cc8f170b072e86712eb2a09"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/10.png",
+    "bytes": 27231,
+    "sha256": "a3cc729a279267b88c3d9632523837397096426ec53b5ec951e8f65fb8327eeb"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/11.png",
+    "bytes": 65212,
+    "sha256": "e3ed85d5674e229bb9d7977dac18e44918fb81d0aa527ebe29a40092db50d35d"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/12.png",
+    "bytes": 40253,
+    "sha256": "1a409e3ca4cf55f97d702ff212c63a72b76f5927792f735da5e98312f8f784cb"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/13.png",
+    "bytes": 63856,
+    "sha256": "108fedbf3875e4a55be51061526063ae30eaf55be83da84179353821520a74c2"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/14.png",
+    "bytes": 70434,
+    "sha256": "8f38f0c5fd375a7ce8aeb04f637f1e43cefd9088b2a2ae572772fe8fe0021413"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/15.png",
+    "bytes": 30875,
+    "sha256": "fb3a75dc61b65e3aa1f226e7d05920460921647034bccdee32a68248deb3a26b"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/16.png",
+    "bytes": 87988,
+    "sha256": "e65957bea26fce7fd3a6682191a87eb0100853746bfb09b120a9f70776f70f30"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/17.png",
+    "bytes": 39890,
+    "sha256": "fdb6aad7635a88022db926ba2b59202bbcbe34a9f10899aac0b81a3afcaeff2e"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/18.png",
+    "bytes": 46244,
+    "sha256": "7ee88017f5e819a4390498ff269b1d662c7f38fc31aba47800b19cb19d13d97e"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/19.png",
+    "bytes": 52285,
+    "sha256": "38c6bf3e2a66a4d7922ffbe87824de31a5492d4145e77c3396342fd5b36e5160"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/assets/20.png",
+    "bytes": 70860,
+    "sha256": "d61714bb9f3408a98c7ec0ef77dec910e9fd92dca9f9915a3bb6081d8e833ef5"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/figure-metadata.json",
+    "bytes": 4017,
+    "sha256": "79e44c7a51826dd01ef3f717a2c66daca0998b398225baa2900534012d5e6245"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/reproduce.py",
+    "bytes": 18256,
+    "sha256": "5031e5f132009f4de5958d41035d7f46b481e09c3723df52d085e0652ca1daa8"
+  },
+  {
+    "path": "articles/2027-05-16-color-gamut-mapping/results.json",
+    "bytes": 8179,
+    "sha256": "d17da4e784b35d559122190324b78a6762c3dd9b5932d77e5d92335af4541630"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
