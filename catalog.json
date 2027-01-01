@@ -4858,5 +4858,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-26-suffix-array-lcp",
+    "title": "在同一份大文本里反复找词，为什么要先给所有后缀排序？后缀数组与 LCP",
+    "date": "2027-05-26",
+    "path": "articles/2027-05-26-suffix-array-lcp/read.md",
+    "public_sha256": "448f91cc3cfc2aba3bc37d17ba12332f952c891ab75deb5f0a6adaa386ad0e04",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

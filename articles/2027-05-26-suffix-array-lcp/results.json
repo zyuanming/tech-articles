@@ -1,0 +1,510 @@
+{
+  "toy": {
+    "text": "banana",
+    "suffix_array": [
+      5,
+      3,
+      1,
+      0,
+      4,
+      2
+    ],
+    "initial_rank": [
+      1,
+      0,
+      2,
+      0,
+      2,
+      0
+    ],
+    "doubling": [
+      {
+        "k": 1,
+        "keys": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "sorted": [
+          5,
+          1,
+          3,
+          0,
+          2,
+          4
+        ],
+        "rank": [
+          2,
+          1,
+          3,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "k": 2,
+        "keys": [
+          [
+            2,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "sorted": [
+          5,
+          3,
+          1,
+          0,
+          4,
+          2
+        ],
+        "rank": [
+          3,
+          2,
+          5,
+          1,
+          4,
+          0
+        ]
+      }
+    ],
+    "query": {
+      "p": "ana",
+      "range": [
+        1,
+        3
+      ],
+      "offsets": [
+        3,
+        1
+      ],
+      "comparisons": 12,
+      "trace": [
+        [
+          {
+            "lo": 0,
+            "hi": 6,
+            "mid": 3,
+            "offset": 0,
+            "cmp": 1,
+            "after": [
+              0,
+              3
+            ],
+            "comparisons": 1
+          },
+          {
+            "lo": 0,
+            "hi": 3,
+            "mid": 1,
+            "offset": 3,
+            "cmp": 0,
+            "after": [
+              0,
+              1
+            ],
+            "comparisons": 3
+          },
+          {
+            "lo": 0,
+            "hi": 1,
+            "mid": 0,
+            "offset": 5,
+            "cmp": -1,
+            "after": [
+              1,
+              1
+            ],
+            "comparisons": 1
+          }
+        ],
+        [
+          {
+            "lo": 0,
+            "hi": 6,
+            "mid": 3,
+            "offset": 0,
+            "cmp": 1,
+            "after": [
+              0,
+              3
+            ],
+            "comparisons": 1
+          },
+          {
+            "lo": 0,
+            "hi": 3,
+            "mid": 1,
+            "offset": 3,
+            "cmp": 0,
+            "after": [
+              2,
+              3
+            ],
+            "comparisons": 3
+          },
+          {
+            "lo": 2,
+            "hi": 3,
+            "mid": 2,
+            "offset": 1,
+            "cmp": 0,
+            "after": [
+              3,
+              3
+            ],
+            "comparisons": 3
+          }
+        ]
+      ]
+    },
+    "lcp": [
+      0,
+      1,
+      3,
+      0,
+      0,
+      2
+    ],
+    "inverse": [
+      3,
+      2,
+      5,
+      1,
+      4,
+      0
+    ],
+    "kasai": [
+      {
+        "i": 0,
+        "rank": 3,
+        "predecessor": 1,
+        "start": 0,
+        "lcp": 0,
+        "next_h": 0,
+        "comparisons": 1
+      },
+      {
+        "i": 1,
+        "rank": 2,
+        "predecessor": 3,
+        "start": 0,
+        "lcp": 3,
+        "next_h": 2,
+        "comparisons": 3
+      },
+      {
+        "i": 2,
+        "rank": 5,
+        "predecessor": 4,
+        "start": 2,
+        "lcp": 2,
+        "next_h": 1,
+        "comparisons": 0
+      },
+      {
+        "i": 3,
+        "rank": 1,
+        "predecessor": 5,
+        "start": 1,
+        "lcp": 1,
+        "next_h": 0,
+        "comparisons": 0
+      },
+      {
+        "i": 4,
+        "rank": 4,
+        "predecessor": 0,
+        "start": 0,
+        "lcp": 0,
+        "next_h": 0,
+        "comparisons": 1
+      },
+      {
+        "i": 5,
+        "rank": 0,
+        "predecessor": null,
+        "start": 0,
+        "lcp": 0,
+        "next_h": 0,
+        "comparisons": 0
+      }
+    ],
+    "kasai_comparisons": 5
+  },
+  "query_edges": [
+    {
+      "pattern": "xyz",
+      "range": [
+        6,
+        6
+      ],
+      "positions": []
+    },
+    {
+      "pattern": "aa",
+      "range": [
+        1,
+        1
+      ],
+      "positions": []
+    },
+    {
+      "pattern": "a",
+      "range": [
+        0,
+        3
+      ],
+      "positions": [
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "pattern": "",
+      "range": null,
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "pattern": "banana",
+      "range": [
+        3,
+        4
+      ],
+      "positions": [
+        0
+      ]
+    }
+  ],
+  "large": {
+    "seed": 20270102,
+    "n": 32768,
+    "sha256": "ee377d07ce831be6425375ba1cec6de5d5d6187e8e63dc181786d4452f6fd711",
+    "patterns": [
+      "acabbadb",
+      "acabbadz",
+      "cacaabba",
+      "cacaabbz",
+      "cddabcbd",
+      "cddabcbz",
+      "cdacbbcb",
+      "cdacbbcz",
+      "aaaddcad",
+      "aaaddcaz",
+      "ddbdcbdb",
+      "ddbdcbdz",
+      "caadabaa",
+      "caadabaz",
+      "aabaacbc",
+      "aabaacbz",
+      "adabadac",
+      "adabadaz",
+      "dbddcadd",
+      "dbddcadz",
+      "dacaadba",
+      "dacaadbz",
+      "cbcadcbb",
+      "cbcadcbz",
+      "bddbaccc",
+      "bddbaccz",
+      "cbdbcbdb",
+      "cbdbcbdz",
+      "bcabcdcd",
+      "bcabcdcz",
+      "abdadbac",
+      "abdadbaz",
+      "aaabdbca",
+      "aaabdbcz",
+      "cbdaccaa",
+      "cbdaccaz",
+      "dacbddcd",
+      "dacbddcz",
+      "acabcbad",
+      "acabcbaz",
+      "badabcda",
+      "badabcdz",
+      "cbcaacbd",
+      "cbcaacbz",
+      "badddcaa",
+      "badddcaz",
+      "ddaaaada",
+      "ddaaaadz"
+    ],
+    "length": 8,
+    "queries": 48,
+    "hits": [
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      2,
+      0,
+      5,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "binary_byte_comparisons": 6605,
+    "scan_byte_comparisons": 2098378,
+    "doubling_rounds": 4,
+    "index_bytes_32bit": 131072,
+    "materialized_suffix_payload": 536887296
+  },
+  "utf8": {
+    "text": "香蕉香蕉",
+    "hex": "e9a699e89589e9a699e89589",
+    "whole_offsets": [
+      0,
+      6
+    ],
+    "inside_byte_offsets": [
+      2,
+      8
+    ],
+    "codepoint_offsets": [
+      0,
+      2
+    ]
+  },
+  "sentinel": {
+    "text_hex": "00ff00",
+    "suffix_array": [
+      2,
+      0,
+      1
+    ],
+    "initial_rank": [
+      0,
+      1,
+      0
+    ],
+    "rounds": [
+      {
+        "k": 1,
+        "keys": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "sorted": [
+          2,
+          0,
+          1
+        ],
+        "rank": [
+          1,
+          2,
+          0
+        ]
+      }
+    ]
+  },
+  "repeat_lcp": {
+    "n": 4096,
+    "naive_comparisons": 8386560,
+    "kasai_comparisons": 4095,
+    "max_lcp": 4095
+  },
+  "oracle": {
+    "binary_texts": 511,
+    "random_texts": 200,
+    "queries": 18241
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "实际重叠匹配的位置与字节边界",
+    "width": 960,
+    "height": 683,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "banana六个非空后缀和长度",
+    "width": 960,
+    "height": 678,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "实际后缀数组与原始文本位置映射",
+    "width": 960,
+    "height": 681,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "实际查询的前缀三态有序集合",
+    "width": 960,
+    "height": 679,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "实际二分下界逐步缩小区间",
+    "width": 960,
+    "height": 474,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "实际二分上界逐步缩小区间",
+    "width": 960,
+    "height": 474,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "无命中及空串约定真实例子",
+    "width": 960,
+    "height": 610,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "单字节初始排名和起点数组",
+    "width": 960,
+    "height": 498,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "倍增两段秩构建第1轮实算",
+    "width": 960,
+    "height": 744,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "倍增两段秩构建第2轮实算",
+    "width": 960,
+    "height": 744,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "实际相邻LCP数组及最大重复片段",
+    "width": 960,
+    "height": 679,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "允许重叠与禁止重叠的最长重复不同",
+    "width": 960,
+    "height": 679,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "实际逆排名映射与Kasai前驱定位",
+    "width": 960,
+    "height": 679,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "去掉首字节后长度3的共前缀变为至少2",
+    "width": 960,
+    "height": 992,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "实际逐原文起点复用h与新增比较计数",
+    "width": 960,
+    "height": 679,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "同批48模式的真实字节比较计数",
+    "width": 960,
+    "height": 612,
+    "minimum_font_px": 36
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "平方级后缀副本与线性紧凑数组空间算术",
+    "width": 960,
+    "height": 467,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "UTF-8字符与字节偏移以及内部匹配的实算",
+    "width": 960,
+    "height": 605,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "任意二进制字节不与人工边界秩冲突",
+    "width": 960,
+    "height": 537,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创数据结构示意与实算结果",
+    "role": "重复串的朴素相邻LCP与Kasai真实比较次数",
+    "width": 960,
+    "height": 550,
+    "minimum_font_px": 37
+  }
+]
