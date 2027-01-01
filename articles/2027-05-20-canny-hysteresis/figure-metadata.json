@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "真实照片与实际边缘位置",
+    "width": 960,
+    "height": 1674,
+    "minimum_font_px": 40
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "灰度横切面给边缘赋予数值意义",
+    "width": 960,
+    "height": 983,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "同一条采样线上降噪和模糊的代价",
+    "width": 960,
+    "height": 698,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "实际三乘三相关运算手算输入与权重",
+    "width": 960,
+    "height": 1130,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "沿斜边的法向梯度而非切线方向",
+    "width": 960,
+    "height": 1598,
+    "minimum_font_px": 40
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "同一横切面的梯度宽峰与保留峰",
+    "width": 960,
+    "height": 698,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "NMS方向性：不能简单比较八个邻居",
+    "width": 960,
+    "height": 659,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "斜线实际数值图，显示四方向量化效果",
+    "width": 960,
+    "height": 1598,
+    "minimum_font_px": 40
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "手算候选图和强弱像素分类",
+    "width": 960,
+    "height": 822,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "BFS每个候选首次到达的最短步数",
+    "width": 960,
+    "height": 822,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "同一格阵的4邻域与8邻域追踪差异",
+    "width": 960,
+    "height": 1280,
+    "minimum_font_px": 40
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "人工输入和指标计算区域",
+    "width": 960,
+    "height": 1638,
+    "minimum_font_px": 40
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "合成图实际候选分类，可见弱圆与主边",
+    "width": 960,
+    "height": 875,
+    "minimum_font_px": 40
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "固定输入单阈值的两个可比较失误",
+    "width": 960,
+    "height": 1638,
+    "minimum_font_px": 40
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "双阈值的实际合成图输出及末段覆盖",
+    "width": 960,
+    "height": 875,
+    "minimum_font_px": 40
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "连通性反例：gap",
+    "width": 960,
+    "height": 757,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "连通性反例：bridge",
+    "width": 960,
+    "height": 757,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "固定三像素亮带的梯度幅值随尺度变化",
+    "width": 960,
+    "height": 698,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创演算图或原照处理结果",
+    "role": "真照局部单高与双阈值差异，非分割真值",
+    "width": 960,
+    "height": 2332,
+    "minimum_font_px": 40
+  }
+]

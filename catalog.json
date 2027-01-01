@@ -4798,5 +4798,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-20-canny-hysteresis",
+    "title": "一张照片里有很多细弱轮廓，为什么 Canny 要用两道门槛？",
+    "date": "2027-05-20",
+    "path": "articles/2027-05-20-canny-hysteresis/read.md",
+    "public_sha256": "c126767a1756dfa9647440b68ccc2fad9691870e1d31050cca7bbde0cb96c09b",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

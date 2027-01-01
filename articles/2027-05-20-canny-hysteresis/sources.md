@@ -1,0 +1,9 @@
+# 出处、图片和实验范围
+
+- John Canny, [A Computational Approach to Edge Detection](https://doi.org/10.1109/TPAMI.1986.4767851), IEEE TPAMI 8(6), 679–698, 1986 年 11 月；[IEEE 文献记录](https://ieeexplore.ieee.org/abstract/document/4767851)，[CMU 保存的原论文](https://www.andrew.cmu.edu/course/42-731/handouts/canny1986.pdf)。检测、定位、单响应三项设计目标及滞后阈值方法的历史来源；本文为独立的四方向离散教学实现，不是逐字译文或原论文复现，未复用论文图。
+- [OpenCV 4.13.0 Canny 教程](https://docs.opencv.org/4.13.0/da/d22/tutorial_py_canny.html)及[接口说明](https://docs.opencv.org/4.13.0/dd/d1a/group__imgproc__feature.html)支持平滑、Sobel 梯度长度、沿梯度方向非极大值抑制、双阈值和 L1/L2 梯度口径说明；未使用官方示例图，也未声称本实现与 OpenCV 像素一致。
+- [SciPy gaussian_filter](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.gaussian_filter.html)、[correlate](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.correlate.html)、[label](https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.label.html)支持具体数值过程和独立分量检查。程序实跑 NumPy 2.3.5、SciPy 1.17.0。
+- 真实照片：United States Coast Guard, [USCGJones Point 2.jpg](https://commons.wikimedia.org/w/index.php?title=File:USCGJones_Point_2.jpg&oldid=1318388919)，档案日期 1961-10-09，修复前美国弗吉尼亚州 Alexandria 的 Jones Point 灯塔；美国联邦政府作品，[PD-USGov-USCG](https://commons.wikimedia.org/wiki/Template:PD-USGov-USCG)，公有领域。[原件 JPEG](https://upload.wikimedia.org/wikipedia/commons/2/29/USCGJones_Point_2.jpg)，801×617，SHA-1 c7392271a3d198a7fbf5f428ac310adb322b1a93，沿用库内[未经修改的原件](../2027-03-09-sobel-scharr/originals/photos/jones-point.jpg)，脚本实际核验字节。图 1 和图 19 为原照片的灰度显示、原创检测结果叠色和局部裁图，未修改原始文件。无人工标注真值，无分割或识别准确率结论。
+- 图 2–18 为原创教学模型或计算图，包含人工台阶、灰度扰动、数值网格、模拟输入及反例，不是真机采集数据。模拟主边和干扰圆只测试固定几何和固定输入条件；有意让它们无候选连接，不声称实景必然如此。人工结果与 200 次随机连通分量对照由 reproduce.py 实际生成，精确参数与结果见 results.json。每幅图的用途、身份、尺寸及最小字号见 figure-metadata.json。AI 辅助研究、撰写和绘图；程序实际运行。
+- 开稿时核对 448 篇 catalog：此前有 Sobel/Scharr 梯度差分、Harris 角点、Hough 直线检测、二值形态学等相邻主题；未见 Canny 非极大值抑制后的双阈值连通追踪这一独立核心问题。读者所需基础为灰度像素、加减乘除与网格邻接；贯穿例是人工强弱边和网格追踪，读完可实现搜索、单高/单低对照及连接反例。不能推出真实照片边缘的语义正确性或任何硬件实测性能。
+

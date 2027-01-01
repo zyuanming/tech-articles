@@ -46795,6 +46795,116 @@
     "sha256": "c603c7762e463fd2bb30c7aa74d4ec4e053955bf6367016abc4d41b8821ac159"
   },
   {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/01.png",
+    "bytes": 1051312,
+    "sha256": "c293ffff2e9681558735fc0c2effda12421a30507a6a9339468e131cb501e66c"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/02.png",
+    "bytes": 48760,
+    "sha256": "62dd276e06718aa7049fa544e6dd00c1d9bfc001ccb70a609d5d38c8d8d273d4"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/03.png",
+    "bytes": 41923,
+    "sha256": "887732f1217d421c0271d946c6daa4ed1aa79afa39aaed93cb6552a591f557f1"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/04.png",
+    "bytes": 56403,
+    "sha256": "522ff28ca75b024aa5ec1138ee5b6b6736b404af0efdabf0b401ce47e1432dc7"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/05.png",
+    "bytes": 45571,
+    "sha256": "1d96b0199cf5ddf32d7708e01a646fa38a36be05f3f193288ab5c486e23e63f7"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/06.png",
+    "bytes": 39494,
+    "sha256": "59d1bd08ec6827148199280822e0c1ba3ecb0879723287d5209ee27be8a720dc"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/07.png",
+    "bytes": 42550,
+    "sha256": "dd6c8f7ca2fab68a232a6c39defcaa4043eccecd012a5bd4b6c5b2845b20e577"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/08.png",
+    "bytes": 41412,
+    "sha256": "4025d90e54da0bd5f4e267a74dd48fa24c0053cc0f5c1ff10af10c887d6b583c"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/09.png",
+    "bytes": 51472,
+    "sha256": "7e1b788e1c00f046cce13308f301838beb82d1edd685d1de1e3023b194e850fb"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/10.png",
+    "bytes": 43233,
+    "sha256": "12b388730dcd5f12b289d20709bfeed6765e3b2a5ace5a96908708bca006a5b6"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/11.png",
+    "bytes": 37188,
+    "sha256": "5c2be890b86bf5f4a294b5995aa301a54f80cda9bd093d796da483d18f4f89bb"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/12.png",
+    "bytes": 172281,
+    "sha256": "02b00cfd3b6dcf48e86c2828bf08bb00f74a95d033bf2e9e2dfdf4a730066146"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/13.png",
+    "bytes": 26413,
+    "sha256": "c57fae14b2265ae32ac31a266ad0942ec67d4ed75bbfc30e706cb9df3eb8a362"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/14.png",
+    "bytes": 42133,
+    "sha256": "1ac66f27e140faac15788f3833c811cf0eaab8df61113e56bb02599bdbcad315"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/15.png",
+    "bytes": 28581,
+    "sha256": "22ccd611856ee356c37f3b6fc9e523f873c61d2a04799c63e9b2f714e9e5a9b0"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/16.png",
+    "bytes": 33892,
+    "sha256": "23926c2525b21211da3fa75fc2f0f701b41234456bd361441eee3970eb7483e7"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/17.png",
+    "bytes": 43081,
+    "sha256": "544186cfdba4f96b46141d9760b9e19897ddb46471799d702b22fbe683deffeb"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/18.png",
+    "bytes": 45959,
+    "sha256": "760e5c0823272af0a0f859cb707a290f8fd909e6e015818f03c2bf0f983a71cc"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/assets/19.png",
+    "bytes": 146253,
+    "sha256": "4e861b014d3ca48f50009303a8fc1eacde7958cebb2db6ec12181b301758fbc3"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/figure-metadata.json",
+    "bytes": 4019,
+    "sha256": "2f5a2f6b2dfcfcb542409cf336d41d366b60cd256f2947b0d880fbc0f9813a42"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/reproduce.py",
+    "bytes": 13452,
+    "sha256": "551205618b79316d89df560e731a4ef4e6a5e94115c658d7a7a1fa3ba35c9de7"
+  },
+  {
+    "path": "articles/2027-05-20-canny-hysteresis/results.json",
+    "bytes": 3691,
+    "sha256": "e49839e26f64c6cb867e78f5e8192da7524c1774362fbd2856af4cf1d06ba13c"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
