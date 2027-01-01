@@ -48470,6 +48470,116 @@
     "sha256": "2f1a392a8370f13ad80078924c4f178e4bbdebc470edfa043ef4972554dd0595"
   },
   {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/01.png",
+    "bytes": 71149,
+    "sha256": "ef7aab369308ec2fe32b1a57679d79fac563df9463cf2c931c5e8741c67a16f2"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/02.png",
+    "bytes": 42225,
+    "sha256": "debfb44eacff108b52eee597816b7b0fe3613f07518ba815d6646e4727dd8f33"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/03.png",
+    "bytes": 42623,
+    "sha256": "89997694c6e491fea5bf0fb0dfc308e2a1369ef6002a9f6d654c278f2080a480"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/04.png",
+    "bytes": 45356,
+    "sha256": "45e4e8b4e4f030374a23e4f70e0eb65ef56fd56a130521dd4f2aa483f2a66517"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/05.png",
+    "bytes": 56372,
+    "sha256": "b767ff414b53d026715ea048627959bcea36ddea755e6be6778686586896037f"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/06.png",
+    "bytes": 44534,
+    "sha256": "42e6b19540ea79dad0ef8bed02d2a1a015175ab656cc9b29975735dea0404dfe"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/07.png",
+    "bytes": 45717,
+    "sha256": "636e9a0a2a6281e67564b939d8342d6f2ed54ca29b9149d6e85592da8a7fa9c6"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/08.png",
+    "bytes": 58570,
+    "sha256": "15986f2679566a805504ac192b7968b87b465d11a31d7a4eca23c8aa2ef24fea"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/09.png",
+    "bytes": 45297,
+    "sha256": "cfabbc24b59c964a1d46b230e551445581b968f1f288e09c2ffce53a13b7601e"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/10.png",
+    "bytes": 59626,
+    "sha256": "530f0f6fc0c6d0601ea460bbe23b8a7be2469cc9c2c3e4cacb1f6b17cff5db6f"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/11.png",
+    "bytes": 41194,
+    "sha256": "9df070ee7280296cde5b1153aa304a3e9fcca9c62d9b4cc612eb28dbdf8f7aff"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/12.png",
+    "bytes": 52518,
+    "sha256": "fed91b1967cb29edf747afd42e08d90ca47ae9b8c702b024ed37b3371478b732"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/13.png",
+    "bytes": 68120,
+    "sha256": "72b488325357c5a176fe019e777a7c1c85e7350518bd746d74a95d28e4704900"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/14.png",
+    "bytes": 50182,
+    "sha256": "56eadd6fbde23cc67c64ffb2ef9dccd56b7f2d355eaaba122b51e3281c2c6ba2"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/15.png",
+    "bytes": 54449,
+    "sha256": "d776eb7f54fc69d3b3d999976a7e613d4460ecbd1852a35e28afb8b80aeff831"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/16.png",
+    "bytes": 74473,
+    "sha256": "494268b5a56344d4057676095bbb63486c4651d91bb0ea2723ecd61f167d937c"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/17.png",
+    "bytes": 75400,
+    "sha256": "2ff33ee942581a7e99ecd0db48dedcc1643bf628a3d2da43752f5a06be5c3247"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/18.png",
+    "bytes": 71040,
+    "sha256": "9b4b22f9e52ff3f0497739bb2a9c0cdbfe4a22290963598115dcd01716e5685f"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/assets/19.png",
+    "bytes": 72740,
+    "sha256": "be0bb9629b6854d9dfce9e9408d48b3804d9d9b8a72fd125f091cce1c1476b66"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/figure-metadata.json",
+    "bytes": 3932,
+    "sha256": "073b1c6a6449e5051766f9f8b54bf1cfbd0f8ea1eac02d8a535b11742864a454"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/reproduce.py",
+    "bytes": 17242,
+    "sha256": "fe4c95324f3fbd7c942690208859f87c6d520dda7e9ee7ea38389745b20ab9cf"
+  },
+  {
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/results.json",
+    "bytes": 66940,
+    "sha256": "2876b57f47e645d7f47741009c6a67feae31f3308cdb36a4e401ec1a04475d51"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

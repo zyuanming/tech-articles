@@ -4948,5 +4948,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-04-adam-adaptive-optimizer",
+    "title": "学习率设大一点就来回震荡，设小一点又走得太慢，Adam 怎样替不同参数调整步长？",
+    "date": "2027-06-04",
+    "path": "articles/2027-06-04-adam-adaptive-optimizer/read.md",
+    "public_sha256": "c18e31841e11ae393af8664c7efcd6ea23f2989e47160ea4118e053f7d2d64ee",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

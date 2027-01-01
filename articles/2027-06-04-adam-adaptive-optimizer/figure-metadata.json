@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际病态二次函数初始两优化器路径",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "病态损失两个坐标实际梯度",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "真实GD首步在陡缓轴不同",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际手算梯度一阶EMA",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际历史权重及不足1的初始化效应",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际手算平方梯度EMA",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "原始二阶矩与中心方差教学反例",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "两种真实指数权重和随迭代变化",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "手算实际偏差修正矩",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "手算实际参数更新与符号",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际反向/零梯度时仍有历史更新",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际epsilon尺度边界",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际逐坐标尺度变化的更新对照",
+    "width": 960,
+    "height": 626,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "同一二次函数GD/EMA动量实际路径",
+    "width": 960,
+    "height": 995,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "同一目标RMSProp/Adam同坐标实际时序变化",
+    "width": 960,
+    "height": 930,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "四优化器实际损失历史对数绘图",
+    "width": 960,
+    "height": 1093,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际四种优化器端点数值",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "实际噪声梯度和不同记忆长度",
+    "width": 960,
+    "height": 984,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数学及实际优化数值图",
+    "role": "调整学习率的实际反例及条件",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  }
+]
