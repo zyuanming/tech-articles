@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "真实规则模型中待查询的一环",
+    "width": 960,
+    "height": 709,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "贯穿四点两面几何",
+    "width": 960,
+    "height": 861,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "面顶点列表及共享边的发现问题",
+    "width": 960,
+    "height": 451,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "真实六条内部半边的方向编号",
+    "width": 960,
+    "height": 806,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "共享对角线的twin对应",
+    "width": 960,
+    "height": 861,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "面环next连接",
+    "width": 960,
+    "height": 861,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "实际六条半边字段表",
+    "width": 960,
+    "height": 640,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "显式边界环方向",
+    "width": 960,
+    "height": 861,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "实际边界记录可手查",
+    "width": 960,
+    "height": 518,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "同一起点的三条出边环",
+    "width": 960,
+    "height": 916,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "逐次twin-next实际追踪",
+    "width": 960,
+    "height": 512,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "保存六个局部别名，避免改写指针后丢失编号",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "真实翻边后的几何与编号",
+    "width": 960,
+    "height": 861,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "局部next环重接",
+    "width": 960,
+    "height": 451,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "翻边后完整字段表与前表比较",
+    "width": 960,
+    "height": 640,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "带孔网格真实边界环",
+    "width": 960,
+    "height": 764,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "非流形及绕序错误的区别",
+    "width": 960,
+    "height": 512,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "非流形顶点的一环断裂几何",
+    "width": 960,
+    "height": 719,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创拓扑几何图及实算记录",
+    "role": "同一真实规则网格的操作计数",
+    "width": 960,
+    "height": 695,
+    "minimum_font_px": 34
+  }
+]

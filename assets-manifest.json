@@ -47695,6 +47695,116 @@
     "sha256": "d03103c09dceb4cbc621f8b625d20933478f6554278f2c9823cc464eb4ded4a2"
   },
   {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/01.png",
+    "bytes": 40801,
+    "sha256": "273a49ec970871e0312da308b8a894ebc428c228cf3ce82bcc03b13b30196775"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/02.png",
+    "bytes": 32631,
+    "sha256": "a3086aac73362bc33420d38dba49dd73687714cae495561339d9b4367685b583"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/03.png",
+    "bytes": 41576,
+    "sha256": "262009b6cc35385905d5ff1dfbfb6d1257d8d7ec6547d0370364c26cd7f3827f"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/04.png",
+    "bytes": 28034,
+    "sha256": "e6d3355b8a8537167a62bf9c476ebf06fbbecb7f427ba940b79cb4c4a401b0d3"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/05.png",
+    "bytes": 34712,
+    "sha256": "690617e2c31ccb221673c9fac627f6951b821e3fd76e012ed2170a6061bf8f23"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/06.png",
+    "bytes": 30892,
+    "sha256": "4e34256f429456c8404b813abb1a21f4965466aedcc82ef99035cfbb80bf65c2"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/07.png",
+    "bytes": 50143,
+    "sha256": "c16a42701bd1cfce76cba4edd9fb14e378e70a576221080dbb06d5b491691e17"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/08.png",
+    "bytes": 37457,
+    "sha256": "e7e939ce62fb03fcb54eff41a6658f7f86efdc014c962f3b56efad07a1b79b5e"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/09.png",
+    "bytes": 42638,
+    "sha256": "e44d07fc979e49c2ac7c50e34a0aea73430558ba40cc7c87b163c70fa178ce08"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/10.png",
+    "bytes": 35252,
+    "sha256": "8630667cc01e393c3c03f06dacc4e5aa85a44458fd1fed0b90fde3ea951a7058"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/11.png",
+    "bytes": 52049,
+    "sha256": "1e21d64aaa040755f378a43768b840790f787dfe900a46336512aa2168b80c75"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/12.png",
+    "bytes": 54955,
+    "sha256": "6b76200e386d60e6bf14b4ca02bbfd731e19c6a85c7f0aaa45142e92405007cf"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/13.png",
+    "bytes": 44936,
+    "sha256": "19623bf783779e95580ad68d4e1e1a77e47e535696e1da4430d54f548e11aa34"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/14.png",
+    "bytes": 37414,
+    "sha256": "be9703dfa754c87ee103c30ffcae93ec84aa0c8b8444a6fcf38d0036c32b42d0"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/15.png",
+    "bytes": 53152,
+    "sha256": "865cf753cd65019fc2f2da686abdc9280a91a6f01c7480798de86032f7d17cb5"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/16.png",
+    "bytes": 43223,
+    "sha256": "85f03c4ad8b541ca21450d6c001b83793ddc0bd1832b546df48db7a38472463a"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/17.png",
+    "bytes": 67116,
+    "sha256": "f918f736c201212bbd562d8fd8478c7969e4cfa07e07f36b52c8ae6dedc872cb"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/18.png",
+    "bytes": 32066,
+    "sha256": "1593026b27e7f007fcb8b7abf48171758efdb33cceed359a0aff39eab9035472"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/assets/19.png",
+    "bytes": 72606,
+    "sha256": "1279ed0b3d8a6ca27fdf1b1d5c30b9a8dcbc4a2910bba1a623b364a0583f1297"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/figure-metadata.json",
+    "bytes": 3820,
+    "sha256": "ad55ffb7bdcf6edc46e44a1deaa40b24d9516c984781a8ef9a4da3a05659c639"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/reproduce.py",
+    "bytes": 16690,
+    "sha256": "45b9cca9eba0e781beb9b21da2c789a10acc9a3770927f52782f2654fbe38dac"
+  },
+  {
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/results.json",
+    "bytes": 4377,
+    "sha256": "b6d614d76565f4cb235dd1095b2c2a41fca948673f93a63d966e0358799e30d4"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

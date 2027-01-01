@@ -4878,5 +4878,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-28-halfedge-mesh-connectivity",
+    "title": "三角网格里只存了顶点编号，电脑怎样知道一片三角形的邻居是谁？半边结构",
+    "date": "2027-05-28",
+    "path": "articles/2027-05-28-halfedge-mesh-connectivity/read.md",
+    "public_sha256": "f53766d657852c77a2bbbee289df433f03ce8cda9e1f1029ea0bb9fb73ece01f",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
