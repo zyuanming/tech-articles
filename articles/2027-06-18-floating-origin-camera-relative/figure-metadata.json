@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "不同世界尺度真实两点差值",
+    "width": 960,
+    "height": 969,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "实际ULP与世界坐标",
+    "width": 960,
+    "height": 790,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "2^24附近舍入平局",
+    "width": 960,
+    "height": 978,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "二进制有效精度与间距关系",
+    "width": 960,
+    "height": 704,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "绝对float32连续运动的阶梯",
+    "width": 960,
+    "height": 788,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "逐帧float32积累停滞",
+    "width": 960,
+    "height": 788,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "错误先转换后相减",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "正确相机相对计算",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "原点相机物体三坐标关系",
+    "width": 960,
+    "height": 568,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "实际重定位初始手算关系",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "真实重定位相机局部轨迹",
+    "width": 960,
+    "height": 788,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "真实相机相对位置对比",
+    "width": 960,
+    "height": 788,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "真实各帧局部实体位置",
+    "width": 960,
+    "height": 783,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "真实跨帧错误位移及再表达",
+    "width": 960,
+    "height": 595,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "基准切换的坐标依赖",
+    "width": 960,
+    "height": 530,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "实际double极大尺度的精度限制",
+    "width": 960,
+    "height": 653,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "真实逐帧位置误差",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "真实随机尺度误差",
+    "width": 960,
+    "height": 783,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创空间坐标精度示意及真实数值结果",
+    "role": "实际独立精度和输入边界验证",
+    "width": 960,
+    "height": 595,
+    "minimum_font_px": 32
+  }
+]

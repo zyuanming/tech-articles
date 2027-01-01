@@ -1,0 +1,9 @@
+# 出处、实验约定及图像范围
+
+- IEEE [IEEE 754-2019 Standard for Floating-Point Arithmetic](https://standards.ieee.org/ieee/754/6210/)，支持binary32/binary64浮点格式、有效精度和最近偶数舍入等基础概念；NumPy [nextafter](https://numpy.org/doc/stable/reference/generated/numpy.nextafter.html) 与 [Scalars](https://numpy.org/doc/stable/reference/arrays.scalars.html) 支持实际相邻数测试和float32/float64数据类型说明。本文不复制标准图表或受保护正文。
+- Epic Games [Large World Coordinates Rendering in Unreal Engine 5](https://dev.epicgames.com/documentation/en-us/unreal-engine/large-world-coordinates-rendering-in-unreal-engine-5)（检索页标注UE5.9），支持该引擎高精度/复合表示、相机相对或translated world space以及版本间实现差异；[Godot Engine 4.4 Large world coordinates](https://docs.godotengine.org/en/4.4/tutorials/physics/large_world_coordinates.html) 支持大坐标位置精度、double构建、原点移动方案及3D渲染边界；Unity Technologies [High Precision Framework公开仓库](https://github.com/Unity-Technologies/com.unity.gis.high-precision-framework) 支持大型可视化中GameObject单精度世界位置限制和高精度表达。本文没有复制官方图或源码，不仿制商业游戏、不声明当前默认配置或实机性能。
+- 19幅原创数学示意与真实CPU数值计算，单位统一为m，人工坐标场景非实际游戏画面/实机运行；位移轨迹由Fraction定义，NumPy float32及Python float/NumPy float64计算。两点1cm间距、正向邻距、2²⁴边界的左右间距与ties-to-even、21采样位置/20次移动的独立绝对转换（Fraction→binary64→binary32，不宣称普适直接舍入）及逐步累计、先窄化与先double相减对照均由程序实际执行。10¹⁶ m附近double已无法区分该1cm；非通用场景尺度建议。
+- 人工1201帧：全局基点10⁸ m，相机每帧0.01 m、固定物体B+2.345/B+2.355 m，局部原点阈值4 m，第400/800/1200帧重新定位；以高精度数学路径转double后，每帧重新求所有局部位置，避免累积已舍入旧局部数值；不是真实物理、相机投影、网络或实际显示FPS。最大误差为实际浮点值转精确Fraction后减精确有理数参考坐标，重建相机误差通过精确合并已存原点和局部数据核对，不是实测额外double加法。重定位阈值4m为教学示例，不是生产引擎建议。
+- 随机种子20270102，7尺度×180有理数坐标对=1260次，验证输入舍入、减法舍入、输出窄化误差分解、实际float32最近半间距界（含零差41组），合法float16无RuntimeWarning回归，另三轴、无符号参数、中点舍入及9非法、扩展精度2越界（支持平台）。严格接口与数据范围见正文。完整实际reproduce.py、results.json、figure-metadata.json，AI辅助研究、原创写作、程序及静态图。
+- 核查477旧目录条目；区别旧浮点精度/次正规数、reversed-Z深度缓冲、矩阵投影等，本篇聚焦世界空间平移的绝对位置/局部差、相机相对与浮动原点、历史基准转换。无真实游戏开发、反编译、设备运行或外部交互。
+

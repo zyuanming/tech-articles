@@ -50020,6 +50020,116 @@
     "sha256": "e385c98e75997b8b00c514a2dc876909584d2818dc5b732ff5b15554ea0fcda7"
   },
   {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/01.png",
+    "bytes": 95655,
+    "sha256": "2d956cdb5dd023588560e7bc02470a3342e07a5cfc61605626f04766a29ca0f4"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/02.png",
+    "bytes": 63806,
+    "sha256": "4b96b92390ddf41d15331590ebe93923806ba79fed13856865573af2fad88dbe"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/03.png",
+    "bytes": 48671,
+    "sha256": "16e0a12ee020942da4ca1f60d169fdb4d70b47049077eb8a677a06eab0a43dcd"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/04.png",
+    "bytes": 61828,
+    "sha256": "f873bdfc67558900090363bdaacd9dd62ae618f0c0b556b1669f44f836b63ce4"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/05.png",
+    "bytes": 60211,
+    "sha256": "fcb3554a0bdddda2121fba5043664add382447dfae93701cb49e2ec798f52a82"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/06.png",
+    "bytes": 54862,
+    "sha256": "6a9512969e5ad1e03f34cdc44cf787dbf7dcbc98762111ef47cf58b5846241d0"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/07.png",
+    "bytes": 57446,
+    "sha256": "88ce8d47be68d7a8c8514da95612b8d76e991d970441aa45c927f87ddd225fba"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/08.png",
+    "bytes": 70491,
+    "sha256": "aba153955675f42a1c9accd8cf03be64ce3a787b047c139956627d181be601da"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/09.png",
+    "bytes": 46717,
+    "sha256": "3da34dce3b84f5ee14722034e94bd0cdade1bfb0ea22f767821c69ac6a73f900"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/10.png",
+    "bytes": 57661,
+    "sha256": "f0a39c285749926b2a49613880f4559b54c6a0d0462992977cf30b0f46534d67"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/11.png",
+    "bytes": 53928,
+    "sha256": "aa7d19e2c764ec9d452e7260717ec74a691cd0a2c04cb32a68f86a224bd7ce37"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/12.png",
+    "bytes": 61431,
+    "sha256": "0f46abc7c6623294fd1812bf1a29af2ff83f8f223b45d88b8f6ed501284fbf8f"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/13.png",
+    "bytes": 71718,
+    "sha256": "d12021c989be1c54ad504f1e07465007f59980ba1ef3c1cba8b9c53671386b34"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/14.png",
+    "bytes": 59863,
+    "sha256": "5ae9f84c23b0c9f7d564cabcca0b0180b7e38e2d6f3887375bd5df8b1b6ed17f"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/15.png",
+    "bytes": 72015,
+    "sha256": "7c09ba372f3f9932796a6522b410173b9183384fa286aaf0f26abe996ed86f31"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/16.png",
+    "bytes": 69116,
+    "sha256": "2dfae7e4261fb06e009e44a7684aa49d1fe8beef5fc99565beea4826f8de5723"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/17.png",
+    "bytes": 79906,
+    "sha256": "74b56d04ccae95c9eac55f2bb5f0d126cf0be79a00fc25fea4a49e48bb6329d8"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/18.png",
+    "bytes": 81729,
+    "sha256": "1c20ffb50ab926c497cdaaa869908910972bf913c3d49e181090738211ac773d"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/assets/19.png",
+    "bytes": 79098,
+    "sha256": "94e59fcb168a150f186dc5fe877589a71e15799d9d1743cc8f5e0f9dcef5a9a0"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/figure-metadata.json",
+    "bytes": 4072,
+    "sha256": "9929f5189b3b54902ab653c3a66ff57d2b167e2d0ab4c3df8e89c7b374e63e2a"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/reproduce.py",
+    "bytes": 18373,
+    "sha256": "05b637a7c22c0442eb359843c8f32a1a6905f4ff6e498165b4eaff00565caae9"
+  },
+  {
+    "path": "articles/2027-06-18-floating-origin-camera-relative/results.json",
+    "bytes": 195194,
+    "sha256": "83dd48131865ac0b63db8ab87aaa9a5bfd315becd94ffb03312d1d3375de0cac"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
