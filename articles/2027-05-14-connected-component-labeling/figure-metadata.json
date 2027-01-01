@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "原创形状实际标记出的连通区域",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 990,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "对角线图案在两种邻接规则下实际标签",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "贯穿桥形手算输入及坐标",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "逐行扫描需检查的已访问邻居集合",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "尚未扫描桥形底部时临时标签彼此分离",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "桥点(x4,y4)遇到来自上方和左方的两标签",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "临时标签并查集只记录等价关系",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "同一图中全部临时标签统一替换根的连续编号",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 1185,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "两次桥接产生1等价2等价3的传递关系",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 870,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "U形组件包围盒和面积质心实际位置",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "各组件真实质心及U形质心落在空白处",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "大图各组件面积统计的几何定位",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 1035,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "同一图按实际面积统计各个组件",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "大图右下斜接触局部实际标签因连通定义而合并",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "两种连通下临时标签最坏格子排列",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 1005,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "同一人工灰度源图，低亮度间隔影响阈值",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "改变阈值导致连接或分离的真实标签对照",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 1350,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "阈值扫描实际组件数变化",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "双趟扫描与等价表的整体数据流程",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "全部4×4二值掩膜实际连通组件数量分布",
+    "type": "原创二值图、标签与实际统计图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  }
+]

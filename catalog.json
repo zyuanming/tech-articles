@@ -4738,5 +4738,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-14-connected-component-labeling",
+    "title": "一张黑白图，电脑怎样知道里面有几团相连的白色像素？",
+    "date": "2027-05-14",
+    "path": "articles/2027-05-14-connected-component-labeling/read.md",
+    "public_sha256": "6b0a195a51b792696f8460ed217b0f3d993abff7eabb39ae9eebe953a5ef8ddb",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
