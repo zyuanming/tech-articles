@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同L1但不同移动距离的真实对照",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "空间像素到桶计数",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "总量归一化消除样本数",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "主例一维单调贪心运输计划",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "主例运输矩阵的非零项",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "切口守恒下界的具体方向",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "单位质量两配对的交叉运输成本",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "累计分布实际阶梯",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "累计差面积逐段贡献",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "实际前缀差表",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "主例不等宽区间的运输贡献",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "坐标单位与距离尺度",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "真实NASA月面原照512×512灰度裁剪",
+    "type": "NASA公有领域月面照片派生与原创注释/统计",
+    "width": 960,
+    "height": 870,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "同源月面真实灰度变换图",
+    "type": "NASA公有领域月面照片派生与原创注释/统计",
+    "width": 960,
+    "height": 2415,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "月照三个实际灰度分布",
+    "type": "NASA公有领域月面照片派生与原创注释/统计",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "照片偏置与W1的真实对照",
+    "type": "NASA公有领域月面照片派生与原创注释/统计",
+    "width": 960,
+    "height": 1080,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "月照偏置L1曲线",
+    "type": "NASA公有领域月面照片派生与原创注释/统计",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "照片像素位置打乱的实际反例",
+    "type": "NASA公有领域月面照片派生与原创注释/统计",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "实际空间误差和直方图距离",
+    "type": "NASA公有领域月面照片派生与原创注释/统计",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "二维联合分布边缘相同的实际反例",
+    "type": "原创概率/运输模型图",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  }
+]

@@ -4778,5 +4778,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-18-wasserstein-histogram-distance",
+    "title": "两张图片的灰度直方图都错开了，怎样区分只差一点和差得很远？",
+    "date": "2027-05-18",
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/read.md",
+    "public_sha256": "b57637fd55801aef10d714669c5825713ba06c9ab762cebacee8105758a7a8ef",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

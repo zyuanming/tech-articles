@@ -46565,6 +46565,121 @@
     "sha256": "b58026bc230dac350669f0db1129e64c15c9de5463d3669087652c556ad1bc01"
   },
   {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/01.png",
+    "bytes": 44201,
+    "sha256": "b8520a2cd2e132c7f086b5fda6761ac0d613c71549fc097860ffcc7e1db4d222"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/02.png",
+    "bytes": 35568,
+    "sha256": "2f38fe61065ec389c7e9f6746492ad61a241cd44f36a6d6134b618de98acb6e2"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/03.png",
+    "bytes": 42456,
+    "sha256": "dfcb3724cf3ec6175489772883786a0eaaf7a4d39bd9f9f2200548510e44eb6e"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/04.png",
+    "bytes": 58750,
+    "sha256": "f4e968b17612a6d00e41b46cc3416c6fa2872dd0fac0a483c3daee9ae2a5f16a"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/05.png",
+    "bytes": 38164,
+    "sha256": "ea16145dcc415bcea60b375bc3fe71d92d54a44780fc24310320abd4c3b12192"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/06.png",
+    "bytes": 47961,
+    "sha256": "929556b5b127185245f564cbd5daf20e8850316c4e050030b46e163c98e13c62"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/07.png",
+    "bytes": 35569,
+    "sha256": "cfdd72ae433f60e53601f117b32dfe7df489c5007e62b4d1f4e4727d5f0fcb35"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/08.png",
+    "bytes": 45738,
+    "sha256": "0f3587c76bc7f9b98cda594d91e02a8b21252ec74f9dd71720ad1c845cf724e9"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/09.png",
+    "bytes": 39422,
+    "sha256": "9cff8e37596dda0617aeb9f847de320364e38541fb9b98f910058ad2d87ac477"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/10.png",
+    "bytes": 35176,
+    "sha256": "c811b47f2008108793cc3bb35cc85d4ce5ce8cf2989cb27bb49c389be85a6e2a"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/11.png",
+    "bytes": 46764,
+    "sha256": "7081ce3af250c97ea8b736121ec6f4d4ccf91d74ba34f4157143103b26385131"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/12.png",
+    "bytes": 54743,
+    "sha256": "d1a3feec24bc7703b2f04801f4661debaa1bcc84d95dc8e01b089260db205695"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/13.png",
+    "bytes": 427048,
+    "sha256": "c864875e88afd463d1c357d9b17b38999a455b29ed159063ab8f017dc4bb451f"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/14.png",
+    "bytes": 1124345,
+    "sha256": "df50322a17d20790d747b16e99fd6b04e4b4a6ece359bd1267434b20a7dcf5f3"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/15.png",
+    "bytes": 80483,
+    "sha256": "e2f6b0c813a378bf27a9bd3c058dfbc6683141f44bbc3e8b8d7934ebc0377629"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/16.png",
+    "bytes": 118836,
+    "sha256": "724bd4afcce38691885b09fa438d84b43e55ec0d16335195e87f16679b61d75f"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/17.png",
+    "bytes": 52439,
+    "sha256": "64cae2b881d597a11cf3cd42fce1aeee060df9749b85b4b45f78dfb1681a7967"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/18.png",
+    "bytes": 407924,
+    "sha256": "5a595f9f15594f27d0943cf9fcd4b629980c94ca7311fb49edb15964a3e86596"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/19.png",
+    "bytes": 41622,
+    "sha256": "e6d675081882ea1481babc13ec2cd479bb4b06a5a948f05da0cc78df734d4085"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/assets/20.png",
+    "bytes": 41918,
+    "sha256": "87ea657f3c7ad085cd338e6ce29a56e5c3782b27ee6063e6601d526839261800"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/figure-metadata.json",
+    "bytes": 4066,
+    "sha256": "64888e58550b50be64c5b4727f1edd3825b0643c373282effa1aefd6cf5da3ba"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/reproduce.py",
+    "bytes": 17911,
+    "sha256": "c2f09024db56cbf023db51a8b9c68098ad546c019b8aca27a68151d7ea8113d4"
+  },
+  {
+    "path": "articles/2027-05-18-wasserstein-histogram-distance/results.json",
+    "bytes": 3723,
+    "sha256": "a3bc7fac6179b794ea9513d60ec66ebc650a638d9984a9ab2fcde9143310beee"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
