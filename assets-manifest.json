@@ -43380,6 +43380,106 @@
     "sha256": "b0cfb8cf29e5fca5be185060cb32372bae8e901a17ae28363c7a1ba6763ca0f6"
   },
   {
+    "path": "articles/2027-04-20-harris-corners/assets/01.png",
+    "bytes": 1127193,
+    "sha256": "b5a454f5508e4028c72e778b162fbfdcee5f50ded4c772d73b4b021af351044e"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/02.png",
+    "bytes": 21751,
+    "sha256": "84a476698858e840e9d08ecc9950aae0d8a486165d583c9291d4de3d1783e526"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/03.png",
+    "bytes": 23212,
+    "sha256": "7fd80846201b7635bd5d896b6a73a5ff996e53e4ca8c7ee3eb33d24c406b2c68"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/04.png",
+    "bytes": 22880,
+    "sha256": "1b89f553786845ba50072580ba7c87972b96d348de9071275ed7b774e72c0759"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/05.png",
+    "bytes": 59470,
+    "sha256": "ce77a1c37dfd7c00f3695aac333280d6069f85e8837781ab05af2c82eaaf3924"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/06.png",
+    "bytes": 59451,
+    "sha256": "334e00cd86b2f1383f2925fe11321dd5eb2186dda83492a4b3688d428d0515b1"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/07.png",
+    "bytes": 24988,
+    "sha256": "dfb301c19864a9e5214defa2b5e3b26f42078dc714668e9dd35386e4823c961a"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/08.png",
+    "bytes": 71796,
+    "sha256": "6455079a812186b5808cec77aa6ebb4e1bc939c0385b2c92ae8d9ef5afa5a0ca"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/09.png",
+    "bytes": 37746,
+    "sha256": "1c28025934730355474e09ac7463209f133c393ec3fb35c58fb5d507d2234876"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/10.png",
+    "bytes": 27353,
+    "sha256": "2990e6f280ebc18b509e4efd247229eb9e11a0431b9e4420d6ea0fd4f291fe9e"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/11.png",
+    "bytes": 22534,
+    "sha256": "6fa6898098a569388adc1ab36599bc0a642bf55bd8991afa62cd3c7a6c1fb870"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/12.png",
+    "bytes": 31723,
+    "sha256": "26353fca28c7428d18cb3d04033992c95aa28c79a2ffacd94e47849b2ca833d5"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/13.png",
+    "bytes": 790144,
+    "sha256": "aba1624fd5f3ee3fe164cd4dbe60330c5152918382cdfdcd69f7b5bb4168ee97"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/14.png",
+    "bytes": 1895148,
+    "sha256": "6ef4cf16de93e6ffcd7feaf4888b9bdf51d70ef7b414699e283bf47e8209632b"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/15.png",
+    "bytes": 1856248,
+    "sha256": "10f0bf83d345927ac225b3c577f494da2da2683193243f50117699efb2f3cbac"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/16.png",
+    "bytes": 113623,
+    "sha256": "77dfc7bd931d18ae3f6adcfa3affa1826ff36acb7cfd34e0c55ae26ff4091631"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/assets/17.png",
+    "bytes": 51756,
+    "sha256": "62de6bf524d54de5b92dfaa36585d66bb3ff6cea276153fec7a2a48ed416653f"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/figure-metadata.json",
+    "bytes": 3521,
+    "sha256": "572910b23de1335033c4ec64c4d4877525a8f23548ce7d4686740cf2e5be9fba"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/reproduce.py",
+    "bytes": 9840,
+    "sha256": "bb05a84bdfdb9ed8f68044256a1b2b0a485d44f0d22dfc18bad5059eac11c7f5"
+  },
+  {
+    "path": "articles/2027-04-20-harris-corners/results.json",
+    "bytes": 682,
+    "sha256": "455773ce9f04b258b31e542a804c0c4f40a6d5dd18ca00ce463071b23d0d2498"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "真实照片及角点筛选结果",
+    "width": 960,
+    "height": 1500,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "平坦处实际窗口的逐像素比较",
+    "width": 960,
+    "height": 495,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "竖直边实际窗口的逐像素比较",
+    "width": 960,
+    "height": 495,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "直角附近实际窗口的逐像素比较",
+    "width": 960,
+    "height": 495,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "三种梯度矩阵对不同位移方向的代价",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "局部一阶近似与误差",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "人工四梯度样本用于手算M",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "旋转矩阵的特征方向与等代价椭圆",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "Harris分数符号区域",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "人工矩形的梯度边缘",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "同一矩形的两个特征值空间分布",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "正负响应图及非极大值抑制",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "同一真实照片局部梯度与小特征值",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "真实照片相对门槛对比",
+    "width": 960,
+    "height": 2250,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "真实照片不同高斯窗口尺度对比",
+    "width": 960,
+    "height": 2250,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "纯噪声也可产生相对峰的反例",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 29
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值图或原照处理结果",
+    "role": "灰度乘数和Harris分数的四次方关系",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 29
+  }
+]

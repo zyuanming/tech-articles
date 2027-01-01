@@ -1,0 +1,48 @@
+{
+  "source_shape": [
+    617,
+    801
+  ],
+  "real_count": 1056,
+  "real_max": 0.0013675864846173411,
+  "ssd": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      7.0,
+      0.0
+    ],
+    [
+      4.0,
+      4.0
+    ]
+  ],
+  "hand_M": [
+    [
+      6,
+      0
+    ],
+    [
+      0,
+      6
+    ]
+  ],
+  "synthetic_count": 4,
+  "threshold_counts": {
+    "0.002": 1548,
+    "0.01": 1056,
+    "0.05": 620
+  },
+  "scale_counts": {
+    "0.8": 1230,
+    "1.5": 1056,
+    "3.0": 588
+  },
+  "noise_count": 91,
+  "rotation_det_error": 1.7763568394002505e-15,
+  "rotation_response_error": 1.7763568394002505e-15,
+  "independent_max_error": 1.0408340855860843e-17,
+  "independent_windows": 255
+}
