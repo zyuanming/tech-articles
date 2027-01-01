@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同一真实CPU投影双立方体场景的1/4/16采样",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 1575,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "同一斜边局部逐像素最近邻放大",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 1380,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "同一像素三种采样的覆盖判定",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 1440,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "同一像素真实面积与采样覆盖比例",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "四个编号采样点对应覆盖布尔位",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "线性颜色平均及sRGB显示编码",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "同一像素的覆盖与逐样本深度归属",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "像素频率共享颜色与逐采样点着色的区别",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "全覆盖像素内的高频纹理共享与逐点着色反例",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "全覆盖四边形内透明裁切的共享测试局限",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "相同样本数不同采样位置的覆盖区别",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "实际三角形内部与外部采样点判定",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 765,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "将三角裁剪到单个像素方格以求真覆盖面积",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "同三角形面积真值及不同采样数的逐像素覆盖图",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 1200,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "精确面积对照下边缘像素的实际误差",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "相同形状移动分数像素时的真实误差曲线",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "实际三维立方体顶点投影与遮挡前的线框",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "实渲染重叠像素的四个独立几何归属",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 615,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "实际教具模型按图元像素与覆盖样本的候选计数",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "独立面积和采样判定实验覆盖量",
+    "type": "原创数值渲染或教学图",
+    "width": 960,
+    "height": 555,
+    "minimum_font_px": 33
+  }
+]

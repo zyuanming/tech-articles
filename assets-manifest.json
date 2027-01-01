@@ -44025,6 +44025,121 @@
     "sha256": "1796fb37987a96a684c6d251d68715f9f4316154ac58b6ee0f2917eff29a3d62"
   },
   {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/01.png",
+    "bytes": 33158,
+    "sha256": "255a813d5f57f4f57b46080340fc5934c61f5604235a347c260cc574a2aa1d30"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/02.png",
+    "bytes": 14741,
+    "sha256": "37a358e7f6a4d02f4b2b60b5dcb0e49dbe5759fc6f308bc2bb1487dac040fffc"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/03.png",
+    "bytes": 51178,
+    "sha256": "639a23b670e3533f3c9f3a6606af24c92979a83c3d9e16cecabcf0ad4ce9f2a2"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/04.png",
+    "bytes": 42932,
+    "sha256": "49ae0a99c010edfdf3da4557ee8c4926b105e9df3c58209df862d6a1926c0a32"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/05.png",
+    "bytes": 34119,
+    "sha256": "72d69e089179c69afaf1479f9706faf58143fe3d84dba3d0745c73e6e9cce30d"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/06.png",
+    "bytes": 38743,
+    "sha256": "935e9f8ba3da232809cce7ae4d362ee123032ac4cb956a5c0019a3165b2fc532"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/07.png",
+    "bytes": 63579,
+    "sha256": "74b5a70c816239dd7af4106868987e7c0b8c0a585aa41cc8bfe1662644226f8d"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/08.png",
+    "bytes": 29334,
+    "sha256": "acf2bd51d92f8afe14ee12567c19bc09e6f55859867512cd424910ef5eebd7a5"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/09.png",
+    "bytes": 29093,
+    "sha256": "9bbcc1680855f32c42f4d8c8dca9a6976b554ccce865ba9736f8aa9cbfea44aa"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/10.png",
+    "bytes": 31695,
+    "sha256": "fe26ed79ceffd35c90171b7d6b5cecb23986759726abef763ba97bf28f19606b"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/11.png",
+    "bytes": 30935,
+    "sha256": "850a50cfa935abd857af023c26597009ecb048f30f754c56ab62eeb51047fba1"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/12.png",
+    "bytes": 63493,
+    "sha256": "a4290a3983262c9429b11a29ffe473a273147b58e9e731c749ad29d12f03b9da"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/13.png",
+    "bytes": 35236,
+    "sha256": "00f2245ea42d2750084dcfea8e5b51ed28ad5e8d02899da81941720f670c5f64"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/14.png",
+    "bytes": 38179,
+    "sha256": "2119b61a803768884f44e28ad413b3d36391da99c0b62786667706dacf4ffd69"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/15.png",
+    "bytes": 61858,
+    "sha256": "8acabeedf6cbbeb6c3005bcdcfd9cb9f0c507b8198ea61a2a9c784cdb95929df"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/16.png",
+    "bytes": 109438,
+    "sha256": "e2d68c58a79fbc97fc5146b4d80cd7489d85a0ee02eab09e526e414975a18d39"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/17.png",
+    "bytes": 96925,
+    "sha256": "05692e6399f480319ad72cccba2bae4e919844d927f53805f5b09813a2b556eb"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/18.png",
+    "bytes": 31824,
+    "sha256": "9b5c158b1027f0ee7a665397022cbe65262e6c0a5597e0cd3a12f5605159861d"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/19.png",
+    "bytes": 83897,
+    "sha256": "bf81bca9f5a7d8a85a33a6255f002fc58b7be61914d0a215bb10907d6946743a"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/assets/20.png",
+    "bytes": 54248,
+    "sha256": "225ba52c1b18345716448e6ae1c8c3a1c217231c8a7d9928857a8b46af6b86b2"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/figure-metadata.json",
+    "bytes": 4262,
+    "sha256": "75f5f9f6f90640fe72953713663117d8c87524fd301037607b81ab1383deb18c"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/reproduce.py",
+    "bytes": 18694,
+    "sha256": "ec60b04ee9d1126979e5c59b13e8d0ae404e5f5e7c81f6b6be6efd33798c8cfb"
+  },
+  {
+    "path": "articles/2027-04-26-multisample-antialiasing/results.json",
+    "bytes": 4462,
+    "sha256": "2b0f9b1f43af65579c08c67b49a2f351a580b45ae9409ab02901703305a00640"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

@@ -4558,5 +4558,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-04-26-multisample-antialiasing",
+    "title": "游戏里打开4x MSAA，为什么能让斜边变平滑，却不一定要算四遍颜色？",
+    "date": "2027-04-26",
+    "path": "articles/2027-04-26-multisample-antialiasing/read.md",
+    "public_sha256": "ce7321c6f64f61b9e3637d7b4ca680c6e8799276b09afc7e9c6df454f163faa3",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
