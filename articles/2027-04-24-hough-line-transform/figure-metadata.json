@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "真实桥梁航拍及计算所得多条无限候选线",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 870,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "断裂共线点与随机干扰点的输入",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "斜率在趋近竖直时变大及竖线无有限斜率",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "单位法向投影及真实垂足位置",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 840,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "同一法向下正负ρ表达原点两侧的线",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "三个共线点对应的参数正弦轨迹相交",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "三点四角离散累加器逐格票数",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 930,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "完整人工累加器中真实强峰位置",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "非极大值抑制前的实际局部票数",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 945,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "从主峰映射回图像的无限直线",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "实际主峰支持点及切分后的有限线段",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "平行线分别形成同角不同距离峰",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "交叉线共享一点但形成方向不同的峰",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "同一组斜线点在两种角度分辨率的实际映射",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 1125,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "ρ档宽改变同一批带抖动点的票数集中度",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "纯随机点偶然共线也产生峰",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "曲线局部近似直线导致多个方向支持",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "实照梯度到二值候选点的实际过程",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 1500,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "真实照片的全部参数票数与五个候选峰",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 1350,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "真实最强无限线与满足量化距离的支持像素",
+    "type": "原创数值图或公版照片分析",
+    "width": 960,
+    "height": 345,
+    "minimum_font_px": 33
+  }
+]

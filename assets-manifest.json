@@ -43795,6 +43795,121 @@
     "sha256": "db4bec22dfda48280a3f44ab456918f455e5d42380c72ac9cf27c12c09a87210"
   },
   {
+    "path": "articles/2027-04-24-hough-line-transform/assets/01.png",
+    "bytes": 725276,
+    "sha256": "0147b9a1ce03aa69d3549cc4bc416ed91da13f11e65382605ebd540d49f12117"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/02.png",
+    "bytes": 52851,
+    "sha256": "c8aeb94221c64b76552d561e32bf4a189be021d1d6330175545d6edf76b821dc"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/03.png",
+    "bytes": 36230,
+    "sha256": "0155693a1396d360d698b51d7c1941556def3624afb50e11323b67d76516b4a3"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/04.png",
+    "bytes": 45073,
+    "sha256": "745ea92c70dd83cd9a8df566ed24e59092e7a86015744d0a128cc4ad26dc6d7c"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/05.png",
+    "bytes": 28379,
+    "sha256": "6169ec10e140cb2dc0fd6e0af8780f7dad2f00ae9656f664d53a3d22733b6eea"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/06.png",
+    "bytes": 85682,
+    "sha256": "0866e61fd47aa11cc8b43acae08aaec98cd07bfebbc6c881fe5f2b10fb3903bd"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/07.png",
+    "bytes": 58017,
+    "sha256": "be3759c42a1e76d0feba2dd15272a27e0f0ae26a738b8bbf33f19894b4248b9b"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/08.png",
+    "bytes": 82493,
+    "sha256": "5769da7c345117e887a179e78801fa59da3d3f064e2dc18ecf568ee6299e25a4"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/09.png",
+    "bytes": 86624,
+    "sha256": "0b6b8b67b114e13300f09eaaa5f6b6f5b02ef43b7b2e2fb2092be74d95e8fe7d"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/10.png",
+    "bytes": 53611,
+    "sha256": "1ccb16c5e7673cd677ca23a858fbfaa643383ff3944db4701d8373f61f8361cb"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/11.png",
+    "bytes": 59459,
+    "sha256": "0d3a3398ccbcdde1efcadf5a24008d164cb682c76d4cf16d3cd8194dbe45bf07"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/12.png",
+    "bytes": 40479,
+    "sha256": "a17ad0c862176232c3db2a564f844f57634ac3a35ec6f75a8c7204a789830157"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/13.png",
+    "bytes": 47747,
+    "sha256": "857ecce1e0e9552390f9463179f1a11d0dd27485e01a0257df88159099f1decf"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/14.png",
+    "bytes": 90739,
+    "sha256": "810c793daeb4a162feac2d8cbe2f6ff68df60d9cc669e562c9072c713775e9be"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/15.png",
+    "bytes": 38909,
+    "sha256": "99319ad1fc3329f4e8cb1887b1c9f185e66e68a778a045a5c99b80a2fe732b16"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/16.png",
+    "bytes": 61181,
+    "sha256": "838f7fed249d9c27ee0bd8cd0bef8d532c5f1316d3298ababfe9e7c8c7429d0b"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/17.png",
+    "bytes": 53008,
+    "sha256": "4d4db67d4e38ba2c274e68d0e734f844208af51e4c3fef2cb31ca048ef42d388"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/18.png",
+    "bytes": 624982,
+    "sha256": "4a3a0add9e62c9904cfd12ea9c9b917307c26fecbd3f3f300d0cd371006ce66b"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/19.png",
+    "bytes": 251077,
+    "sha256": "c9ff8167e55f4dbfc27ea75cee457077e0dcc95e5b52500548d30681a01479bd"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/assets/20.png",
+    "bytes": 184904,
+    "sha256": "809dcb9d8e1ad574134f693fe4662699f7e7cde409eed96e64c0addb0867e746"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/figure-metadata.json",
+    "bytes": 4317,
+    "sha256": "4af988f697e9f4f9d11ed66bdc4da5b402f9c43946f0a36a11d4f9c26cad54ac"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/reproduce.py",
+    "bytes": 17503,
+    "sha256": "93d3ad0c90be30dbf1b6f3e122467bf6028cd3356042d626927830f07c0d9587"
+  },
+  {
+    "path": "articles/2027-04-24-hough-line-transform/results.json",
+    "bytes": 3697,
+    "sha256": "34f67887592051ac6c41bebc9ad06e46ba33d45666580779444ce573807a0fc9"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

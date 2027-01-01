@@ -4538,5 +4538,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-04-24-hough-line-transform",
+    "title": "一条断成几截的直线，电脑怎么知道它们原本在同一条线上？",
+    "date": "2027-04-24",
+    "path": "articles/2027-04-24-hough-line-transform/read.md",
+    "public_sha256": "a693128f58c0239e016712e75f14923e68ca9d067c5f6ffff5e00a43a026e902",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
