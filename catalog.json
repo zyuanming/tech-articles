@@ -4998,5 +4998,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-09-quadrature-encoder-direction",
+    "title": "旋钮只输出两路0和1，电脑怎么知道它转了几格、又是朝哪边转的？",
+    "date": "2027-06-09",
+    "path": "articles/2027-06-09-quadrature-encoder-direction/read.md",
+    "public_sha256": "c3464363f79deaa0f97f342c1de719d26767eff047c8db35781cef3867c25170",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "CC BY 4.0照片同比显示；Joao Paulo Chagas",
+    "role": "真实增量编码器转轴及外观（CC BY 4.0）",
+    "width": 960,
+    "height": 939,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创编码器教学及实算图",
+    "role": "光盘槽和双读头的机械角/电相位示意",
+    "width": 960,
+    "height": 857,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创编码器教学及实算图",
+    "role": "单通道波形方向歧义",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创编码器教学及实算图",
+    "role": "正向理想两通道相位与状态序列",
+    "width": 960,
+    "height": 629,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创编码器教学及实算图",
+    "role": "反向理想A/B波形与状态序列",
+    "width": 960,
+    "height": 629,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创编码器教学及实算图",
+    "role": "Gray环正向及逆向状态关系",
+    "width": 960,
+    "height": 824,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创编码器教学及实算图",
+    "role": "16种状态转移真实查表及非法跃迁",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创编码器教学及实算图",
+    "role": "实际混合序列的逐步X4计数",
+    "width": 960,
+    "height": 821,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创编码器教学及实算图",
+    "role": "同周期三个解码倍率的实际计数",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创编码器教学及实算图",
+    "role": "三个倍率的具体机械角分辨率及换算",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创编码器教学及实算图",
+    "role": "触点来回跳变的真实净计数抵消",
+    "width": 960,
+    "height": 464,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创编码器教学及实算图",
+    "role": "双位跃迁的正负二步不可判定反例",
+    "width": 960,
+    "height": 624,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创编码器教学及实算图",
+    "role": "采样混叠的合法反向与同态反例",
+    "width": 960,
+    "height": 624,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创编码器教学及实算图",
+    "role": "丢样后重同步观测并保留错误标记",
+    "width": 960,
+    "height": 464,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创编码器教学及实算图",
+    "role": "转速到边沿时间预算的真实计算",
+    "width": 960,
+    "height": 516,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创编码器教学及实算图",
+    "role": "实际六种采样率的计数与错误",
+    "width": 960,
+    "height": 693,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创编码器教学及实算图",
+    "role": "实际低速采样时相位索引与状态/计数",
+    "width": 960,
+    "height": 1060,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创编码器教学及实算图",
+    "role": "一圈多周期A/B与单Z参考标志的教学波形",
+    "width": 960,
+    "height": 774,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创编码器教学及实算图",
+    "role": "实际独立路径oracle与输入边界测试覆盖",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  }
+]

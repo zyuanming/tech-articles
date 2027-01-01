@@ -49025,6 +49025,121 @@
     "sha256": "8fd0da47497820bac03afe4e76894c2e286770d45b698b6bc4e43b70492fe865"
   },
   {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/01.png",
+    "bytes": 487835,
+    "sha256": "d0d3e50b15f942ca27df85a4a6e286fff82b89396d5e51aee1be7f59ecefdee6"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/02.png",
+    "bytes": 66515,
+    "sha256": "591223f3919c7ee7af6dfdad97c5af692aecfe14b1cc692c2568766bbb9a5522"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/03.png",
+    "bytes": 50989,
+    "sha256": "255b6facd6de4cbc6be54f787e6bdb377d4c62772d6fc8ad3141e0bf7f0de4f2"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/04.png",
+    "bytes": 44945,
+    "sha256": "29e6070398453514bfb069e73e44f7fb2957d619903cf376b760bd7e1b0a155d"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/05.png",
+    "bytes": 46330,
+    "sha256": "49fdf494276763cbb2ace46390aca46f9c76e1b971966e61b09a256bf2e93e82"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/06.png",
+    "bytes": 43534,
+    "sha256": "32dbc0628a9263afc73d6e6f712b332c98b7737755a4b03d1da8297b3cbef457"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/07.png",
+    "bytes": 52507,
+    "sha256": "9db590d1f137051d0d5e7f693b4dd960e19a5516a63ffc2622e5039a5ed60e36"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/08.png",
+    "bytes": 54332,
+    "sha256": "167bf403efdfecd3a4c746b4f87b81c8fd16be3d158aed925b0c30fc4dffe251"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/09.png",
+    "bytes": 51558,
+    "sha256": "06ca2c2e66b7614b29b8e483735b12b8347ee7d568d5415ae060dbacc4ac9e5a"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/10.png",
+    "bytes": 63297,
+    "sha256": "c2ad35cb0e6a0120a5ec539927025c39a1523f5157b9e6c350b9c53a3125f5e7"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/11.png",
+    "bytes": 58984,
+    "sha256": "8b217d8ab7a7dc46af94a1449c3a7858a8bb2ae1043e618fed0eaf14597e92e3"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/12.png",
+    "bytes": 56172,
+    "sha256": "7e10ff27d5db6de32d5d45e98cb494c9ae1ccd8f8cfc91ac2bcbe2c1afa42b91"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/13.png",
+    "bytes": 57506,
+    "sha256": "5ead4730f82cd78d26a2f32d307aba995012865b56a7ba95593242cf1f56781d"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/14.png",
+    "bytes": 58366,
+    "sha256": "29622ea14630ccd7e13195c4bb981fd2adb932c46ac912a3dcf203b70eb1307c"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/15.png",
+    "bytes": 69798,
+    "sha256": "8ef4d8e4a1b354e4a59dfcdac40c8768d58daa7fa8c60c185cd626d6ff870e08"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/16.png",
+    "bytes": 67810,
+    "sha256": "b2b7d61d32cfe48f49d47893e7df68fe84584f696eea91eb2453deeea5e89495"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/17.png",
+    "bytes": 86519,
+    "sha256": "1d1796600ce67d6c7e4898ca351f4c866b94c398e653404c57d740c3f81eace7"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/18.png",
+    "bytes": 64799,
+    "sha256": "6d357353395fae77a0f14058b194b1d014141d6ecc8a51ee465c9842f3a92ea9"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/assets/19.png",
+    "bytes": 82072,
+    "sha256": "446aab4c912b2da59dc3cdc8862ac62be538b870b3c15cacb4d5eaabb3e69500"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/figure-metadata.json",
+    "bytes": 3987,
+    "sha256": "bc5aa7bcc1c83b9208826d3d6d0a8c56a49c147d98855292aa9258777f81e32d"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/originals/photos/rotary-encoder.jpg",
+    "bytes": 910071,
+    "sha256": "a5837526e19963978d1f5ddf9ef31d323ade3357ecbf84b437cca790d4e1be4b"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/reproduce.py",
+    "bytes": 16821,
+    "sha256": "8db1d8f731824f1a31a317f6179b440caf847660d3c3e08f559544f5e0355201"
+  },
+  {
+    "path": "articles/2027-06-09-quadrature-encoder-direction/results.json",
+    "bytes": 49627,
+    "sha256": "391985b79e20b72a4cb1f3c014422a67c572832a46f9ab974e4db16ceff5180d"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
