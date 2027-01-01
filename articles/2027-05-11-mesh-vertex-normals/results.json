@@ -1,0 +1,150 @@
+{
+  "perspective_weights_example": {
+    "screen": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "W": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "corrected": [
+      0.5714285714285714,
+      0.2857142857142857,
+      0.14285714285714285
+    ]
+  },
+  "regular": {
+    "vertices": 62,
+    "triangles": 120,
+    "visible_pixels": 30836,
+    "metrics": {
+      "flat": {
+        "pixel_angle_mean_deg": 10.701514681741282,
+        "pixel_angle_rmse_deg": 11.508396288193072,
+        "max_deg": 20.7169097380849,
+        "linear_rgb_rmse": 0.05576578768479433
+      },
+      "uniform": {
+        "pixel_angle_mean_deg": 1.0035925721930958,
+        "pixel_angle_rmse_deg": 1.4327042384528887,
+        "max_deg": 3.6928354075725105,
+        "linear_rgb_rmse": 0.006619065584284954,
+        "vertex_mean_deg": 1.6894092564787069,
+        "vertex_rmse_deg": 2.339695954629387
+      },
+      "area": {
+        "pixel_angle_mean_deg": 2.3049368137362225,
+        "pixel_angle_rmse_deg": 2.7881277966148605,
+        "max_deg": 5.7200221028187626,
+        "linear_rgb_rmse": 0.014331043142649534,
+        "vertex_mean_deg": 3.1840710168939714,
+        "vertex_rmse_deg": 3.888473935341508
+      },
+      "angle": {
+        "pixel_angle_mean_deg": 0.9660138988864916,
+        "pixel_angle_rmse_deg": 1.1270253591586832,
+        "max_deg": 2.06368200719744,
+        "linear_rgb_rmse": 0.004709620675425216,
+        "vertex_mean_deg": 1.2494804030752518,
+        "vertex_rmse_deg": 1.4747800465904042
+      },
+      "radial": {
+        "pixel_angle_mean_deg": 2.3253406831650801e-07,
+        "pixel_angle_rmse_deg": 4.811892836643763e-07,
+        "max_deg": 1.7075472925031877e-06,
+        "linear_rgb_rmse": 3.208043797901828e-17
+      }
+    }
+  },
+  "irregular": {
+    "vertices": 86,
+    "triangles": 168,
+    "visible_pixels": 30313,
+    "metrics": {
+      "flat": {
+        "pixel_angle_mean_deg": 12.280840236986208,
+        "pixel_angle_rmse_deg": 13.453651430955608,
+        "max_deg": 29.04962001797693,
+        "linear_rgb_rmse": 0.06814078033976269
+      },
+      "uniform": {
+        "pixel_angle_mean_deg": 2.385601070357307,
+        "pixel_angle_rmse_deg": 2.6432290232535935,
+        "max_deg": 6.870936098352752,
+        "linear_rgb_rmse": 0.01182041636645092,
+        "vertex_mean_deg": 3.543381813138916,
+        "vertex_rmse_deg": 3.8685366445348186
+      },
+      "area": {
+        "pixel_angle_mean_deg": 6.0726028944343975,
+        "pixel_angle_rmse_deg": 6.615965837948732,
+        "max_deg": 15.511461817951174,
+        "linear_rgb_rmse": 0.031893500133406485,
+        "vertex_mean_deg": 8.162909570150843,
+        "vertex_rmse_deg": 8.95909629968046
+      },
+      "angle": {
+        "pixel_angle_mean_deg": 3.2428093270129525,
+        "pixel_angle_rmse_deg": 3.4705294794609878,
+        "max_deg": 6.610663981477447,
+        "linear_rgb_rmse": 0.014596681194658238,
+        "vertex_mean_deg": 4.126399056657487,
+        "vertex_rmse_deg": 4.46808670756943
+      },
+      "radial": {
+        "pixel_angle_mean_deg": 2.509648535292503e-07,
+        "pixel_angle_rmse_deg": 5.040615709010941e-07,
+        "max_deg": 1.7075472925031877e-06,
+        "linear_rgb_rmse": 2.832633636751312e-17
+      }
+    }
+  },
+  "analytic_sphere_pixels": 32480,
+  "hand_normals": {
+    "uniform": [
+      -0.7071067811865475,
+      0.0,
+      0.7071067811865475
+    ],
+    "area": [
+      -0.8320502943378437,
+      0.0,
+      0.5547001962252291
+    ],
+    "angle": [
+      -0.4472135954999579,
+      0.0,
+      0.8944271909999159
+    ]
+  },
+  "split_normals": {
+    "uniform": [
+      -0.4472135954999579,
+      0.0,
+      0.8944271909999159
+    ],
+    "area": [
+      -0.8320502943378437,
+      0.0,
+      0.5547001962252291
+    ],
+    "angle": [
+      -0.4472135954999579,
+      0.0,
+      0.8944271909999159
+    ]
+  },
+  "oracle": {
+    "vertex_components_max_error": 3.3306690738754696e-16,
+    "raster_samples": 81,
+    "raster_hits": 35,
+    "barycentric_max_error": 3.3306690738754696e-16,
+    "depth_max_error": 1.6653345369377348e-16,
+    "normal_transform_cases": 100,
+    "normal_transform_max_dot": 2.7310962498383553e-16,
+    "degenerate_reversed_checks": 2
+  }
+}

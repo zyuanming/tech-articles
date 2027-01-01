@@ -4708,5 +4708,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-11-mesh-vertex-normals",
+    "title": "同样只有120个三角形，为什么一个球看得出棱面，另一个却像光滑曲面？",
+    "date": "2027-05-11",
+    "path": "articles/2027-05-11-mesh-vertex-normals/read.md",
+    "public_sha256": "60332a43da48d87c4dc78d54a61f2dca5a07fe396bb41cc672796e805ac86b60",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

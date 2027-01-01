@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同网格实际平面与光滑着色",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "真正几何轮廓与仅改变光照的对照",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "手算面法线的三维几何方向",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "绕序翻转法线方向",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 615,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "同一立方体保持硬边与跨棱平均反例",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "共享硬边的相邻三角形与同位置两套属性索引示意",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "共享点两面不同面积与夹角的手算几何",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "具体手算三种顶点法线对照",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "共面三角形拆分不改变形状但改变面数",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 615,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "实际不同权重对同一共面拆分的敏感性",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "重心权重手算空间位置",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "单位向量插值及归一化",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "不均匀三角球网格上四种实际着色",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 975,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "两个实际球网格的可见三角分布",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "实际两种网格的顶点及可见像素角误差",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 1020,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "相同几何遮罩下真实颜色误差对照",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "实际逐像素角误差空间分布",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 1065,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "非均匀缩放的二维切线和错误/正确法线",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "Lambert光照与sRGB显示编码的区别",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "透视插值手算权重的实际数值对照",
+    "type": "原创CPU三维几何渲染与数值图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  }
+]

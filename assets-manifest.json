@@ -45750,6 +45750,121 @@
     "sha256": "2573bea0a31464b4fae51a80462b83c0ca611df88e112f47c5bee417241f618a"
   },
   {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/01.png",
+    "bytes": 48928,
+    "sha256": "21b6b43579512ccfc7bc8a695e6ec22e9a55262dfc04fc47e2cbf8732584f330"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/02.png",
+    "bytes": 91336,
+    "sha256": "cf6a257c1c9cb3969852bd4639a41b29d906ab93efd1563768610e7a73e283be"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/03.png",
+    "bytes": 73152,
+    "sha256": "dcf994232a7aff3feff05121d040364ec78e4166935378d7c25b59bbcf824c12"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/04.png",
+    "bytes": 38448,
+    "sha256": "957938a6a8373f90a341e110cebe133c6a0011ec0cc6d785656b1548d46b4343"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/05.png",
+    "bytes": 49156,
+    "sha256": "0b17f0371cde721480e8f42610a3d2fc703544ba7a7c847479ea26550407d18c"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/06.png",
+    "bytes": 81402,
+    "sha256": "04dcb101eb7830eaf115cd11ce2eac1b4baa86c8db3a8056e121c4c55696c11a"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/07.png",
+    "bytes": 84581,
+    "sha256": "976fd11b3a3d30e5861bde9ecfca7d0f4d0eb11dc78ecb24456226dcdaf63522"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/08.png",
+    "bytes": 52284,
+    "sha256": "2a39be86e4f508b5032a7b0118bd5f71bd3c998eb5d2f3f29862eed6375d2ccf"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/09.png",
+    "bytes": 20787,
+    "sha256": "61ca4b5bda3d15f5b3c265bf9230262a2f348a165e885a6f971ba8f7fc51f3fa"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/10.png",
+    "bytes": 44845,
+    "sha256": "b69017afeef4c6639f234c2a62b0dbefe74f9c8c88f67ea98c405062d6a60b25"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/11.png",
+    "bytes": 43511,
+    "sha256": "2c638789902cbfd219df9537476ec1e649ce4db14866777562ee93412f7dc1f6"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/12.png",
+    "bytes": 44448,
+    "sha256": "87ee261a6d543b12c63ba3a69598106ec46129222a945e20a5d968ab3b0cc937"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/13.png",
+    "bytes": 105488,
+    "sha256": "4cad5df2a0d6636b5e18297724ce052599401c430f681ffa1f6ca71de12982fb"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/14.png",
+    "bytes": 27566,
+    "sha256": "fce7b1ff6244d04463d22744242d5aa6b45c0877009a709e31da2b88e19f175f"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/15.png",
+    "bytes": 58772,
+    "sha256": "1ba4ae4ecd39960b7d1de015890d08a954fbd3cd9303ce8262329ec0f5ad0402"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/16.png",
+    "bytes": 53393,
+    "sha256": "99f95783f5d09c086a345a43f5d30ba868ac6aa5173816191e7f85e20a60b352"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/17.png",
+    "bytes": 305126,
+    "sha256": "2f4c0c1ed17750d65f92194e93e7025236505a5dbbc37df7dce6ef52aa602028"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/18.png",
+    "bytes": 57275,
+    "sha256": "655803860ae42170110d5e5dc22ff9448d25a0c161955047f1ea79571b5e8269"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/19.png",
+    "bytes": 75334,
+    "sha256": "d27ea5a029231d1456b71ec5708cd10d3126c9bcf0e7ccd54ccc39979f5a0e07"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/assets/20.png",
+    "bytes": 55058,
+    "sha256": "c84a261019d865213715a0a562d5209dc772b342a27b0d6f7837cc350edb78e5"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/figure-metadata.json",
+    "bytes": 4306,
+    "sha256": "3c5baba775f88c89ac9bab4d10ae8eac62fb8bdd790a989fa0a49656dfb08ca3"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/reproduce.py",
+    "bytes": 19513,
+    "sha256": "f9efb4ac7ed48a3991d9d7e6a530e6d398d9331e0b3eb921c0dfa67bf61b73ed"
+  },
+  {
+    "path": "articles/2027-05-11-mesh-vertex-normals/results.json",
+    "bytes": 4212,
+    "sha256": "4b96935426bcf4cffacb406ba5feac3dfb0a044fa980019019b4ca2a2cd883d6"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
