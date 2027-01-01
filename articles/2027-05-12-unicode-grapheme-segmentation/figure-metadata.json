@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "组合重音字素和两种退格实际逻辑",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 945,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "一个复杂组合的四种长度单位实际计数",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "两种规范等价表示及真实不同码点数",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 915,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "边界位置示例及GB999/GB9优先结果",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "CRLF特例和控制符规则顺序",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "Hangul L/V/T组合与预组音节",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "SpacingMark和Prepend的扩展字素规则",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "GB9c需要更长范围的Indic上下文",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "emoji修饰符、ZWJ和EP的实际连接",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "ZWJ并不能无条件连接任意两字符",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 975,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "旗帜区域指示符配对依据",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "RI奇偶配对决定边界",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "前方编辑改变后续区域指示符分组",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "RI连续性和独立附标的边界反例",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "首条决定边界的规则优先级",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "混合文本同一边界在四种坐标系下的不同偏移",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "实际混合文本删除同簇时必须分别使用三个编码区间",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "两个字素簇可能经字体塑形形成一个连字",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "多种文本跨计数单位的实际长度对照",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 795,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "官方数据内部候选位置的实际第一命中规则分布",
+    "type": "原创Unicode码点、属性、边界与实际验证图",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  }
+]

@@ -1,0 +1,897 @@
+{
+  "version": "17.0.0",
+  "uax_revision": 47,
+  "data_sha256": {
+    "DerivedCoreProperties.txt": "24c7fed1195c482faaefd5c1e7eb821c5ee1fb6de07ecdbaa64b56a99da22c08",
+    "GraphemeBreakProperty.txt": "d6b51d1d2ae5c33b451b7ed994b48f1f4dc62b2272a5831e7fd418514a6bae89",
+    "GraphemeBreakTest.txt": "e2d134d2c52919bace503ebb6a551c1855fe1a1faec18478c78fff254a1793ec",
+    "emoji-data.txt": "2cb2bb9455cda83e8481541ecf5b6dfda66a3bb89efa3fa7c5297eccf607b72b"
+  },
+  "official": {
+    "rows": 766,
+    "codepoints": 1990,
+    "all_gaps_including_ends": 2756,
+    "internal_gaps": 1224,
+    "rule_hits": {
+      "GB1": 766,
+      "GB4": 115,
+      "GB2": 766,
+      "GB5": 106,
+      "GB3": 2,
+      "GB9": 503,
+      "GB999": 404,
+      "GB9a": 37,
+      "GB12": 2,
+      "GB9b": 12,
+      "GB6": 5,
+      "GB7": 5,
+      "GB8": 3,
+      "GB13": 5,
+      "GB11": 3,
+      "GB9c": 22
+    }
+  },
+  "examples": {
+    "ascii": {
+      "codepoints": [
+        "U+0041",
+        "U+0020",
+        "U+0042"
+      ],
+      "gcb": [
+        "Other",
+        "Other",
+        "Other"
+      ],
+      "incb": [
+        "None",
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rules": [
+        "GB1",
+        "GB999",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "accent": {
+      "codepoints": [
+        "U+0065",
+        "U+0301"
+      ],
+      "gcb": [
+        "Other",
+        "Extend"
+      ],
+      "incb": [
+        "None",
+        "Extend"
+      ],
+      "ep": [
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2
+      ],
+      "rules": [
+        "GB1",
+        "GB9",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        2,
+        3,
+        2
+      ]
+    },
+    "precomposed": {
+      "codepoints": [
+        "U+00E9"
+      ],
+      "gcb": [
+        "Other"
+      ],
+      "incb": [
+        "None"
+      ],
+      "ep": [
+        false
+      ],
+      "boundaries": [
+        0,
+        1
+      ],
+      "rules": [
+        "GB1",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    "accent_context": {
+      "codepoints": [
+        "U+0041",
+        "U+0065",
+        "U+0301",
+        "U+0042"
+      ],
+      "gcb": [
+        "Other",
+        "Other",
+        "Extend",
+        "Other"
+      ],
+      "incb": [
+        "None",
+        "None",
+        "Extend",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "rules": [
+        "GB1",
+        "GB999",
+        "GB9",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        3,
+        4,
+        5,
+        4
+      ]
+    },
+    "backspace_input": {
+      "codepoints": [
+        "U+0041",
+        "U+0065",
+        "U+0301"
+      ],
+      "gcb": [
+        "Other",
+        "Other",
+        "Extend"
+      ],
+      "incb": [
+        "None",
+        "None",
+        "Extend"
+      ],
+      "ep": [
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        1,
+        3
+      ],
+      "rules": [
+        "GB1",
+        "GB999",
+        "GB9",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        3,
+        4,
+        3
+      ]
+    },
+    "emoji_zwj": {
+      "codepoints": [
+        "U+1F469",
+        "U+1F3FD",
+        "U+200D",
+        "U+1F4BB"
+      ],
+      "gcb": [
+        "Other",
+        "Extend",
+        "ZWJ",
+        "Other"
+      ],
+      "incb": [
+        "None",
+        "Extend",
+        "Extend",
+        "None"
+      ],
+      "ep": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "boundaries": [
+        0,
+        4
+      ],
+      "rules": [
+        "GB1",
+        "GB9",
+        "GB9",
+        "GB11",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        4,
+        15,
+        7
+      ]
+    },
+    "emoji_plain": {
+      "codepoints": [
+        "U+1F469",
+        "U+1F4BB"
+      ],
+      "gcb": [
+        "Other",
+        "Other"
+      ],
+      "incb": [
+        "None",
+        "None"
+      ],
+      "ep": [
+        true,
+        true
+      ],
+      "boundaries": [
+        0,
+        1,
+        2
+      ],
+      "rules": [
+        "GB1",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        2,
+        8,
+        4
+      ]
+    },
+    "emoji_no_pictographic": {
+      "codepoints": [
+        "U+0041",
+        "U+200D",
+        "U+0042"
+      ],
+      "gcb": [
+        "Other",
+        "ZWJ",
+        "Other"
+      ],
+      "incb": [
+        "None",
+        "Extend",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2,
+        3
+      ],
+      "rules": [
+        "GB1",
+        "GB9",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        3,
+        5,
+        3
+      ]
+    },
+    "ri2": {
+      "codepoints": [
+        "U+1F1FA",
+        "U+1F1F8"
+      ],
+      "gcb": [
+        "Regional_Indicator",
+        "Regional_Indicator"
+      ],
+      "incb": [
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2
+      ],
+      "rules": [
+        "GB1",
+        "GB12",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        2,
+        8,
+        4
+      ]
+    },
+    "ri3": {
+      "codepoints": [
+        "U+1F1E6",
+        "U+1F1E7",
+        "U+1F1E8"
+      ],
+      "gcb": [
+        "Regional_Indicator",
+        "Regional_Indicator",
+        "Regional_Indicator"
+      ],
+      "incb": [
+        "None",
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2,
+        3
+      ],
+      "rules": [
+        "GB1",
+        "GB12",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        3,
+        12,
+        6
+      ]
+    },
+    "ri4": {
+      "codepoints": [
+        "U+1F1E6",
+        "U+1F1E7",
+        "U+1F1E8",
+        "U+1F1E9"
+      ],
+      "gcb": [
+        "Regional_Indicator",
+        "Regional_Indicator",
+        "Regional_Indicator",
+        "Regional_Indicator"
+      ],
+      "incb": [
+        "None",
+        "None",
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2,
+        4
+      ],
+      "rules": [
+        "GB1",
+        "GB12",
+        "GB999",
+        "GB12",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        4,
+        16,
+        8
+      ]
+    },
+    "ri4_without_first": {
+      "codepoints": [
+        "U+1F1E7",
+        "U+1F1E8",
+        "U+1F1E9"
+      ],
+      "gcb": [
+        "Regional_Indicator",
+        "Regional_Indicator",
+        "Regional_Indicator"
+      ],
+      "incb": [
+        "None",
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2,
+        3
+      ],
+      "rules": [
+        "GB1",
+        "GB12",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        3,
+        12,
+        6
+      ]
+    },
+    "ri_interrupted": {
+      "codepoints": [
+        "U+1F1E6",
+        "U+0301",
+        "U+1F1E7"
+      ],
+      "gcb": [
+        "Regional_Indicator",
+        "Extend",
+        "Regional_Indicator"
+      ],
+      "incb": [
+        "None",
+        "Extend",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2,
+        3
+      ],
+      "rules": [
+        "GB1",
+        "GB9",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        3,
+        10,
+        5
+      ]
+    },
+    "hangul": {
+      "codepoints": [
+        "U+1100",
+        "U+1161",
+        "U+11A8"
+      ],
+      "gcb": [
+        "L",
+        "V",
+        "T"
+      ],
+      "incb": [
+        "None",
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        3
+      ],
+      "rules": [
+        "GB1",
+        "GB6",
+        "GB7",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        3,
+        9,
+        3
+      ]
+    },
+    "hangul_composed": {
+      "codepoints": [
+        "U+AC01"
+      ],
+      "gcb": [
+        "LVT"
+      ],
+      "incb": [
+        "None"
+      ],
+      "ep": [
+        false
+      ],
+      "boundaries": [
+        0,
+        1
+      ],
+      "rules": [
+        "GB1",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    "crlf": {
+      "codepoints": [
+        "U+0041",
+        "U+000D",
+        "U+000A",
+        "U+0042"
+      ],
+      "gcb": [
+        "Other",
+        "CR",
+        "LF",
+        "Other"
+      ],
+      "incb": [
+        "None",
+        "None",
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "rules": [
+        "GB1",
+        "GB5",
+        "GB3",
+        "GB4",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        3,
+        4,
+        4,
+        4
+      ]
+    },
+    "control_extend": {
+      "codepoints": [
+        "U+000D",
+        "U+0301"
+      ],
+      "gcb": [
+        "CR",
+        "Extend"
+      ],
+      "incb": [
+        "None",
+        "Extend"
+      ],
+      "ep": [
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        1,
+        2
+      ],
+      "rules": [
+        "GB1",
+        "GB4",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "leading_extend": {
+      "codepoints": [
+        "U+0301",
+        "U+0041"
+      ],
+      "gcb": [
+        "Extend",
+        "Other"
+      ],
+      "incb": [
+        "Extend",
+        "None"
+      ],
+      "ep": [
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        1,
+        2
+      ],
+      "rules": [
+        "GB1",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        2,
+        3,
+        2
+      ]
+    },
+    "spacingmark": {
+      "codepoints": [
+        "U+0915",
+        "U+093E"
+      ],
+      "gcb": [
+        "Other",
+        "SpacingMark"
+      ],
+      "incb": [
+        "Consonant",
+        "None"
+      ],
+      "ep": [
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2
+      ],
+      "rules": [
+        "GB1",
+        "GB9a",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        2,
+        6,
+        2
+      ]
+    },
+    "prepend": {
+      "codepoints": [
+        "U+0600",
+        "U+0661"
+      ],
+      "gcb": [
+        "Prepend",
+        "Other"
+      ],
+      "incb": [
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        2
+      ],
+      "rules": [
+        "GB1",
+        "GB9b",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        2,
+        4,
+        2
+      ]
+    },
+    "indic": {
+      "codepoints": [
+        "U+0915",
+        "U+094D",
+        "U+0937"
+      ],
+      "gcb": [
+        "Other",
+        "Extend",
+        "Other"
+      ],
+      "incb": [
+        "Consonant",
+        "Linker",
+        "Consonant"
+      ],
+      "ep": [
+        false,
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        3
+      ],
+      "rules": [
+        "GB1",
+        "GB9",
+        "GB9c",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        1,
+        3,
+        9,
+        3
+      ]
+    },
+    "ligature": {
+      "codepoints": [
+        "U+0066",
+        "U+0069"
+      ],
+      "gcb": [
+        "Other",
+        "Other"
+      ],
+      "incb": [
+        "None",
+        "None"
+      ],
+      "ep": [
+        false,
+        false
+      ],
+      "boundaries": [
+        0,
+        1,
+        2
+      ],
+      "rules": [
+        "GB1",
+        "GB999",
+        "GB2"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "empty": {
+      "codepoints": [],
+      "gcb": [],
+      "incb": [],
+      "ep": [],
+      "boundaries": [
+        0
+      ],
+      "rules": [
+        "empty"
+      ],
+      "counts_egc_scalars_utf8_utf16": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "mixed_offsets_scalar_utf8_utf16": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      4,
+      3
+    ],
+    [
+      7,
+      19,
+      10
+    ],
+    [
+      8,
+      20,
+      11
+    ]
+  ],
+  "manual_count_assertions": 92,
+  "backspace_checks": 7,
+  "numpy_integer_check": true,
+  "invalid_rejections": 9
+}
