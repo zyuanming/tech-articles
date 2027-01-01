@@ -1,0 +1,493 @@
+{
+  "letters": {
+    "input_pixels": 1814,
+    "output_pixels": 181,
+    "counts": [
+      [
+        236,
+        219
+      ],
+      [
+        230,
+        212
+      ],
+      [
+        225,
+        159
+      ],
+      [
+        127,
+        99
+      ],
+      [
+        71,
+        55
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "nonempty_rounds": 5,
+    "input_topology": {
+      "components8": 2,
+      "holes4": 1
+    },
+    "output_topology": {
+      "components8": 2,
+      "holes4": 1
+    },
+    "output_coordinates": null
+  },
+  "ring": {
+    "input_pixels": 1400,
+    "output_pixels": 135,
+    "counts": [
+      [
+        174,
+        173
+      ],
+      [
+        173,
+        171
+      ],
+      [
+        173,
+        171
+      ],
+      [
+        142,
+        60
+      ],
+      [
+        28,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "nonempty_rounds": 5,
+    "input_topology": {
+      "components8": 1,
+      "holes4": 1
+    },
+    "output_topology": {
+      "components8": 1,
+      "holes4": 1
+    },
+    "output_coordinates": null
+  },
+  "branch": {
+    "input_pixels": 1501,
+    "output_pixels": 125,
+    "counts": [
+      [
+        164,
+        165
+      ],
+      [
+        157,
+        159
+      ],
+      [
+        153,
+        155
+      ],
+      [
+        109,
+        81
+      ],
+      [
+        67,
+        67
+      ],
+      [
+        51,
+        47
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "nonempty_rounds": 7,
+    "input_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_coordinates": null
+  },
+  "diagonal": {
+    "input_pixels": 924,
+    "output_pixels": 102,
+    "counts": [
+      [
+        138,
+        134
+      ],
+      [
+        132,
+        128
+      ],
+      [
+        128,
+        124
+      ],
+      [
+        38,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "nonempty_rounds": 4,
+    "input_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_coordinates": null
+  },
+  "spur": {
+    "input_pixels": 1042,
+    "output_pixels": 82,
+    "counts": [
+      [
+        110,
+        100
+      ],
+      [
+        104,
+        95
+      ],
+      [
+        82,
+        76
+      ],
+      [
+        76,
+        71
+      ],
+      [
+        70,
+        65
+      ],
+      [
+        58,
+        53
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "nonempty_rounds": 6,
+    "input_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_coordinates": null
+  },
+  "block2": {
+    "input_pixels": 4,
+    "output_pixels": 0,
+    "counts": [
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "nonempty_rounds": 1,
+    "input_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_topology": {
+      "components8": 0,
+      "holes4": 0
+    },
+    "output_coordinates": []
+  },
+  "rectangle": {
+    "input_pixels": 45,
+    "output_pixels": 4,
+    "counts": [
+      [
+        14,
+        11
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "nonempty_rounds": 2,
+    "input_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_topology": {
+      "components8": 1,
+      "holes4": 0
+    },
+    "output_coordinates": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ]
+  },
+  "inplace_counterexample": {
+    "input": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "synchronous": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "row_major": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "reverse": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
+  },
+  "fixed_point_counterexample": {
+    "input": [
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "output": [
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "counts": [
+      [
+        0,
+        0
+      ]
+    ],
+    "center_B": 4,
+    "center_A": 2,
+    "corner_B": 1
+  },
+  "oracle": {
+    "fixed_point_4x4_cases": 1,
+    "fixed_point_4x4_substeps": 2,
+    "local_pattern_phase_checks": 512,
+    "all_3x3_arrays": 512,
+    "3x3_substeps": 1572,
+    "3x3_topology_change_cases": 4,
+    "3x3_topology_change_inputs": [
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "random_arrays": 210,
+    "synthetic_cases": 7,
+    "invalid_rejections": 3
+  }
+}

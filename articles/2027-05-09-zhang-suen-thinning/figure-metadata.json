@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "原创几何笔画及实际迭代骨架",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "相同斜角图案的两种连通约定",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "3×3邻域的精确编号和方向",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "边界中心的五邻居手算例",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "同一删除候选顺时针0到1跳变",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "端点和连接点不能通过共同删除条件",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "南北两侧的不同乘积条件对比",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "矩形实际两阶段标记集合，橙色代表待删除",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "原地更新受遍历方向影响的实际反例",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 915,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "同一笔画随完整迭代逐渐细化",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 945,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "两子轮删除像素计数及停止条件",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "环形孔洞保持的实际示例",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "分支保持的实际示例",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "斜向连接的实际细化",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "同步删除全部四像素的拓扑反例",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "短粗矩形收缩为短线的反例",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "噪声凸起也可形成骨架枝杈",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "距离场与实际细化的区别",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 885,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "七组形状实际前景像素变化，分开小形状尺度",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 1125,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "稳定4×4反例：中心2×2及四角保护条件",
+    "type": "原创二值图与实际细化实验",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  }
+]
