@@ -1,0 +1,138 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "连续数组中后缀实际位置变化",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "role": "初始存储缓冲区的不同约定",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 350,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "role": "引用三元组与物理偏移量对应",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 380,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "role": "插入时单引用切分为三段",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 445,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "role": "连续输入时物理相邻的引用合并",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "role": "跨多个引用删除的半开区间",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 460,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "role": "逻辑删除与物理保留的区别",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "role": "相同来源也须物理连续方可合并",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 395,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "role": "线性查找时按长度扣减定位",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 420,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "role": "按子树长度在有序二叉树中查找",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 560,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "role": "局部长度变化时维护子树长度",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 560,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "role": "用换行计数跨过片段查行",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 410,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "role": "码点、UTF-8字节及UTF-16代码单元对照",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 470,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "role": "独立字符串对照实验的实际操作构成",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 465,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "role": "实际操作计数与片段表自身开销",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 560,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "role": "连续与散乱插入造成片段数量差别",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 390,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "role": "保留当前内容重新打包与释放旧存储",
+    "type": "原创教学示意或实际数值实验",
+    "width": 960,
+    "height": 560,
+    "minimum_font_px": 34
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "python": "3.12.16",
+  "example": [
+    {
+      "text": "ABCDEFGH",
+      "original": "ABCDEFGH",
+      "added": "",
+      "pieces": [
+        [
+          "O",
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "text": "ABCxyDEFGH",
+      "original": "ABCDEFGH",
+      "added": "xy",
+      "pieces": [
+        [
+          "O",
+          0,
+          3
+        ],
+        [
+          "A",
+          0,
+          2
+        ],
+        [
+          "O",
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "text": "ABCxyzDEFGH",
+      "original": "ABCDEFGH",
+      "added": "xyz",
+      "pieces": [
+        [
+          "O",
+          0,
+          3
+        ],
+        [
+          "A",
+          0,
+          3
+        ],
+        [
+          "O",
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "text": "ABEFGH",
+      "original": "ABCDEFGH",
+      "added": "xyz",
+      "pieces": [
+        [
+          "O",
+          0,
+          2
+        ],
+        [
+          "O",
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "text": "ABQEFGH",
+      "original": "ABCDEFGH",
+      "added": "xyzQ",
+      "pieces": [
+        [
+          "O",
+          0,
+          2
+        ],
+        [
+          "A",
+          3,
+          1
+        ],
+        [
+          "O",
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "text": "ABEFGH",
+      "original": "ABCDEFGH",
+      "added": "xyzQ",
+      "pieces": [
+        [
+          "O",
+          0,
+          2
+        ],
+        [
+          "O",
+          4,
+          4
+        ]
+      ]
+    }
+  ],
+  "random_edits": [
+    {
+      "initial": 100,
+      "operations": 1000,
+      "insert_ops": 618,
+      "delete_ops": 382,
+      "added": 1849,
+      "deleted": 1121,
+      "final": 828,
+      "tail_moves": 229705,
+      "split_visits": 175317,
+      "normalize_visits": 257299,
+      "final_pieces": 478,
+      "peak_pieces": 481
+    },
+    {
+      "initial": 10000,
+      "operations": 1000,
+      "insert_ops": 585,
+      "delete_ops": 415,
+      "added": 1795,
+      "deleted": 1269,
+      "final": 10526,
+      "tail_moves": 5044410,
+      "split_visits": 527222,
+      "normalize_visits": 732933,
+      "final_pieces": 1415,
+      "peak_pieces": 1415
+    },
+    {
+      "initial": 100000,
+      "operations": 1000,
+      "insert_ops": 604,
+      "delete_ops": 396,
+      "added": 1782,
+      "deleted": 1191,
+      "final": 100591,
+      "tail_moves": 51658541,
+      "split_visits": 535968,
+      "normalize_visits": 791994,
+      "final_pieces": 1597,
+      "peak_pieces": 1597
+    }
+  ],
+  "fragmentation": {
+    "sequential": {
+      "pieces": 3,
+      "added": 600,
+      "length": 2600
+    },
+    "scattered": {
+      "pieces": 1053,
+      "added": 600,
+      "length": 2600
+    }
+  },
+  "empty_reinsert": {
+    "text": "R",
+    "original": "ABCDEFGH",
+    "added": "xyR",
+    "pieces": [
+      [
+        "A",
+        2,
+        1
+      ]
+    ]
+  }
+}
