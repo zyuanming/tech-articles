@@ -4598,5 +4598,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-04-30-quadtree-image-compression",
+    "title": "同样大小的图片，为什么有的区域只记一块就够了，有的却需要逐像素保存？",
+    "date": "2027-04-30",
+    "path": "articles/2027-04-30-quadtree-image-compression/read.md",
+    "public_sha256": "715b3cf2cd03b317e33bd1767531b69affa84b807fb09ad101515d30f15880ea",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

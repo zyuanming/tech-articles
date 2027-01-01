@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "真实照片重建与两种阈值的真实不同大小叶块",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "手算4×4像素值与零基坐标",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "根节点的四等分顺序及空间位置",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "实际无损叶块边界与该块常值",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "树形结构与四个固定次序分支",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "先序序列化标签与叶值位组",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "自定义文件头字段及字节长度",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "解码按流顺序填充区域，灰色为尚未填充",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 525,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "相同尺寸而局部规律不同的人工二值图",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 495,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "实际载荷位数与逐像素存储的对照",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "2×2灰度块阈值与舍入均值重建",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "代表值选择与平方误差最小的实际计算",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "非二次幂矩形补边与原有效区域框",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "真实公版原照片、裁剪定位和缩小后的实验输入",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "同一真实图阈值改变的实际重建",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 1035,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "真实图不同阈值的完整空间分块实际边界",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 1035,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "灰度照片的实际有效载荷bit/像素",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "原图重建误差的实际阈值曲线",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "同一色阶实际误差空间分布",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "独立oracle和非法位流验证实际覆盖量",
+    "type": "原照派生实际编码结果或原创计算示意",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  }
+]

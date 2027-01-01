@@ -1,0 +1,6 @@
+# 来源与复现
+
+- Hanan Samet (1980), [Quadtree Representations of Binary Images](https://www.cs.umd.edu/~hjs/pubs/SametICPR80.pdf)，原作者论文支持通过递归分成常值块的四叉树图像表示；[Region Representation: Quadtrees from Binary Arrays](https://www.cs.umd.edu/~hjs/pubs/SameCGIP80.pdf)，原作者1980年论文支持区域二值数组与树转换；[The Quadtree and Related Hierarchical Data Structures](https://cs.umd.edu/~hjs/pubs/SameCSUR84-ocr.pdf)，ACM Computing Surveys 16(2), 1984，作者综述支持递归分解与区域表示背景。未复制论文文字、图片或代码，不宣称本文QT01为论文或现有格式。
+- 真实照片：United States Coast Guard, [USCGJones Point 2.jpg](https://commons.wikimedia.org/w/index.php?title=File:USCGJones_Point_2.jpg&oldid=1318388919)，档案日期1961-10-09，修复前Jones Point灯塔，美国弗吉尼亚州Alexandria。美国联邦政府作品，[PD-USGov-USCG](https://commons.wikimedia.org/wiki/Template:PD-USGov-USCG)，公有领域。原件 [JPEG](https://upload.wikimedia.org/wikipedia/commons/2/29/USCGJones_Point_2.jpg) 801×617，SHA1 c7392271a3d198a7fbf5f428ac310adb322b1a93，沿用本库[已验证原件](../2027-03-09-sobel-scharr/originals/photos/jones-point.jpg)并再次校验字节。图1、14–19为同一原照转换L灰度、裁剪/缩小、实际自定义树编码重建及计算指标/标记，原照未改。
+- 20幅原创教学及实验图，Python3.12.16、NumPy/Pillow/Matplotlib/Noto Sans CJK。本文定义的13字节头、先序位流、极差阈值和非2幂重复边界规则为独立教学选择；实际编码/解码位数及误差复算，独立逐像素查块oracle与非法输入检查，固定种子1504；详情见results.json。AI辅助研究、写作及绘图。
+- 查重：开稿时428篇catalog已有Morton/Z-order寻址、PNG滤波及其他图像表示相关主题。本文核心是内容依赖的区域四叉树分块、可逆序列化及位预算与有损误差，不是固定序遍历或预测滤波。读者前置为像素数组和二进制，能手算4×4二值图、解析先序流及灰度阈值。本文不声称比较PNG/JPEG性能、视觉质量最优、工业格式/解码器。

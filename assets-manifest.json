@@ -44485,6 +44485,121 @@
     "sha256": "6cec37e465ebcbfa8487869ce6f13b757a70763cc800c871ed83688a08953c9f"
   },
   {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/01.png",
+    "bytes": 240846,
+    "sha256": "8e5d983af10b70805130c5972e83fabf4f6b635cafda3de13a1fdd99dd8ed3f0"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/02.png",
+    "bytes": 32889,
+    "sha256": "10964ede27986569641eae50c0df2b05ac16c4717e1f5cdfc81de20e3bb122a0"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/03.png",
+    "bytes": 30754,
+    "sha256": "c9cdbc016f9e0f1a159d531f14f2c425a117defeebe9d74f88d80de87459b082"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/04.png",
+    "bytes": 27281,
+    "sha256": "1688e00655fe94b15c69c6135a0d6ffb22854b86e3d099130117f444df039c05"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/05.png",
+    "bytes": 52044,
+    "sha256": "7c7e07c290b3179b106585b384573d656ddaaadaabf630f9e3eed696dca99bc0"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/06.png",
+    "bytes": 42503,
+    "sha256": "f714ae631d8a27f51af168bb702daa8de694311d343e4295475cb3585c32ac7e"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/07.png",
+    "bytes": 36394,
+    "sha256": "8abb5142854fffc5455457f73701e9da3be53ca4ecea5be0adecfd55b970534d"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/08.png",
+    "bytes": 12171,
+    "sha256": "c103558f33d231b1d3f675656c9a91dda4c1aa0e9eea16b364e921a612c31078"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/09.png",
+    "bytes": 10039,
+    "sha256": "9c5a81c9990a459ca0fb1f3d2b151eb5299c2e4688f0deda2d895dd9cb8aef9d"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/10.png",
+    "bytes": 54491,
+    "sha256": "95639a0cecc83abf0f2227a6a5f83800e61bee3dd49caadb3c87379ac7348116"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/11.png",
+    "bytes": 28914,
+    "sha256": "a3292ae1a639a225e3e69c22853d3e49824b61b36dc34c8c65fcf88968651a12"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/12.png",
+    "bytes": 68134,
+    "sha256": "6a99363e2028b91bd551cda97e59315328165d8adaf4aa3c34d39c2784ba13bb"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/13.png",
+    "bytes": 17220,
+    "sha256": "a5ed3af98524f75b9bf12521599340b71acdd3a0093f461057c5b1bab725fee5"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/14.png",
+    "bytes": 239747,
+    "sha256": "0d03c5868587bb22a3dce6105333952ff9321f7acff62199833e77c1c00ef191"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/15.png",
+    "bytes": 92113,
+    "sha256": "de1e996f287682da7eedf31450b577c00c0d0137d61a787b315813e4bf9f36bc"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/16.png",
+    "bytes": 349781,
+    "sha256": "3d2173c243351c630167ff72d63ad78d764c6d7f834a0db0ca6054985cbe3e62"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/17.png",
+    "bytes": 73013,
+    "sha256": "6e58522300de996b921f75bdb4425f83746a4818b3f6c6e1c4e6e59589c56624"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/18.png",
+    "bytes": 107502,
+    "sha256": "e4bcce37e7afd84a314cd7de4caa8a289c337acc9136fb909ae2692a0979f051"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/19.png",
+    "bytes": 94927,
+    "sha256": "8952d6747e4620d3e05f12471d077826fcfe8a2f9e779dcbf55bc219ecf14279"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/assets/20.png",
+    "bytes": 63519,
+    "sha256": "f61dd4fca8084303825b6b82d657049402054e932501b24d2a1e0c76e636b671"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/figure-metadata.json",
+    "bytes": 4587,
+    "sha256": "f40a23ff8c18252876d701ff548cca0b6edc6210a3db293469a3cc2eb7d162a6"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/reproduce.py",
+    "bytes": 16135,
+    "sha256": "3c51bd29e464fd5a65ff2b1ff0dbc3c014f4c1137554b519dcb3f0916e9cb68f"
+  },
+  {
+    "path": "articles/2027-04-30-quadtree-image-compression/results.json",
+    "bytes": 3840,
+    "sha256": "80be138772a2b15ac9ac33c32b8aa0a8814b5ae8bcfadf2b9b3db0bd2ea4043e"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
