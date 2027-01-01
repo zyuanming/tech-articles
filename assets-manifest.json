@@ -46210,6 +46210,121 @@
     "sha256": "faf03fdbc19bc4d08386e28b9abde3531330c1d3779a2c0cf8a532e6d659284b"
   },
   {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/01.png",
+    "bytes": 46797,
+    "sha256": "b2cd9dd266f5bfa82b5e4be462b491e914ccd0adc23970cee5e2472f16cd50fe"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/02.png",
+    "bytes": 39919,
+    "sha256": "bc769361a9c7db16de1a6aa6be353ad596d8af49be77da850e874c1d4032c822"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/03.png",
+    "bytes": 52685,
+    "sha256": "c63050eabd90c616bbd7af73d2ad5d17f6b70c65b0dc3ee9f1c0dbd6ea58b152"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/04.png",
+    "bytes": 51072,
+    "sha256": "7b0190cd2ea87422ab630dc17f6196c832a8aef65244ff18c91fe38ad174b7d1"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/05.png",
+    "bytes": 65293,
+    "sha256": "390de9e2087c9eebf1f077c9c39d747a78d6968ed3cd11405c2767b7b632b06d"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/06.png",
+    "bytes": 66209,
+    "sha256": "4dd837383881d07c0a4d93172c08dd5e951c2738ec5dfb95dc9da17861acf005"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/07.png",
+    "bytes": 25476,
+    "sha256": "a9f0842b9bb136ffc7f34338b5b14ec949432ee3746f087ac0ddd9b1818e3b70"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/08.png",
+    "bytes": 39571,
+    "sha256": "a9291756f58a7b32b0fba5bf9e159208df80c2c673fe594f557a7ce8810d3523"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/09.png",
+    "bytes": 37039,
+    "sha256": "e52084afc6e364003d7172c710a9d21df264fdfb262b2ea68810eb4d8ab4e261"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/10.png",
+    "bytes": 40583,
+    "sha256": "550dfca4de0d0074a7263e8dbc6c7e5ce60521bacbca4047b2a61446c7fb64ed"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/11.png",
+    "bytes": 41623,
+    "sha256": "f5a841dd27e7009feaef4bcd911b536b9208e1f2605512d2b365a0289f40d0dc"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/12.png",
+    "bytes": 30902,
+    "sha256": "2bf06ba8dd9c019255fe74a451040da1e255f2bd5b1ef34d92d3847fcb4e0961"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/13.png",
+    "bytes": 63457,
+    "sha256": "8520fa9468bdafe501af58fbe22fd10fa95a088eb8268c5fddb0886d58032b4a"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/14.png",
+    "bytes": 74264,
+    "sha256": "f4aebec8d68bbe4011847402e765cb3af176adb9e48312061c19e811271b048a"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/15.png",
+    "bytes": 63199,
+    "sha256": "16218ce57163de74bbe4e02b8be9d5e1f2669b758be22d16790a7b4f1785d019"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/16.png",
+    "bytes": 65386,
+    "sha256": "a9caceddb28f27c727877703d94d718d5ff93a9fcf256d4a207152f324f5dbd5"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/17.png",
+    "bytes": 34598,
+    "sha256": "3108be1c59d12f13ba17cd2e843c2872cfbf5f8d315775a8e32b251f06a8ebd8"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/18.png",
+    "bytes": 35161,
+    "sha256": "b2976e3cf2c7f9a741c8dfed898495a6f662d73015428d18196339ad63920291"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/19.png",
+    "bytes": 37513,
+    "sha256": "4da726f3455200d37892f7f5d97219eda0a1e4bc13a1a46304989b17839bdac9"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/assets/20.png",
+    "bytes": 58621,
+    "sha256": "a11c2c9ee95162309750be7fd4db3ac30becc70afba21781490d303e36b4893c"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/figure-metadata.json",
+    "bytes": 3987,
+    "sha256": "5b2372f63da0a127ba1e99e5a26d3f79a41096d488279f389ea3ac3e598f2162"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/reproduce.py",
+    "bytes": 15052,
+    "sha256": "6586505b495fe69e8a8412ce07810ad95d1e82b2e241a7e2cb50a0ce0fd15a70"
+  },
+  {
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/results.json",
+    "bytes": 13583,
+    "sha256": "f825c2ad448a04a004a4fe82ca46be6ca4ac4fa401f0a53fad8f1de4006ef8cb"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

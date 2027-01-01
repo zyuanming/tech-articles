@@ -4748,5 +4748,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-15-cache-replacement-lru-lfu",
+    "title": "为什么浏览一次大量图片，反而会把常用图片从缓存里挤出去？",
+    "date": "2027-05-15",
+    "path": "articles/2027-05-15-cache-replacement-lru-lfu/read.md",
+    "public_sha256": "2b3bdca736e5015ccc5100c687e02f51a57cdfff1b6e64d4358b7e476fa1533d",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

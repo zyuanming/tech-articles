@@ -1,0 +1,7 @@
+# 来源、查重和实验
+
+- R. L. Mattson、J. Gecsei、D. R. Slutz、I. L. Traiger (1970), [Evaluation techniques for storage hierarchies](https://doi.org/10.1147/SJ.92.0078), IBM Systems Journal 9(2), 78–117；[原刊扫描阅读](https://bitsavers.computerhistory.org/pdf/ibm/IBM_Systems_Journal/092/ibmsj0902B.pdf#page=3)。支持栈算法、容量与利用访问轨迹分析的思想；没有转载论文图。本篇把最近访问距离定义从0开始，和部分文献从1编号的栈位置相差1。
+- L. A. Belady、R. A. Nelson、G. S. Shedler (1969), [An anomaly in space-time characteristics of certain programs running in a paging machine](https://research.ibm.com/publications/an-anomaly-in-space-time-characteristics-of-certain-programs-running-in-a-paging-machine)，IBM原始论文的研究出版记录，支持FIFO反常现象。本文对短序列具体模拟，未复现历史设备运行时间。
+- Redis [Key eviction](https://redis.io/docs/latest/develop/reference/eviction/)，官方文档支持近似LRU、近似LFU和计数衰减；其概率计数及时间衰减机制不是本文教学规则。
+- 全部20图为原创静态几何示意和实际程序结果；不使用第三方照片、图表、真实用户读图日志、设备计时或网络服务。AI辅助查重、研究、写作、独立程序与原创绘图，实际执行Python3.12、NumPy、Matplotlib、Pillow，固定随机种子751；穷举长度0至7的ABC轨迹、容量0至4及四策略，100条随机整数轨迹与 四种容量和四策略，67200组/503392次请求。实际输入与参数可由 reproduce.py 重建，results.json记录实验和手例结果；核验与图表量均为模型而非实际设备性能。
+- 核心去重：开稿443篇；旧[虚拟内存地址](../2026-10-11-virtual-memory-addresses/read.md)与[TLB局部性](../2027-03-29-tlb-page-locality/read.md)借LRU说明翻译/页级访问模式和重访距离，[循环顺序与缓存](../2027-02-27-cache-loop-order/read.md)着眼CPU缓存与行列顺序，[HTTP缓存](../2026-10-10-cache-keeping-promises/read.md)讨论有效期、协商与资源版本。本篇新增核心是换出策略之间的取舍：普通缩略图缓存的同一手算读取轨迹比较LRU/LFU/FIFO，栈性质、短期扫描、热点切换与计数衰减、容量/成本约束以及独立驻留账本核验，不重写任一旧稿的主要问题。前置仅整数比较，读者可换一条请求序列手算各策略状态。不能推出真实设备运行时间、全局最优策略或Redis内部实现。

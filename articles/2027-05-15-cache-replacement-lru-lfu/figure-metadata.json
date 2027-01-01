@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同轨迹策略差异实测",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "读取命中与缺失路径",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "LRU热身与移动到队尾",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 900,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "LRU后半三个常用项遭替换",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 900,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "驻留频次手算",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 900,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "LFU冷扫描与计数平局",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 900,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "FIFO与LRU的秩序分歧",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "主例每次请求实际重访距离",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "同历史不同容量的嵌套关系",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "容量曲线的来源：重访直方图",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "长轨迹真实生成结构",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 555,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "扫描进入退出时实际命中",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "多容量与多策略真实对照",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "热点迁移时实际逐块命中",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "旧热点计数及衰减",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "真实衰减周期扫描",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "Belady反常的实际短序列",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "LRU字典与双向链表逻辑结构",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "字节容量与条目数分离",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 600,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "命中率并非总耗时的具体反例",
+    "type": "原创缓存模型及实际统计图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  }
+]
