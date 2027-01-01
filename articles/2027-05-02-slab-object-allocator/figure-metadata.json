@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同一对象数的整页模型和切槽模型页数比较",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 390,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "role": "页层和对象层之间的分工",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 300,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "role": "对齐导致对象请求大小与槽步长不同",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 390,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "role": "页头、全部槽及页尾的确定性空间分解",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 435,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "role": "槽起点、固定跨度和最后一个槽边界",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 365,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "role": "抽象位图与槽编号对应关系",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 385,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "role": "空闲列表作为另一种逻辑分配表示",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 370,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "role": "空、部分使用、满页状态以占用数界定",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 580,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "role": "本模型确定性选择策略",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "role": "实际三页占用62、62、26",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 610,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "role": "实际满页转部分页与空闲孔",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 610,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "role": "空页保留一页的实际状态",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 610,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "role": "实际复用P0十个槽及P2两个槽",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 610,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "role": "实际有效载荷、内部余量、空闲槽和头尾费用",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 475,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "role": "页内碎片使相同存活对象数占住不同页数",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 445,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "role": "对象生命周期与槽生命周期区分",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 385,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "role": "实际全部释放与缓存回收的不同页保留",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 410,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "role": "线程或CPU本地缓存降低共享竞争的概念与额外保留",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 390,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "role": "确定性生命周期的实时有效字节与整页保留账本",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 485,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "role": "三种保留策略随机操作与独立oracle实际覆盖",
+    "type": "原创分配模型与实际数值示意",
+    "width": 960,
+    "height": 495,
+    "minimum_font_px": 34
+  }
+]

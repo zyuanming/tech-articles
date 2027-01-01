@@ -1,0 +1,8 @@
+# 来源与复现
+
+- Jeff Bonwick (1994), [The Slab Allocator: An Object-Caching Kernel](https://www.usenix.org/conference/usenix-summer-1994-technical-conference/slab-allocator-object-caching-kernel)，USENIX Summer 1994 Technical Conference；[USENIX原会议摘要](https://static.usenix.org/publications/library/proceedings/bos94/bonwick.html)。支持SunOS 5.4对象缓存、可重用初始化状态和内存压力背景；不复用论文图或代码。
+- Jeff Bonwick、Jonathan Adams (2001), [Magazines and Vmem: Extending the Slab Allocator to Many CPUs and Arbitrary Resources](https://www.usenix.org/conference/2001-usenix-annual-technical-conference/magazines-and-vmem-extending-slab-allocator-many)，[作者会议正文](https://www.usenix.org/legacy/publications/library/proceedings/usenix01/full_papers/bonwick/bonwick_html/)。支持多CPU对象缓存、批量本地缓存以及扩展背景；本文图18仅为原创建议性概念示意，不复现实现。
+- Linux Kernel 6.2 [Memory Allocation Guide](https://docs.kernel.org/6.2/core-api/memory-allocation.html)、[Memory Management APIs 6.8](https://docs.kernel.org/6.8/core-api/mm-api.html)、[SLUB用户说明](https://docs.kernel.org/admin-guide/mm/slab.html)支持直接页分配和对象缓存的用途、对齐、对象初始化/回收及局部/部分slab概念。本文单页4096、页头80、对象50、对齐16、槽步长64、位图逻辑ID和保留策略均是独立教学模型，不是Linux、glibc、macOS或其他分配器的实际槽布局或实现。
+- Linux [The /proc Filesystem](https://docs.kernel.org/filesystems/proc.html)支持进程VmRSS由常驻匿名、文件映射和共享内存构成的说明。本篇不探测系统状态或进行真实RSS/时间/吞吐量测量。
+- 20幅原创建模及程序实际数值图，Python3.12.16、Pillow及Noto Sans CJK。固定对象分配顺序、三种空页保留策略随机种子2247、独立列表oracle、逻辑ID拒绝以及页内精确账本均以纯数值模型运行，见results.json。外部Python管理结构的真实内存消耗没有计入教学80字节预算。AI辅助研究、撰写及绘图；无第三方图。
+- 开稿时430篇catalog检查，已有2026-10-25-r1-buddy-allocator-coalescing（伙伴页块分配合并）及动态数组等内存主题。本文核心为对象缓存单页槽位、对齐、空闲状态、生命周期和返还页的账本，不是重复页伙伴算法、真实指针管理、并发内核实现或生产性能测量。

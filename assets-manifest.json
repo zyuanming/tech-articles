@@ -44715,6 +44715,121 @@
     "sha256": "5a34c8fa5ea96351c745897b5e034a078b635ccfef2419dea33af63cd4a8dee7"
   },
   {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/01.png",
+    "bytes": 31995,
+    "sha256": "5553ef0c7d4279a6c11b5ed7280fab06f48539542dd496e7e2289eaf3533f716"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/02.png",
+    "bytes": 35949,
+    "sha256": "a8400aa72c5940e3616ba726bd1ae4e6bda07ba79ed604148269478a76f234f9"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/03.png",
+    "bytes": 45910,
+    "sha256": "0e38ac16c458c0794cf4fb4c9f05c87fb395063cf6ef0878cf7a447d6115c328"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/04.png",
+    "bytes": 43843,
+    "sha256": "8c5788f5365b373947cc2765ad800e27bdd9554e60237c446a42e5a3fdb08387"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/05.png",
+    "bytes": 40293,
+    "sha256": "02cb9fcbf2b267cbce2b8abc8737a8db2f43c63305142f0072b144b024d36e65"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/06.png",
+    "bytes": 31981,
+    "sha256": "0fffa42cad491e93aed6a525c88fce11dd88fbbc9d7e7ba1a3f0f32e11befa52"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/07.png",
+    "bytes": 39879,
+    "sha256": "36f3ddd728bda1478d03457c95e2d07bb5f813b30a3a1ecb607ff7dee2d6faca"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/08.png",
+    "bytes": 33265,
+    "sha256": "c7043a11b94335ce023838f3e459ccfaf6a0e15d2cafd55fd2056b5117ed144d"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/09.png",
+    "bytes": 41242,
+    "sha256": "9f386b11948c2cee30247a60f23da255b7b6f87706b2b69924926b0c16022ea4"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/10.png",
+    "bytes": 30562,
+    "sha256": "a180256cfa5618d17c3c197029f3584af99c705fa50525f1e042fe56c37b8673"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/11.png",
+    "bytes": 31569,
+    "sha256": "98dfb5c7420b2c4ae4f94727cca01f4531a5fd795c3ca087a09cf18c37a01a84"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/12.png",
+    "bytes": 34244,
+    "sha256": "2cf35e0417b46f7217587bb0897bce2a6fabc9f8ad2dac543894de747943be52"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/13.png",
+    "bytes": 30061,
+    "sha256": "26ad1db4a951703112b55925347a58e0fd409b9a9f2bb9a25d8fb101dd743c44"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/14.png",
+    "bytes": 51245,
+    "sha256": "4a5660f9b4a85888d4d7684094c83cb510988686e16504d2dab1ebfd01060b6c"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/15.png",
+    "bytes": 40749,
+    "sha256": "53e31a41f3eccc847397ee683f3adce64ea2d22f90ca0a7e0cc6d9af6c69f407"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/16.png",
+    "bytes": 44085,
+    "sha256": "9fb602f42e8004ef8ac2cb5922a9e5fd706b95c75519a1626aaf6b5dce61b7e5"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/17.png",
+    "bytes": 49831,
+    "sha256": "991a2865196510eba35b52997642aaa50a9c38f927c3ca149cb86e8f5a1447ee"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/18.png",
+    "bytes": 34982,
+    "sha256": "33a42ed87753c7cf10cdebbcd271e8aa39e597ef2c4ebdfb1ba7064de5cf0345"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/19.png",
+    "bytes": 76552,
+    "sha256": "663a5732bbde08f15980df9936e8fb8b9c29e9b8f2f46121df1cf1c6fb103685"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/assets/20.png",
+    "bytes": 49276,
+    "sha256": "5d8202ef55370535ffa30138e7c03915133b133a6bcbcb0bf8560badab27463a"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/figure-metadata.json",
+    "bytes": 4371,
+    "sha256": "a7f0a959d0d6fbebee2c9be71bdc9a420cceb71843b2d980d0ae71a85bca6fc4"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/reproduce.py",
+    "bytes": 16044,
+    "sha256": "d9be993aba0bd036012c6d94670d94e86e694cf2a72eb573a37ba3d3787c0829"
+  },
+  {
+    "path": "articles/2027-05-02-slab-object-allocator/results.json",
+    "bytes": 15128,
+    "sha256": "9741ddedbb29a2bf2b6e3d8ed7fb458f376a346ae0371a1f577873eef28abc7c"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

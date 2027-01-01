@@ -4618,5 +4618,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-02-slab-object-allocator",
+    "title": "一次只申请几十字节的对象，操作系统为什么不为每个对象准备一整页内存？",
+    "date": "2027-05-02",
+    "path": "articles/2027-05-02-slab-object-allocator/read.md",
+    "public_sha256": "06a5e63632f215a63be99366a3a0ff04cb8d817018841d32f58fd018bb771cf8",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
