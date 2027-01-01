@@ -4918,5 +4918,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-01-dynamic-time-warping",
+    "title": "同一个动作，有人快、有人慢，电脑怎样判断两条传感器曲线其实很相似？动态时间规整 DTW",
+    "date": "2027-06-01",
+    "path": "articles/2027-06-01-dynamic-time-warping/read.md",
+    "public_sha256": "3c757deba64b8573d7f1d349755ddbb67c8cf1aa01cbdb6d1576ad9d85130ee4",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

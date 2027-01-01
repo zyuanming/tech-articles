@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值运动及计算图",
+    "role": "实际同形运动时间局部伸缩及噪声",
+    "width": 960,
+    "height": 900,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值运动及计算图",
+    "role": "固定索引和重复对应的概念区别",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值运动及计算图",
+    "role": "贯穿3×5人工样本",
+    "width": 960,
+    "height": 394,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值运动及计算图",
+    "role": "真实局部平方差矩阵",
+    "width": 960,
+    "height": 699,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值运动及计算图",
+    "role": "三邻DP前驱及单调步",
+    "width": 960,
+    "height": 599,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值运动及计算图",
+    "role": "实际边缘累计DP的基例",
+    "width": 960,
+    "height": 577,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值运动及计算图",
+    "role": "手算具体内部DP状态",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值运动及计算图",
+    "role": "真实最优累计DP表",
+    "width": 960,
+    "height": 699,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值运动及计算图",
+    "role": "真实回溯对齐路径",
+    "width": 960,
+    "height": 699,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值运动及计算图",
+    "role": "实际最优路径对应的各样本及总代价",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值运动及计算图",
+    "role": "实际过度伸缩构造反例",
+    "width": 960,
+    "height": 504,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值运动及计算图",
+    "role": "真实过度伸缩的零代价路径",
+    "width": 960,
+    "height": 974,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值运动及计算图",
+    "role": "同一反例带宽1的实际约束路径",
+    "width": 960,
+    "height": 1029,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值运动及计算图",
+    "role": "不等长固定索引窗口不可达",
+    "width": 960,
+    "height": 754,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值运动及计算图",
+    "role": "80点实际运动局部成本热图及路径",
+    "width": 960,
+    "height": 1009,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值运动及计算图",
+    "role": "实际窗口访问数量及最优代价",
+    "width": 960,
+    "height": 754,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值运动及计算图",
+    "role": "真实人工分类正确计数",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数值运动及计算图",
+    "role": "幅值变化敏感及标准化效果",
+    "width": 960,
+    "height": 1010,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数值运动及计算图",
+    "role": "实际DTW平方成本及平方根的三角不等式反例",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  }
+]
