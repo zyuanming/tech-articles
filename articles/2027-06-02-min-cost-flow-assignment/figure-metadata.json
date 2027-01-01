@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创网络与实际计算图",
+    "role": "贯穿任务成本问题",
+    "width": 960,
+    "height": 504,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创网络与实际计算图",
+    "role": "两种完整分配逐项比较",
+    "width": 960,
+    "height": 394,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际源工人任务汇四层网络",
+    "width": 960,
+    "height": 819,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际中间边的费用与容量",
+    "width": 960,
+    "height": 516,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际首次最短增广路径",
+    "width": 960,
+    "height": 709,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际反向残量容量与负费用",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创网络与实际计算图",
+    "role": "第二次实算残量路径含撤销",
+    "width": 960,
+    "height": 709,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创网络与实际计算图",
+    "role": "第二次增广有符号费用逐项核算",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创网络与实际计算图",
+    "role": "最终实际原图流高亮",
+    "width": 960,
+    "height": 709,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创网络与实际计算图",
+    "role": "最终四条中间边的真实费用账本",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际原网络各节点流入流出数",
+    "width": 960,
+    "height": 693,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创网络与实际计算图",
+    "role": "真实第二次最短路各轮距离",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创网络与实际计算图",
+    "role": "固定需求与最大流实际差别",
+    "width": 960,
+    "height": 516,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际固定需求不可行反例",
+    "width": 960,
+    "height": 504,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际错误满流的负费用残量环",
+    "width": 960,
+    "height": 626,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际首次残量网的非负重标权",
+    "width": 960,
+    "height": 815,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创网络与实际计算图",
+    "role": "三阶实际最小费用随需求",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创网络与实际计算图",
+    "role": "实际6×6矩阵贪心与最小费用匹配",
+    "width": 960,
+    "height": 693,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创网络与实际计算图",
+    "role": "真实随机枚举oracle与贪心失败分类",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  }
+]

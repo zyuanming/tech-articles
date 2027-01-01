@@ -48250,6 +48250,116 @@
     "sha256": "43578ec5204194916a5c5503f175ff79915ec844a2f7b0e4e6c24e9e7a401d33"
   },
   {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/01.png",
+    "bytes": 46949,
+    "sha256": "c8b37024767ca734c588339c6c5235ab39e8b33089354bbc3f311bc06a1ea9cc"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/02.png",
+    "bytes": 43749,
+    "sha256": "11146feeb315776c3f78e3df14c5d8898aa04fbe21fccd63da11086a04be1e68"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/03.png",
+    "bytes": 70583,
+    "sha256": "6288c0e47c4a79491f7b4ae9b0c10601dde8f02ccad88caaa27507b57916e64a"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/04.png",
+    "bytes": 38453,
+    "sha256": "5093524412132c3a0ebaef980f714dbf3b7e9814729958577ec2362c5a13376a"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/05.png",
+    "bytes": 36170,
+    "sha256": "8c01bbe317adcb0263e1885ea099d7224f26a6deff1f5dcb967b6bca22ff794a"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/06.png",
+    "bytes": 50939,
+    "sha256": "647b5d5ec360e841bbd36f8e3cc42c50729006a7133af0d1e2ff8108fc0860de"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/07.png",
+    "bytes": 40565,
+    "sha256": "5fd7237c3083a86ead49a1c98f8817653c278e6d5b6156c4e99ac617e1d29b4e"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/08.png",
+    "bytes": 61467,
+    "sha256": "543a8b37e50a55bd9db0cef8544e4bead0bf75818bb434dc895a6561cd2eeb3e"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/09.png",
+    "bytes": 40506,
+    "sha256": "aa6cee99234e73a842bf85a46ef85c235b4717b571215d8e7fd89fe19aa67a61"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/10.png",
+    "bytes": 57153,
+    "sha256": "30f4c254375a58aa7348d021828a4992e43e4096c4c1e8c03b0868013f20aa5a"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/11.png",
+    "bytes": 38772,
+    "sha256": "e6aa29bd13cf8246cc204728a3209f25b200252425a2d8e7972a24c071cc1b6d"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/12.png",
+    "bytes": 56971,
+    "sha256": "fdae6edfacccab16a9cb53ca33ccef5fbf85bc8252ba27cf1bf67c4d9b8966e1"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/13.png",
+    "bytes": 40542,
+    "sha256": "46f7f780d7e24869e38d365d4f691aee496d041a707f9e123ed31806e8671aaf"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/14.png",
+    "bytes": 50787,
+    "sha256": "4e3637085d4b97d794aa2f5df2508fdc5a355e26359034340cbc92c5d7d6e7ab"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/15.png",
+    "bytes": 64270,
+    "sha256": "eee0e272415f9aad11f3c69ff919f51c8c0f3dd16c28513720a6eafd69b5d3f5"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/16.png",
+    "bytes": 62816,
+    "sha256": "d7e86ad47d59e99a8eb026c3bfa2129361838a11717f11a5183e6cc449aeaa5d"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/17.png",
+    "bytes": 43676,
+    "sha256": "6689645074cfc562e8a9b4cb73a37e3233b4a222ad7ab8b8191dbb38fd4c1599"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/18.png",
+    "bytes": 59667,
+    "sha256": "9c93fafedf649801c6396eb209d4dc6a4c2220094b2a725cdfa5037c3de19738"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/assets/19.png",
+    "bytes": 91887,
+    "sha256": "2a00c522096ba40ed4f0c7853fc304fe3ba2858514ead0af966a6bfaf39cbfda"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/figure-metadata.json",
+    "bytes": 3779,
+    "sha256": "dd6dd2d0a0ec863de64199d88f2f6228b5f9a7526b9a06b1a25fe6e213343e0e"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/reproduce.py",
+    "bytes": 17654,
+    "sha256": "ff11e70a4494a667681267e7d46d3ad56e6d89760a148713352f9c19236bfe36"
+  },
+  {
+    "path": "articles/2027-06-02-min-cost-flow-assignment/results.json",
+    "bytes": 125272,
+    "sha256": "39b5e83ce56ce900ff8133cfd6a8650d03e45e6ed60ad790ac335e969789678c"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

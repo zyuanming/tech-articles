@@ -4928,5 +4928,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-02-min-cost-flow-assignment",
+    "title": "要找到费用最低的分配，为什么刚选中的便宜任务可能要撤回？最小费用流",
+    "date": "2027-06-02",
+    "path": "articles/2027-06-02-min-cost-flow-assignment/read.md",
+    "public_sha256": "038e12f0a035b694c751728cef911ca25d1d39f95ec11ae065a16436a459904a",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
