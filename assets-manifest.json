@@ -49470,6 +49470,116 @@
     "sha256": "c58a5af10b081134315110ad01ff169f5bec9bb94dbb503ef400471f65f038e9"
   },
   {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/01.png",
+    "bytes": 100150,
+    "sha256": "14b0192c8106c5cb530df7f76c821794fd0d6133ef8b99ad02e1aeca4a3b91e8"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/02.png",
+    "bytes": 48063,
+    "sha256": "be421da7ab5fd1858ef62d997f5014ac0be26da3e5d17a6992b3a1e1de7079df"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/03.png",
+    "bytes": 57748,
+    "sha256": "840eb808efa82d10c5120ae1d000628d52ac7ebcdaad486e95dea81cad45149d"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/04.png",
+    "bytes": 43588,
+    "sha256": "60d6020f7ecdc55538e9f4bc1c1e86611b63d867c10f4cb88a2a9642993bd13a"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/05.png",
+    "bytes": 42802,
+    "sha256": "3fa354950e85a12ecc30e02f64e26d5cf5f04f201f001beb29b81500cd07e69f"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/06.png",
+    "bytes": 50257,
+    "sha256": "16f3ab5b679357251cf88d035cb60cfa9350139edccb570d61209d2542b0e2f3"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/07.png",
+    "bytes": 49760,
+    "sha256": "096f3662426a9de0bd15a07c4e62f9bde62c9dedab29bce0b4599cec1cf6c795"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/08.png",
+    "bytes": 45870,
+    "sha256": "1921d06a9becdb42207f5d81129999bbfe165560c3b4740af61a69ff8d6816a6"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/09.png",
+    "bytes": 48698,
+    "sha256": "e17e1b0c9fa7a3212e0326b459e963c14148cc045669aade73fc0c1443c0e68d"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/10.png",
+    "bytes": 54414,
+    "sha256": "d6c9fa7e0f0e9a092cb0d37f988baca3af52d5ba5fcf0ac847d7e845637c075f"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/11.png",
+    "bytes": 47179,
+    "sha256": "e9f99902f0f2e84925b517fde2cec02984a1b6647d378d7c196de9ec7cbf170f"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/12.png",
+    "bytes": 53758,
+    "sha256": "665abb6b1a3572aa03e21c644fda242b73bfde2cf8561d592adb1b1d6d9284eb"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/13.png",
+    "bytes": 67303,
+    "sha256": "19c4ae515f7708da96cda28b2b881f32f7415354a4e4a33c2c7fb408cd29b0c9"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/14.png",
+    "bytes": 64111,
+    "sha256": "d9c2e0138dc34bc656cbb24ebeaa1f2824b90bfa273e2c212fb11580736d02b8"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/15.png",
+    "bytes": 133121,
+    "sha256": "6045415a8a79f62e935cc84cda9576bd5bee5e370ddfaa5b4eb58d00dd31404e"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/16.png",
+    "bytes": 104602,
+    "sha256": "25834a4a9abaea7ebf221f5b139ba005346adc2a6295232e550d3a8638781eed"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/17.png",
+    "bytes": 66766,
+    "sha256": "9c64334a149e11b70aeb2e7be95fc7a995bf7b95cad7ac4f05709b1385d51494"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/18.png",
+    "bytes": 61049,
+    "sha256": "09f7faf787d9f70edb0668d5abbb49da06d5cb0b94eb5ffbbc9d4d2e0626577a"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/assets/19.png",
+    "bytes": 63782,
+    "sha256": "7b08f9dc6275a01c1bb5dcce15c1378ca634a58c9684e248179acc5e0cba3d16"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/figure-metadata.json",
+    "bytes": 3740,
+    "sha256": "8ebb0684510c3f082e32b4c550f165c02c7c5592c459f974c033f09bb7ca139e"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/reproduce.py",
+    "bytes": 16690,
+    "sha256": "09c8c1abc8f5103ed0fd691ac4d7d47220587b1ccf04db235a5181f2fa6e7354"
+  },
+  {
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/results.json",
+    "bytes": 7259,
+    "sha256": "32b827772b877ac7aebc9f38527fce5ed855ec584ce5c5b24776f1c0fe4f40d2"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "开头真实色彩坡度对照",
+    "width": 960,
+    "height": 1813,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "颜色立方体内点与八顶点",
+    "width": 960,
+    "height": 833,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "网格密度和有效载荷",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "普通及末端坐标定位",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "完整八顶点手例",
+    "width": 960,
+    "height": 790,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "三线性四条R边",
+    "width": 960,
+    "height": 1100,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "三线性第二三层手算",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "选中四面体几何",
+    "width": 960,
+    "height": 833,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "四面体重心手算",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "完整六个四面体的顶点索引",
+    "width": 960,
+    "height": 718,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "并列排序共面连续",
+    "width": 960,
+    "height": 458,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "真实两类边界连续性检查",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "rg参考和四面体不同",
+    "width": 960,
+    "height": 1537,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "min反例与三线性不同",
+    "width": 960,
+    "height": 1537,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "真实人工色彩坡度三方法比较",
+    "width": 960,
+    "height": 1813,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "统一误差图实际位置",
+    "width": 960,
+    "height": 1487,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "网格尺寸与实际RMSE",
+    "width": 960,
+    "height": 595,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "不同映射误差反例",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创色彩LUT模型与实算结果",
+    "role": "独立重心求解与边界测试",
+    "width": 960,
+    "height": 595,
+    "minimum_font_px": 32
+  }
+]

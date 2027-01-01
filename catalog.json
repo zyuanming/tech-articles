@@ -5038,5 +5038,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-13-tetrahedral-3d-lut-interpolation",
+    "title": "调色表只存了几千种颜色，为什么其他颜色也能顺滑地改变？",
+    "date": "2027-06-13",
+    "path": "articles/2027-06-13-tetrahedral-3d-lut-interpolation/read.md",
+    "public_sha256": "a0cdb2139d1a8f189b79b3afa811215efce764a0043388bfe98cd4155240a5b2",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
