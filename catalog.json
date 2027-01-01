@@ -4658,5 +4658,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-06-anisotropic-texture-filtering",
+    "title": "斜视游戏里的地面，为什么打开Mipmap还会模糊？各向异性过滤到底解决了什么？",
+    "date": "2027-05-06",
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/read.md",
+    "public_sha256": "999dfe7b6d0a4895c5047c142b4423d1ac2691cf087de07a6e859147b9e4941b",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

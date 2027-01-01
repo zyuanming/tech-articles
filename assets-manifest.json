@@ -45175,6 +45175,121 @@
     "sha256": "0015b1f17a63c51bf5260c13710dc406cc47bd48f07caac47722b9467af89b95"
   },
   {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/01.png",
+    "bytes": 171286,
+    "sha256": "0128e26edb9ca47f2da873480b0eedc478749e1dedc2f6edcdd595a5d11415ba"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/02.png",
+    "bytes": 20612,
+    "sha256": "ea3b536516a8216100cc732ccb98dd31931c5cc2c62b28939202722b143eb777"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/03.png",
+    "bytes": 46062,
+    "sha256": "8bc38479a79b142e67f16f3f4b7e00a04da1fee883f993782bed9e83a27aaac4"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/04.png",
+    "bytes": 62772,
+    "sha256": "4dc7b90a7a3e04530d554fe523f039022156ee0ba1c0ddf9bbe9e8e6fc82a832"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/05.png",
+    "bytes": 53439,
+    "sha256": "a7a6e2f6bb416e2ebe4cd0d763ed73a798c274e38e685e07595b5994f6f04898"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/06.png",
+    "bytes": 80282,
+    "sha256": "10a006fb594a7d882c9939fe6f7c8639965e724ae69b7cc080bf25dfba90a8ec"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/07.png",
+    "bytes": 45605,
+    "sha256": "d7e18eacb1f484b3824700e269a638958bc235aef98da2ea7b54a5d69216b667"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/08.png",
+    "bytes": 68448,
+    "sha256": "7c1c1849f752038ed10cf5113bd1324d66bc8d99f9b86292a62d2660f3e0d10f"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/09.png",
+    "bytes": 75325,
+    "sha256": "6a52d69e0ab39f45a9ee52380dee0a257da2c78838df1442937982d00b300c98"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/10.png",
+    "bytes": 69177,
+    "sha256": "b9413240a943a44f8026c61222ff9cbeabc08a60911d1ef9a9f4781bcdd549c3"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/11.png",
+    "bytes": 81499,
+    "sha256": "707d9a892a684388430e5e295f60e8245625a34bb90095ad1fa748d83bf62040"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/12.png",
+    "bytes": 51869,
+    "sha256": "87a708f3cb35c04f50a5a54c7bdbd2859e9329524d2f2622a1da873b6bf556dd"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/13.png",
+    "bytes": 48568,
+    "sha256": "2402ddc116bb548eac078f696e5e13d967084ace6f68244f98f89013ea47047c"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/14.png",
+    "bytes": 143792,
+    "sha256": "111e4e49be9f3329135acf4aba3cef120ece297d15ebd93f65346edebde8458c"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/15.png",
+    "bytes": 51078,
+    "sha256": "d0595875221a02e8feda290f442ddc03faf18a63c68475ec22678e95a1a0c059"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/16.png",
+    "bytes": 66750,
+    "sha256": "fed6030a1f595d691a016d5a6034e47df920fbb87ba50fcdbc2cee5e4793db94"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/17.png",
+    "bytes": 223307,
+    "sha256": "ad6ed3f0204a14b4d905d7b21e9bcec90330b6450029e56ef417f481d23dba4a"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/18.png",
+    "bytes": 131889,
+    "sha256": "8e0500d6fc4534a39e015f6562ce1fbbc1ef94f53897cb0d00dbd9d30a641120"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/19.png",
+    "bytes": 46722,
+    "sha256": "f388e25b6caae330dfe1355a94a523baedb9b475c3dc0b6a2fe1fe4319ceab3a"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/assets/20.png",
+    "bytes": 84845,
+    "sha256": "1f66722f5226920481bc6daa87d741e8454a386a62c33045b702de289f9c0ebb"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/figure-metadata.json",
+    "bytes": 4429,
+    "sha256": "bce4c524598f8e0e3de5d672ec8ef40047f4e86fbc65266f4976a9fcd6a50f7b"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/reproduce.py",
+    "bytes": 16120,
+    "sha256": "dd07be8d8d16c6a4aa351483b4b6445f9e71ad6f64eadbeca6f63df9c76a29eb"
+  },
+  {
+    "path": "articles/2027-05-06-anisotropic-texture-filtering/results.json",
+    "bytes": 4242,
+    "sha256": "c45e7be6b58d5d8d15d1c4d15c2a32e1cda8f7ba1588c2cc269f6b3833473b2e"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

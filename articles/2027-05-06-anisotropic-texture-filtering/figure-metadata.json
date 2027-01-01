@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同一原创透视纹理平面四种实际渲染",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "原棋盘纹理与实际逐层2×2均值",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 555,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "透视平面上固定屏幕像素的近远尺度不同",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "像素正方形及内切圆经Jacobian变为矩形及椭圆",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "一般Jacobian两列与局部平行四边形",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "旋转矩阵与奇异值主轴方向的几何意义",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "等向宽滤波过度覆盖短轴的对照",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "沿长轴的四次短尺度近似采样中心",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "各向异性上限导致更宽的短尺度与更少采样",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "斜平面实际Jacobian的长短奇异值随行变化",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "实际透视斜面长轴LOD和短轴LOD",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "实际沿长轴采样数随投影尺度变化",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "同一斜平面局部放大三种结果",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 1260,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "同一行实际线性灰度与参考差别",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "屏幕三个距离区域实际RMSE",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "不同采样上限的实际误差与中心数取舍",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 975,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "旋转后的实际纹理渲染与积分参考",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 1545,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "极高频纹理采样局限与实际参考",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "线性采样平均与sRGB编码的区别",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "数值积分密度、解析条纹与有限差分验证",
+    "type": "原创CPU数学纹理渲染与数值示意",
+    "width": 960,
+    "height": 615,
+    "minimum_font_px": 33
+  }
+]
