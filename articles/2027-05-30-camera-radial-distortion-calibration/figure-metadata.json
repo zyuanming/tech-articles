@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "CC BY 3.0照片等比缩放",
+    "role": "真实广角照片，作者注明未校正桶形畸变",
+    "width": 960,
+    "height": 887,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创模拟图或实算结果",
+    "role": "同一人工网格正向畸变的真实渲染",
+    "width": 960,
+    "height": 583,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创模拟图或实算结果",
+    "role": "针孔归一化的几何相似三角形",
+    "width": 960,
+    "height": 724,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创模拟图或实算结果",
+    "role": "像素方向、主点、尺度转换",
+    "width": 960,
+    "height": 714,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创模拟图或实算结果",
+    "role": "归一化坐标径向缩放再映射像素的手算",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创模拟图或实算结果",
+    "role": "负径向项作用在格线形状",
+    "width": 960,
+    "height": 769,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创模拟图或实算结果",
+    "role": "正径向项相反的像点位移",
+    "width": 960,
+    "height": 769,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创模拟图或实算结果",
+    "role": "半径与像点偏移的实际数值",
+    "width": 960,
+    "height": 577,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创模拟图或实算结果",
+    "role": "模拟透视梯形仍为线段",
+    "width": 960,
+    "height": 714,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创模拟图或实算结果",
+    "role": "已知物理间距的棋盘内角点模型",
+    "width": 960,
+    "height": 737,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创模拟图或实算结果",
+    "role": "实际模拟观测不同姿态覆盖",
+    "width": 960,
+    "height": 899,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创模拟图或实算结果",
+    "role": "真实前视投影比例及畸变参数非唯一",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创模拟图或实算结果",
+    "role": "重投影残差两坐标分量几何",
+    "width": 960,
+    "height": 709,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创模拟图或实算结果",
+    "role": "实际带噪六内参估计",
+    "width": 960,
+    "height": 638,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创模拟图或实算结果",
+    "role": "实际训练以及独立模型点检验",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创模拟图或实算结果",
+    "role": "反向重采样方向及4邻点",
+    "width": 960,
+    "height": 604,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创模拟图或实算结果",
+    "role": "实际以估计模型执行反向重采样",
+    "width": 960,
+    "height": 583,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创模拟图或实算结果",
+    "role": "实际改变输出虚拟内参产生黑边裁切权衡",
+    "width": 960,
+    "height": 583,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创模拟图或实算结果",
+    "role": "真实人工网格错误模型校正反例",
+    "width": 960,
+    "height": 583,
+    "minimum_font_px": 34
+  }
+]
