@@ -1,0 +1,289 @@
+{
+  "toy": {
+    "A": [
+      1,
+      3,
+      7,
+      65535,
+      65536,
+      65538,
+      65545,
+      4294967295
+    ],
+    "B": [
+      3,
+      5,
+      65535,
+      65538,
+      65544,
+      131076,
+      4294967294,
+      4294967295
+    ],
+    "A_high_low": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        3
+      ],
+      [
+        7,
+        0,
+        7
+      ],
+      [
+        65535,
+        0,
+        65535
+      ],
+      [
+        65536,
+        1,
+        0
+      ],
+      [
+        65538,
+        1,
+        2
+      ],
+      [
+        65545,
+        1,
+        9
+      ],
+      [
+        4294967295,
+        65535,
+        65535
+      ]
+    ],
+    "A_groups": [
+      [
+        0,
+        [
+          1,
+          3,
+          7,
+          65535
+        ]
+      ],
+      [
+        1,
+        [
+          0,
+          2,
+          9
+        ]
+      ],
+      [
+        65535,
+        [
+          65535
+        ]
+      ]
+    ],
+    "B_groups": [
+      [
+        0,
+        [
+          3,
+          5,
+          65535
+        ]
+      ],
+      [
+        1,
+        [
+          2,
+          8
+        ]
+      ],
+      [
+        2,
+        [
+          4
+        ]
+      ],
+      [
+        65535,
+        [
+          65534,
+          65535
+        ]
+      ]
+    ],
+    "intersection": [
+      3,
+      65535,
+      65538,
+      4294967295
+    ],
+    "union": [
+      1,
+      3,
+      5,
+      7,
+      65535,
+      65536,
+      65538,
+      65544,
+      65545,
+      131076,
+      4294967294,
+      4294967295
+    ],
+    "intersection_counts": {
+      "key_comparisons": 4,
+      "array_comparisons": 10,
+      "word_operations": 0,
+      "mixed_bit_tests_or_sets": 0
+    },
+    "union_counts": {
+      "key_comparisons": 4,
+      "array_comparisons": 10,
+      "word_operations": 0,
+      "mixed_bit_tests_or_sets": 0
+    },
+    "ranks": [
+      [
+        0,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        65535,
+        4
+      ],
+      [
+        65536,
+        5
+      ],
+      [
+        65538,
+        6
+      ],
+      [
+        4294967295,
+        8
+      ]
+    ]
+  },
+  "dense": {
+    "A": 6000,
+    "B": 6000,
+    "intersection": 3000,
+    "intersection_type": "A",
+    "union": 9000,
+    "union_type": "B",
+    "intersection_counts": {
+      "key_comparisons": 1,
+      "array_comparisons": 0,
+      "word_operations": 1024,
+      "mixed_bit_tests_or_sets": 0
+    },
+    "union_counts": {
+      "key_comparisons": 1,
+      "array_comparisons": 0,
+      "word_operations": 1024,
+      "mixed_bit_tests_or_sets": 0
+    },
+    "sorted32_comparisons": 6000,
+    "mixed_intersection": [
+      655360,
+      655424,
+      667358
+    ],
+    "mixed_union": 6003,
+    "mixed_intersection_counts": {
+      "key_comparisons": 1,
+      "array_comparisons": 0,
+      "word_operations": 0,
+      "mixed_bit_tests_or_sets": 6
+    },
+    "mixed_union_counts": {
+      "key_comparisons": 1,
+      "array_comparisons": 0,
+      "word_operations": 0,
+      "mixed_bit_tests_or_sets": 6
+    }
+  },
+  "distributions": {
+    "uniform": {
+      "cardinality": 1000,
+      "groups": 993,
+      "array": 993,
+      "bitmap": 0,
+      "payload_AB": 2000,
+      "portable_AB_size": 9952,
+      "run_groups": 0,
+      "payload_run_choice": 2000,
+      "portable_run_choice_size": 9952
+    },
+    "cluster": {
+      "cardinality": 1000,
+      "groups": 1,
+      "array": 1,
+      "bitmap": 0,
+      "payload_AB": 2000,
+      "portable_AB_size": 2016,
+      "run_groups": 0,
+      "payload_run_choice": 2000,
+      "portable_run_choice_size": 2016
+    },
+    "dense": {
+      "cardinality": 50000,
+      "groups": 1,
+      "array": 0,
+      "bitmap": 1,
+      "payload_AB": 8192,
+      "portable_AB_size": 8208,
+      "run_groups": 0,
+      "payload_run_choice": 8192,
+      "portable_run_choice_size": 8208
+    },
+    "runs": {
+      "cardinality": 24000,
+      "groups": 2,
+      "array": 0,
+      "bitmap": 2,
+      "payload_AB": 16384,
+      "portable_AB_size": 16408,
+      "run_groups": 2,
+      "payload_run_choice": 12,
+      "portable_run_choice_size": 25
+    },
+    "mixed": {
+      "cardinality": 22240,
+      "groups": 10,
+      "array": 8,
+      "bitmap": 2,
+      "payload_AB": 16864,
+      "portable_AB_size": 16952,
+      "run_groups": 1,
+      "payload_run_choice": 8678,
+      "portable_run_choice_size": 8764
+    }
+  },
+  "oracle": {
+    "set_pairs": 120,
+    "membership_rank_queries": 1888,
+    "select_queries": 1005,
+    "select_rejections": 252,
+    "extra_sizes": [
+      0,
+      1,
+      4095,
+      4096,
+      4097,
+      65536
+    ]
+  }
+}

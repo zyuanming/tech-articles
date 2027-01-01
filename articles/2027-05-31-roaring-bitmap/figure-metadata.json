@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "少量ID覆盖整个32位范围的问题",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "真实编号高低16位按二进制拆分",
+    "width": 960,
+    "height": 541,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "八个真实ID跨边界拆分",
+    "width": 960,
+    "height": 760,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "实际A组索引及去重",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "稀疏组的实际16位数组布局",
+    "width": 960,
+    "height": 400,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "位图区块及64位字的寻址操作",
+    "width": 960,
+    "height": 541,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "容量阈值的精确字节推导",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "实际高位归并与跳过空匹配",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "实际两指针数组交集逐步追踪",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "同一数组容器并集及去重",
+    "width": 960,
+    "height": 400,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "8位实际逻辑操作对应集合",
+    "width": 960,
+    "height": 768,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "实际稠密运算后容器类型重新决策",
+    "width": 960,
+    "height": 626,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "真实混合容器按小数组探测",
+    "width": 960,
+    "height": 693,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "真实包含式rank跨组累计",
+    "width": 960,
+    "height": 748,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "run容器起点与长度减一实际编码",
+    "width": 960,
+    "height": 504,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "连续和交替分布的run反例",
+    "width": 960,
+    "height": 504,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "五种分布的实际整数集合及无run序列化大小",
+    "width": 960,
+    "height": 577,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "实际分布加入run选择后估算开销",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数据结构和实际计算图",
+    "role": "实际比较计数的模型界限",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  }
+]

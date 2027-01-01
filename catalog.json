@@ -4908,5 +4908,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-31-roaring-bitmap",
+    "title": "查一批用户编号的交集，编号跨度几十亿，为什么不用准备几十亿个位置？Roaring Bitmap",
+    "date": "2027-05-31",
+    "path": "articles/2027-05-31-roaring-bitmap/read.md",
+    "public_sha256": "1d7767abb0b64646ac8ad25de84d25052d72709a12e1b38d703449ada8b74470",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
