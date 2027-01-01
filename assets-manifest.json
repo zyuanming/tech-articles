@@ -45405,6 +45405,121 @@
     "sha256": "2cd78bd2cfb797ea2001c3c3457eb8091a9c64b1278abe98e17163767f69b926"
   },
   {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/01.png",
+    "bytes": 46558,
+    "sha256": "f7c565f97ded782c9e9b34b3e85d93333090444d9457de0db7ab46617db08a17"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/02.png",
+    "bytes": 46608,
+    "sha256": "cc819dfe3ed8883771006946d4aba9c056be0a95225049f2d269e47301eda7c8"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/03.png",
+    "bytes": 45401,
+    "sha256": "8c6a3a5a3a55c2080261ea84c956d47df81f78a3ef5d5f191805251ce00bd8a1"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/04.png",
+    "bytes": 39542,
+    "sha256": "ea3c50b89b924e3deccedffdcb59cd2e97c0a0e9ae5017fa47b31741c271ec58"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/05.png",
+    "bytes": 42488,
+    "sha256": "b8444e5e377f73f72a38e208f25785ec9bad8a348ef022149804f4c646dbcd5b"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/06.png",
+    "bytes": 33339,
+    "sha256": "bac9e628cad1b5a0d916b750557e5becfd21e4eb2ac24cc71977048def8854b9"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/07.png",
+    "bytes": 44284,
+    "sha256": "c7d06f542bec0714728d1e763d594d0e435ef99a76b29d0b01bc9de5d1b37c55"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/08.png",
+    "bytes": 57886,
+    "sha256": "411453f9f5517b16ccca056fd324da8da4e98800274fb8a9ad323e14873768a2"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/09.png",
+    "bytes": 28608,
+    "sha256": "5ae78d9091d5e44edc020013e0c6b443ce756bc703f3e341e6a104f847bc3364"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/10.png",
+    "bytes": 44284,
+    "sha256": "7591eb2edfd5808452eddbc2ec81d2f5d947fd6bc70b44698ce5688dd11c7c6f"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/11.png",
+    "bytes": 38086,
+    "sha256": "ab3153873d6105d96289e78d90d04de5bcf7957440e172421501e05cb5b93121"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/12.png",
+    "bytes": 28511,
+    "sha256": "f4eb32d083fd555913dfe1905f8af80b1e2ec7a98eb9d9630f5126afc4bcfcf9"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/13.png",
+    "bytes": 67385,
+    "sha256": "fb43a7730a14efccdcc7a772398120b16079c845f09ab03a9d9ff82726a2a21e"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/14.png",
+    "bytes": 60686,
+    "sha256": "d7814a2927ad4796197729b1c80297d39d2aeabf052c5b08f3ae50e881562399"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/15.png",
+    "bytes": 60635,
+    "sha256": "a77978f49b96d92feeb3bf7ecc75c35525964f44a5b4ebab59f76e27a3f7e90d"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/16.png",
+    "bytes": 68284,
+    "sha256": "b5e6380ac1ab7203e7802af639a7b3976dfce7f1e0ca19f9a0f627d0030c5740"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/17.png",
+    "bytes": 61300,
+    "sha256": "34c347956ac3f9d4cdfc78dd65316f182e8f7691a296fb808b8080bc4f7033da"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/18.png",
+    "bytes": 93801,
+    "sha256": "a1a6d0ee79aa25b3b1fb1db17ed8a2be393ddad6bd2c1b19788171662be6f985"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/19.png",
+    "bytes": 61437,
+    "sha256": "8f6096d57b0777b39d8de6e3e35f91bb2b1c70744ba7ee0070d80d2451c1d44b"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/assets/20.png",
+    "bytes": 51707,
+    "sha256": "4c33bbd983eca7841309e0984a3116bef7f6a52b7cd3e10652cf2f62f240f3b9"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/figure-metadata.json",
+    "bytes": 4075,
+    "sha256": "3e105717bc115728f0ba73ea1880d9dfbe7c41e3d0c92a15b30e9568ce7618a3"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/reproduce.py",
+    "bytes": 17534,
+    "sha256": "b14348150483dfb980d4959cc69dbe737ef316e42abda56a8159c5c5ca64b119"
+  },
+  {
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/results.json",
+    "bytes": 145733,
+    "sha256": "556be083d1790bf653a258ff54eec25bc3158ab7c5264aa4570d5e6920019d51"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

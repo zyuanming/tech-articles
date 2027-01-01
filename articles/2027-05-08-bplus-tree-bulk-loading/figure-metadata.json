@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "两种创建相同索引的实际工作顺序",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "B+树内部路标与叶页数据作用",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "逐条插入的常规溢出分裂",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "先排序再按键连续消费的输入流",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 645,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "十条数据的尾页不足与均衡分组",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "二十条记录精确计算组数和余数",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "二十条记录生成的完整七叶页链",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 1065,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "七叶页作为孩子，分为两个内部父页",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "根页从两个父页的子树最小键得到13",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "点查13的三页路径及等号归右",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 765,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "范围跨叶及遇到右端停止",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "同页容量下满装和留空间的差别",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "四种构建策略实际叶页数",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "四种构建策略实际页填充率",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "逻辑修改页总次数对比（对数坐标）",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "逐条构建与批量构建实际分裂次数",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "后续随机写入触发的实际新增分裂",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "后续写入后实际叶页占用分布",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "内存不足时外部排序的多路归并输入",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "小树边界及实际大树独立查询核验",
+    "type": "原创B+树模型及数值图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  }
+]

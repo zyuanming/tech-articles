@@ -4678,5 +4678,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-08-bplus-tree-bulk-loading",
+    "title": "导入一百万条已有记录，为什么数据库常常先排序，再一次性建立索引？",
+    "date": "2027-05-08",
+    "path": "articles/2027-05-08-bplus-tree-bulk-loading/read.md",
+    "public_sha256": "4bec141180067a3b285442d76515a197ff172eeba069730f5557038b5cddb84d",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
