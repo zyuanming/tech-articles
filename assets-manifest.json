@@ -45635,6 +45635,121 @@
     "sha256": "7698f33f5004bfdf8de96756cb95b70b6cace3e614fa525d55ad77393c2c17f0"
   },
   {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/01.png",
+    "bytes": 136610,
+    "sha256": "a4beafd915f8a1a4173126a47ca082d217ab2001e7bec95931e85e6cce6f84f1"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/02.png",
+    "bytes": 65409,
+    "sha256": "34a409ee1b5460cdf5850ccb2dd1c205cf1d2b781617c9355227d1f5f424b79b"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/03.png",
+    "bytes": 49652,
+    "sha256": "87734727bb3b9398d995888b83cd722834e2124eadcf7e58907b160e94bf545d"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/04.png",
+    "bytes": 99220,
+    "sha256": "9d3d61c78718dc6760113355c7ded607db88be6a810051767630c478e23c5674"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/05.png",
+    "bytes": 83091,
+    "sha256": "140ba64d448a90b20dba8cf19cff026bbb6c2afc3e98e8475b74963a334a7ec7"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/06.png",
+    "bytes": 72247,
+    "sha256": "47adc4f747aa8057a15f737c9bfa3b67f2f23bb9a84745f416f24543ad396a7f"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/07.png",
+    "bytes": 67159,
+    "sha256": "21706eb47228779820067efe92fce910edc45fadb2aa77d14d4630bb2e62883d"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/08.png",
+    "bytes": 74748,
+    "sha256": "9ddf836a3f3253058f3519a8d2bbe3b094ae46d76dbc1abcdb2a8b80b8c7d32f"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/09.png",
+    "bytes": 65962,
+    "sha256": "19185aab074b4bdbc184aeecaf20ef64dc6a54a90a22360c3c31f31bed458ff9"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/10.png",
+    "bytes": 72968,
+    "sha256": "761c9dce301d24e51e0f59081f36e00e3b0a5a1df5fb743624fc4b97aee6d76c"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/11.png",
+    "bytes": 83874,
+    "sha256": "7c964316c70adb4a08d90db1dd358f2dd580d27840172442a18bfcbe2616a0aa"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/12.png",
+    "bytes": 82397,
+    "sha256": "4222c0297cd9a244d8e836392b337d06a084210e9b4d992415bc8ee4628b0c74"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/13.png",
+    "bytes": 87309,
+    "sha256": "eabf77377a7d92f2edb0a9bb4c11fe766444ab6056d8adf03a174ac0f484245b"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/14.png",
+    "bytes": 70114,
+    "sha256": "9dd70395b244acdfdb72ba07d7e527f81af7cc07ba26b7d0396e3e817fa4e782"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/15.png",
+    "bytes": 100672,
+    "sha256": "ad707f56818311ecc8bb7902ed43c8e2d17a66eda1beba7f6bb8144338ace345"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/16.png",
+    "bytes": 68638,
+    "sha256": "4d18e33531e9521c67bdbe4ce90a33038cb84bd71003b960fc7da10a9ea46763"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/17.png",
+    "bytes": 145011,
+    "sha256": "237b095f922b4ab64d940081e2a75cdc54aa4f4c2b61b566d1329aed842b1faf"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/18.png",
+    "bytes": 73176,
+    "sha256": "eefc388b5339f400260d5457f3d0ff6d0b66c8a251fa8db12794317a68eed0af"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/19.png",
+    "bytes": 69177,
+    "sha256": "aff845c5eb6e871dceb5c8fe13902d11d1bb4e612e2eaf9785fdc982d3b8c977"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/assets/20.png",
+    "bytes": 93137,
+    "sha256": "583103961de2b42cc67ffac85051962c1052d689c8b4e1fe68bc63872f0b2ab7"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/figure-metadata.json",
+    "bytes": 4268,
+    "sha256": "0cf1c02441ffc39e17a064222b862981cb0bdaa7199b5d198f19880732b2847c"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/reproduce.py",
+    "bytes": 16048,
+    "sha256": "930884ef66897ec9372908c8e92053e967ec8cad818aa8fd4fe57075a3e30d80"
+  },
+  {
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/results.json",
+    "bytes": 7886,
+    "sha256": "2573bea0a31464b4fae51a80462b83c0ca611df88e112f47c5bee417241f618a"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

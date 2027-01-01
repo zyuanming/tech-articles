@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "固定系数与按真实时间调整的三采样率实际阶跃",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 1110,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "手算0.25系数的逐次接近",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "几何衰减的历史输入权重",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "初值随几何权重衰减",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "固定系数下真实半秒的三采样率差别",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "时间常数的63.2%、86.5%、95%物理意义",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "精确指数系数与Euler线性近似",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "统一τ在不同均匀采样点上的实际结果",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "固定时间常数时系数随采样率变化",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "不规则间隔及相应指数系数",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 1065,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "不规则采样与连续解析结果一致",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "非均匀且分段变化输入的直接积分对照",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "离散频率响应及截止存在性",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "三采样率离散响应与连续低通曲线",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "五个数学正弦实际幅值相位与解析对照",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 1020,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "四种系数实际白噪声方差对照",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "确定性正弦目标与随机扰动实际滤波",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "斜坡输入及停止后的滞后反例",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "高精度十进制对照的实际浮点误差",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "正确区间持有与把新值错误提前一帧的实际时序反例",
+    "type": "原创数学信号及实际数值图",
+    "width": 960,
+    "height": 780,
+    "minimum_font_px": 33
+  }
+]

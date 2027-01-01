@@ -4698,5 +4698,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-10-exponential-smoothing-time-constant",
+    "title": "为什么同一个平滑系数，在30Hz和120Hz刷新时，动画跟随速度会完全不同？",
+    "date": "2027-05-10",
+    "path": "articles/2027-05-10-exponential-smoothing-time-constant/read.md",
+    "public_sha256": "a8b25c384f291452faeaddff4e5f4ed3737b6216cdd4515c12eabf8968a3d480",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
