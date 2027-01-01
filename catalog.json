@@ -4768,5 +4768,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-17-magnetic-drum-optimal-programming",
+    "title": "早期电脑用旋转的磁鼓做内存，为什么程序的指令反而要隔着几个地址存放？",
+    "date": "2027-05-17",
+    "path": "articles/2027-05-17-magnetic-drum-optimal-programming/read.md",
+    "public_sha256": "4febf80193ef7b65f32035baf2e9967038793906a54432884c60d3f09c30d264",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

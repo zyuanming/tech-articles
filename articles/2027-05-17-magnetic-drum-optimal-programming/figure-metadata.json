@@ -1,0 +1,168 @@
+[
+  {
+    "path": "assets/01.jpg",
+    "role": "IBM 650实际鼓体及磁头线路",
+    "type": "真实历史设备原始照片（未改）",
+    "width": 1280,
+    "height": 881,
+    "minimum_font_px": 0,
+    "license": "CC BY-SA 4.0",
+    "author": "Museo nazionale della scienza e della tecnologia Leonardo da Vinci, Milano",
+    "original_sha256": "4658ddc9cfc71174da737e25baf36941100f96d1bc4186c527f41359f83883bb"
+  },
+  {
+    "path": "assets/02.jpg",
+    "role": "史密森尼馆藏IBM650前面板",
+    "type": "真实历史设备原始照片（未改）",
+    "width": 740,
+    "height": 590,
+    "minimum_font_px": 0,
+    "license": "Public domain (author dedication)",
+    "author": "Alkivar",
+    "original_sha256": "919da4a6c6a18725619be43bf189e1f7fce80275d028b4d2debcabc230e896aa"
+  },
+  {
+    "path": "assets/03.png",
+    "role": "鼓沿圆周转动，多带各有固定读写位置",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "离散槽和相位",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "固定目标实际旋转等待",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "IBM650两地址指令字段概念",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 540,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "连续四指令的物理槽",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "按执行耗时错开的物理槽",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "连续布局逐条指令实际等待/运行",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 765,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "同程序错格逐条状态",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 765,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "12种起始相位真实总耗时",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "合法固定步长真实表现",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "固定步长非普适，与按耗时布局对照",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "不同带的数据和指令实际布局",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "加入实际数据访问后两布局时序",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 1050,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "分支汇合等待与概率权重",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "容量与模循环导致的槽冲突",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "重复路径的真实累计时隙",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "符号汇编与物理布局概念",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "额外固定开销对总时间的影响",
+    "type": "原创磁鼓教学示意及实际离散事件统计",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  }
+]

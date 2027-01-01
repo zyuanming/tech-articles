@@ -1,0 +1,944 @@
+{
+  "model": {
+    "n": 12,
+    "compute": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "sequential": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "staggered": [
+      0,
+      3,
+      6,
+      9
+    ]
+  },
+  "sequence": {
+    "start": 0,
+    "end": 42,
+    "elapsed": 42,
+    "iwait": 30,
+    "dwait": 0,
+    "transfer": 4,
+    "compute": 8,
+    "trace": [
+      {
+        "i": 0,
+        "ready": 0,
+        "fetch": 0,
+        "iwait": 0,
+        "data": null,
+        "dwait": 0,
+        "compute_start": 1,
+        "end": 3
+      },
+      {
+        "i": 1,
+        "ready": 3,
+        "fetch": 13,
+        "iwait": 10,
+        "data": null,
+        "dwait": 0,
+        "compute_start": 14,
+        "end": 16
+      },
+      {
+        "i": 2,
+        "ready": 16,
+        "fetch": 26,
+        "iwait": 10,
+        "data": null,
+        "dwait": 0,
+        "compute_start": 27,
+        "end": 29
+      },
+      {
+        "i": 3,
+        "ready": 29,
+        "fetch": 39,
+        "iwait": 10,
+        "data": null,
+        "dwait": 0,
+        "compute_start": 40,
+        "end": 42
+      }
+    ]
+  },
+  "stagger": {
+    "start": 0,
+    "end": 12,
+    "elapsed": 12,
+    "iwait": 0,
+    "dwait": 0,
+    "transfer": 4,
+    "compute": 8,
+    "trace": [
+      {
+        "i": 0,
+        "ready": 0,
+        "fetch": 0,
+        "iwait": 0,
+        "data": null,
+        "dwait": 0,
+        "compute_start": 1,
+        "end": 3
+      },
+      {
+        "i": 1,
+        "ready": 3,
+        "fetch": 3,
+        "iwait": 0,
+        "data": null,
+        "dwait": 0,
+        "compute_start": 4,
+        "end": 6
+      },
+      {
+        "i": 2,
+        "ready": 6,
+        "fetch": 6,
+        "iwait": 0,
+        "data": null,
+        "dwait": 0,
+        "compute_start": 7,
+        "end": 9
+      },
+      {
+        "i": 3,
+        "ready": 9,
+        "fetch": 9,
+        "iwait": 0,
+        "data": null,
+        "dwait": 0,
+        "compute_start": 10,
+        "end": 12
+      }
+    ]
+  },
+  "start_elapsed": [
+    [
+      42,
+      12
+    ],
+    [
+      53,
+      23
+    ],
+    [
+      52,
+      22
+    ],
+    [
+      51,
+      21
+    ],
+    [
+      50,
+      20
+    ],
+    [
+      49,
+      19
+    ],
+    [
+      48,
+      18
+    ],
+    [
+      47,
+      17
+    ],
+    [
+      46,
+      16
+    ],
+    [
+      45,
+      15
+    ],
+    [
+      44,
+      14
+    ],
+    [
+      43,
+      13
+    ]
+  ],
+  "strides": {
+    "1": 42,
+    "2": 45,
+    "3": 12,
+    "5": 18,
+    "7": 24,
+    "9": 30,
+    "10": 33,
+    "11": 36
+  },
+  "all_layouts": {
+    "count": 990,
+    "best": 12,
+    "best_layouts": [
+      [
+        0,
+        3,
+        6,
+        9
+      ]
+    ],
+    "elapsed_histogram": {
+      "12": 1,
+      "13": 3,
+      "14": 6,
+      "16": 15,
+      "17": 21,
+      "18": 15,
+      "19": 23,
+      "20": 32,
+      "21": 39,
+      "22": 47,
+      "23": 56,
+      "24": 63,
+      "25": 67,
+      "26": 70,
+      "28": 70,
+      "29": 67,
+      "30": 71,
+      "31": 64,
+      "32": 55,
+      "33": 50,
+      "34": 43,
+      "35": 34,
+      "36": 26,
+      "37": 20,
+      "38": 14,
+      "40": 5,
+      "41": 2,
+      "42": 4,
+      "43": 3,
+      "44": 3,
+      "45": 1
+    }
+  },
+  "mixed": {
+    "compute": [
+      1,
+      3,
+      2,
+      1
+    ],
+    "stride3": {
+      "start": 0,
+      "end": 23,
+      "elapsed": 23,
+      "iwait": 12,
+      "dwait": 0,
+      "transfer": 4,
+      "compute": 7,
+      "trace": [
+        {
+          "i": 0,
+          "ready": 0,
+          "fetch": 0,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 1,
+          "end": 2
+        },
+        {
+          "i": 1,
+          "ready": 2,
+          "fetch": 3,
+          "iwait": 1,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 4,
+          "end": 7
+        },
+        {
+          "i": 2,
+          "ready": 7,
+          "fetch": 18,
+          "iwait": 11,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 19,
+          "end": 21
+        },
+        {
+          "i": 3,
+          "ready": 21,
+          "fetch": 21,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 22,
+          "end": 23
+        }
+      ]
+    },
+    "timed": {
+      "start": 0,
+      "end": 11,
+      "elapsed": 11,
+      "iwait": 0,
+      "dwait": 0,
+      "transfer": 4,
+      "compute": 7,
+      "trace": [
+        {
+          "i": 0,
+          "ready": 0,
+          "fetch": 0,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 1,
+          "end": 2
+        },
+        {
+          "i": 1,
+          "ready": 2,
+          "fetch": 2,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 3,
+          "end": 6
+        },
+        {
+          "i": 2,
+          "ready": 6,
+          "fetch": 6,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 7,
+          "end": 9
+        },
+        {
+          "i": 3,
+          "ready": 9,
+          "fetch": 9,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 10,
+          "end": 11
+        }
+      ]
+    }
+  },
+  "data_example": {
+    "data_phases": [
+      2,
+      7,
+      0
+    ],
+    "compute": [
+      2,
+      3,
+      1
+    ],
+    "sequential": {
+      "start": 0,
+      "end": 38,
+      "elapsed": 38,
+      "iwait": 11,
+      "dwait": 15,
+      "transfer": 6,
+      "compute": 6,
+      "trace": [
+        {
+          "i": 0,
+          "ready": 0,
+          "fetch": 0,
+          "iwait": 0,
+          "data": 2,
+          "dwait": 1,
+          "compute_start": 3,
+          "end": 5
+        },
+        {
+          "i": 1,
+          "ready": 5,
+          "fetch": 13,
+          "iwait": 8,
+          "data": 19,
+          "dwait": 5,
+          "compute_start": 20,
+          "end": 23
+        },
+        {
+          "i": 2,
+          "ready": 23,
+          "fetch": 26,
+          "iwait": 3,
+          "data": 36,
+          "dwait": 9,
+          "compute_start": 37,
+          "end": 38
+        }
+      ]
+    },
+    "timed": {
+      "start": 0,
+      "end": 14,
+      "elapsed": 14,
+      "iwait": 0,
+      "dwait": 2,
+      "transfer": 6,
+      "compute": 6,
+      "trace": [
+        {
+          "i": 0,
+          "ready": 0,
+          "fetch": 0,
+          "iwait": 0,
+          "data": 2,
+          "dwait": 1,
+          "compute_start": 3,
+          "end": 5
+        },
+        {
+          "i": 1,
+          "ready": 5,
+          "fetch": 5,
+          "iwait": 0,
+          "data": 7,
+          "dwait": 1,
+          "compute_start": 8,
+          "end": 11
+        },
+        {
+          "i": 2,
+          "ready": 11,
+          "fetch": 11,
+          "iwait": 0,
+          "data": 12,
+          "dwait": 0,
+          "compute_start": 13,
+          "end": 14
+        }
+      ]
+    }
+  },
+  "branch": {
+    "ready_phases": [
+      3,
+      8
+    ],
+    "weights": [
+      0.8,
+      0.2
+    ],
+    "wait_a": [
+      9,
+      10,
+      11,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "wait_b": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      0,
+      1,
+      2,
+      3
+    ],
+    "expected": [
+      8.0,
+      9.0,
+      10.0,
+      1.4000000000000001,
+      2.4000000000000004,
+      3.4000000000000004,
+      4.4,
+      5.4,
+      4.0,
+      5.000000000000001,
+      6.000000000000001,
+      7.0
+    ],
+    "best_phase": 3
+  },
+  "loops": {
+    "order": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3
+    ],
+    "sequential": {
+      "start": 0,
+      "end": 234,
+      "elapsed": 234,
+      "iwait": 174,
+      "dwait": 0,
+      "transfer": 20,
+      "compute": 40,
+      "trace": [
+        {
+          "i": 0,
+          "ready": 0,
+          "fetch": 0,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 1,
+          "end": 3
+        },
+        {
+          "i": 1,
+          "ready": 3,
+          "fetch": 13,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 14,
+          "end": 16
+        },
+        {
+          "i": 2,
+          "ready": 16,
+          "fetch": 26,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 27,
+          "end": 29
+        },
+        {
+          "i": 3,
+          "ready": 29,
+          "fetch": 39,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 40,
+          "end": 42
+        },
+        {
+          "i": 0,
+          "ready": 42,
+          "fetch": 48,
+          "iwait": 6,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 49,
+          "end": 51
+        },
+        {
+          "i": 1,
+          "ready": 51,
+          "fetch": 61,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 62,
+          "end": 64
+        },
+        {
+          "i": 2,
+          "ready": 64,
+          "fetch": 74,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 75,
+          "end": 77
+        },
+        {
+          "i": 3,
+          "ready": 77,
+          "fetch": 87,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 88,
+          "end": 90
+        },
+        {
+          "i": 0,
+          "ready": 90,
+          "fetch": 96,
+          "iwait": 6,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 97,
+          "end": 99
+        },
+        {
+          "i": 1,
+          "ready": 99,
+          "fetch": 109,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 110,
+          "end": 112
+        },
+        {
+          "i": 2,
+          "ready": 112,
+          "fetch": 122,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 123,
+          "end": 125
+        },
+        {
+          "i": 3,
+          "ready": 125,
+          "fetch": 135,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 136,
+          "end": 138
+        },
+        {
+          "i": 0,
+          "ready": 138,
+          "fetch": 144,
+          "iwait": 6,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 145,
+          "end": 147
+        },
+        {
+          "i": 1,
+          "ready": 147,
+          "fetch": 157,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 158,
+          "end": 160
+        },
+        {
+          "i": 2,
+          "ready": 160,
+          "fetch": 170,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 171,
+          "end": 173
+        },
+        {
+          "i": 3,
+          "ready": 173,
+          "fetch": 183,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 184,
+          "end": 186
+        },
+        {
+          "i": 0,
+          "ready": 186,
+          "fetch": 192,
+          "iwait": 6,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 193,
+          "end": 195
+        },
+        {
+          "i": 1,
+          "ready": 195,
+          "fetch": 205,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 206,
+          "end": 208
+        },
+        {
+          "i": 2,
+          "ready": 208,
+          "fetch": 218,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 219,
+          "end": 221
+        },
+        {
+          "i": 3,
+          "ready": 221,
+          "fetch": 231,
+          "iwait": 10,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 232,
+          "end": 234
+        }
+      ]
+    },
+    "staggered": {
+      "start": 0,
+      "end": 60,
+      "elapsed": 60,
+      "iwait": 0,
+      "dwait": 0,
+      "transfer": 20,
+      "compute": 40,
+      "trace": [
+        {
+          "i": 0,
+          "ready": 0,
+          "fetch": 0,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 1,
+          "end": 3
+        },
+        {
+          "i": 1,
+          "ready": 3,
+          "fetch": 3,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 4,
+          "end": 6
+        },
+        {
+          "i": 2,
+          "ready": 6,
+          "fetch": 6,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 7,
+          "end": 9
+        },
+        {
+          "i": 3,
+          "ready": 9,
+          "fetch": 9,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 10,
+          "end": 12
+        },
+        {
+          "i": 0,
+          "ready": 12,
+          "fetch": 12,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 13,
+          "end": 15
+        },
+        {
+          "i": 1,
+          "ready": 15,
+          "fetch": 15,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 16,
+          "end": 18
+        },
+        {
+          "i": 2,
+          "ready": 18,
+          "fetch": 18,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 19,
+          "end": 21
+        },
+        {
+          "i": 3,
+          "ready": 21,
+          "fetch": 21,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 22,
+          "end": 24
+        },
+        {
+          "i": 0,
+          "ready": 24,
+          "fetch": 24,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 25,
+          "end": 27
+        },
+        {
+          "i": 1,
+          "ready": 27,
+          "fetch": 27,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 28,
+          "end": 30
+        },
+        {
+          "i": 2,
+          "ready": 30,
+          "fetch": 30,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 31,
+          "end": 33
+        },
+        {
+          "i": 3,
+          "ready": 33,
+          "fetch": 33,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 34,
+          "end": 36
+        },
+        {
+          "i": 0,
+          "ready": 36,
+          "fetch": 36,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 37,
+          "end": 39
+        },
+        {
+          "i": 1,
+          "ready": 39,
+          "fetch": 39,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 40,
+          "end": 42
+        },
+        {
+          "i": 2,
+          "ready": 42,
+          "fetch": 42,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 43,
+          "end": 45
+        },
+        {
+          "i": 3,
+          "ready": 45,
+          "fetch": 45,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 46,
+          "end": 48
+        },
+        {
+          "i": 0,
+          "ready": 48,
+          "fetch": 48,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 49,
+          "end": 51
+        },
+        {
+          "i": 1,
+          "ready": 51,
+          "fetch": 51,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 52,
+          "end": 54
+        },
+        {
+          "i": 2,
+          "ready": 54,
+          "fetch": 54,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 55,
+          "end": 57
+        },
+        {
+          "i": 3,
+          "ready": 57,
+          "fetch": 57,
+          "iwait": 0,
+          "data": null,
+          "dwait": 0,
+          "compute_start": 58,
+          "end": 60
+        }
+      ]
+    }
+  },
+  "historical_arithmetic": {
+    "rpm": 12500,
+    "rev_ms": 4.8,
+    "words_per_band": 50,
+    "word_pitch_us": 96.0
+  },
+  "validation": {
+    "seed": 528,
+    "cases": 34538,
+    "instructions": 107241
+  }
+}
