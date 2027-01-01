@@ -4668,5 +4668,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-07-wiener-deconvolution",
+    "title": "明明知道照片是怎么被模糊的，为什么直接反算，反而满屏都是噪点？",
+    "date": "2027-05-07",
+    "path": "articles/2027-05-07-wiener-deconvolution/read.md",
+    "public_sha256": "3e167353205c0c996b04a32157b5ecd1949e733f8a9e2281d145450c34f313a0",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

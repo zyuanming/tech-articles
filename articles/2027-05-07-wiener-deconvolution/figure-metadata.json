@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "公版照片人工模糊加噪与两种实际恢复",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 975,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "单点被三点核扩散",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 915,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "贯穿四格卷积手算的跨界贡献",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 945,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "四格手算DFT分量乘以模糊响应",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 930,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "两种不同原信号产生同一模糊观测",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 930,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "九点PSF响应的多个零点",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "逆滤波随模糊响应趋零而爆炸",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "微小观测噪声的手算例",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "正则化增益与逆滤波增益的实际曲线",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "实数频点目标函数显示折中",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 870,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "不同正则项导致真实频率分量保留比例",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "核中心移至FFT原点并按周期安放",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 840,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "照片尺寸下二维传递函数及Wiener增益",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 945,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "实际同一岩石局部恢复对比",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 960,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "实测恢复与原照同一行灰度，未经裁剪",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 1200,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "十一种K的实际误差扫描",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "不同正则强度实际视觉差别",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 930,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "真实数值反例：错误核长度或中心",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 930,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "强噪声与边界错误的实际恢复",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 930,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "直接卷积、正规方程和直接DFT oracle",
+    "type": "基于公版照片的实际实验或原创数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  }
+]

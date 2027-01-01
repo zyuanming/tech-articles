@@ -1,0 +1,9 @@
+# 来源、素材权利与复现说明
+
+- Norbert Wiener (1949), [Extrapolation, Interpolation, and Smoothing of Stationary Time Series](https://mitpress.mit.edu/9780262230025/extrapolation-interpolation-and-smoothing-of-stationary-time-series/)，MIT Press。支持统计最优线性估计的历史背景，并非声称书中出现本文特定离散照片模型。
+- MIT OpenCourseWare, Alan V. Oppenheim、George C. Verghese, [Signals, Systems and Inference, Chapter 11: Wiener Filtering](https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap11.pdf)，关于线性最小均方估计、噪声功率和模糊观测。另见 MIT HST.582J [Image Processing chapter](https://ocw.mit.edu/courses/hst-582j-biomedical-signal-and-image-processing-spring-2007/c7944cf98cf3d8b19b985e38f3306f31_ch9_image.pdf) 中二维恢复与噪声功率谱、模糊传递函数模型。未复用课程附图或讲义文本。
+- [NumPy DFT documentation](https://numpy.org/doc/stable/reference/routines.fft) 支持FFT的指数符号、默认正向不缩放、逆向1/N、共轭对称和频域卷积。本文程序独立编写。
+- [scikit-image restoration.wiener](https://scikit-image.org/docs/stable/api/skimage.restoration.html#skimage.restoration.wiener) 支持Wiener–Hunt接口、默认拉普拉斯正则算子与频域表达；与本文单位算子常数K不同。实验不调用该接口。
+- 原照片：National Park Service, [Canyon Overlook Trail NPS.jpg](https://commons.wikimedia.org/wiki/File:Canyon_Overlook_Trail_NPS.jpg)，美国犹他州锡安国家公园，2005-02-09，PD-USGov-NPS。原始下载地址 [324×432 JPEG](https://upload.wikimedia.org/wikipedia/commons/7/7e/Canyon_Overlook_Trail_NPS.jpg)，SHA1 715af180dffeca5a9bff1b53e7acf0364c3c8468。程序沿用仓库此前已核验[同一原文件](../2027-04-03-histogram-equalization/originals/photos/canyon-trail.jpg)，实际复核哈希。图1、14、15、17、18、19由该照片转灰度、裁片、人工卷积/加噪、计算恢复或从结果抽样得到；图16为该图实验的RMSE统计，图13是对应实际核的数值图。无真实相机模糊的测量，无其他第三方图像。
+- 实际运行Python 3、NumPy、Pillow、Matplotlib；输入0–1编码灰度、浮点64位，未经裁剪指标。照片模拟随机种子918；矩阵与DFT复核种子197、60组随机小阵列；代码和数值JSON为可复算材料。没有真实设备基准、模型训练或生成式恢复，没有武器、监控识别或攻击应用。AI辅助研究、撰写、原创数学图与程序，程序实际运行。
+- 核心去重：截至435篇已有高斯模糊、双边滤波、FFT泄漏、图像频谱、频域陷波、相位相关、多尺度拼接等，分别着重平滑、频谱理解、周期干扰去除、配准与融合；本篇从已知退化的逆问题出发，解释频率零点、噪声放大、正则化逆滤波与Wiener最小均方条件。前置仅简单加权平均；四格周期卷积与单频点手算贯穿推导；读者能独立复现给定核的恢复和K扫描。不能推出未知核盲恢复、任意清晰度或真实成像系统性能。
