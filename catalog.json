@@ -4638,5 +4638,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-04-hirschberg-lcs",
+    "title": "比较两份长文本，怎样找出最长的共同子序列，又不用存整张表？",
+    "date": "2027-05-04",
+    "path": "articles/2027-05-04-hirschberg-lcs/read.md",
+    "public_sha256": "41835077ffb4940868cec53190a9afc7b719b34c8587f95d6389604ffaae639d",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

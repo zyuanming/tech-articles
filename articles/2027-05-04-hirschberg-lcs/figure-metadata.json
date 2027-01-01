@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "实际LCS的两个字符串字符匹配位置",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 370,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "role": "同一原串的连续与非连续匹配区别",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 450,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "role": "实际全表各前缀长度",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "role": "两个实际DP递推单元的手算",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "role": "实际LCS全DP表与回溯路径",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "role": "两行DP在A前两个字符上的真实状态",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 365,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "role": "滚动行丢弃可回溯的历史信息",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 420,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "role": "输入A的中点与未知B切点",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 370,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "role": "正向DP最终行的实际前缀长度",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 370,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "role": "反向计算重新下标映射为B各后缀长度",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 505,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "role": "各候选切分的实际目标值与并列最大",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 485,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "role": "确定切分后两组合法半开范围",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "role": "实际递归两子问题的执行顺序",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "role": "真实两个递归输出拼为共同子序列",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 360,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "role": "空范围与单字符的三种终止情形",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 435,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "role": "临时行的逻辑生命周期和峰值空间",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 440,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "role": "实际递归各层DP计算面积的下降",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 435,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "role": "大输入实际行峰值与DP更新工作量",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 505,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "role": "不同合法并列规则产生不同但等长答案",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 390,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "role": "独立穷举和完整DP随机验证实际覆盖",
+    "type": "原创算法图与实际数值结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  }
+]
