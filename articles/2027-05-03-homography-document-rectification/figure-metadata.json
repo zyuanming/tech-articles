@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "原创合成文档斜拍和实际校正结果",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "真实实验使用的原创测试页、格线和色块",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "中心投影平面几何示意",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 615,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "精确手算四点的原方形与目标四边形",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "手算单应映射等距直网格后的透视关系",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "手算例投影分母和分子随位置变化",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "齐次比例等价及8自由度解释",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "从投影公式交叉相乘构造两条线性方程",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 690,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "手算前三个点消去六个未知量",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "第四点的两条方程求剩余分母系数",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "实验实际四对应角点顺序与坐标",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 735,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "反向采样的输出驱动关系",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 630,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "四邻点与分数采样位置的手算",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "整数像素中心和半整数外边界是不同坐标约定",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "真实两次重采样后的局部清晰度差异",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "第四角扰动与真实内部格点位置误差",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "四角误选的实际矫正图像变形",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "近共线薄四边形的病态与固定微扰放大",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 1005,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "内部非单应位移而四角不变的反例",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 840,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "精确Fraction与独立插值oracle验证覆盖",
+    "type": "原创测试页、人工投影模拟及数值图",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  }
+]

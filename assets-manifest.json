@@ -44830,6 +44830,121 @@
     "sha256": "9741ddedbb29a2bf2b6e3d8ed7fb458f376a346ae0371a1f577873eef28abc7c"
   },
   {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/01.png",
+    "bytes": 165578,
+    "sha256": "3cf595ff05cd000fc8fa7a7b074213b9e8f51302f3d928db448cceab2a775e70"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/02.png",
+    "bytes": 40803,
+    "sha256": "cbfe444c1ca26b77b7428807740f8bb0207043ac24094e4b44b3b528d15df196"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/03.png",
+    "bytes": 57725,
+    "sha256": "5104512b0a57d0c04c9b6a3f2905431fda753068ffac720ccd67c5e160cc733a"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/04.png",
+    "bytes": 29898,
+    "sha256": "277da5c2ddd6c96683a617a10f8e04b6f5bf5f3e369d46118c785e28a2d8df40"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/05.png",
+    "bytes": 53692,
+    "sha256": "93d1d9f8da4388d7acafa9bffe4d6d82ed2324bdb991b28a994382df5f6790f0"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/06.png",
+    "bytes": 71572,
+    "sha256": "cc86c84dead0b80537bd85ff84b5fb68d8ce19f890de711308f9889cc09383e3"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/07.png",
+    "bytes": 43194,
+    "sha256": "a3db730b49d659ce10b3fdb5f7dcfa5511718f9cc14266c51c69f92a42f83ec0"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/08.png",
+    "bytes": 44827,
+    "sha256": "d4857d8c371c9182a28547d6343a446ad6eb467e82a7777e40ea6f02956903ca"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/09.png",
+    "bytes": 39675,
+    "sha256": "f87873195cbede76fd5967d8a7d20b36e9b826f6d871b0091f0852b1b9ee5aec"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/10.png",
+    "bytes": 41933,
+    "sha256": "034e0ed3a5ab86f70541125616e3673502a384d5650f84f9333623278cd90bdd"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/11.png",
+    "bytes": 143371,
+    "sha256": "efd5f0f762fda78ac355870bc97bd3e940254dd772d29927d0a5296d7adec4c8"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/12.png",
+    "bytes": 39601,
+    "sha256": "3971cb752973b14955ec0d3165632a0d8cf0a3e8b95cda971e67bfe5d6488965"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/13.png",
+    "bytes": 40118,
+    "sha256": "04ae9574056cfb3e7622c033c99c451880808f91b67f27bf6b8b99dbf703e325"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/14.png",
+    "bytes": 36548,
+    "sha256": "24524db68ed3d1c7189265655f5ef5c8c1a2d6e66d378808c7e48f6c9b288c0b"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/15.png",
+    "bytes": 22848,
+    "sha256": "42a1e6cd58dbc2b5158cdc8b4a90954e51ac59da5011d703ad6ab002bed64528"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/16.png",
+    "bytes": 80683,
+    "sha256": "0be1726fa989b0d16cc56b0db3901c0e891ab243f2d269a90303740b0d15468f"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/17.png",
+    "bytes": 204690,
+    "sha256": "2e832d589fd6e6a163289bbf4f985b0c7387551ef02942f844046866aefcc0c3"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/18.png",
+    "bytes": 88695,
+    "sha256": "13b3636ffd7aedd5647012a7cc9456f28ceb900f9ab972036e68dc6a97272a6a"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/19.png",
+    "bytes": 182012,
+    "sha256": "54cf7a7f891e75c8e53c962d78e180691b7e5daa64ef2cce3e4903c2c99d7d74"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/assets/20.png",
+    "bytes": 64739,
+    "sha256": "b06dc683163e40adf13b4a37f65c82a96259ef7e519987c675eb03eab00bf4d7"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/figure-metadata.json",
+    "bytes": 4521,
+    "sha256": "6c539879f2b13e9cd9f933dbcc5c5654edfbf997d0e87d32e6c702809ffa0668"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/reproduce.py",
+    "bytes": 18151,
+    "sha256": "4b3561dc94a4c88dfe7c89996af45727f7b7fb7fc72e3137d98c6bb37d62e668"
+  },
+  {
+    "path": "articles/2027-05-03-homography-document-rectification/results.json",
+    "bytes": 4054,
+    "sha256": "4b8b043328cf33160937611801f0b7e033ae1c6d5cab94e40de7d6db8913da88"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
