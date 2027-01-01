@@ -1,0 +1,146 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "固定人工散点与实际三角网插值",
+    "width": 960,
+    "height": 1797,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "同一凸四边形两种不交叉剖分",
+    "width": 960,
+    "height": 1304,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "同尺度条形量化最小角改善",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 38
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "垂直平分线确定圆心，C在ABD外接圆内",
+    "width": 960,
+    "height": 918,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "incircle相对坐标及逐项乘加计算",
+    "width": 960,
+    "height": 670,
+    "minimum_font_px": 35
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "翻边后的两个实际外接圆满足空圆",
+    "width": 960,
+    "height": 1404,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "非凸两三角形合并区域不允许翻边",
+    "width": 960,
+    "height": 918,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "实际凸包与初始扇形覆盖全部点",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 39
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "实际第一次内部插入的1分3操作",
+    "width": 960,
+    "height": 1504,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "所有内部点插入后的有效初始三角网",
+    "width": 960,
+    "height": 1005,
+    "minimum_font_px": 39
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "实际翻边前后同一局部四点编号和新旧边",
+    "width": 960,
+    "height": 1284,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "真实算法最终网，顶点数与三角形数不变",
+    "width": 960,
+    "height": 1005,
+    "minimum_font_px": 39
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "固定23点集的全网最小角与小角数量",
+    "width": 960,
+    "height": 495,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "固定顶点高度与查询点下的分片线性插值差异",
+    "width": 960,
+    "height": 1454,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "共圆退化时两条对角线均满足非严格空圆",
+    "width": 960,
+    "height": 1204,
+    "minimum_font_px": 39
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "任意小角不可避免的反例",
+    "width": 960,
+    "height": 1006,
+    "minimum_font_px": 38
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "凹域约束：普通Delaunay填补缺角与合法域网对比",
+    "width": 960,
+    "height": 1467,
+    "minimum_font_px": 37
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创几何示意或独立计算结果",
+    "role": "相邻Delaunay三角形圆心连接是Voronoi边",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 34
+  }
+]

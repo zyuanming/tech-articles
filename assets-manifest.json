@@ -46905,6 +46905,111 @@
     "sha256": "e49839e26f64c6cb867e78f5e8192da7524c1774362fbd2856af4cf1d06ba13c"
   },
   {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/01.png",
+    "bytes": 110689,
+    "sha256": "b3ce3fca7cf30df2cc609e359b829e67ff864612e70359a844b08d8b286ef000"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/02.png",
+    "bytes": 48559,
+    "sha256": "db04e1c2a97c897ef14a44de0fcf121196d875116f8099c140135667514338b3"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/03.png",
+    "bytes": 43496,
+    "sha256": "a139cce1726a71907b05ede9f49b231f62394140e0871ef4b4afdb0c34587bc8"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/04.png",
+    "bytes": 49336,
+    "sha256": "13de69a7a57ae6bb7c22d44040c47ade700d9151f2265d02be16b7fa52d8d5cb"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/05.png",
+    "bytes": 60663,
+    "sha256": "4a84717765a2bb3b9ddc69fba2255edd17b4257a63caf9f9d241d1223328c4d6"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/06.png",
+    "bytes": 45887,
+    "sha256": "5dbb419072e209ddb8d5da99c2466eb12194d1cc9dfdafb8d0593ef9f239c903"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/07.png",
+    "bytes": 49769,
+    "sha256": "2ac0296e07805951681ef44e09cd97999bf6d59f8438097ba366a01d54295cff"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/08.png",
+    "bytes": 31974,
+    "sha256": "addc3dfb7c80b063fc90717377e19d0499c3f27e9b80551c0a694e8a09855d3a"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/09.png",
+    "bytes": 50880,
+    "sha256": "ade8f99acce10ac26cdcd8855e7b0c0f2f53a34b8dc271a89747c3b0d2801eb5"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/10.png",
+    "bytes": 42587,
+    "sha256": "476140dad93ee1ccf4c28892c466cf5007a3b17efb53b2f2ea98ba4157979caa"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/11.png",
+    "bytes": 53092,
+    "sha256": "08cad7f1b1d5f72b5a23184c08ee0ffe442d70aaec9077b652a6d02fdeccd844"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/12.png",
+    "bytes": 42446,
+    "sha256": "13960f912816ab577b2a9a5a870af178a4e8997316da55d21e7f97c89dad41b4"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/13.png",
+    "bytes": 52835,
+    "sha256": "1ccde4e0fea2f01ebd6adc42fcc148958f53cf66831590f4d1ae59265d5a7a19"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/14.png",
+    "bytes": 66071,
+    "sha256": "af5cdfce52566b76d8ecf711735527ab12b9a2e47623175f48e1fa6606eb298b"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/15.png",
+    "bytes": 41077,
+    "sha256": "35c66ee1dca689abd861be78d56f0bc85dc762e2697a9db52a3269bf486bc3fe"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/16.png",
+    "bytes": 61501,
+    "sha256": "be867066753873352a191faac6458231e291cad03e933606c5a1226b93a810b8"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/17.png",
+    "bytes": 53746,
+    "sha256": "01f08b90f23d8dd10a5dcfbf26c586b03e32f67fb1789c70defe18c07d8742f1"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/assets/18.png",
+    "bytes": 40692,
+    "sha256": "cfddd12cd7b1cd01c31deedbd3c87a42dba06595fe072c1262c0ef8998b5e21b"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/figure-metadata.json",
+    "bytes": 3950,
+    "sha256": "59eeb984819cf1c0beb86cacb1781811f996f1386c2258a4e1032100a724a566"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/reproduce.py",
+    "bytes": 18677,
+    "sha256": "cc1661cc87ea59d79f5c59ddc85902cbd51a62426ff57d8f5574cfdd532b4d37"
+  },
+  {
+    "path": "articles/2027-05-21-delaunay-triangulation/results.json",
+    "bytes": 6564,
+    "sha256": "6b0e2a1a860a0dbfeb6955da8053f271e46ad548d5f63c31c5ab00530cc7d532"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

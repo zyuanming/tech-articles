@@ -4808,5 +4808,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-05-21-delaunay-triangulation",
+    "title": "散乱的测点怎样连成一张不那么狭长的三角网？Delaunay 三角剖分",
+    "date": "2027-05-21",
+    "path": "articles/2027-05-21-delaunay-triangulation/read.md",
+    "public_sha256": "5b2b8943a00192f36801c765aa72cfd1350b9e53eb1bc874aae173ec3f29f992",
+    "images": 18,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
