@@ -49910,6 +49910,116 @@
     "sha256": "040357336cd5acf71faa82231affe4c9263e1ff7d5b37a439591c7ee76e1d21c"
   },
   {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/01.png",
+    "bytes": 62338,
+    "sha256": "832d852b40f3b58afaccc8e9d42815eebe7189605987269e279380ede9c8a263"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/02.png",
+    "bytes": 58381,
+    "sha256": "b7616b2c810c6ab33b3f37f1bcca9ef6b72c0c734898456185512d44abb9f8e4"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/03.png",
+    "bytes": 61289,
+    "sha256": "1a9a734bd46cf70c4c452aae58b24af0652a3d9e7b48907285549e1cd44a4482"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/04.png",
+    "bytes": 50302,
+    "sha256": "4511766d1ddbc843f862d0c15a74b118c2978de816fc4c7a2c77b36761148112"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/05.png",
+    "bytes": 44672,
+    "sha256": "c55cb33d0d4857a12944749413df6398d5b9f40ec43cc10de655bf200a3de6d7"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/06.png",
+    "bytes": 56337,
+    "sha256": "1fe978df5cd5afd29028daf0a071b16181c6e3e31e6864867d1e741f7f74119c"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/07.png",
+    "bytes": 45447,
+    "sha256": "35758adc63a4ae9c1469dfa3debd277d4915bf9e5ac364f165061af9d9d2f354"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/08.png",
+    "bytes": 62321,
+    "sha256": "eb93afadda4e10d43b7d9deba32d46031cb561e3e7bf2002979ea79bee99cd18"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/09.png",
+    "bytes": 62319,
+    "sha256": "6118210cf4de5a76d58e5681bd8f4218a9d2b1d97f486bb5be91cadf2c23f959"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/10.png",
+    "bytes": 58275,
+    "sha256": "05e804bf36cf3005cf86c82606f4530165671bc0777364c78e457b5162f6aaa1"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/11.png",
+    "bytes": 47909,
+    "sha256": "4abfd584a4ecfea5f1e01ea8118448187897831a89e60239edb49b8159a01274"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/12.png",
+    "bytes": 51091,
+    "sha256": "44298725280677997f24ee156f9954e71838ceb587e827f50d60af13a4721bac"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/13.png",
+    "bytes": 57554,
+    "sha256": "1f39ed0bfad0b1fafc10491eb21b5d9e3dbb3cd42487cb6b1b032a287430a0a6"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/14.png",
+    "bytes": 66241,
+    "sha256": "098e92286a000dfcf8a4a1d8622bf9fffef36acbac0bd8134d97f9faf9761167"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/15.png",
+    "bytes": 51412,
+    "sha256": "1453f99385a29e99532a59b4fa6a53ca1587d859f0c7314e35c97fe47c520f3b"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/16.png",
+    "bytes": 76602,
+    "sha256": "3c7dc670ab9228fe6b1a7182f07998e5baded416699ae027b3402c53c43954cb"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/17.png",
+    "bytes": 69304,
+    "sha256": "e3b35f441441dfdf6dbe9511a945d9c000bc4adb7486c37519a566eb62198e96"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/18.png",
+    "bytes": 59422,
+    "sha256": "83e08cad24a8c3af4ad51026c314adee45d4698b9694dca95ce926e7744ad040"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/assets/19.png",
+    "bytes": 60340,
+    "sha256": "36c3eb14362fee36c6c87ca6aacd90329314687d9e29654d610a2f260b721f11"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/figure-metadata.json",
+    "bytes": 4011,
+    "sha256": "e323deb34de0a2aca88a6297355e11c16c67485ceb45ddb67415f805b9f01482"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/reproduce.py",
+    "bytes": 18512,
+    "sha256": "b14632e67eca21b4fc5c0682ff48a26e70fbf6ab22af7975e59b8a6362bde815"
+  },
+  {
+    "path": "articles/2027-06-17-http3-stream-head-of-line/results.json",
+    "bytes": 9267,
+    "sha256": "e385c98e75997b8b00c514a2dc876909584d2818dc5b732ff5b15554ea0fcda7"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

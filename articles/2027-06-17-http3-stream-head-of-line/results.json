@@ -1,0 +1,572 @@
+{
+  "hand": {
+    "finish": {
+      "tcp": {
+        "A": 80,
+        "B": 80
+      },
+      "quic": {
+        "A": 80,
+        "B": 40
+      }
+    },
+    "timeline": [
+      {
+        "t": 10,
+        "pn": 0,
+        "records": [
+          "A0"
+        ],
+        "tcp_received": [
+          [
+            0,
+            4
+          ]
+        ],
+        "tcp_prefix": 4,
+        "tcp_payload": {
+          "A": "ab",
+          "B": ""
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              2
+            ]
+          ],
+          "B": []
+        },
+        "quic_payload": {
+          "A": "ab",
+          "B": ""
+        }
+      },
+      {
+        "t": 30,
+        "pn": 2,
+        "records": [
+          "B0"
+        ],
+        "tcp_received": [
+          [
+            0,
+            4
+          ],
+          [
+            8,
+            12
+          ]
+        ],
+        "tcp_prefix": 4,
+        "tcp_payload": {
+          "A": "ab",
+          "B": ""
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              2
+            ]
+          ],
+          "B": [
+            [
+              0,
+              2
+            ]
+          ]
+        },
+        "quic_payload": {
+          "A": "ab",
+          "B": "WX"
+        }
+      },
+      {
+        "t": 40,
+        "pn": 3,
+        "records": [
+          "B1"
+        ],
+        "tcp_received": [
+          [
+            0,
+            4
+          ],
+          [
+            8,
+            16
+          ]
+        ],
+        "tcp_prefix": 4,
+        "tcp_payload": {
+          "A": "ab",
+          "B": ""
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              2
+            ]
+          ],
+          "B": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        "quic_payload": {
+          "A": "ab",
+          "B": "WXYZ"
+        }
+      },
+      {
+        "t": 80,
+        "pn": 4,
+        "records": [
+          "A1"
+        ],
+        "tcp_received": [
+          [
+            0,
+            16
+          ]
+        ],
+        "tcp_prefix": 16,
+        "tcp_payload": {
+          "A": "abcd",
+          "B": "WXYZ"
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              4
+            ]
+          ],
+          "B": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        "quic_payload": {
+          "A": "abcd",
+          "B": "WXYZ"
+        }
+      }
+    ]
+  },
+  "no_loss": {
+    "tcp": {
+      "A": 20,
+      "B": 40
+    },
+    "quic": {
+      "A": 20,
+      "B": 40
+    }
+  },
+  "same_packet": {
+    "finish": {
+      "tcp": {
+        "A": 80,
+        "B": 80
+      },
+      "quic": {
+        "A": 80,
+        "B": 80
+      }
+    },
+    "timeline": [
+      {
+        "t": 10,
+        "pn": 0,
+        "records": [
+          "A0"
+        ],
+        "tcp_received": [
+          [
+            0,
+            4
+          ]
+        ],
+        "tcp_prefix": 4,
+        "tcp_payload": {
+          "A": "ab",
+          "B": ""
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              2
+            ]
+          ],
+          "B": []
+        },
+        "quic_payload": {
+          "A": "ab",
+          "B": ""
+        }
+      },
+      {
+        "t": 30,
+        "pn": 2,
+        "records": [
+          "B1"
+        ],
+        "tcp_received": [
+          [
+            0,
+            4
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "tcp_prefix": 4,
+        "tcp_payload": {
+          "A": "ab",
+          "B": ""
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              2
+            ]
+          ],
+          "B": [
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        "quic_payload": {
+          "A": "ab",
+          "B": ""
+        }
+      },
+      {
+        "t": 80,
+        "pn": 3,
+        "records": [
+          "A1",
+          "B0"
+        ],
+        "tcp_received": [
+          [
+            0,
+            16
+          ]
+        ],
+        "tcp_prefix": 16,
+        "tcp_payload": {
+          "A": "abcd",
+          "B": "WXYZ"
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              4
+            ]
+          ],
+          "B": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        "quic_payload": {
+          "A": "abcd",
+          "B": "WXYZ"
+        }
+      }
+    ]
+  },
+  "same_stream": {
+    "finish": {
+      "tcp": {
+        "A": 20,
+        "B": 80
+      },
+      "quic": {
+        "A": 20,
+        "B": 80
+      }
+    },
+    "timeline": [
+      {
+        "t": 10,
+        "pn": 0,
+        "records": [
+          "A0"
+        ],
+        "tcp_received": [
+          [
+            0,
+            4
+          ]
+        ],
+        "tcp_prefix": 4,
+        "tcp_payload": {
+          "A": "ab",
+          "B": ""
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              2
+            ]
+          ],
+          "B": []
+        },
+        "quic_payload": {
+          "A": "ab",
+          "B": ""
+        }
+      },
+      {
+        "t": 20,
+        "pn": 1,
+        "records": [
+          "A1"
+        ],
+        "tcp_received": [
+          [
+            0,
+            8
+          ]
+        ],
+        "tcp_prefix": 8,
+        "tcp_payload": {
+          "A": "abcd",
+          "B": ""
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              4
+            ]
+          ],
+          "B": []
+        },
+        "quic_payload": {
+          "A": "abcd",
+          "B": ""
+        }
+      },
+      {
+        "t": 30,
+        "pn": 3,
+        "records": [
+          "B1"
+        ],
+        "tcp_received": [
+          [
+            0,
+            8
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "tcp_prefix": 8,
+        "tcp_payload": {
+          "A": "abcd",
+          "B": ""
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              4
+            ]
+          ],
+          "B": [
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        "quic_payload": {
+          "A": "abcd",
+          "B": ""
+        }
+      },
+      {
+        "t": 80,
+        "pn": 4,
+        "records": [
+          "B0"
+        ],
+        "tcp_received": [
+          [
+            0,
+            16
+          ]
+        ],
+        "tcp_prefix": 16,
+        "tcp_payload": {
+          "A": "abcd",
+          "B": "WXYZ"
+        },
+        "quic_received": {
+          "A": [
+            [
+              0,
+              4
+            ]
+          ],
+          "B": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        "quic_payload": {
+          "A": "abcd",
+          "B": "WXYZ"
+        }
+      }
+    ]
+  },
+  "dup_finish": {
+    "tcp": {
+      "A": 80,
+      "B": 80
+    },
+    "quic": {
+      "A": 80,
+      "B": 40
+    }
+  },
+  "merge": [
+    {
+      "offset": 4,
+      "data": "ef",
+      "spans": [
+        [
+          4,
+          6
+        ]
+      ],
+      "prefix": ""
+    },
+    {
+      "offset": 0,
+      "data": "ab",
+      "spans": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "prefix": "ab"
+    },
+    {
+      "offset": 6,
+      "data": "gh",
+      "spans": [
+        [
+          0,
+          2
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "prefix": "ab"
+    },
+    {
+      "offset": 2,
+      "data": "cd",
+      "spans": [
+        [
+          0,
+          8
+        ]
+      ],
+      "prefix": "abcdefgh"
+    },
+    {
+      "offset": 1,
+      "data": "bc",
+      "spans": [
+        [
+          0,
+          8
+        ]
+      ],
+      "prefix": "abcdefgh"
+    }
+  ],
+  "random": [
+    {
+      "p": 0,
+      "trials": 400,
+      "trials_with_loss": 0,
+      "streams": 800,
+      "streams_earlier": 0,
+      "mean_completion_delta": 0,
+      "max_completion_delta": 0,
+      "mean_all_resources_completion_delta": 0
+    },
+    {
+      "p": 0.1,
+      "trials": 400,
+      "trials_with_loss": 154,
+      "streams": 800,
+      "streams_earlier": 94,
+      "mean_completion_delta": 8.4025,
+      "max_completion_delta": 100,
+      "mean_all_resources_completion_delta": 0
+    },
+    {
+      "p": 0.25,
+      "trials": 400,
+      "trials_with_loss": 269,
+      "streams": 800,
+      "streams_earlier": 148,
+      "mean_completion_delta": 11.37,
+      "max_completion_delta": 100,
+      "mean_all_resources_completion_delta": 0
+    },
+    {
+      "p": 0.5,
+      "trials": 400,
+      "trials_with_loss": 365,
+      "streams": 800,
+      "streams_earlier": 172,
+      "mean_completion_delta": 9.98875,
+      "max_completion_delta": 99,
+      "mean_all_resources_completion_delta": 0
+    }
+  ],
+  "oracle": {
+    "range_checks": 7200,
+    "conflict_rejections_atomic": 240,
+    "event_checks": 1600,
+    "invalid": 15,
+    "empty_partial_same_time_passed": true,
+    "packet_label_order_rejected": true
+  }
+}

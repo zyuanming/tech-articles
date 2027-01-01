@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "实际两个传输抽象完成时间",
+    "width": 960,
+    "height": 458,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "抽象多路复用记录",
+    "width": 960,
+    "height": 750,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "TCP统一字节偏移",
+    "width": 960,
+    "height": 692,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "两模型共同离线到达事件",
+    "width": 960,
+    "height": 595,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "全局接收区间及连续前缀",
+    "width": 960,
+    "height": 425,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "实际TCP prefix演进",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "实际上层帧交付时间",
+    "width": 960,
+    "height": 530,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "每流独立偏移",
+    "width": 960,
+    "height": 587,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "包标识与流字节范围区别",
+    "width": 960,
+    "height": 653,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "真实每流交付演进",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "资源完成与全局完成区别",
+    "width": 960,
+    "height": 695,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "同一QUIC流内HOL仍存在",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "共同包丢失多流反例",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "实际区间合并与重复",
+    "width": 960,
+    "height": 653,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "共享发送约束",
+    "width": 960,
+    "height": 578,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "应用层压缩依赖",
+    "width": 960,
+    "height": 626,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "固定种子随机丢失试验",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "实际平均及最大完成差",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创网络协议离线事件示意和实算结果",
+    "role": "实际独立逐字节oracle",
+    "width": 960,
+    "height": 530,
+    "minimum_font_px": 32
+  }
+]
