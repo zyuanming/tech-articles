@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "原始同尺寸彩字与灰字的真实采样对照",
+    "width": 960,
+    "height": 642,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "实际Y与两个色差的图像分离",
+    "width": 960,
+    "height": 1023,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "两种等Y颜色的实际成分",
+    "width": 960,
+    "height": 934,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "2×2等Y异色输入的实际分量",
+    "width": 960,
+    "height": 907,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "三个采样网格的空间几何",
+    "width": 960,
+    "height": 1033,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "实际平面样本及字节数",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "2×2色差均值手算",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "真实不可逆色差抵消反例",
+    "width": 960,
+    "height": 766,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "两类实际定义的采样位置几何差",
+    "width": 960,
+    "height": 779,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "线性插值位置和权重手算",
+    "width": 960,
+    "height": 516,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "同一色差数据两种位置实际彩色边沿",
+    "width": 960,
+    "height": 1080,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "实际误读采样中心的色差曲线",
+    "width": 960,
+    "height": 985,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "同一采样下的两类重建滤波器",
+    "width": 960,
+    "height": 625,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "隔点采样与预滤波的混叠反例",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "实际横纵频率不同的4:2:2反例",
+    "width": 960,
+    "height": 1218,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "奇数尺寸边沿扩展的实际坐标",
+    "width": 960,
+    "height": 749,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "不同图案的实际采样误差",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "平滑色场实际重建对照",
+    "width": 960,
+    "height": 627,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创色度采样模型及实算图",
+    "role": "BT.709名义有限范围示意",
+    "width": 960,
+    "height": 504,
+    "minimum_font_px": 34
+  }
+]

@@ -48580,6 +48580,116 @@
     "sha256": "2876b57f47e645d7f47741009c6a67feae31f3308cdb36a4e401ec1a04475d51"
   },
   {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/01.png",
+    "bytes": 57193,
+    "sha256": "f4fe0d74982aa6e6dccea6bb4b37f66b44cc857e61b71a62aa8c7dc98a41e7d5"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/02.png",
+    "bytes": 37151,
+    "sha256": "d4c251bc285c7ffd7c1fe2d5874a8c9e5ad2d7f5dd128adf59eeff04492c8c61"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/03.png",
+    "bytes": 55989,
+    "sha256": "836942539f20334002503046bb5fd0d71b3b3bc1134259daa81f41261305a023"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/04.png",
+    "bytes": 40286,
+    "sha256": "320bb376cba5d795ea3f89bbd85cc82b8b9430dbf7e96853fa4b98511c983a01"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/05.png",
+    "bytes": 48937,
+    "sha256": "0b26fc159f8d8ca98adbbc9a5ffaa4bbc45235e6b9930e2041e20f5987fc4ffd"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/06.png",
+    "bytes": 53573,
+    "sha256": "60c9c59815f6b5a4dab87e28d8eb38849e028418d1aea1807a06752f7bb607d8"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/07.png",
+    "bytes": 44407,
+    "sha256": "53e444b1acdb00b2a8f187681f716e5c848b501b7550ab889d8ba501f100a66f"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/08.png",
+    "bytes": 44438,
+    "sha256": "e4ca34e946f8853996f979d740f810a531fbbe310a8ae7edc60dc9124f7457a8"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/09.png",
+    "bytes": 49551,
+    "sha256": "0f618db7f374db3ad8cd95087a9e31083296fc956496c6ec0387347c71e895b3"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/10.png",
+    "bytes": 54792,
+    "sha256": "9fd7cd9e641aaf865c8cbb8cc45f3e36fb453a645a09e4ef3b606f0d6090bbaf"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/11.png",
+    "bytes": 46958,
+    "sha256": "da9d56ae1a53716ded206d81a142c48a93deb9fb6576fbe1be74c8485bf93c24"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/12.png",
+    "bytes": 64237,
+    "sha256": "dd09927aa2c861f976fdd6278ca55333a1a2c1d50cd563451ecb50e363d37b78"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/13.png",
+    "bytes": 47928,
+    "sha256": "da0183a306f6c2d414d99a4e6dc49781c2f2630abe8b4b7fdd8eec56aaf9d9c7"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/14.png",
+    "bytes": 66209,
+    "sha256": "e8e90c285b163f7b8fccdf747548e352d1705e510cb445f93362b89e57479747"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/15.png",
+    "bytes": 46794,
+    "sha256": "cb0ab7bc909d56ea1f12340ae8792333e9f47f044e208188a765fb8aff5a6116"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/16.png",
+    "bytes": 77966,
+    "sha256": "9979afd38d449811e9d4b222b030aa114f22ea159972e6eba6bc32d1ad20e248"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/17.png",
+    "bytes": 81687,
+    "sha256": "59c65877c295c08837ba1ba7d0e138c8d9a0d6a1d3c470d8f8305619a7eb3b8e"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/18.png",
+    "bytes": 63483,
+    "sha256": "f020bb1bf74189f7b3917c8e00a2e5b9dffa5feaea07556d5d2e3336a10e6c77"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/assets/19.png",
+    "bytes": 67620,
+    "sha256": "0551c496b365eeeb7c24ab99e45a7bf1bd9d09c5cef66097497245d999debbf1"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/figure-metadata.json",
+    "bytes": 3900,
+    "sha256": "286b3614445dcc8d58a0653f2576ecbb0712f59a9016ec184e1cb622ee2d424e"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/reproduce.py",
+    "bytes": 18374,
+    "sha256": "494b1d5bd708f9456979df8f35b7959defa616fc84aef9c91be77b16361c7c9e"
+  },
+  {
+    "path": "articles/2027-06-05-chroma-subsampling-siting/results.json",
+    "bytes": 6618,
+    "sha256": "9f434de484fff3228d5ff2ca37497f453c7354e284684cffd98e40bb78439c4f"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

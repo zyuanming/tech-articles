@@ -1,0 +1,315 @@
+{
+  "color_a": [
+    0.216536,
+    0.550544,
+    0.834008
+  ],
+  "color_b": [
+    0.7834639999999999,
+    0.4494560000000001,
+    0.16599200000000003
+  ],
+  "hand": [
+    [
+      [
+        0.5,
+        0.18,
+        -0.18
+      ],
+      [
+        0.5,
+        -0.18,
+        0.17999999999999997
+      ]
+    ],
+    [
+      [
+        0.5,
+        0.18,
+        -0.18
+      ],
+      [
+        0.5,
+        -0.18,
+        0.17999999999999997
+      ]
+    ]
+  ],
+  "hand_reconstructed": [
+    [
+      [
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.5
+      ]
+    ],
+    [
+      [
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5,
+        0.5
+      ]
+    ]
+  ],
+  "edge_cb_correct": [
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.09,
+    -0.09000000000000002,
+    -0.18,
+    -0.18,
+    -0.18,
+    -0.18,
+    -0.18
+  ],
+  "edge_cb_wrong": [
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.18,
+    0.0,
+    -0.18,
+    -0.18,
+    -0.18,
+    -0.18,
+    -0.18,
+    -0.18
+  ],
+  "edge_wrong_metrics": {
+    "mse": 0.005401885536,
+    "psnr_db": 22.674546225940052,
+    "max_abs": 0.33400799999999997,
+    "unclipped_count": 0
+  },
+  "metrics": {
+    "text": {
+      "444_nearest": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "444_linear": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "422_nearest": {
+        "mse": 0.003971974658823528,
+        "psnr_db": 24.00993530964223,
+        "max_abs": 0.33400799999999997,
+        "unclipped_count": 0
+      },
+      "422_linear": {
+        "mse": 0.004786229463882352,
+        "psnr_db": 23.200064840533358,
+        "max_abs": 0.41750999999999994,
+        "unclipped_count": 0
+      },
+      "420_nearest": {
+        "mse": 0.007864509824470586,
+        "psnr_db": 21.043283407026916,
+        "max_abs": 0.501012,
+        "unclipped_count": 0
+      },
+      "420_linear": {
+        "mse": 0.009325451753669117,
+        "psnr_db": 20.303301204443713,
+        "max_abs": 0.5114497499999999,
+        "unclipped_count": 0
+      }
+    },
+    "vertical_stripes": {
+      "444_nearest": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "444_linear": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "422_nearest": {
+        "mse": 0.06482262643199999,
+        "psnr_db": 11.882733765463804,
+        "max_abs": 0.33400799999999997,
+        "unclipped_count": 0
+      },
+      "422_linear": {
+        "mse": 0.06482262643199999,
+        "psnr_db": 11.882733765463804,
+        "max_abs": 0.33400799999999997,
+        "unclipped_count": 0
+      },
+      "420_nearest": {
+        "mse": 0.06482262643199999,
+        "psnr_db": 11.882733765463804,
+        "max_abs": 0.33400799999999997,
+        "unclipped_count": 0
+      },
+      "420_linear": {
+        "mse": 0.06482262643199999,
+        "psnr_db": 11.882733765463804,
+        "max_abs": 0.33400799999999997,
+        "unclipped_count": 0
+      }
+    },
+    "horizontal_stripes": {
+      "444_nearest": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "444_linear": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "422_nearest": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "422_linear": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "420_nearest": {
+        "mse": 0.06482262643199999,
+        "psnr_db": 11.882733765463804,
+        "max_abs": 0.33400799999999997,
+        "unclipped_count": 0
+      },
+      "420_linear": {
+        "mse": 0.06482262643199999,
+        "psnr_db": 11.882733765463804,
+        "max_abs": 0.33400799999999997,
+        "unclipped_count": 0
+      }
+    },
+    "smooth": {
+      "444_nearest": {
+        "mse": 6.25054123320347e-34,
+        "psnr_db": null,
+        "max_abs": 2.220446049250313e-16,
+        "unclipped_count": 0
+      },
+      "444_linear": {
+        "mse": 6.25054123320347e-34,
+        "psnr_db": null,
+        "max_abs": 2.220446049250313e-16,
+        "unclipped_count": 0
+      },
+      "422_nearest": {
+        "mse": 1.1082916082122935e-05,
+        "psnr_db": 49.553459551535596,
+        "max_abs": 0.008730350599787884,
+        "unclipped_count": 0
+      },
+      "422_linear": {
+        "mse": 1.1968825523375328e-07,
+        "psnr_db": 69.21948463941325,
+        "max_abs": 0.004723140260783465,
+        "unclipped_count": 0
+      },
+      "420_nearest": {
+        "mse": 1.9156663683546398e-05,
+        "psnr_db": 47.17680125215307,
+        "max_abs": 0.009446533532435575,
+        "unclipped_count": 0
+      },
+      "420_linear": {
+        "mse": 3.0315020863073935e-07,
+        "psnr_db": 65.18342128543487,
+        "max_abs": 0.009442502513132944,
+        "unclipped_count": 0
+      }
+    },
+    "edge": {
+      "444_nearest": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "444_linear": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "422_nearest": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "422_linear": {
+        "mse": 0.0027009427679999995,
+        "psnr_db": 25.684846182579864,
+        "max_abs": 0.16700400000000004,
+        "unclipped_count": 0
+      },
+      "420_nearest": {
+        "mse": 0.0,
+        "psnr_db": null,
+        "max_abs": 0.0,
+        "unclipped_count": 0
+      },
+      "420_linear": {
+        "mse": 0.0027009427679999995,
+        "psnr_db": 25.684846182579864,
+        "max_abs": 0.16700400000000004,
+        "unclipped_count": 0
+      }
+    }
+  },
+  "oracle": {
+    "cases": 768,
+    "maximum_abs_difference": 4.440892098500626e-16,
+    "invalid_rejected": 10,
+    "extended_dtype_checks": [
+      {
+        "case": "above_one",
+        "value": "1.0000000000000000001",
+        "narrowed": 1.0,
+        "rejected_all_three": true
+      },
+      {
+        "case": "tiny_negative",
+        "value": "-1e-400",
+        "narrowed": -0.0,
+        "rejected_all_three": true
+      },
+      {
+        "case": "tiny_positive",
+        "value": "1e-400",
+        "narrowed": 0.0,
+        "accepted": true
+      }
+    ]
+  }
+}
