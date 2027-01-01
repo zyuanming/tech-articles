@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "人工输入以及实际局部频率投影",
+    "width": 960,
+    "height": 1401,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "离散频率角度示意",
+    "width": 960,
+    "height": 718,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "八点手例曲线",
+    "width": 960,
+    "height": 803,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "直接复数投影手算",
+    "width": 960,
+    "height": 848,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "流式状态更新",
+    "width": 960,
+    "height": 516,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "八步递推手算",
+    "width": 960,
+    "height": 848,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "最终复投影相位修正",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "实际相位区别",
+    "width": 960,
+    "height": 458,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "功率表达式与手算归一",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "非格点真实投影及FFT采样",
+    "width": 960,
+    "height": 861,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "窗函数实际旁瓣和主瓣",
+    "width": 960,
+    "height": 803,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "不同窗长对应实际幅值",
+    "width": 960,
+    "height": 718,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "标准两组频率数值",
+    "width": 960,
+    "height": 646,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "双频人工数列",
+    "width": 960,
+    "height": 803,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "两频与单频反例的完整八项数据",
+    "width": 960,
+    "height": 848,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "噪声及零输入不能只取argmax",
+    "width": 960,
+    "height": 848,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "固定种子双频随机噪声实验",
+    "width": 960,
+    "height": 653,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "近端点浮点误差反例",
+    "width": 960,
+    "height": 783,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数值信号与Goertzel实算图",
+    "role": "独立参考及边界验证",
+    "width": 960,
+    "height": 660,
+    "minimum_font_px": 32
+  }
+]

@@ -49690,6 +49690,116 @@
     "sha256": "467b224eee846f6697e0a33f23ede7d5f34989d0a12a6db1e47602f55c825e1d"
   },
   {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/01.png",
+    "bytes": 96868,
+    "sha256": "57deb3517ea4a9d3a90078b0dc8f0fe862c4797b2bb04282a46af941f3d85785"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/02.png",
+    "bytes": 43665,
+    "sha256": "7ffc64a5c96947b9892b923855d3e1507856d4c3efbb7c81cb70ec0e6cfd5a4e"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/03.png",
+    "bytes": 46904,
+    "sha256": "c9af7a2a59f7ed596e32c368b0a8c0f0f9c34ae739b59d7804bb583db92f2579"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/04.png",
+    "bytes": 43498,
+    "sha256": "b7413319c9af29b0bf6279315aa07af1f728570bfa073df327eef435f2aa0e15"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/05.png",
+    "bytes": 45073,
+    "sha256": "98806c5b525c7187dccd85f5d49ffa01bc8d7627bda8308e764f275f611fcd7f"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/06.png",
+    "bytes": 49855,
+    "sha256": "e0808d0cb00f213abcf2ffc96606d54c7dcf09f860694c608cee4b23e3f7dd42"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/07.png",
+    "bytes": 47668,
+    "sha256": "f4345ae0040e05002131b21e849797f81472bfe92f71f28a226e4f9363f53571"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/08.png",
+    "bytes": 38839,
+    "sha256": "0081d2aa858f02198e10d6f30f986ac5280df79ea0bad4e763eb098368068ad6"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/09.png",
+    "bytes": 44604,
+    "sha256": "ef9dfba78529f1e8a73a0125735e100381d8f920eea9bfa4686a50743d3ddcc4"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/10.png",
+    "bytes": 64265,
+    "sha256": "c56ee35633920869322a11192f2b11f3e34c498f31abde00b751e5f13d054cef"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/11.png",
+    "bytes": 62422,
+    "sha256": "2cf9be1f2b2cfdd8a11c4a8c899bef170fd1e154ddbf5a78055736139ab26014"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/12.png",
+    "bytes": 70150,
+    "sha256": "6291ecb989ae1fe33dc91870ea39c6a5398326e416a69481935486746f7173ac"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/13.png",
+    "bytes": 58401,
+    "sha256": "792f7fd342a51907ddfb811c1530d5bf53efbeda1ad9bedd1a45689c0f1b8d3c"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/14.png",
+    "bytes": 58680,
+    "sha256": "9da26006f1da61d48aca09183925df1b0ce24619449cc0f790b5598cd495c7ee"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/15.png",
+    "bytes": 77223,
+    "sha256": "464d8f71e40592469553efcf68c62f2192714cbb3115b2a8805f8a2fc21e20e1"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/16.png",
+    "bytes": 72600,
+    "sha256": "1512b1b868e1b88fdd688ac8a6e11c4409e464e65ffd07f6b9c3117775742c54"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/17.png",
+    "bytes": 62859,
+    "sha256": "f2c834d9430d1b9cd9111f425737e7bf2bdc129b6695fc421769a177736805f0"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/18.png",
+    "bytes": 89391,
+    "sha256": "f2ce4a32e4d09b6d7103c0a34dba8a3d6e0d6aada0969d65e4090553836535ee"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/assets/19.png",
+    "bytes": 77859,
+    "sha256": "4df5635fb483f3e6f91623e2c2a4b7c966e5ad209963cfdc9dfd034ef7a7feae"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/figure-metadata.json",
+    "bytes": 3775,
+    "sha256": "ae2a01fab4b82753a59a5a8c271ec7c08bdc904a3321106d9cde4e2515c0cca2"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/reproduce.py",
+    "bytes": 16208,
+    "sha256": "5bb97b062eef00cb8f7c5bd47c23e3f27bfe4ea7b041e3312b3ba9da9848d6d9"
+  },
+  {
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/results.json",
+    "bytes": 4477,
+    "sha256": "5151de5b38a2c527a358c08e643845e05167cd226c897795474df13e7c5b6eaf"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

@@ -5058,5 +5058,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-15-goertzel-single-frequency-detection",
+    "title": "只检测一个频率，为什么保留两个状态就够了？",
+    "date": "2027-06-15",
+    "path": "articles/2027-06-15-goertzel-single-frequency-detection/read.md",
+    "public_sha256": "221a7fb0a91697463e21d38b8429402b3327012eec511adb912d833efaae6eee",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
