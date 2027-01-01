@@ -1,0 +1,216 @@
+{
+  "example": {
+    "depth": 3,
+    "old_nodes": 21,
+    "new_nodes": 3,
+    "shared_nodes": 18,
+    "index45_base4": [
+      2,
+      3,
+      1
+    ],
+    "values": [
+      [
+        5,
+        45,
+        46
+      ],
+      [
+        5,
+        999,
+        46
+      ],
+      [
+        5,
+        45,
+        888
+      ],
+      [
+        777,
+        999,
+        46
+      ]
+    ],
+    "retention": [
+      {
+        "versions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "unique_nodes": 30,
+        "node_slots": 120
+      },
+      {
+        "versions": [
+          1,
+          3
+        ],
+        "unique_nodes": 24,
+        "node_slots": 96
+      },
+      {
+        "versions": [
+          3
+        ],
+        "unique_nodes": 21,
+        "node_slots": 84
+      },
+      {
+        "versions": [
+          0,
+          2
+        ],
+        "unique_nodes": 24,
+        "node_slots": 96
+      },
+      {
+        "versions": [],
+        "unique_nodes": 0,
+        "node_slots": 0
+      }
+    ]
+  },
+  "scale": [
+    {
+      "n": 1,
+      "depth": 1,
+      "total_nodes": 1,
+      "new_nodes": 1,
+      "copied_slots": 4,
+      "flat_copy_slots": 1,
+      "shared_nodes": 0
+    },
+    {
+      "n": 4,
+      "depth": 1,
+      "total_nodes": 1,
+      "new_nodes": 1,
+      "copied_slots": 4,
+      "flat_copy_slots": 4,
+      "shared_nodes": 0
+    },
+    {
+      "n": 16,
+      "depth": 2,
+      "total_nodes": 5,
+      "new_nodes": 2,
+      "copied_slots": 8,
+      "flat_copy_slots": 16,
+      "shared_nodes": 3
+    },
+    {
+      "n": 64,
+      "depth": 3,
+      "total_nodes": 21,
+      "new_nodes": 3,
+      "copied_slots": 12,
+      "flat_copy_slots": 64,
+      "shared_nodes": 18
+    },
+    {
+      "n": 256,
+      "depth": 4,
+      "total_nodes": 85,
+      "new_nodes": 4,
+      "copied_slots": 16,
+      "flat_copy_slots": 256,
+      "shared_nodes": 81
+    },
+    {
+      "n": 1024,
+      "depth": 5,
+      "total_nodes": 341,
+      "new_nodes": 5,
+      "copied_slots": 20,
+      "flat_copy_slots": 1024,
+      "shared_nodes": 336
+    },
+    {
+      "n": 4096,
+      "depth": 6,
+      "total_nodes": 1365,
+      "new_nodes": 6,
+      "copied_slots": 24,
+      "flat_copy_slots": 4096,
+      "shared_nodes": 1359
+    },
+    {
+      "n": 16384,
+      "depth": 7,
+      "total_nodes": 5461,
+      "new_nodes": 7,
+      "copied_slots": 28,
+      "flat_copy_slots": 16384,
+      "shared_nodes": 5454
+    },
+    {
+      "n": 65536,
+      "depth": 8,
+      "total_nodes": 21845,
+      "new_nodes": 8,
+      "copied_slots": 32,
+      "flat_copy_slots": 65536,
+      "shared_nodes": 21837
+    }
+  ],
+  "random": {
+    "runs": [
+      {
+        "n": 1,
+        "versions": 221,
+        "no_ops": 38,
+        "actual_updates": 182,
+        "all_nodes": 183,
+        "unique_slots": 732,
+        "flat_all_slots": 221,
+        "all_version_element_checks": 221
+      },
+      {
+        "n": 3,
+        "versions": 221,
+        "no_ops": 51,
+        "actual_updates": 169,
+        "all_nodes": 170,
+        "unique_slots": 680,
+        "flat_all_slots": 663,
+        "all_version_element_checks": 663
+      },
+      {
+        "n": 16,
+        "versions": 221,
+        "no_ops": 43,
+        "actual_updates": 177,
+        "all_nodes": 359,
+        "unique_slots": 1436,
+        "flat_all_slots": 3536,
+        "all_version_element_checks": 3536
+      },
+      {
+        "n": 64,
+        "versions": 221,
+        "no_ops": 50,
+        "actual_updates": 170,
+        "all_nodes": 531,
+        "unique_slots": 2124,
+        "flat_all_slots": 14144,
+        "all_version_element_checks": 14144
+      },
+      {
+        "n": 127,
+        "versions": 221,
+        "no_ops": 45,
+        "actual_updates": 175,
+        "all_nodes": 785,
+        "unique_slots": 3140,
+        "flat_all_slots": 28067,
+        "all_version_element_checks": 28067
+      }
+    ],
+    "query_checks": 3300,
+    "all_version_element_checks": 46631,
+    "invalid_rejected": 16,
+    "empty_padding_source_mutation_unsigned_passed": true
+  }
+}

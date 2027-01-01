@@ -5048,5 +5048,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-14-persistent-vector-path-copying",
+    "title": "改了一个数组元素，为什么可以保留旧版本，却不必复制整个数组？",
+    "date": "2027-06-14",
+    "path": "articles/2027-06-14-persistent-vector-path-copying/read.md",
+    "public_sha256": "1f7e64e07eb5fd07e3932d195d88c5ac7e923350b3ce52ac4a0295b5292d2c6c",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

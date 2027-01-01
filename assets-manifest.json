@@ -49580,6 +49580,116 @@
     "sha256": "32b827772b877ac7aebc9f38527fce5ed855ec584ce5c5b24776f1c0fe4f40d2"
   },
   {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/01.png",
+    "bytes": 55950,
+    "sha256": "88bb5a412a8d6f65d8d37a971ab400159ed953e3f1fd73783f120f39d309362c"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/02.png",
+    "bytes": 51974,
+    "sha256": "24ca1f4bc3c06a01ddcdddb38c7baa6bede42131815534c02afb6e07f644c81f"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/03.png",
+    "bytes": 41703,
+    "sha256": "e79475aa48270ceef5aa9e177f75178ae4137efb411ccb7196d92d0e8bb47162"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/04.png",
+    "bytes": 47793,
+    "sha256": "a23c52d15f84b0132ae44371acf5833e8594fe31f8d979e89874f8a6461ed397"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/05.png",
+    "bytes": 45483,
+    "sha256": "b2da38e249028311c7b25e22c5391650af499bd474e7fa0a106c7dd0a22c70a3"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/06.png",
+    "bytes": 42790,
+    "sha256": "1ff4672818e66b6d01b7376baeb04f4078e31e89b7f8e00753bbc9e44089666b"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/07.png",
+    "bytes": 33742,
+    "sha256": "7769105f10fd770a92f4cbf7880d01b25ea7c0c16001f88b7f7481f1f1af4b92"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/08.png",
+    "bytes": 38761,
+    "sha256": "9a53972e4d9bb912b0b19e7e538d0dc1deb7481c64eff121a9202e5d1ea19d2a"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/09.png",
+    "bytes": 42740,
+    "sha256": "930ad9c10461bf9779b8be2868c42c785fb6679b757783dba2c1b898e444bbe5"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/10.png",
+    "bytes": 49304,
+    "sha256": "fcdee2e50de030470f4e09d9b37aa97e0e6979d7ebc1752215727c8468f4e546"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/11.png",
+    "bytes": 43766,
+    "sha256": "3bc1397164978340e51993d6fe5eaccb458e1ee07abe096673282967b2e57e82"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/12.png",
+    "bytes": 38137,
+    "sha256": "33e7bb7c0306c01dafadb985216c187470f5ca3cc23c7292b7bdffcfee0071b6"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/13.png",
+    "bytes": 53295,
+    "sha256": "c8a3a69e7266fd5fde97672160a598d698b78ef8e6fc8df8a8029f2ba32d9003"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/14.png",
+    "bytes": 42890,
+    "sha256": "55b5e99494267e86be5499f2d8ddbbafa2a6f7de55be6879a8f160f31939b33a"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/15.png",
+    "bytes": 62367,
+    "sha256": "4e1c1245a2152d5db563cf87c40e59f8118acfd804f2abd396d1a6849f85c21b"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/16.png",
+    "bytes": 45938,
+    "sha256": "3e7b1b09ab7cd0cc15923ca46ed06f683ed29b87946e27fc337e8ebd734c0929"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/17.png",
+    "bytes": 64008,
+    "sha256": "3412135718f2c5b2f461e3e6fc99833bdc736ba2c7129589fab8c2322c257634"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/18.png",
+    "bytes": 67821,
+    "sha256": "913ee371266abde5fe5dee8fd748a9a13fb369c0939e546c902cb961091a599f"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/assets/19.png",
+    "bytes": 80142,
+    "sha256": "34f7fa7baf7433a3432d38b2efd6874e6e1879a4b723c9e2ce31ff6d19fb6eef"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/figure-metadata.json",
+    "bytes": 3842,
+    "sha256": "5f02efa6766b1c64db3568b930d5168a94b6fb996ad5c8ff9f1fe144cdcaca20"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/reproduce.py",
+    "bytes": 15245,
+    "sha256": "fe3b6822b55189fdc22341316a19531cfd5c6bb295ff860dc4f802971f8a06b7"
+  },
+  {
+    "path": "articles/2027-06-14-persistent-vector-path-copying/results.json",
+    "bytes": 4036,
+    "sha256": "467b224eee846f6697e0a33f23ede7d5f34989d0a12a6db1e47602f55c825e1d"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

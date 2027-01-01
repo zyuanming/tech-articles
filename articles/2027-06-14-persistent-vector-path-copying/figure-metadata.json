@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "开头版本不变及实际节点共享",
+    "width": 960,
+    "height": 516,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "全量复制对照",
+    "width": 960,
+    "height": 573,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "16元素分支树结构",
+    "width": 960,
+    "height": 583,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "64元素三层分支索引",
+    "width": 960,
+    "height": 651,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "索引位切分",
+    "width": 960,
+    "height": 523,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "实际读取路径",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "叶复制并改一个槽",
+    "width": 960,
+    "height": 599,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "父节点局部替换引用",
+    "width": 960,
+    "height": 599,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "根节点局部替换引用",
+    "width": 960,
+    "height": 599,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "两版本共享同一子树",
+    "width": 960,
+    "height": 543,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "完整树实际节点数和槽数",
+    "width": 960,
+    "height": 458,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "多分支版本历史",
+    "width": 960,
+    "height": 683,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "真实多分支版本数据",
+    "width": 960,
+    "height": 588,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "同值更新复用整个树",
+    "width": 960,
+    "height": 543,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "真实根可达性与历史释放",
+    "width": 960,
+    "height": 653,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "非满树与逻辑长度边界",
+    "width": 960,
+    "height": 497,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "实际不同容量路径复制量",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "随机多版本共享量实测",
+    "width": 960,
+    "height": 653,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创持久向量教学图与实算结果",
+    "role": "独立多版本参考与边界验证",
+    "width": 960,
+    "height": 595,
+    "minimum_font_px": 32
+  }
+]
