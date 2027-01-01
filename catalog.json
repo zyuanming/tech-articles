@@ -4938,5 +4938,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-03-poisson-image-editing",
+    "title": "把一块图像贴到另一张图上，怎样去掉边缘接缝又保留内部细节？泊松图像编辑",
+    "date": "2027-06-03",
+    "path": "articles/2027-06-03-poisson-image-editing/read.md",
+    "public_sha256": "d8f5ba3f879447777e52b0acc030c92c98cb8c2e3e6bb3f3bee0c64427f9927e",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

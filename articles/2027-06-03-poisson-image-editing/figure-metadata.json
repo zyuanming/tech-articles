@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数值图",
+    "role": "实际同一源与目标的直接粘贴/泊松视觉差异",
+    "width": 960,
+    "height": 627,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数值图",
+    "role": "人工原始输入、固定目标及遮罩",
+    "width": 960,
+    "height": 1018,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数值图",
+    "role": "贯穿五点一维源和边界",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数值图",
+    "role": "实际源前向差分与总和",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数值图",
+    "role": "边界约束引起的实际梯度校正",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数值图",
+    "role": "一维最小二乘解及恢复过程",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数值图",
+    "role": "四邻居梯度及已知边界分类",
+    "width": 960,
+    "height": 699,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数值图",
+    "role": "二维两未知数的真实线性方程",
+    "width": 960,
+    "height": 614,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数值图",
+    "role": "真实2×2 Laplacian矩阵和右端",
+    "width": 960,
+    "height": 449,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数值图",
+    "role": "实际椭圆遮罩及稀疏方程规模",
+    "width": 960,
+    "height": 816,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数值图",
+    "role": "真实羽化与泊松的视觉对比",
+    "width": 960,
+    "height": 627,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数值图",
+    "role": "真实中心行的灰度剖面",
+    "width": 960,
+    "height": 1063,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数值图",
+    "role": "实际平方梯度目标与真值/残差核验",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "公有领域照片衍生/原创计算图",
+    "role": "真实PD照片作为目标图",
+    "width": 960,
+    "height": 900,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "公有领域照片衍生/原创计算图",
+    "role": "真实目标的直接复制与人工源",
+    "width": 960,
+    "height": 671,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "公有领域照片衍生/原创计算图",
+    "role": "真实照片上的普通与混合梯度对照",
+    "width": 960,
+    "height": 671,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "公有领域照片衍生/原创计算图",
+    "role": "真实细节裁切对比，不能保证语义遮挡",
+    "width": 960,
+    "height": 739,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数值图",
+    "role": "真实常量源绝对亮度不能保留反例",
+    "width": 960,
+    "height": 599,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数值图",
+    "role": "实际角落/空/全遮罩与随机稠密oracle",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  }
+]

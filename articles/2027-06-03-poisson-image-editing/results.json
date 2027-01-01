@@ -1,0 +1,213 @@
+{
+  "one_d": {
+    "source": [
+      50.0,
+      60.0,
+      70.0,
+      60.0,
+      50.0
+    ],
+    "boundary": [
+      10.0,
+      20.0
+    ],
+    "source_forward_gradients": [
+      10.0,
+      10.0,
+      -10.0,
+      -10.0
+    ],
+    "gradient_correction": 2.5,
+    "solution": [
+      10.0,
+      22.5,
+      35.0,
+      27.5,
+      20.0
+    ],
+    "energy": 25.0
+  },
+  "two_d": {
+    "source": [
+      [
+        0.0,
+        10.0,
+        10.0,
+        0.0
+      ],
+      [
+        10.0,
+        30.0,
+        40.0,
+        10.0
+      ],
+      [
+        0.0,
+        10.0,
+        10.0,
+        0.0
+      ]
+    ],
+    "target": [
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      [
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ]
+    ],
+    "mask": [
+      [
+        false,
+        false,
+        false,
+        false
+      ],
+      [
+        false,
+        true,
+        true,
+        false
+      ],
+      [
+        false,
+        false,
+        false,
+        false
+      ]
+    ],
+    "A": [
+      [
+        4.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        4.0
+      ]
+    ],
+    "b": [
+      65.0,
+      115.0
+    ],
+    "solution": [
+      25.0,
+      35.0
+    ]
+  },
+  "synthetic": {
+    "hard": {
+      "energy": 23.98530471343633,
+      "edges": 21848,
+      "mean_seam_abs": 0.21922528354516993,
+      "mse_truth": 0.013852602985984955,
+      "max_error_truth": 0.2874629615010132
+    },
+    "feather": {
+      "energy": 0.6366670886457197,
+      "edges": 21848,
+      "mean_seam_abs": 0.009134386814382072,
+      "mse_truth": 0.007401742554728434,
+      "max_error_truth": 0.2608768190310782
+    },
+    "poisson": {
+      "energy": 0.013571778847668881,
+      "edges": 21848,
+      "mean_seam_abs": 0.0007600153821693235,
+      "mse_truth": 6.248884446966892e-29,
+      "max_error_truth": 2.8976820942716586e-14
+    },
+    "system": {
+      "n": 10805,
+      "nnz": 53549,
+      "residual": 1.3322676295501878e-15
+    }
+  },
+  "photo": {
+    "normal_system": {
+      "n": 7733,
+      "nnz": 38261,
+      "residual": 3.4416913763379853e-15
+    },
+    "mixed_system": {
+      "n": 7733,
+      "nnz": 38261,
+      "residual": 3.164135620181696e-15
+    },
+    "direct_normal_energy": {
+      "energy": 35.90549234909648,
+      "edges": 15668,
+      "mean_seam_abs": 0.24886429819452535,
+      "range": [
+        0.0,
+        1.0
+      ],
+      "outside_max_error": 0.0
+    },
+    "normal_source_energy": {
+      "energy": 5.157760282979587,
+      "edges": 15668,
+      "mean_seam_abs": 0.05499768390961313,
+      "range": [
+        0.0,
+        1.0
+      ],
+      "outside_max_error": 0.0
+    },
+    "mixed_source_energy": {
+      "energy": 342.8240996774804,
+      "edges": 15668,
+      "mean_seam_abs": 0.07679069316681511,
+      "range": [
+        -0.010606836478174203,
+        1.022582248636967
+      ],
+      "outside_max_error": 0.0
+    },
+    "mixed_guidance_energy": {
+      "energy": 0.023359351878804304,
+      "edges": 15668,
+      "mean_seam_abs": 0.07679069316681511,
+      "range": [
+        -0.010606836478174203,
+        1.022582248636967
+      ],
+      "outside_max_error": 0.0
+    },
+    "normal_mixed_guidance_energy": {
+      "energy": 337.68969874637924,
+      "edges": 15668,
+      "mean_seam_abs": 0.05499768390961313,
+      "range": [
+        0.0,
+        1.0
+      ],
+      "outside_max_error": 0.0
+    }
+  },
+  "constant": {
+    "solution_max_error": 1.942890293094024e-15,
+    "n": 2400
+  },
+  "tests": {
+    "dense_reference_comparisons": 320,
+    "max_abs_difference": 1.3766765505351941e-14,
+    "edge_touch_random_masks": 154,
+    "rejected": 9,
+    "legal_extreme_grayscale_cases": 4,
+    "corner_degree": 2,
+    "corner_value": 2.0
+  }
+}
