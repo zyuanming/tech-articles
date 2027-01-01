@@ -49360,6 +49360,116 @@
     "sha256": "7748523f0f49d01d1cf9cbfac4d799032cece0dbf035c52b6bb02647adc9996d"
   },
   {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/01.png",
+    "bytes": 36656,
+    "sha256": "3bf6c246a7e4812fb3b352b700f226f46b73b43d8907919c6bef81f04f01f2e5"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/02.png",
+    "bytes": 34142,
+    "sha256": "2166eab7d66c8ea2ff7dfa4b35f70b139c552675a1e840d082fcd1fd7360c286"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/03.png",
+    "bytes": 54413,
+    "sha256": "5f8167c3dbf9b8f5f2dcd179239a29d55327fb0a380e9ed1b9d8eca6927b7397"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/04.png",
+    "bytes": 40443,
+    "sha256": "3c7c858e4b9de34d4d2766bd1eb6c6282e58b751d33429c514c80c7f62ccc758"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/05.png",
+    "bytes": 49333,
+    "sha256": "47102c2d5b608517306408192c1efa9e3949338e97c5608b86f597aebd03e733"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/06.png",
+    "bytes": 36969,
+    "sha256": "26abdcc7738688d11b4cdee85005453c0325eb9db7e8fea119ff17ed2ebfebb7"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/07.png",
+    "bytes": 41725,
+    "sha256": "ce27f5e57ddda96ed5667e565c31dbcdb0cfd2289d15a2f41874b7f26b3a3c33"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/08.png",
+    "bytes": 46533,
+    "sha256": "291951cddf688183374f1487ef634d7c1987ee8a951fcbddc401df5088cc6793"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/09.png",
+    "bytes": 68689,
+    "sha256": "fea905de5ec4319319ec24324f0eeab64e0b08d64937e3de5a75fa6ee6f53268"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/10.png",
+    "bytes": 51833,
+    "sha256": "153bde8fca139b4e6ddbf68373e7580971f6d5dfebab64a68d04a9e525127856"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/11.png",
+    "bytes": 44751,
+    "sha256": "012b9d4d722e1268ae92e1ddfb489cbbccafddac3f6ad7b7cc0fb0cd0eac22ce"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/12.png",
+    "bytes": 37327,
+    "sha256": "4804a29d1cb4eef4259f6131aa623a51504642014e35ec54d69b5af126e01300"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/13.png",
+    "bytes": 45030,
+    "sha256": "c50436536ba22c48976df52d725453c9a820cfaa547665e33ec595833b5e0650"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/14.png",
+    "bytes": 53425,
+    "sha256": "c4fa455016b1f986bdb76f53b92368edf4367e19c28f1bceb34f9dadae88e14e"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/15.png",
+    "bytes": 65348,
+    "sha256": "98936f5d73328aa3c0f75ce1b14e5e245ada81eba81db9687ea3ec65ecfcf51e"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/16.png",
+    "bytes": 92678,
+    "sha256": "c340bf23fe98e256748cac63243a16d845153cae4aa0cc2eac6d42afa6713f79"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/17.png",
+    "bytes": 77323,
+    "sha256": "07a61b2ee1bf47f26bf1608f59e376f27519f5e0eab85258131a7320214c9176"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/18.png",
+    "bytes": 84621,
+    "sha256": "b1b847064c25cb9ff4d51ee805edc8a0a04d6424ce3d67c55af750a876f6077c"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/assets/19.png",
+    "bytes": 63453,
+    "sha256": "f4873385f2ca9772cc85e92322f75ee135449dba094e7f1b317b55aba4a5e43d"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/figure-metadata.json",
+    "bytes": 3855,
+    "sha256": "19e916f35aa02dcd8909d92676c822dcbe1be2da9715a2b285246c188cdd30b2"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/reproduce.py",
+    "bytes": 14664,
+    "sha256": "eedb5656ec6fcd9eed11a42a7bb027657d2bf2a7f503dcc792006b675b9b48a0"
+  },
+  {
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/results.json",
+    "bytes": 8282,
+    "sha256": "c58a5af10b081134315110ad01ff169f5bec9bb94dbb503ef400471f65f038e9"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

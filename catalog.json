@@ -5028,5 +5028,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-12-cuckoo-hashing-relocation",
+    "title": "哈希表只查两个格子，为什么插入一个新键却可能搬动一串旧键？",
+    "date": "2027-06-12",
+    "path": "articles/2027-06-12-cuckoo-hashing-relocation/read.md",
+    "public_sha256": "e20263b9f9c8eb04737baa53dad92d80c5b8dbaec513f072ffc77f0c376ae322",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

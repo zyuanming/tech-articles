@@ -1,0 +1,453 @@
+{
+  "toy": {
+    "pairs": {
+      "0": [
+        0,
+        0
+      ],
+      "1": [
+        0,
+        0
+      ],
+      "2": [
+        0,
+        1
+      ],
+      "3": [
+        0,
+        0
+      ],
+      "4": [
+        2,
+        2
+      ]
+    },
+    "before": [
+      [
+        0,
+        null,
+        null
+      ],
+      [
+        1,
+        null,
+        null
+      ]
+    ],
+    "moves": [
+      {
+        "table": 0,
+        "slot": 0,
+        "placed": 2,
+        "evicted": 0,
+        "state": [
+          [
+            2,
+            null,
+            null
+          ],
+          [
+            1,
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 1,
+        "slot": 0,
+        "placed": 0,
+        "evicted": 1,
+        "state": [
+          [
+            2,
+            null,
+            null
+          ],
+          [
+            0,
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 0,
+        "slot": 0,
+        "placed": 1,
+        "evicted": 2,
+        "state": [
+          [
+            1,
+            null,
+            null
+          ],
+          [
+            0,
+            null,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 1,
+        "slot": 1,
+        "placed": 2,
+        "evicted": null,
+        "state": [
+          [
+            1,
+            null,
+            null
+          ],
+          [
+            0,
+            2,
+            null
+          ]
+        ]
+      }
+    ],
+    "after": [
+      [
+        1,
+        null,
+        null
+      ],
+      [
+        0,
+        2,
+        null
+      ]
+    ],
+    "failed_moves": [
+      {
+        "table": 0,
+        "slot": 0,
+        "placed": 3,
+        "evicted": 1,
+        "state": [
+          [
+            3,
+            null,
+            null
+          ],
+          [
+            0,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 1,
+        "slot": 0,
+        "placed": 1,
+        "evicted": 0,
+        "state": [
+          [
+            3,
+            null,
+            null
+          ],
+          [
+            1,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 0,
+        "slot": 0,
+        "placed": 0,
+        "evicted": 3,
+        "state": [
+          [
+            0,
+            null,
+            null
+          ],
+          [
+            1,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 1,
+        "slot": 0,
+        "placed": 3,
+        "evicted": 1,
+        "state": [
+          [
+            0,
+            null,
+            null
+          ],
+          [
+            3,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 0,
+        "slot": 0,
+        "placed": 1,
+        "evicted": 0,
+        "state": [
+          [
+            1,
+            null,
+            null
+          ],
+          [
+            3,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 1,
+        "slot": 0,
+        "placed": 0,
+        "evicted": 3,
+        "state": [
+          [
+            1,
+            null,
+            null
+          ],
+          [
+            0,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 0,
+        "slot": 0,
+        "placed": 3,
+        "evicted": 1,
+        "state": [
+          [
+            3,
+            null,
+            null
+          ],
+          [
+            0,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 1,
+        "slot": 0,
+        "placed": 1,
+        "evicted": 0,
+        "state": [
+          [
+            3,
+            null,
+            null
+          ],
+          [
+            1,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 0,
+        "slot": 0,
+        "placed": 0,
+        "evicted": 3,
+        "state": [
+          [
+            0,
+            null,
+            null
+          ],
+          [
+            1,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 1,
+        "slot": 0,
+        "placed": 3,
+        "evicted": 1,
+        "state": [
+          [
+            0,
+            null,
+            null
+          ],
+          [
+            3,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 0,
+        "slot": 0,
+        "placed": 1,
+        "evicted": 0,
+        "state": [
+          [
+            1,
+            null,
+            null
+          ],
+          [
+            3,
+            2,
+            null
+          ]
+        ]
+      },
+      {
+        "table": 1,
+        "slot": 0,
+        "placed": 0,
+        "evicted": 3,
+        "state": [
+          [
+            1,
+            null,
+            null
+          ],
+          [
+            0,
+            2,
+            null
+          ]
+        ]
+      }
+    ],
+    "unchanged_after_failure": true
+  },
+  "oracle": {
+    "graphs": 1365,
+    "atomic_failed_inserts": 1104,
+    "invalid_rejected": 14,
+    "duplicate_delete_unsigned_cap_passed": true
+  },
+  "statistics": [
+    {
+      "n": 38,
+      "load": 0.1484375,
+      "graph_feasible": 80,
+      "cap32_all_inserted": 80,
+      "rebuild_success_within8": 80,
+      "mean_writes_successful_insert": 1.13125,
+      "max_writes_successful_insert": 4,
+      "mean_attempts_including_exhausted": 1,
+      "first_failed_insert_mean": null
+    },
+    {
+      "n": 64,
+      "load": 0.25,
+      "graph_feasible": 80,
+      "cap32_all_inserted": 80,
+      "rebuild_success_within8": 80,
+      "mean_writes_successful_insert": 1.2390625,
+      "max_writes_successful_insert": 8,
+      "mean_attempts_including_exhausted": 1,
+      "first_failed_insert_mean": null
+    },
+    {
+      "n": 90,
+      "load": 0.3515625,
+      "graph_feasible": 79,
+      "cap32_all_inserted": 79,
+      "rebuild_success_within8": 80,
+      "mean_writes_successful_insert": 1.362045012503473,
+      "max_writes_successful_insert": 12,
+      "mean_attempts_including_exhausted": 1.0125,
+      "first_failed_insert_mean": 89
+    },
+    {
+      "n": 102,
+      "load": 0.3984375,
+      "graph_feasible": 76,
+      "cap32_all_inserted": 76,
+      "rebuild_success_within8": 80,
+      "mean_writes_successful_insert": 1.4338669950738916,
+      "max_writes_successful_insert": 16,
+      "mean_attempts_including_exhausted": 1.05,
+      "first_failed_insert_mean": 93
+    },
+    {
+      "n": 115,
+      "load": 0.44921875,
+      "graph_feasible": 75,
+      "cap32_all_inserted": 75,
+      "rebuild_success_within8": 80,
+      "mean_writes_successful_insert": 1.533718900043649,
+      "max_writes_successful_insert": 28,
+      "mean_attempts_including_exhausted": 1.0625,
+      "first_failed_insert_mean": 108.8
+    },
+    {
+      "n": 128,
+      "load": 0.5,
+      "graph_feasible": 70,
+      "cap32_all_inserted": 70,
+      "rebuild_success_within8": 80,
+      "mean_writes_successful_insert": 1.6424188440221694,
+      "max_writes_successful_insert": 26,
+      "mean_attempts_including_exhausted": 1.125,
+      "first_failed_insert_mean": 115.4
+    },
+    {
+      "n": 141,
+      "load": 0.55078125,
+      "graph_feasible": 55,
+      "cap32_all_inserted": 53,
+      "rebuild_success_within8": 80,
+      "mean_writes_successful_insert": 1.8557551319648093,
+      "max_writes_successful_insert": 32,
+      "mean_attempts_including_exhausted": 1.65,
+      "first_failed_insert_mean": 128.37037037037038
+    },
+    {
+      "n": 154,
+      "load": 0.6015625,
+      "graph_feasible": 41,
+      "cap32_all_inserted": 39,
+      "rebuild_success_within8": 79,
+      "mean_writes_successful_insert": 2.0227075749696652,
+      "max_writes_successful_insert": 32,
+      "mean_attempts_including_exhausted": 2.3125,
+      "first_failed_insert_mean": 135.9268292682927
+    },
+    {
+      "n": 166,
+      "load": 0.6484375,
+      "graph_feasible": 14,
+      "cap32_all_inserted": 12,
+      "rebuild_success_within8": 64,
+      "mean_writes_successful_insert": 2.0218203430123958,
+      "max_writes_successful_insert": 32,
+      "mean_attempts_including_exhausted": 4.625,
+      "first_failed_insert_mean": 144.91176470588235
+    }
+  ],
+  "m": 128,
+  "trials": 80,
+  "seed": 20270102
+}

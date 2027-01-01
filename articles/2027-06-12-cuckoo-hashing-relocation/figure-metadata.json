@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "实际两个表及C命中",
+    "width": 960,
+    "height": 486,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "完整手算候选映射",
+    "width": 960,
+    "height": 595,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "命中和未命中的两探针示意",
+    "width": 960,
+    "height": 767,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "手算起始状态",
+    "width": 960,
+    "height": 767,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "第一步逐格搬迁",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "第二步逐格搬迁",
+    "width": 960,
+    "height": 544,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "第三步回访同一槽位",
+    "width": 960,
+    "height": 544,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "第四步完成并提交",
+    "width": 960,
+    "height": 544,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "失败搬迁链与原子回滚",
+    "width": 960,
+    "height": 848,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "运行例对应二部多重图",
+    "width": 960,
+    "height": 706,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "树分量的叶剥离构造",
+    "width": 960,
+    "height": 706,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "单环可行分配",
+    "width": 960,
+    "height": 648,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "多环及局部容量不可行",
+    "width": 960,
+    "height": 648,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "有限kick上限假阴性",
+    "width": 960,
+    "height": 706,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "重建事务示意",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "固定种子负载实验",
+    "width": 960,
+    "height": 913,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "实际搬迁写入数",
+    "width": 960,
+    "height": 855,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "实际有限重建试验",
+    "width": 960,
+    "height": 913,
+    "minimum_font_px": 32
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创布谷鸟哈希教学图与实算结果",
+    "role": "独立穷举及边界验证",
+    "width": 960,
+    "height": 530,
+    "minimum_font_px": 32
+  }
+]
