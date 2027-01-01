@@ -5018,5 +5018,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-11-adaptive-simpson-quadrature",
+    "title": "算一条曲线的面积，为什么有些地方只算几次，有些地方却要算几百次？",
+    "date": "2027-06-11",
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/read.md",
+    "public_sha256": "f199b17c8a24685ba260d2bc1cb49909440b9b9326bc3f5b232f685ae54949e1",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

@@ -49250,6 +49250,116 @@
     "sha256": "a0394c01219780b5885637ede29f01e78382a2dcfb39e3ddabc68e6fed29138f"
   },
   {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/01.png",
+    "bytes": 63384,
+    "sha256": "4d115b3d98d7c3d129a993332c478d7ad42e4ceca61db660b8ee943306f5d799"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/02.png",
+    "bytes": 53363,
+    "sha256": "8a9d6e80996550bd6bb0b3fadcca39ecda6dd1897bc1d69f612e326709877101"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/03.png",
+    "bytes": 46029,
+    "sha256": "2c5027e083ee9dbe1d3b4f849452ab6d4da32b4605e02bc60b29e4b6dfbd6db1"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/04.png",
+    "bytes": 51247,
+    "sha256": "7a7a54f17afe9247f1a6a8a609a1e3d5dc16ab4b814a6cf14ba1a4b9db5da739"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/05.png",
+    "bytes": 89044,
+    "sha256": "5ef5179a0402dead57c4e12081b82834e7ca47f78cfd65c92c0427b5de8bb29f"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/06.png",
+    "bytes": 53335,
+    "sha256": "df11107da83b8b287bc12775c436b63fc82902ed82e25fc51fc06b01031867f3"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/07.png",
+    "bytes": 36623,
+    "sha256": "26fad6e6424bdc696e210da7fa10587b49fa66d27d685dfe2d8c691d0fa5fa25"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/08.png",
+    "bytes": 61950,
+    "sha256": "791d4dcf5cc05c8f5e28b34059da813b50f6e7a0fe9b37dd22c97133410261e7"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/09.png",
+    "bytes": 56223,
+    "sha256": "30216beb734ad52b2d0b6f62aabe647258dddba9aa5106b19139135e27c64079"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/10.png",
+    "bytes": 66639,
+    "sha256": "a47999f4099bcf37366cac84692e0784473e0b79b40935cba69eb2293263ea02"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/11.png",
+    "bytes": 72629,
+    "sha256": "7c8ec9bf58f143a0747e12f054aa0f3441f51369536b2cb7b570d51e25b9e3b5"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/12.png",
+    "bytes": 82385,
+    "sha256": "95edfb9c8bb18426e755b97f627a74167021503cecb1e218b082679a5f58494a"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/13.png",
+    "bytes": 59178,
+    "sha256": "f0392c1c37c50ee7433d55f67e6fdd451af2e28a5d7417ce4f07b068ce415e5e"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/14.png",
+    "bytes": 59422,
+    "sha256": "c7e0beaa782238b233ee1986e93d8f1313a71dc688b907f5aa02617a24f7ca4c"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/15.png",
+    "bytes": 67472,
+    "sha256": "bf6e79a47b5837b4f22cdcc53fb02ded5e21cdcc2fa7c3b7c82e01ec9350ca51"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/16.png",
+    "bytes": 58138,
+    "sha256": "ba249b91e86d3796616f33bfd1ebe56459e200784127c3a20e8127ea1dbe43b7"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/17.png",
+    "bytes": 64117,
+    "sha256": "b32466e59db823da2785f87eae92f52d0dd311308c4a568916a1b8083ac547b5"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/18.png",
+    "bytes": 63164,
+    "sha256": "0a27f7cb6b3e0eccf4735127e8f70cbaff96d69b629d122370bd23c984d8f6bb"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/assets/19.png",
+    "bytes": 80499,
+    "sha256": "ba7b18fe8e7f5fca984d7bccb83f99522896c315cb5e855e5d6a9a7ee307a022"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/figure-metadata.json",
+    "bytes": 3886,
+    "sha256": "923f69b42ae1ce04e32a54bf3f60fc8a85e7b3bdb8c2a18ed067fef624e35868"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/reproduce.py",
+    "bytes": 21365,
+    "sha256": "09cbd4834b7789f89defda709b7ceeb56cc0893b19733400315651deb05f961f"
+  },
+  {
+    "path": "articles/2027-06-11-adaptive-simpson-quadrature/results.json",
+    "bytes": 45586,
+    "sha256": "7748523f0f49d01d1cf9cbfac4d799032cece0dbf035c52b6bb02647adc9996d"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际高斯峰与自适应接受区间分布",
+    "width": 960,
+    "height": 949,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创自适应求积实算图",
+    "role": "一次Simpson二次插值与真实四次函数",
+    "width": 960,
+    "height": 759,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创自适应求积实算图",
+    "role": "两个半区间实际插值多项式与采样节点",
+    "width": 960,
+    "height": 759,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创自适应求积实算图",
+    "role": "x四次方手算S1、S2和精确积分",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际四次函数步长减半误差比例",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际带符号误差与15分母修正关系",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创自适应求积实算图",
+    "role": "真实递归预算的局部分配",
+    "width": 960,
+    "height": 759,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创自适应求积实算图",
+    "role": "区间分裂中函数值复用的具体节点",
+    "width": 960,
+    "height": 779,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际细分深度和空间分配",
+    "width": 960,
+    "height": 854,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际容差与求值/叶区间数量",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际误差估计与解析参考误差",
+    "width": 960,
+    "height": 687,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创自适应求积实算图",
+    "role": "不同函数同调用预算的实际误差",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际树节点和复用求值计数",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创自适应求积实算图",
+    "role": "真实绝对值函数折点局部自适应",
+    "width": 960,
+    "height": 949,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创自适应求积实算图",
+    "role": "真实深度限制失败的结果和状态",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际窄峰未命中的反例",
+    "width": 960,
+    "height": 814,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际已知窄峰位置的预分段恢复",
+    "width": 960,
+    "height": 814,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际相邻浮点端点中点坍缩的边界",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创自适应求积实算图",
+    "role": "实际独立多项式解析参考与合法边界验证",
+    "width": 960,
+    "height": 571,
+    "minimum_font_px": 34
+  }
+]
