@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "同一编辑路径插入节点前后及主动局部调整",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 1125,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/02.png",
+    "role": "折线控制多边形与二次曲线形状区别",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/03.png",
+    "role": "参数节点向量及端点重复与控制点空间区分",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 495,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/04.png",
+    "role": "Cox–de Boor零次基函数的半开区间",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/05.png",
+    "role": "一次基函数三条线性帽形基函数",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/06.png",
+    "role": "原二次基函数权重及其局部支撑",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/07.png",
+    "role": "同一参数的实际Cox–de Boor权重",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/08.png",
+    "role": "de Boor第一轮实际两处线性组合",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/09.png",
+    "role": "de Boor第二轮获得精确曲线点",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/10.png",
+    "role": "节点插入前后的参数分段及重数",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 870,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/11.png",
+    "role": "按凸组合得到新控制多边形而曲线不变",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 1230,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/12.png",
+    "role": "新节点向量的新基函数及局部支撑变化",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 810,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/13.png",
+    "role": "原与插入曲线浮点采样残差",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/14.png",
+    "role": "同样编辑量时原控制点和新控制点影响范围",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/15.png",
+    "role": "误将曲线采样点直接插入控制点列的实际反例",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/16.png",
+    "role": "将内部节点重数提高至次数p得到曲线上的控制点",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/17.png",
+    "role": "提取相邻共享端点的三段二次Bezier曲线",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 705,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/18.png",
+    "role": "Beziér二次升三次的控制点变化，与节点插入区分",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 840,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/19.png",
+    "role": "三次非均匀重复内部节点的精确插入验证",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 870,
+    "minimum_font_px": 33
+  },
+  {
+    "path": "assets/20.png",
+    "role": "实际非均匀/重复边界随机验证覆盖量",
+    "type": "原创几何示意或实际精确/数值计算",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 33
+  }
+]

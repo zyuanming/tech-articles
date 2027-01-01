@@ -44140,6 +44140,121 @@
     "sha256": "2b0f9b1f43af65579c08c67b49a2f351a580b45ae9409ab02901703305a00640"
   },
   {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/01.png",
+    "bytes": 100929,
+    "sha256": "4e80cf803f55618787d6285a4faa5465f93e77f4bd4b73ee0c45c10e073878b3"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/02.png",
+    "bytes": 58427,
+    "sha256": "32153bee2cbd7cfa08b39eab0970a28b23ec5a063623cc4bcfbadd6e5ce9bab6"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/03.png",
+    "bytes": 34897,
+    "sha256": "d9b73444f93216c84689910a959d055d3feb24859416ba83f061a13da79d661f"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/04.png",
+    "bytes": 47499,
+    "sha256": "d62f6e002dc869e1bd70e671d99dfdc29edf9b38f05238b6fda80be846b9a8f8"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/05.png",
+    "bytes": 84188,
+    "sha256": "709f19d572ca52beb6fd02bf3953c051ad2f636b6b6adf6d5a5a76f4fedbea91"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/06.png",
+    "bytes": 99657,
+    "sha256": "ab84923049c8ccc0069eedeb6303bdee60c158ac98c0d3a4063bc7e5e2525953"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/07.png",
+    "bytes": 39992,
+    "sha256": "2ee1b6c339bfc26144b9736e29fbc86cc1deb84f76b8d3745c082429ebf58632"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/08.png",
+    "bytes": 39312,
+    "sha256": "2d83fe8387dfa98a9c8049901b1f499e3c081c025a19615c81bcffa5274831a2"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/09.png",
+    "bytes": 37514,
+    "sha256": "e519e0fbe82f1742f25fb5815721fb9f2527c1248cc65435c9508ebbd07f5abb"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/10.png",
+    "bytes": 63949,
+    "sha256": "f01860ca16e97be7e438890003ef74bbb54ca37a8ceb7d5973916a496ecf4c88"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/11.png",
+    "bytes": 94931,
+    "sha256": "db3a4ac76d41731625130b6e1eb2ca9ceb32efca53f9265f04daa19bbff58338"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/12.png",
+    "bytes": 98026,
+    "sha256": "53694055215f0c90cd760b099fd11ad0c020b4c716f27993220ce2821d66f7eb"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/13.png",
+    "bytes": 89772,
+    "sha256": "b0c97e471c8f8e6c537f5474ee371c8d8391a76939f3be9261a1bfb36d728c38"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/14.png",
+    "bytes": 86706,
+    "sha256": "7115c37e8b22d2b496dd587c68c14e4ca77ae92b2ec1af9a1282d8ce9b459ed9"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/15.png",
+    "bytes": 70712,
+    "sha256": "f52c13751b1f82705d7008fcab55259132ed91ab72379dd77864cf98a9353399"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/16.png",
+    "bytes": 55860,
+    "sha256": "97b06ba41718edf2ae001193c615d5b048fe654d0250744944d6454a8d7490b7"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/17.png",
+    "bytes": 55866,
+    "sha256": "acd57e123d5cb77872044a536ae91cd4e2c9aa3d6f571453d2afa1f4894cb98f"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/18.png",
+    "bytes": 54329,
+    "sha256": "5b686893bf4666219712343fd963540a18fad02db4c1191d93ab6a1e64c3c42c"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/19.png",
+    "bytes": 68429,
+    "sha256": "3ef5c2a37eca9bff833fccc682c15d128e77482096c246f11138747d97643e02"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/assets/20.png",
+    "bytes": 68707,
+    "sha256": "a7cfebab31646b6673bb0e6575dc83a06a9dde8b70126f5a22a4de56987cd8b4"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/figure-metadata.json",
+    "bytes": 4570,
+    "sha256": "53bda878efcabbd4ac4816adbb5f89fa8064f82d55b6c19878c27fc218d733c7"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/reproduce.py",
+    "bytes": 15967,
+    "sha256": "65dd1843ed5a541c46f4a48c5c72cf7e3fd1c07c4995aa82583de6e0551448e7"
+  },
+  {
+    "path": "articles/2027-04-27-bspline-knot-insertion/results.json",
+    "bytes": 3758,
+    "sha256": "a9a8298286247caa2978afe3a722bb74fbf21fd0f6207f99892694ddae570698"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

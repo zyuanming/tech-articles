@@ -4568,5 +4568,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-04-27-bspline-knot-insertion",
+    "title": "怎样给一条曲线增加控制点，而不改变原有形状？",
+    "date": "2027-04-27",
+    "path": "articles/2027-04-27-bspline-knot-insertion/read.md",
+    "public_sha256": "023fe5a82a5aaf47d6454ca2c26b2eb045302b005b03c4605dd17326c6c92501",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
