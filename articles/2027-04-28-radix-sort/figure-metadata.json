@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "role": "首屏目标：整条记录随键移动",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "role": "同键不同记录与稳定性",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 350,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "role": "十进制位权与低位先处理",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 365,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "role": "十个桶分布与同桶到达次序",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 570,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "role": "低位第一次排序",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "role": "第二轮保持低位关系",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "role": "最高位确定最终输出",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "role": "不稳定导致错误键顺序",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "role": "归纳证明：高位相同依赖低位有序",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "role": "第一轮直方图计数",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 365,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "role": "排他前缀和映射为输出槽",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 390,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "role": "逐记录scatter写入轨迹",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 585,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "role": "双缓冲避免覆盖尚未读取的元素",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 390,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "role": "比较模型下界的三个键反证",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 400,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "role": "固定宽键的二进制分组位置",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 346,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "role": "不同基数的真实循环访问次数对照",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 445,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "role": "桶量随基数指数增长的字节代价",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 470,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "role": "二补码符号位翻转保持有符号升序",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 495,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "role": "变长字符串与数值补齐规则区别",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 410,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "role": "独立 oracle 验证的实际覆盖量",
+    "type": "原创教学图与程序实际结果",
+    "width": 960,
+    "height": 475,
+    "minimum_font_px": 34
+  }
+]
