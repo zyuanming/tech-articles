@@ -5138,5 +5138,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-23-keyboard-matrix-ghosting",
+    "title": "明明只按了三个键，为什么键盘有时会读出一个根本没有按过的第四键？",
+    "date": "2027-06-23",
+    "path": "articles/2027-06-23-keyboard-matrix-ghosting/read.md",
+    "public_sha256": "5a23817d4164678c91172170838c52a2a6a5623cd814e9094e950e727a90b4be",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

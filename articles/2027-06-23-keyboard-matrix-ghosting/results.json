@@ -1,0 +1,450 @@
+{
+  "scope": "ideal direct-current connectivity, closed switches perfect, active selected row low sink, other rows high impedance, weak pullups on all column sense nodes; ideal one-way diodes with negligible forward drop; static key states within scan",
+  "python": "3.12.16",
+  "main": {
+    "rows": 2,
+    "cols": 2,
+    "truth": 7,
+    "raw": 15,
+    "diode": 7,
+    "blocked": 0,
+    "truth_grid": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "raw_grid": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "diode_grid": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "blocked_grid": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "phantom_count": 1
+  },
+  "collision_2x2": [
+    7,
+    11,
+    13,
+    14,
+    15
+  ],
+  "chain": {
+    "rows": 3,
+    "cols": 3,
+    "truth": 409,
+    "raw": 511,
+    "diode": 409,
+    "blocked": 0,
+    "truth_grid": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "raw_grid": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "diode_grid": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "blocked_grid": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "phantom_count": 4
+  },
+  "separate": {
+    "rows": 3,
+    "cols": 3,
+    "truth": 259,
+    "raw": 259,
+    "diode": 259,
+    "blocked": 259,
+    "truth_grid": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "raw_grid": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "diode_grid": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "blocked_grid": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "phantom_count": 0
+  },
+  "small": {
+    "rows": 3,
+    "cols": 3,
+    "patterns": 512,
+    "patterns_with_ghost": 384,
+    "total_phantom_keys": 891,
+    "max_phantom_keys": 4,
+    "raw_false_negative_keys": 0,
+    "diode_false_positive_keys": 0,
+    "diode_false_negative_keys": 0,
+    "blocking_false_positive_keys": 0,
+    "blocking_false_negative_keys": 1998,
+    "blocking_patterns_with_false_negative": 409,
+    "full_floyd": true,
+    "distinct_raw_outputs": 128,
+    "ambiguous_output_patterns": 25,
+    "physical_patterns_in_ambiguous_groups": 409,
+    "largest_group": 205,
+    "all_low_group": 205,
+    "by_count": [
+      {
+        "pressed": 0,
+        "patterns": 1,
+        "ghost_patterns": 0,
+        "phantoms": 0
+      },
+      {
+        "pressed": 1,
+        "patterns": 9,
+        "ghost_patterns": 0,
+        "phantoms": 0
+      },
+      {
+        "pressed": 2,
+        "patterns": 36,
+        "ghost_patterns": 0,
+        "phantoms": 0
+      },
+      {
+        "pressed": 3,
+        "patterns": 84,
+        "ghost_patterns": 36,
+        "phantoms": 36
+      },
+      {
+        "pressed": 4,
+        "patterns": 126,
+        "ghost_patterns": 108,
+        "phantoms": 180
+      },
+      {
+        "pressed": 5,
+        "patterns": 126,
+        "ghost_patterns": 117,
+        "phantoms": 360
+      },
+      {
+        "pressed": 6,
+        "patterns": 84,
+        "ghost_patterns": 78,
+        "phantoms": 234
+      },
+      {
+        "pressed": 7,
+        "patterns": 36,
+        "ghost_patterns": 36,
+        "phantoms": 72
+      },
+      {
+        "pressed": 8,
+        "patterns": 9,
+        "ghost_patterns": 9,
+        "phantoms": 9
+      },
+      {
+        "pressed": 9,
+        "patterns": 1,
+        "ghost_patterns": 0,
+        "phantoms": 0
+      }
+    ]
+  },
+  "large": {
+    "rows": 4,
+    "cols": 4,
+    "patterns": 65536,
+    "patterns_with_ghost": 63436,
+    "total_phantom_keys": 342928,
+    "max_phantom_keys": 9,
+    "raw_false_negative_keys": 0,
+    "diode_false_positive_keys": 0,
+    "diode_false_negative_keys": 0,
+    "blocking_false_positive_keys": 0,
+    "blocking_false_negative_keys": 509152,
+    "blocking_patterns_with_false_negative": 64095,
+    "full_floyd": false,
+    "distinct_raw_outputs": 2100,
+    "ambiguous_output_patterns": 659,
+    "physical_patterns_in_ambiguous_groups": 64095,
+    "largest_group": 36317,
+    "all_low_group": 36317,
+    "by_count": [
+      {
+        "pressed": 0,
+        "patterns": 1,
+        "ghost_patterns": 0,
+        "phantoms": 0
+      },
+      {
+        "pressed": 1,
+        "patterns": 16,
+        "ghost_patterns": 0,
+        "phantoms": 0
+      },
+      {
+        "pressed": 2,
+        "patterns": 120,
+        "ghost_patterns": 0,
+        "phantoms": 0
+      },
+      {
+        "pressed": 3,
+        "patterns": 560,
+        "ghost_patterns": 144,
+        "phantoms": 144
+      },
+      {
+        "pressed": 4,
+        "patterns": 1820,
+        "ghost_patterns": 1152,
+        "phantoms": 1728
+      },
+      {
+        "pressed": 5,
+        "patterns": 4368,
+        "ghost_patterns": 3984,
+        "phantoms": 9792
+      },
+      {
+        "pressed": 6,
+        "patterns": 8008,
+        "ghost_patterns": 7728,
+        "phantoms": 32544
+      },
+      {
+        "pressed": 7,
+        "patterns": 11440,
+        "ghost_patterns": 11344,
+        "phantoms": 66768
+      },
+      {
+        "pressed": 8,
+        "patterns": 12870,
+        "ghost_patterns": 12792,
+        "phantoms": 83280
+      },
+      {
+        "pressed": 9,
+        "patterns": 11440,
+        "ghost_patterns": 11424,
+        "phantoms": 72192
+      },
+      {
+        "pressed": 10,
+        "patterns": 8008,
+        "ghost_patterns": 7992,
+        "phantoms": 45840
+      },
+      {
+        "pressed": 11,
+        "patterns": 4368,
+        "ghost_patterns": 4368,
+        "phantoms": 21456
+      },
+      {
+        "pressed": 12,
+        "patterns": 1820,
+        "ghost_patterns": 1812,
+        "phantoms": 7248
+      },
+      {
+        "pressed": 13,
+        "patterns": 560,
+        "ghost_patterns": 560,
+        "phantoms": 1680
+      },
+      {
+        "pressed": 14,
+        "patterns": 120,
+        "ghost_patterns": 120,
+        "phantoms": 240
+      },
+      {
+        "pressed": 15,
+        "patterns": 16,
+        "ghost_patterns": 16,
+        "phantoms": 16
+      },
+      {
+        "pressed": 16,
+        "patterns": 1,
+        "ghost_patterns": 0,
+        "phantoms": 0
+      }
+    ]
+  },
+  "debounce": {
+    "sample_ms": 1,
+    "threshold": 3,
+    "raw": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "debounced": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ]
+  }
+}

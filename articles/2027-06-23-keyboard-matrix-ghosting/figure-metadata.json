@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "真实三键与四低位扫描结果的模型对比",
+    "width": 960,
+    "height": 962,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "独立按键与矩阵GPIO数量的具体比较",
+    "width": 960,
+    "height": 491,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "单键上拉输入与低行驱动的两种电路状态",
+    "width": 960,
+    "height": 974,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "按行选择低电平和其他行高阻的真实单键模型读数",
+    "width": 960,
+    "height": 491,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "将三闭合开关表示为行列二分连接图",
+    "width": 960,
+    "height": 663,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "扫描第0行的两条直接拉低路径",
+    "width": 960,
+    "height": 721,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "三闭合开关形成第四假键的完整电流通路",
+    "width": 960,
+    "height": 721,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "2×2扫描映射的五个物理状态冲突",
+    "width": 960,
+    "height": 913,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "跨三行三列的五边连通链闭包",
+    "width": 960,
+    "height": 1090,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "不相连两组按键的无ghost反例",
+    "width": 960,
+    "height": 1090,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "本扫描电路每个串联二极管的导通方向与阴极",
+    "width": 960,
+    "height": 672,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "逐键有向边阻断鬼键旁路并保留真实按键",
+    "width": 960,
+    "height": 779,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "同一2×2矩阵的两次完整扫描真值与修复",
+    "width": 960,
+    "height": 491,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "三乘三512种真实组合按按键数归类的实际结果",
+    "width": 960,
+    "height": 1011,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "四乘四全65536种扫描模型的实际错误计数",
+    "width": 960,
+    "height": 621,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "抑制歧义的玩具阻挡策略及真实漏报代价",
+    "width": 960,
+    "height": 968,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "Boot键盘报告字段与一般Report Protocol区别",
+    "width": 960,
+    "height": 560,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "真实合成抖动时间序列及三次一致消抖结果",
+    "width": 960,
+    "height": 576,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "电气、固件、报告及主机的分层职责",
+    "width": 960,
+    "height": 814,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创键盘电路机制示意与理想模型实算",
+    "role": "高阻未选行与对立推挽驱动的电气差别",
+    "width": 960,
+    "height": 612,
+    "minimum_font_px": 34
+  }
+]
