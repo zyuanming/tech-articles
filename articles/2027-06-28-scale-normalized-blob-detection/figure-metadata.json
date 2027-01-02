@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "同一输入固定尺度漏检与空间尺度局部极大值实际输出",
+    "width": 960,
+    "height": 747,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "高斯斑标准差定义与不同大小的真实模型剖面",
+    "width": 960,
+    "height": 937,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "卷积前后同一亮斑宽度与幅度的定量变化",
+    "width": 960,
+    "height": 937,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "负归一化LoG核的中心外环极性和零交叉",
+    "width": 960,
+    "height": 883,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "单斑经过不同尺度归一化LoG的实际连续剖面",
+    "width": 960,
+    "height": 937,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "未归一化尺度偏好和大小亮斑原始曲率差异",
+    "width": 960,
+    "height": 937,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "四种大小同峰值斑归一化后各自峰值位置",
+    "width": 960,
+    "height": 937,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "归一化公式逐数代入及中心峰值手算",
+    "width": 960,
+    "height": 548,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "主场景实际固定响应与离散尺度估计表",
+    "width": 960,
+    "height": 612,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "不同尺度的实际二维响应图及中心峰强弱变化",
+    "width": 960,
+    "height": 1146,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "局部空间尺度极大值的真实27点数值邻域",
+    "width": 960,
+    "height": 1172,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "明暗反极性真实离散滤波响应",
+    "width": 960,
+    "height": 1324,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "高斯差分原始两模糊曲线与实际差值关系",
+    "width": 960,
+    "height": 937,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "不同DoG尺度比及几何中点消除孤立斑标注偏差",
+    "width": 960,
+    "height": 676,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "连续孤立斑公式与小尺度离散采样真实误差",
+    "width": 960,
+    "height": 804,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "常量图像实测残余响应及采样截断误差",
+    "width": 960,
+    "height": 804,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "硬边圆盘与高斯斑形状不同导致不同尺度半径关系",
+    "width": 960,
+    "height": 1380,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "两亮斑间距变化真实局部空间尺度候选合并及分离",
+    "width": 960,
+    "height": 1232,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "同一合成亮斑边界外延假设改变中心尺度响应",
+    "width": 960,
+    "height": 955,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创数学模型与真实数值实验",
+    "role": "同一噪声输入阈值对实际检测的影响",
+    "width": 960,
+    "height": 1011,
+    "minimum_font_px": 34
+  }
+]

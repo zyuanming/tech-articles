@@ -5188,5 +5188,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-28-scale-normalized-blob-detection",
+    "title": "图像里的大小亮斑，为什么只用一个滤波器会漏检？从 LoG 到自动选择尺度",
+    "date": "2027-06-28",
+    "path": "articles/2027-06-28-scale-normalized-blob-detection/read.md",
+    "public_sha256": "916816ba9814e8fdd1524602cc3c56b76153a783168b27c8dc076444a0408633",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
