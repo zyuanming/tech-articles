@@ -5208,5 +5208,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-30-ofdm-cyclic-prefix",
+    "title": "为什么一段通信信号要在开头重复末尾的一小段，反而更容易把数据恢复出来？",
+    "date": "2027-06-30",
+    "path": "articles/2027-06-30-ofdm-cyclic-prefix/read.md",
+    "public_sha256": "47a28c4b2c281876b1cadfb787528ce64b0f5d20cbad12f10a235174d84884fa",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

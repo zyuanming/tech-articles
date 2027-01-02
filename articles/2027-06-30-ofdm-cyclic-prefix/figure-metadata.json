@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "同一输入有无循环前缀和目标输出的实算对照",
+    "width": 960,
+    "height": 919,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "线性时不变有限冲激响应的三项逐项计算",
+    "width": 960,
+    "height": 611,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "无前缀时历史采样跨块取值的明确位置",
+    "width": 960,
+    "height": 576,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "尾部复制与接收窗口的时间索引",
+    "width": 960,
+    "height": 685,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "有前缀时最早两个采样的计算",
+    "width": 960,
+    "height": 611,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "前缀不足、足够和零保护区的数值比较",
+    "width": 960,
+    "height": 563,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "零填与循环前缀对首个时刻的差异",
+    "width": 960,
+    "height": 797,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "循环取模的几何索引示意",
+    "width": 960,
+    "height": 825,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "循环矩阵四行及数据乘积",
+    "width": 960,
+    "height": 619,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "DFT网格的四种复指数及实际归一化内积",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "同一四点数据的逐频系数与乘法",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "完整人工复数符号端到端数值输出",
+    "width": 960,
+    "height": 843,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "实际单频基测得的耦合矩阵热图",
+    "width": 960,
+    "height": 1499,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "前一数据块改变对首个输出的实际影响",
+    "width": 960,
+    "height": 555,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "实际非理想窗口位置与循环移位反例",
+    "width": 960,
+    "height": 611,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "频谱零点导致两种数据产生相同观测",
+    "width": 960,
+    "height": 694,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "深衰落处的实际频域噪声放大",
+    "width": 960,
+    "height": 619,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "前缀长度带来的纯时间开销",
+    "width": 960,
+    "height": 1004,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "时变通道导致频率混合的实算反例",
+    "width": 960,
+    "height": 675,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创离散模型与实际数值计算",
+    "role": "随机精确比较、前缀不足和单位冲激边界",
+    "width": 960,
+    "height": 803,
+    "minimum_font_px": 34
+  }
+]
