@@ -5158,5 +5158,15 @@
     "images": 19,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-25-natural-merge-sort-runs",
+    "title": "同样给 2048 个数排序，为什么有时只比两千多次，有时却要近两万次？",
+    "date": "2027-06-25",
+    "path": "articles/2027-06-25-natural-merge-sort-runs/read.md",
+    "public_sha256": "523ab660af43a3183e6112ace703542b4e4896ed2bde5816744682fdd572572b",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

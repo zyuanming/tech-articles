@@ -50820,6 +50820,121 @@
     "sha256": "38743d41e48f6b32b87d7b4ca1f2356d5657bf012edfd0fcc3e5634979bcb42b"
   },
   {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/01.png",
+    "bytes": 76714,
+    "sha256": "21a163faaa90ea87243d1cf1ef153e078e88f7643986cc11d6274cbb9070db45"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/02.png",
+    "bytes": 74116,
+    "sha256": "0c0064f032d43036b5038e81d935641941cefdffc5d8f4fc7f57b6c8fb008ecd"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/03.png",
+    "bytes": 104151,
+    "sha256": "f6947b2f80c4d23cb0ad1d87646ba715acd7ab383aae0a6fe4180ede7f98b78b"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/04.png",
+    "bytes": 72401,
+    "sha256": "687c06066f96fe77105d38fed120c1695841760c035365e3dd923366af1d46db"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/05.png",
+    "bytes": 62470,
+    "sha256": "7544d455e61c712ec4145027587eddd8939c0e17c0d7af8f483ae013118bf560"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/06.png",
+    "bytes": 69769,
+    "sha256": "d5af7d071556db5552b1317d11a0c6c643a60a518b5ba58b5f4f6fb5ebb624b2"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/07.png",
+    "bytes": 60616,
+    "sha256": "84d36b9ccbc03baf5534dc7811908b074b131d8711130549ee34142ac89c1157"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/08.png",
+    "bytes": 68083,
+    "sha256": "3d99551bb6f6716137e684b9b6a290c353121f88cf04cb8586fd26bdfcd9a0dc"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/09.png",
+    "bytes": 74463,
+    "sha256": "9768ee5095f426dc50d7dcf973dcf4f0633666289936caf1fb34fc83b49e648b"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/10.png",
+    "bytes": 86882,
+    "sha256": "0b2770e78bd3a129562b3f6305d5d7a05dfcb41bc2d9146524e4e78868fc4f52"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/11.png",
+    "bytes": 66642,
+    "sha256": "a56af094a97dd5add0555a508a7443f62ecbe9f05420ce49c1bf57cf66aa1dd1"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/12.png",
+    "bytes": 83706,
+    "sha256": "40052af052e2f0e50c6aec37a38bfd88f6f6b75350f381ed8064e5860ed2c8bb"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/13.png",
+    "bytes": 65310,
+    "sha256": "b60864931bd32c46c77831962eec0472080652b7127351eed74c70b858f6d198"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/14.png",
+    "bytes": 129762,
+    "sha256": "079200d50a7437cc9478c0b7c157ee05e1d74a62b115210dc7f8b2ea5680c7f5"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/15.png",
+    "bytes": 67997,
+    "sha256": "0492fdbf3e1025e085ed8fb723cac21b3fa226cecb5d5a1ca033123840f5b2b8"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/16.png",
+    "bytes": 103312,
+    "sha256": "33621fc11b9c588884d3f6b3f1002ecb6d8ac55cc11ed3443daac662757a7e3c"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/17.png",
+    "bytes": 112642,
+    "sha256": "964caab2fa837afde48bcffbff9e525e2680f17b059599ebd49fc743dda92206"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/18.png",
+    "bytes": 69660,
+    "sha256": "c39a3f243666b2b53e62be21d7ccc5eaffd9ba776d70ea4bd3afa0ee8edbae7c"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/19.png",
+    "bytes": 109585,
+    "sha256": "c14a77d1f71204a3bf6b80c5740f7bed4b3f9fd24fca4671585d62a4439dc96a"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/assets/20.png",
+    "bytes": 98880,
+    "sha256": "339ed6b5debc70775ca1251eadfdb099dc9dc581d0fcb788bf03e09309c24dac"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/figure-metadata.json",
+    "bytes": 4368,
+    "sha256": "bf550ec0fe73aed4ec8dcc61ba248f153d3a9509d12b005840f2b7b47b77d916"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/reproduce.py",
+    "bytes": 25125,
+    "sha256": "7fefbf75d969885f950e6a4717b7edd1107f8229086ad94f56d38c985d219577"
+  },
+  {
+    "path": "articles/2027-06-25-natural-merge-sort-runs/results.json",
+    "bytes": 616004,
+    "sha256": "0e25e398dbf8d68d8c736b10c0bd0229ce40977b991773e259e83a27f7a25cf4"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

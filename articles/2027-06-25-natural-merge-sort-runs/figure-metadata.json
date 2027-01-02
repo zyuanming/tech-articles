@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "真实Python同键集合不同排列的比较次数",
+    "width": 960,
+    "height": 619,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "贯穿十二项原始单调段与身份",
+    "width": 960,
+    "height": 832,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "逐邻键检查与四个切段决策",
+    "width": 960,
+    "height": 948,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "宽松降序反转会破坏稳定性的明确反例",
+    "width": 960,
+    "height": 683,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "归一化四段的真实记录结果",
+    "width": 960,
+    "height": 776,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "前两段逐项归并实际决策与剩余尾部",
+    "width": 960,
+    "height": 833,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "一侧耗尽后追加尾部的实际归并",
+    "width": 960,
+    "height": 888,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "跨原始段同键稳定性与最终完整排序",
+    "width": 960,
+    "height": 670,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "相邻段约束保持等键顺序的反例",
+    "width": 960,
+    "height": 683,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "同一输入两策略实际轮次和段长",
+    "width": 960,
+    "height": 796,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "扫描额外成本和归并成本分账",
+    "width": 960,
+    "height": 684,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "归并段数逐轮折半与每轮扫描上界",
+    "width": 960,
+    "height": 736,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "全升序输入扫描比较与固定归并真实开销",
+    "width": 960,
+    "height": 510,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "同长度多类输入三种排序比较次数对照",
+    "width": 960,
+    "height": 804,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "随机排列实际初段长度分布",
+    "width": 960,
+    "height": 890,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "真实左链与成对调度在逆序对构造上的成本",
+    "width": 960,
+    "height": 1206,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "段长偏斜时可变相邻调度的实际成本",
+    "width": 960,
+    "height": 812,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "稳定短段扩展的等键上界插入示例",
+    "width": 960,
+    "height": 627,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "指数范围探测与二分搜索辅助批量归并",
+    "width": 960,
+    "height": 652,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创排序算法机制与程序实算",
+    "role": "Powersort用段中心与二分层次安排相邻合并的直观",
+    "width": 960,
+    "height": 828,
+    "minimum_font_px": 34
+  }
+]
