@@ -51395,6 +51395,116 @@
     "sha256": "353fde7ecbd6f910fee0da32c569fea1866eb954dc4619ebd20e46258e2d6a5d"
   },
   {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/01.png",
+    "bytes": 68136,
+    "sha256": "fe4e7f49faccd1fb8da0c9d285980d9e0bdb26b1baf5caac0aa0953c11941859"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/02.png",
+    "bytes": 72796,
+    "sha256": "0fa22665ff200c22bf2c330487a2a859f8fd50afe27d46be00bbab00aa6d7e92"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/03.png",
+    "bytes": 62612,
+    "sha256": "a61b29aa40ab17f8bf8a010d1124731caeed2592328dad6350bbd44602131cac"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/04.png",
+    "bytes": 34615,
+    "sha256": "f0c1ac3651d5942c80a225d67923320c05230a0753aeb7833fc7a38604f84afe"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/05.png",
+    "bytes": 52766,
+    "sha256": "c206d718ba440df182dc81378b74cb8601104c640f25f925b26fb46821520bb7"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/06.png",
+    "bytes": 56523,
+    "sha256": "b6c425ffd0b61dfed4c7529a69d70b9a7da7ae227476adf9b4a9fa67e007bea5"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/07.png",
+    "bytes": 47581,
+    "sha256": "ad774d02f17c8dabc4dafb1028680bd84d0b081605ccfbc38733e3da7410bf60"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/08.png",
+    "bytes": 63564,
+    "sha256": "d2fb67ce4ef2e312d7d2d1926b6b12a778adba9b6e4ac6b9c64805257b07c8ce"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/09.png",
+    "bytes": 61409,
+    "sha256": "7ffbf4af53c89e12b5acebf5ae19e9a0b779905fd10c101ab99077acb7a030a2"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/10.png",
+    "bytes": 67036,
+    "sha256": "9bc45020b6f1e247f6dce295838341368e64284974b59a1ed92305ff500a3d2b"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/11.png",
+    "bytes": 61068,
+    "sha256": "3018a4c4fcec2affb7be1a98c7f3b9cd1c69b385e03e31452ecebd9828826a8d"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/12.png",
+    "bytes": 56117,
+    "sha256": "3caa4fa3622e3861e13c0b33a28517cea7be1a32cf8ee6722952cfc5d57f83b5"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/13.png",
+    "bytes": 66150,
+    "sha256": "61880b5c081e68aad4129fb184863adc71a472befa06a4e4e46ccf6bf25b961b"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/14.png",
+    "bytes": 61250,
+    "sha256": "41d2f91b01cff3287922b3e591c12764ca8d45d90a9df13f36a9c9cbe6cd6893"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/15.png",
+    "bytes": 53335,
+    "sha256": "909a9902552e71214727893f21f4d2aedd7061dc8acdbdb0bee8ee5d8ac5912b"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/16.png",
+    "bytes": 73589,
+    "sha256": "340609c2342930c8398e40619d69f71445b0e896b97ccd61c44a6e9416358079"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/17.png",
+    "bytes": 74426,
+    "sha256": "85cd37a1f87b7b6c5403aa27266297602c6fe258a127cdd8fbf3bda02d0b5bea"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/18.png",
+    "bytes": 97351,
+    "sha256": "e9f5f17eb78521eca1d307d06ff63227962a43753b463f750497e7a0f747abf1"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/assets/19.png",
+    "bytes": 83207,
+    "sha256": "ba16939da94cfefef2334a6fd5ac14880a8f8f52197b989e315753411e1277bb"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/figure-metadata.json",
+    "bytes": 3826,
+    "sha256": "0ab70d225b79d75e11aafe281bbde8fb797dee7409b6329c94ae466e66731ca3"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/reproduce.py",
+    "bytes": 22488,
+    "sha256": "bde9e81782df3f0dbd8b9a6e674587aa0b6a1f848d624f1cec4397a7ef56f1e6"
+  },
+  {
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/results.json",
+    "bytes": 6048,
+    "sha256": "0d3a68cfd0a1c5eaa5acdcb28a5ef756fb3c44cef240cb4cc6ef88807e672672"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

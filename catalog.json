@@ -5198,5 +5198,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-29-bellman-ford-negative-edges",
+    "title": "走一段路还能返还体力，为什么“先找到最便宜的地点”就不可靠了？",
+    "date": "2027-06-29",
+    "path": "articles/2027-06-29-bellman-ford-negative-edges/read.md",
+    "public_sha256": "353c2d632f3ae5cc20ea713d4645ced52549b0db84cb5fc87cd9a0ba496465e2",
+    "images": 19,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

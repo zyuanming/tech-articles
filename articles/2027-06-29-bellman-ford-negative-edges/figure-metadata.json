@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创图解与精确整数实验",
+    "role": "核心反例与真实最低路线",
+    "width": 960,
+    "height": 785,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创图解与精确整数实验",
+    "role": "两条路线累计消耗变化轨迹及终点差异",
+    "width": 960,
+    "height": 944,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创图解与精确整数实验",
+    "role": "实际贪心出队序",
+    "width": 960,
+    "height": 619,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创图解与精确整数实验",
+    "role": "一次边松弛的算术与更新",
+    "width": 960,
+    "height": 513,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创图解与精确整数实验",
+    "role": "同步预算首次扩展",
+    "width": 960,
+    "height": 491,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创图解与精确整数实验",
+    "role": "真实全部预算层表",
+    "width": 960,
+    "height": 683,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创图解与精确整数实验",
+    "role": "最后一步分解与不走新边的保留项",
+    "width": 960,
+    "height": 499,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创图解与精确整数实验",
+    "role": "删除正零负闭合游走的对比",
+    "width": 960,
+    "height": 874,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创图解与精确整数实验",
+    "role": "扩展图的两条新增支路",
+    "width": 960,
+    "height": 829,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创图解与精确整数实验",
+    "role": "重复负环改变总代价的实际离散曲线",
+    "width": 960,
+    "height": 920,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创图解与精确整数实验",
+    "role": "实际第 n 轮下降种子",
+    "width": 960,
+    "height": 883,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创图解与精确整数实验",
+    "role": "真实下降种子传播波次",
+    "width": 960,
+    "height": 631,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创图解与精确整数实验",
+    "role": "针对目的地逐点分类与真实距离值",
+    "width": 960,
+    "height": 771,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创图解与精确整数实验",
+    "role": "为何每个可达负环至少贡献下降种子",
+    "width": 960,
+    "height": 492,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创图解与精确整数实验",
+    "role": "恢复路径与紧边条件",
+    "width": 960,
+    "height": 873,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创图解与精确整数实验",
+    "role": "零环与前驱树反例",
+    "width": 960,
+    "height": 625,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创图解与精确整数实验",
+    "role": "原地更新边枚举顺序实际对照",
+    "width": 960,
+    "height": 555,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创图解与精确整数实验",
+    "role": "独立穷举与随机验证分类计数",
+    "width": 960,
+    "height": 747,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创图解与精确整数实验",
+    "role": "自环、平行边与独立分支边界测试",
+    "width": 960,
+    "height": 691,
+    "minimum_font_px": 34
+  }
+]

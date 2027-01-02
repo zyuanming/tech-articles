@@ -1,0 +1,592 @@
+{
+  "python": "3.12.16",
+  "seed": 20270102,
+  "scope": "Abstract directed integer weighted graph; walks may repeat vertices and edges, no energy constraint or actual game.",
+  "base_edges": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      5
+    ],
+    [
+      2,
+      1,
+      -4
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      6
+    ]
+  ],
+  "base_dist": [
+    0,
+    1,
+    5,
+    3
+  ],
+  "base_dp": [
+    [
+      0,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      2,
+      5,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      4
+    ],
+    [
+      0,
+      1,
+      5,
+      3
+    ],
+    [
+      0,
+      1,
+      5,
+      3
+    ]
+  ],
+  "greedy": {
+    "dist": [
+      0,
+      2,
+      5,
+      4
+    ],
+    "pops": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ]
+  },
+  "big_edges": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      5
+    ],
+    [
+      2,
+      1,
+      -4
+    ],
+    [
+      1,
+      3,
+      2
+    ],
+    [
+      2,
+      3,
+      6
+    ],
+    [
+      0,
+      4,
+      3
+    ],
+    [
+      4,
+      5,
+      2
+    ],
+    [
+      5,
+      4,
+      -5
+    ],
+    [
+      5,
+      6,
+      4
+    ],
+    [
+      7,
+      8,
+      -2
+    ],
+    [
+      8,
+      7,
+      0
+    ]
+  ],
+  "big_dp": [
+    [
+      0,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      2,
+      5,
+      null,
+      3,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      4,
+      3,
+      5,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      3,
+      0,
+      5,
+      9,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      3,
+      0,
+      2,
+      9,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      3,
+      -3,
+      2,
+      6,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      3,
+      -3,
+      -1,
+      6,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      3,
+      -6,
+      -1,
+      3,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      3,
+      -6,
+      -4,
+      3,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      5,
+      3,
+      -9,
+      -4,
+      0,
+      null,
+      null
+    ]
+  ],
+  "big_dist": [
+    0,
+    1,
+    5,
+    3,
+    "-inf",
+    "-inf",
+    "-inf",
+    null,
+    null
+  ],
+  "big_seeds": [
+    4,
+    6
+  ],
+  "big_waves": [
+    [
+      4,
+      6
+    ],
+    [
+      5
+    ]
+  ],
+  "big_pred": [
+    null,
+    2,
+    1,
+    3,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "base_path_to_T": [
+    1,
+    2,
+    3
+  ],
+  "big_path_to_T": [
+    1,
+    2,
+    3
+  ],
+  "cycle_walk_costs": [
+    9,
+    6,
+    3,
+    0,
+    -3,
+    -6
+  ],
+  "chain_dp": [
+    [
+      0,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      3,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      3,
+      6,
+      null
+    ],
+    [
+      0,
+      1,
+      3,
+      6,
+      10
+    ]
+  ],
+  "chain_forward": [
+    [
+      0,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      3,
+      6,
+      10
+    ],
+    [
+      0,
+      1,
+      3,
+      6,
+      10
+    ],
+    [
+      0,
+      1,
+      3,
+      6,
+      10
+    ],
+    [
+      0,
+      1,
+      3,
+      6,
+      10
+    ]
+  ],
+  "chain_backward": [
+    [
+      0,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      null,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      3,
+      null,
+      null
+    ],
+    [
+      0,
+      1,
+      3,
+      6,
+      null
+    ],
+    [
+      0,
+      1,
+      3,
+      6,
+      10
+    ]
+  ],
+  "zero_edges": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      0,
+      3,
+      9
+    ]
+  ],
+  "zero_dist": [
+    0,
+    1,
+    1,
+    3
+  ],
+  "zero_pred": [
+    null,
+    0,
+    1,
+    3
+  ],
+  "fixture_results": [
+    {
+      "n": 1,
+      "edges": [],
+      "dist": [
+        0
+      ]
+    },
+    {
+      "n": 1,
+      "edges": [
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "dist": [
+        "-inf"
+      ]
+    },
+    {
+      "n": 1,
+      "edges": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "dist": [
+        0
+      ]
+    },
+    {
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1,
+          4
+        ],
+        [
+          0,
+          1,
+          -2
+        ]
+      ],
+      "dist": [
+        0,
+        -2
+      ]
+    },
+    {
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          -1
+        ],
+        [
+          0,
+          2,
+          7
+        ]
+      ],
+      "dist": [
+        0,
+        "-inf",
+        7
+      ]
+    }
+  ],
+  "groups": {
+    "exhaustive": {
+      "queries": 12288,
+      "finite": 16176,
+      "unreachable": 2688,
+      "affected": 18000
+    },
+    "random_n1": {
+      "queries": 100,
+      "affected": 25,
+      "finite": 75
+    },
+    "random_n2": {
+      "queries": 200,
+      "finite": 192,
+      "unreachable": 138,
+      "affected": 70
+    },
+    "random_n3": {
+      "queries": 300,
+      "finite": 373,
+      "unreachable": 370,
+      "affected": 157
+    },
+    "random_n4": {
+      "queries": 400,
+      "finite": 510,
+      "unreachable": 696,
+      "affected": 394
+    },
+    "random_n5": {
+      "queries": 500,
+      "finite": 657,
+      "unreachable": 994,
+      "affected": 849
+    },
+    "random_n6": {
+      "queries": 600,
+      "finite": 657,
+      "unreachable": 1101,
+      "affected": 1842
+    }
+  },
+  "literal_walk_cases": 120,
+  "literal_walk_values": 1280
+}
