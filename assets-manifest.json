@@ -50240,6 +50240,116 @@
     "sha256": "1b11767cb596b2c88acb58cebeec02c6855aa3265a5bf378dba27e8edca606b1"
   },
   {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/01.png",
+    "bytes": 80533,
+    "sha256": "d2e91885e395180f3771f659d737f806a8734a75f8b227ee0315f5a6b2270223"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/02.png",
+    "bytes": 49287,
+    "sha256": "7994f909abd121992bfb01ff19fa85e970867dafc89456c837c49bce40e98784"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/03.png",
+    "bytes": 69146,
+    "sha256": "4e46c9fbeb67a290ba4b760c357fbb0ffdfcc6f77fea1c75bf9e48d89628a1e9"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/04.png",
+    "bytes": 83698,
+    "sha256": "c9497c96d6f0794904f814ecbcc24aa7e6311be8b8d3dae8708671da446777bb"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/05.png",
+    "bytes": 57538,
+    "sha256": "ad781ebac2a23373550e715bd0e33c604354e8d9e67ad31b9603587fa325143c"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/06.png",
+    "bytes": 54950,
+    "sha256": "1a9f0b7d7f37c5204f90ca168a915eef431c0ed77084513ab7bb7c612d36b0b2"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/07.png",
+    "bytes": 70682,
+    "sha256": "9b945896ad8e5827bbceaaf3a661895707b3eea1c1e2f83b4ac8d33f837bccb8"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/08.png",
+    "bytes": 77709,
+    "sha256": "b627eb129621f03d29a5008de46ee1b1df2c251b8a5b6a3c126b5f1bf5404317"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/09.png",
+    "bytes": 71646,
+    "sha256": "7ba95758769691eeb94625a10028138cf5d48c35253a53a78c499a36c98e57c8"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/10.png",
+    "bytes": 54027,
+    "sha256": "215fef945f679414d12cd93692b0ac9bf81af1f3aa84e84db4dff070ed2a8b9e"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/11.png",
+    "bytes": 80947,
+    "sha256": "c3dbd83b8380f70fd0de73632a497ca3964556d8bf836b350643b6de5769881c"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/12.png",
+    "bytes": 73487,
+    "sha256": "3c8c03614353260a73bf82824b13828bd2d571b3b064cfdffdee399c61efd713"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/13.png",
+    "bytes": 106195,
+    "sha256": "6502b2fcb4aec86c422b940c76e5a27359189b940f3b58905ab2282b066631fc"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/14.png",
+    "bytes": 91977,
+    "sha256": "b23487c159c2fb9c3563feddda0659197560b3e004031c25a9d65e9cd74e58cd"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/15.png",
+    "bytes": 69563,
+    "sha256": "eb335d90a487955bd954d60993939183619ac154eeb5e48a81c620aa1595d882"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/16.png",
+    "bytes": 53263,
+    "sha256": "c188ab0a2bc7793a03bae038f0b84b5bc505a499801617935617008a167fa117"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/17.png",
+    "bytes": 67206,
+    "sha256": "3bd6fc44492426df22d8022315c61a8810671c1387be3e81f34fd90d00962e7d"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/18.png",
+    "bytes": 69544,
+    "sha256": "25afaf40a43245fbdb71f44e37dfabca7db629acc09421c3d16e586744f6365d"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/assets/19.png",
+    "bytes": 63336,
+    "sha256": "5cb732226165790c2d5562e3323296240e459b7b3bc587b716b974862d1c99e7"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/figure-metadata.json",
+    "bytes": 4300,
+    "sha256": "ce3caec3a46d3b5ce5f670ccbd26c564a9b8f339d9cb9166dc993450fc64deb8"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/reproduce.py",
+    "bytes": 18286,
+    "sha256": "625ae8580b8c26c4b3c847d6fe6272fd8ab994f78fdd8a101a0ae13abb2fe4e6"
+  },
+  {
+    "path": "articles/2027-06-20-lis-list-reordering/results.json",
+    "bytes": 5739,
+    "sha256": "348cfc33c68a3db07ef428761af6521f5271ee4f82d2f0828cd299d0da90fd66"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

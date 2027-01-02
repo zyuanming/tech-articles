@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "同一八项列表的两次最少抽插操作",
+    "width": 960,
+    "height": 685,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "同名显示标题和唯一稳定身份的区别",
+    "width": 960,
+    "height": 574,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "八项置换在目标顺序下映射旧索引",
+    "width": 960,
+    "height": 796,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "子序列位置、递增值和对应保留身份",
+    "width": 960,
+    "height": 695,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "相对次序不变对应非交叉身份匹配",
+    "width": 960,
+    "height": 673,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "位置变化数量与主动抽插次数不是一回事",
+    "width": 960,
+    "height": 536,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "实际二次动态规划长度数组及一次转移",
+    "width": 960,
+    "height": 604,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "同长度最小结尾的支配关系",
+    "width": 960,
+    "height": 685,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "实际主例的 tails 每一步更新记录",
+    "width": 960,
+    "height": 823,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "主例实际 lower_bound 二分区间收缩",
+    "width": 960,
+    "height": 589,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "尾值表可能不是合法原序列子序列",
+    "width": 960,
+    "height": 758,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "实际反例前驱记录和回溯序列",
+    "width": 960,
+    "height": 842,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "倒序插入保持已处理集合在目标中的投影顺序",
+    "width": 960,
+    "height": 801,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "第一次操作后旧来源索引失效的真实状态",
+    "width": 960,
+    "height": 662,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "实际逆序例的相邻交换与任意抽插计数差异",
+    "width": 960,
+    "height": 673,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "独立最短路径搜索所得七项距离分布",
+    "width": 960,
+    "height": 693,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "实际全排列搜索的规模和通过结果",
+    "width": 960,
+    "height": 823,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "集合变化时公共稳定 ID 投影及单独操作",
+    "width": 960,
+    "height": 834,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创列表重排机制示意及实际计算",
+    "role": "多个最长递增子序列与可选的最少移动集合",
+    "width": 960,
+    "height": 685,
+    "minimum_font_px": 34
+  }
+]

@@ -1,0 +1,477 @@
+{
+  "python": "3.12.16",
+  "seed": 20270102,
+  "old": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "new": [
+    "D",
+    "A",
+    "B",
+    "G",
+    "C",
+    "E",
+    "F",
+    "H"
+  ],
+  "mapping": [
+    3,
+    0,
+    1,
+    6,
+    2,
+    4,
+    5,
+    7
+  ],
+  "lis_positions": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "keep": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F",
+    "H"
+  ],
+  "moves": [
+    {
+      "id": "G",
+      "before_id": "C",
+      "append": false,
+      "from_index": 6,
+      "to_index": 2,
+      "state": [
+        "A",
+        "B",
+        "G",
+        "C",
+        "D",
+        "E",
+        "F",
+        "H"
+      ]
+    },
+    {
+      "id": "D",
+      "before_id": "A",
+      "append": false,
+      "from_index": 4,
+      "to_index": 0,
+      "state": [
+        "D",
+        "A",
+        "B",
+        "G",
+        "C",
+        "E",
+        "F",
+        "H"
+      ]
+    }
+  ],
+  "dp": [
+    1,
+    1,
+    2,
+    3,
+    3,
+    4,
+    5,
+    6
+  ],
+  "steps": [
+    {
+      "i": 0,
+      "value": 3,
+      "slot": 0,
+      "prev": -1,
+      "tails": [
+        3
+      ],
+      "ends": [
+        0
+      ]
+    },
+    {
+      "i": 1,
+      "value": 0,
+      "slot": 0,
+      "prev": -1,
+      "tails": [
+        0
+      ],
+      "ends": [
+        1
+      ]
+    },
+    {
+      "i": 2,
+      "value": 1,
+      "slot": 1,
+      "prev": 1,
+      "tails": [
+        0,
+        1
+      ],
+      "ends": [
+        1,
+        2
+      ]
+    },
+    {
+      "i": 3,
+      "value": 6,
+      "slot": 2,
+      "prev": 2,
+      "tails": [
+        0,
+        1,
+        6
+      ],
+      "ends": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "i": 4,
+      "value": 2,
+      "slot": 2,
+      "prev": 2,
+      "tails": [
+        0,
+        1,
+        2
+      ],
+      "ends": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "i": 5,
+      "value": 4,
+      "slot": 3,
+      "prev": 4,
+      "tails": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "ends": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "i": 6,
+      "value": 5,
+      "slot": 4,
+      "prev": 5,
+      "tails": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "ends": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "i": 7,
+      "value": 7,
+      "slot": 5,
+      "prev": 6,
+      "tails": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "ends": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "prev": [
+    -1,
+    -1,
+    1,
+    2,
+    2,
+    4,
+    5,
+    6
+  ],
+  "counter": [
+    2,
+    5,
+    3,
+    4,
+    0,
+    1
+  ],
+  "counter_steps": [
+    {
+      "i": 0,
+      "value": 2,
+      "slot": 0,
+      "prev": -1,
+      "tails": [
+        2
+      ],
+      "ends": [
+        0
+      ]
+    },
+    {
+      "i": 1,
+      "value": 5,
+      "slot": 1,
+      "prev": 0,
+      "tails": [
+        2,
+        5
+      ],
+      "ends": [
+        0,
+        1
+      ]
+    },
+    {
+      "i": 2,
+      "value": 3,
+      "slot": 1,
+      "prev": 0,
+      "tails": [
+        2,
+        3
+      ],
+      "ends": [
+        0,
+        2
+      ]
+    },
+    {
+      "i": 3,
+      "value": 4,
+      "slot": 2,
+      "prev": 2,
+      "tails": [
+        2,
+        3,
+        4
+      ],
+      "ends": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "i": 4,
+      "value": 0,
+      "slot": 0,
+      "prev": -1,
+      "tails": [
+        0,
+        3,
+        4
+      ],
+      "ends": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "i": 5,
+      "value": 1,
+      "slot": 1,
+      "prev": 4,
+      "tails": [
+        0,
+        1,
+        4
+      ],
+      "ends": [
+        4,
+        5,
+        3
+      ]
+    }
+  ],
+  "counter_path": [
+    0,
+    2,
+    3
+  ],
+  "counter_prev": [
+    -1,
+    0,
+    0,
+    2,
+    -1,
+    4
+  ],
+  "small_exhaustive": [
+    {
+      "n": 0,
+      "permutations": 1,
+      "max_distance": 0
+    },
+    {
+      "n": 1,
+      "permutations": 1,
+      "max_distance": 0
+    },
+    {
+      "n": 2,
+      "permutations": 2,
+      "max_distance": 1
+    },
+    {
+      "n": 3,
+      "permutations": 6,
+      "max_distance": 2
+    },
+    {
+      "n": 4,
+      "permutations": 24,
+      "max_distance": 3
+    },
+    {
+      "n": 5,
+      "permutations": 120,
+      "max_distance": 4
+    },
+    {
+      "n": 6,
+      "permutations": 720,
+      "max_distance": 5
+    },
+    {
+      "n": 7,
+      "permutations": 5040,
+      "max_distance": 6
+    }
+  ],
+  "all_cases": 5914,
+  "n7_histogram": {
+    "0": 1,
+    "1": 36,
+    "2": 421,
+    "3": 1821,
+    "4": 2332,
+    "5": 428,
+    "6": 1
+  },
+  "random_checks": [
+    {
+      "n": 8,
+      "cases": 100,
+      "min_lis": 2,
+      "max_lis": 7
+    },
+    {
+      "n": 16,
+      "cases": 100,
+      "min_lis": 3,
+      "max_lis": 9
+    },
+    {
+      "n": 32,
+      "cases": 100,
+      "min_lis": 6,
+      "max_lis": 12
+    },
+    {
+      "n": 64,
+      "cases": 100,
+      "min_lis": 10,
+      "max_lis": 17
+    }
+  ],
+  "invalid_cases": 4,
+  "reverse_n": 6,
+  "reverse_adjacent_swaps": 15,
+  "reverse_arbitrary_moves": 5,
+  "mixed_old": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "mixed_new": [
+    "D",
+    "A",
+    "X",
+    "C",
+    "E"
+  ],
+  "mixed_common_old": [
+    "A",
+    "C",
+    "D",
+    "E"
+  ],
+  "mixed_common_new": [
+    "D",
+    "A",
+    "C",
+    "E"
+  ],
+  "mixed_keep": [
+    "A",
+    "C",
+    "E"
+  ],
+  "mixed_moves": [
+    {
+      "id": "D",
+      "before_id": "A",
+      "append": false,
+      "from_index": 2,
+      "to_index": 0,
+      "state": [
+        "D",
+        "A",
+        "C",
+        "E"
+      ]
+    }
+  ]
+}
