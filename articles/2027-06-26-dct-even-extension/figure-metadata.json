@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "NPS公版照片像素的实际计算衍生",
+    "role": "真实像素行、系数与完整逆变换入口",
+    "width": 960,
+    "height": 952,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "NPS公版原照片及真实灰度裁切",
+    "role": "原照片与块坐标、首行位置",
+    "width": 960,
+    "height": 1348,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "直接周期延拓与半采样镜像延拓",
+    "width": 960,
+    "height": 1218,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "半采样对称轴与镜像下标映射",
+    "width": 960,
+    "height": 720,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "一个DFT镜像对相加后固定相位的复平面解释",
+    "width": 960,
+    "height": 936,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "实际2N DFT相位旋转与奈奎斯特零点",
+    "width": 960,
+    "height": 676,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "半格位置对应DCT-II余弦参数",
+    "width": 960,
+    "height": 829,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "N4四种独立余弦基的离散形状",
+    "width": 960,
+    "height": 1904,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "余弦求和望远镜恒等式可视化",
+    "width": 960,
+    "height": 668,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "实际正交矩阵Gram对照",
+    "width": 960,
+    "height": 612,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "真实N4余弦和、FFT原始及正交归一化数值",
+    "width": 960,
+    "height": 612,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "N4逆变换四项贡献逐样本恢复",
+    "width": 960,
+    "height": 620,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "NPS公版照片灰度块与实际变换",
+    "role": "真实二维块的可分离两次一维变换",
+    "width": 960,
+    "height": 1424,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "二维正交余弦基外积的四个模式",
+    "width": 960,
+    "height": 1172,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "NPS公版照片计算重建",
+    "role": "真实灰度块的不同低频保留大小及误差",
+    "width": 960,
+    "height": 1228,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "平滑与纯高频基的能量分布反例",
+    "width": 960,
+    "height": 760,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "FFTW约定的DCT-I/II/III输入边界位置",
+    "width": 960,
+    "height": 953,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "DCT-II与III未归一化缩放及正交逆差别",
+    "width": 960,
+    "height": 612,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "实际随机长度包括非二次幂的数值核对",
+    "width": 960,
+    "height": 804,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创数学示意与实际数值计算",
+    "role": "四类输入的低频能量比例与DC/AC区别",
+    "width": 960,
+    "height": 612,
+    "minimum_font_px": 34
+  }
+]

@@ -50935,6 +50935,126 @@
     "sha256": "0e25e398dbf8d68d8c736b10c0bd0229ce40977b991773e259e83a27f7a25cf4"
   },
   {
+    "path": "articles/2027-06-26-dct-even-extension/assets/01.png",
+    "bytes": 109583,
+    "sha256": "2d0bfd5dfa8a874206d349ea5de431b0b2687deb30e10d707255ffb6e1f866e0"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/02.png",
+    "bytes": 674955,
+    "sha256": "b3de5857d865dacb5305eaed0dac8285936ced7622e04ec000961388325bfcb3"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/03.png",
+    "bytes": 93894,
+    "sha256": "5120c2649e98d181b137f9d88b8085572f1a3197992d3bf957d410637c094984"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/04.png",
+    "bytes": 47597,
+    "sha256": "3bf10c73400c0dd7d15df69f3b6616a2a713d4614068daeb6707bb4d6fc019e6"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/05.png",
+    "bytes": 71238,
+    "sha256": "7664e7d61a13dd0ae4c65c8a94209f2d38831a29aef51f7ffae9b5a1cf5839c0"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/06.png",
+    "bytes": 66103,
+    "sha256": "2f8fd9d8f4922e58a9a6798f7da860e46117a5e3a2b270c2fb739c24ab03014d"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/07.png",
+    "bytes": 80170,
+    "sha256": "4a8ebb6339c7a4b2f0a17e8ad05cba62574d29c0adc14568f63490e89ca43a50"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/08.png",
+    "bytes": 90533,
+    "sha256": "afdaebe357a39d0634c91e8c12475f4696a539e886650dd9ca7abb2e97d6ea89"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/09.png",
+    "bytes": 68469,
+    "sha256": "4d8a6baecf7717eb602f32ba250e7786843ae89d58af3baac3b7752389de6a28"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/10.png",
+    "bytes": 56050,
+    "sha256": "446c27d871067e9f9f020e668f37e02ba6aac9b190651671a26dca8a7bc2b42a"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/11.png",
+    "bytes": 65861,
+    "sha256": "0229d143403c6661f47a95bd3a2fc9da3965291bd7916a6a5495077a872e20b6"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/12.png",
+    "bytes": 69998,
+    "sha256": "d0bf1ccc85ca789e32ce5c37945560c084f37578f4c4f39e143a7c3c49004d4b"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/13.png",
+    "bytes": 88365,
+    "sha256": "6b4b6b3ba51fc9d32c3974729ee06f3e7d52338076f84f696a020a12bd189b6d"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/14.png",
+    "bytes": 49128,
+    "sha256": "b8fc11adba07954da7f59411751f746143f821b4be389cf496d552014ce23ff5"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/15.png",
+    "bytes": 74099,
+    "sha256": "abe3c60a46bc87bb4c36f6ef2e07572d6f13296290fc24e09b18a941a719fcb4"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/16.png",
+    "bytes": 64534,
+    "sha256": "d3bd0591f722b8661b3919c5a66fd63864759ea5d6c91c65026387914a6ca08b"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/17.png",
+    "bytes": 81856,
+    "sha256": "da9f572f9703ca1146183125ae5b188abc37a88cc2ccd6b3f7f67cde5a146b56"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/18.png",
+    "bytes": 59160,
+    "sha256": "39e47a23746d56a189f8bada9e3e9f5e5c456c47107216f24c840692a7f0484d"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/19.png",
+    "bytes": 93790,
+    "sha256": "440cd26ee235f2ba9e21428c048d4f370560dca63bfea0ca0a2cbdc4c2d8030c"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/assets/20.png",
+    "bytes": 96009,
+    "sha256": "24644e46a8019fe9cc6e9823aadb08f29013f85833d40947ede508dd41583987"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/figure-metadata.json",
+    "bytes": 4308,
+    "sha256": "d6306f0285a22b55a1e7470b436c7ff73ce4237589f4939a2657bb70b29c0356"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/originals/photos/canyon-trail.jpg",
+    "bytes": 61838,
+    "sha256": "9e47800d711c10f6c66516a48d73cbe177e366e54075998f2b446268d88e81fd"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/reproduce.py",
+    "bytes": 22996,
+    "sha256": "0ec881de59fc8512d83411cfd1ffc4c14aa6e16f0141db0bd9e57214ee2b7b86"
+  },
+  {
+    "path": "articles/2027-06-26-dct-even-extension/results.json",
+    "bytes": 43373,
+    "sha256": "523ab91af39debb3859b1720de117ab3f60c3e78076f0e2d511b6e9bbd573e33"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
