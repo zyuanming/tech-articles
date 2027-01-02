@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "游戏场景中整个隐藏对象与部分可见对象",
+    "width": 960,
+    "height": 632,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "对象级预拒绝与常规片元深度测试流程区别",
+    "width": 960,
+    "height": 724,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "主例实际35像素整数深度数组",
+    "width": 960,
+    "height": 805,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "同一2×2含清除空洞区域的错误min和保守max",
+    "width": 960,
+    "height": 644,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "实际ceil层次的最大深度归约结果",
+    "width": 960,
+    "height": 1165,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "非偶数图宽高的边缘子格及归约支持",
+    "width": 960,
+    "height": 1142,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "主例A的整数矩形与单粗格保守覆盖",
+    "width": 960,
+    "height": 805,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "半开矩形跨粗格边界的实际支持范围",
+    "width": 960,
+    "height": 805,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "实际跨界J漏查粗格造成错误剔除的反例",
+    "width": 960,
+    "height": 702,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "粗层覆盖扩大后产生保守漏剔除",
+    "width": 960,
+    "height": 507,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "真实掩码与外接矩形的保守差异",
+    "width": 960,
+    "height": 834,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "中心深度不保守导致局部可见物被误判",
+    "width": 960,
+    "height": 1006,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "松弛近界和保守严格比较的额外漏剔除",
+    "width": 960,
+    "height": 556,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "可逆深度顺序映射与真实min金字塔",
+    "width": 960,
+    "height": 1086,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "实际递归层次覆盖矩形与精确归约",
+    "width": 960,
+    "height": 863,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "多采样覆盖空洞与保守样本合并",
+    "width": 960,
+    "height": 565,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "穷举矩形和深度的实际分类计数",
+    "width": 960,
+    "height": 621,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "独立随机样本oracle与全层块覆盖核对",
+    "width": 960,
+    "height": 621,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "真实人工前后帧遮挡变化导致旧深度证据失效",
+    "width": 960,
+    "height": 1430,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创游戏渲染机制示意与深度数值真实计算",
+    "role": "有效当前帧深度的层次查询与绘制流程",
+    "width": 960,
+    "height": 699,
+    "minimum_font_px": 34
+  }
+]

@@ -50480,6 +50480,121 @@
     "sha256": "fb99a3602cfc89de309e51333d8115e3f2a0ba2a73694a56c1abcad6c189b56d"
   },
   {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/01.png",
+    "bytes": 56207,
+    "sha256": "45662c8714ea1cdf44b08473ab175cbdcdcc222207266717c1afb87f57e6af9f"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/02.png",
+    "bytes": 125311,
+    "sha256": "b94aceefffdd81dd580b08652f50e2769660fc739c9f6837bdb71e75772db80a"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/03.png",
+    "bytes": 86395,
+    "sha256": "e4ca7bffe6fbff96fd24ae9479234d16a87ac51a3ee52c604f127371ecc603d4"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/04.png",
+    "bytes": 73606,
+    "sha256": "2e7d165e6215b35793c9a8666a44901b8fd140abdabe927496249cd1bfecb34b"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/05.png",
+    "bytes": 108156,
+    "sha256": "daa304adf4ea8516c4ca68fec95116557c5c0be0665b9586ebb60e545e21b500"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/06.png",
+    "bytes": 98746,
+    "sha256": "4d15750c79ceab14273bd890a2facd77b813339fc002971828c5fcb330636b56"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/07.png",
+    "bytes": 92629,
+    "sha256": "0aec4645813754fadeff592c89ef03cbf7ed2d0857703f5328fd0d8c4f85fc9e"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/08.png",
+    "bytes": 83110,
+    "sha256": "55bec41b15dd5ba8b01a4e1066c70cf6c7c6549d520898e6d0a4f5213be14904"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/09.png",
+    "bytes": 96209,
+    "sha256": "4cac7a46289bc00f15e078ac1ce5824d6d67e0dfbaab7de6972cef91c8460d61"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/10.png",
+    "bytes": 67245,
+    "sha256": "f2f0cd6a26de76f9bdea65fc0172f5e1d890cd65ee57e988337cc972a4e3a176"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/11.png",
+    "bytes": 81457,
+    "sha256": "324720f12a2658618056838902e1194520b788c6ad7b7f61056c235ec3b25f6d"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/12.png",
+    "bytes": 100288,
+    "sha256": "39c87e8c335e7b0813013463a0b358b2dcaba764a0ef34fbca1ee7ec166c5688"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/13.png",
+    "bytes": 78836,
+    "sha256": "1273c2da8a3c203c1878cd38074e39b2666d8bb8fafc983e10adfb3de152c680"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/14.png",
+    "bytes": 94212,
+    "sha256": "00dcc1f7e42493e22d08f122e1cb50a6f9b9933c51b7e70055a855843e8b2217"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/15.png",
+    "bytes": 109161,
+    "sha256": "aa701909287568653fc29789d10270872136a8464c79832e70db4328d1fc6e99"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/16.png",
+    "bytes": 83890,
+    "sha256": "dae92efbc61833ca6f642964d3aad00dcd5139e4a4f60a10ee05a0b89d078b6a"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/17.png",
+    "bytes": 93971,
+    "sha256": "e35933bebfaeea8deea9d8c430d1b916a793d6fe05cb6f522d51e36299b24961"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/18.png",
+    "bytes": 95236,
+    "sha256": "69ecc475cd6e2c9591404d51c4c4b7a738b3af0243469313a6d9fa354686464b"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/19.png",
+    "bytes": 117359,
+    "sha256": "d73631cf0d3f922d2fa7499995ff12866be8b81d3056bd8c22a6379789bb1ccc"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/assets/20.png",
+    "bytes": 138352,
+    "sha256": "8573f67b25ae255e8c7cc0f3eb9004b3acad3ce9149a2756e50689f7d2065e5d"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/figure-metadata.json",
+    "bytes": 4768,
+    "sha256": "625fb07426f8aa35a53cbdaa692b9cd812045a2d80ab8435604d6091abf8778b"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/reproduce.py",
+    "bytes": 23279,
+    "sha256": "c36489cdec485004b3d3f2aee1d195599ef92f54e6457056283d815d12784bd5"
+  },
+  {
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/results.json",
+    "bytes": 13437,
+    "sha256": "6ef647ca607459a64a7c69047ff00d11638cb52a9a963de95bed16d0b2d155ba"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

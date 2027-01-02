@@ -1,0 +1,1005 @@
+{
+  "scope": "single sample depth integer ticks 0..100, smaller is nearer, strict LESS pixel oracle, cull only strict > bound; reversed exact order mapping 100-z",
+  "numpy": "2.3.5",
+  "seed": 20270102,
+  "depth": [
+    [
+      20,
+      20,
+      30,
+      30,
+      100,
+      100,
+      100
+    ],
+    [
+      20,
+      25,
+      30,
+      30,
+      100,
+      100,
+      100
+    ],
+    [
+      20,
+      20,
+      30,
+      30,
+      50,
+      100,
+      100
+    ],
+    [
+      20,
+      20,
+      30,
+      30,
+      50,
+      50,
+      100
+    ],
+    [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ]
+  ],
+  "levels": [
+    [
+      [
+        20,
+        20,
+        30,
+        30,
+        100,
+        100,
+        100
+      ],
+      [
+        20,
+        25,
+        30,
+        30,
+        100,
+        100,
+        100
+      ],
+      [
+        20,
+        20,
+        30,
+        30,
+        50,
+        100,
+        100
+      ],
+      [
+        20,
+        20,
+        30,
+        30,
+        50,
+        50,
+        100
+      ],
+      [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ]
+    ],
+    [
+      [
+        25,
+        30,
+        100,
+        100
+      ],
+      [
+        20,
+        30,
+        100,
+        100
+      ],
+      [
+        100,
+        100,
+        100,
+        100
+      ]
+    ],
+    [
+      [
+        30,
+        100
+      ],
+      [
+        100,
+        100
+      ]
+    ],
+    [
+      [
+        100
+      ]
+    ]
+  ],
+  "reversed_levels": [
+    [
+      [
+        80,
+        80,
+        70,
+        70,
+        0,
+        0,
+        0
+      ],
+      [
+        80,
+        75,
+        70,
+        70,
+        0,
+        0,
+        0
+      ],
+      [
+        80,
+        80,
+        70,
+        70,
+        50,
+        0,
+        0
+      ],
+      [
+        80,
+        80,
+        70,
+        70,
+        50,
+        50,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        75,
+        70,
+        0,
+        0
+      ],
+      [
+        80,
+        70,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        70,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        0
+      ]
+    ]
+  ],
+  "cases": [
+    {
+      "name": "A",
+      "rect": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "near": 60,
+      "depths": [
+        [
+          60,
+          60,
+          60
+        ],
+        [
+          60,
+          60,
+          60
+        ],
+        [
+          60,
+          60,
+          60
+        ]
+      ],
+      "mask": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "coarse": {
+        "level": 2,
+        "tile": 4,
+        "coords": [
+          [
+            0,
+            0
+          ]
+        ],
+        "values": [
+          30
+        ],
+        "bound": 30
+      },
+      "exact": {
+        "bound": 30,
+        "tiles": [
+          [
+            0,
+            1,
+            1,
+            25
+          ],
+          [
+            0,
+            2,
+            1,
+            30
+          ],
+          [
+            0,
+            3,
+            1,
+            30
+          ],
+          [
+            0,
+            1,
+            2,
+            20
+          ],
+          [
+            0,
+            1,
+            3,
+            20
+          ],
+          [
+            1,
+            1,
+            1,
+            30
+          ]
+        ]
+      },
+      "hidden": true,
+      "cull_coarse": true,
+      "cull_exact": true,
+      "visible_local_yx": []
+    },
+    {
+      "name": "B",
+      "rect": [
+        4,
+        2,
+        5,
+        4
+      ],
+      "near": 60,
+      "depths": [
+        [
+          60
+        ],
+        [
+          60
+        ]
+      ],
+      "mask": [
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "coarse": {
+        "level": 1,
+        "tile": 2,
+        "coords": [
+          [
+            2,
+            1
+          ]
+        ],
+        "values": [
+          100
+        ],
+        "bound": 100
+      },
+      "exact": {
+        "bound": 50,
+        "tiles": [
+          [
+            0,
+            4,
+            2,
+            50
+          ],
+          [
+            0,
+            4,
+            3,
+            50
+          ]
+        ]
+      },
+      "hidden": true,
+      "cull_coarse": false,
+      "cull_exact": true,
+      "visible_local_yx": []
+    },
+    {
+      "name": "C",
+      "rect": [
+        4,
+        2,
+        6,
+        4
+      ],
+      "near": 60,
+      "depths": [
+        [
+          60,
+          60
+        ],
+        [
+          60,
+          60
+        ]
+      ],
+      "mask": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "coarse": {
+        "level": 1,
+        "tile": 2,
+        "coords": [
+          [
+            2,
+            1
+          ]
+        ],
+        "values": [
+          100
+        ],
+        "bound": 100
+      },
+      "exact": {
+        "bound": 100,
+        "tiles": [
+          [
+            1,
+            2,
+            1,
+            100
+          ]
+        ]
+      },
+      "hidden": false,
+      "cull_coarse": false,
+      "cull_exact": false,
+      "visible_local_yx": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "E",
+      "rect": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "near": 10,
+      "depths": [
+        [
+          60,
+          60,
+          60
+        ],
+        [
+          60,
+          60,
+          60
+        ],
+        [
+          60,
+          60,
+          60
+        ]
+      ],
+      "mask": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "coarse": {
+        "level": 2,
+        "tile": 4,
+        "coords": [
+          [
+            0,
+            0
+          ]
+        ],
+        "values": [
+          30
+        ],
+        "bound": 30
+      },
+      "exact": {
+        "bound": 30,
+        "tiles": [
+          [
+            0,
+            1,
+            1,
+            25
+          ],
+          [
+            0,
+            2,
+            1,
+            30
+          ],
+          [
+            0,
+            3,
+            1,
+            30
+          ],
+          [
+            0,
+            1,
+            2,
+            20
+          ],
+          [
+            0,
+            1,
+            3,
+            20
+          ],
+          [
+            1,
+            1,
+            1,
+            30
+          ]
+        ]
+      },
+      "hidden": true,
+      "cull_coarse": false,
+      "cull_exact": false,
+      "visible_local_yx": []
+    },
+    {
+      "name": "F",
+      "rect": [
+        4,
+        2,
+        6,
+        4
+      ],
+      "near": 60,
+      "depths": [
+        [
+          60,
+          60
+        ],
+        [
+          60,
+          60
+        ]
+      ],
+      "mask": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "coarse": {
+        "level": 1,
+        "tile": 2,
+        "coords": [
+          [
+            2,
+            1
+          ]
+        ],
+        "values": [
+          100
+        ],
+        "bound": 100
+      },
+      "exact": {
+        "bound": 100,
+        "tiles": [
+          [
+            1,
+            2,
+            1,
+            100
+          ]
+        ]
+      },
+      "hidden": true,
+      "cull_coarse": false,
+      "cull_exact": false,
+      "visible_local_yx": []
+    },
+    {
+      "name": "G",
+      "rect": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "near": 30,
+      "depths": [
+        [
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30
+        ]
+      ],
+      "mask": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "coarse": {
+        "level": 2,
+        "tile": 4,
+        "coords": [
+          [
+            0,
+            0
+          ]
+        ],
+        "values": [
+          30
+        ],
+        "bound": 30
+      },
+      "exact": {
+        "bound": 30,
+        "tiles": [
+          [
+            0,
+            1,
+            1,
+            25
+          ],
+          [
+            0,
+            2,
+            1,
+            30
+          ],
+          [
+            0,
+            3,
+            1,
+            30
+          ],
+          [
+            0,
+            1,
+            2,
+            20
+          ],
+          [
+            0,
+            1,
+            3,
+            20
+          ],
+          [
+            1,
+            1,
+            1,
+            30
+          ]
+        ]
+      },
+      "hidden": true,
+      "cull_coarse": false,
+      "cull_exact": false,
+      "visible_local_yx": []
+    },
+    {
+      "name": "H",
+      "rect": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "near": 10,
+      "depths": [
+        [
+          60,
+          60,
+          60
+        ],
+        [
+          60,
+          60,
+          60
+        ],
+        [
+          60,
+          10,
+          60
+        ]
+      ],
+      "mask": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "coarse": {
+        "level": 2,
+        "tile": 4,
+        "coords": [
+          [
+            0,
+            0
+          ]
+        ],
+        "values": [
+          30
+        ],
+        "bound": 30
+      },
+      "exact": {
+        "bound": 30,
+        "tiles": [
+          [
+            0,
+            1,
+            1,
+            25
+          ],
+          [
+            0,
+            2,
+            1,
+            30
+          ],
+          [
+            0,
+            3,
+            1,
+            30
+          ],
+          [
+            0,
+            1,
+            2,
+            20
+          ],
+          [
+            0,
+            1,
+            3,
+            20
+          ],
+          [
+            1,
+            1,
+            1,
+            30
+          ]
+        ]
+      },
+      "hidden": false,
+      "cull_coarse": false,
+      "cull_exact": false,
+      "visible_local_yx": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "J",
+      "rect": [
+        3,
+        2,
+        5,
+        4
+      ],
+      "near": 40,
+      "depths": [
+        [
+          40,
+          40
+        ],
+        [
+          40,
+          40
+        ]
+      ],
+      "mask": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "coarse": {
+        "level": 1,
+        "tile": 2,
+        "coords": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "values": [
+          30,
+          100
+        ],
+        "bound": 100
+      },
+      "exact": {
+        "bound": 50,
+        "tiles": [
+          [
+            0,
+            3,
+            2,
+            30
+          ],
+          [
+            0,
+            3,
+            3,
+            30
+          ],
+          [
+            0,
+            4,
+            2,
+            50
+          ],
+          [
+            0,
+            4,
+            3,
+            50
+          ]
+        ]
+      },
+      "hidden": false,
+      "cull_coarse": false,
+      "cull_exact": false,
+      "visible_local_yx": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "tile_checks": 50718,
+  "exhaustive": {
+    "rects": 420,
+    "cases": 42420,
+    "hidden": 8710,
+    "shown": 33710,
+    "coarse_culls": 7315,
+    "coarse_false_negative": 1395,
+    "exact_culls": 8290,
+    "exact_false_negative": 420,
+    "false_positive": 0
+  },
+  "random": {
+    "cases": 3000,
+    "hidden": 1275,
+    "shown": 1725,
+    "coarse_culls": 637,
+    "coarse_false_negative": 638,
+    "exact_culls": 767,
+    "exact_false_negative": 508,
+    "false_positive": 0
+  },
+  "random_max_coarse_tiles": 4,
+  "temporal_current": [
+    [
+      20,
+      20,
+      30,
+      30,
+      100,
+      100,
+      100
+    ],
+    [
+      20,
+      25,
+      30,
+      100,
+      100,
+      100,
+      100
+    ],
+    [
+      20,
+      20,
+      30,
+      100,
+      50,
+      100,
+      100
+    ],
+    [
+      20,
+      20,
+      30,
+      100,
+      50,
+      50,
+      100
+    ],
+    [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ]
+  ],
+  "temporal_coarse": {
+    "level": 2,
+    "tile": 4,
+    "coords": [
+      [
+        0,
+        0
+      ]
+    ],
+    "values": [
+      100
+    ],
+    "bound": 100
+  },
+  "msaa_samples": [
+    20,
+    25,
+    30,
+    100
+  ],
+  "msaa_candidate": 60
+}

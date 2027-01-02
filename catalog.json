@@ -5128,5 +5128,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-22-hierarchical-z-occlusion",
+    "title": "游戏里一只箱子完全躲在墙后，为什么有的引擎能在画它之前就知道不用画？",
+    "date": "2027-06-22",
+    "path": "articles/2027-06-22-hierarchical-z-occlusion/read.md",
+    "public_sha256": "77bf2969cfa1cbf0f2fb5fc10f52a8275e6b248bed8000b56e9e6f58465ea629",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]
