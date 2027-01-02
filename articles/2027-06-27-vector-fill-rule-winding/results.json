@@ -1,0 +1,931 @@
+{
+  "scope": "Exact piecewise-linear directed closed contours, +x ray in mathematical y-up, boundary reported separately (SVG fill includes geometric outline). Artificial original SVG, browser 1 CSS pixel per device pixel, 16 px per unit, 224x224, opaque fill and white background. Compare center classifications only beyond 1.5 physical pixels from all polygon edges; quadratic graph conservative distance lower bound with endpoint exclusions. No Apple hardware rendering test.",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "seed": 20270102,
+  "coordinates": {
+    "nested_same": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          4,
+          10
+        ]
+      ]
+    ],
+    "nested_opposite": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      [
+        [
+          4,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    ],
+    "nested_three": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      [
+        [
+          4,
+          4
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      [
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          6,
+          8
+        ]
+      ]
+    ],
+    "star": [
+      [
+        [
+          7,
+          13
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    ],
+    "overlap": [
+      [
+        [
+          1,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          1,
+          11
+        ]
+      ],
+      [
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          5,
+          9
+        ]
+      ]
+    ],
+    "duplicate_same": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          1,
+          13
+        ]
+      ]
+    ],
+    "duplicate_reverse": [
+      [
+        [
+          1,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          1,
+          13
+        ]
+      ],
+      [
+        [
+          1,
+          13
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    "open_triangle": [
+      [
+        [
+          2,
+          2
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          7,
+          12
+        ]
+      ]
+    ]
+  },
+  "queries": {
+    "nested_same": {
+      "(0, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 4,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(2, 7)": {
+        "boundary": false,
+        "w": 1,
+        "count": 3,
+        "nonzero": true,
+        "evenodd": true
+      },
+      "(7, 7)": {
+        "boundary": false,
+        "w": 2,
+        "count": 2,
+        "nonzero": true,
+        "evenodd": false
+      }
+    },
+    "nested_opposite": {
+      "(0, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 4,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(2, 7)": {
+        "boundary": false,
+        "w": 1,
+        "count": 3,
+        "nonzero": true,
+        "evenodd": true
+      },
+      "(7, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 2,
+        "nonzero": false,
+        "evenodd": false
+      }
+    },
+    "nested_three": {
+      "(0, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 6,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(2, 7)": {
+        "boundary": false,
+        "w": 1,
+        "count": 5,
+        "nonzero": true,
+        "evenodd": true
+      },
+      "(7, 7)": {
+        "boundary": false,
+        "w": 3,
+        "count": 3,
+        "nonzero": true,
+        "evenodd": true
+      }
+    },
+    "star": {
+      "(0, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 4,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(2, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 4,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(7, 7)": {
+        "boundary": false,
+        "w": -2,
+        "count": 2,
+        "nonzero": true,
+        "evenodd": false
+      }
+    },
+    "overlap": {
+      "(0, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 4,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(2, 7)": {
+        "boundary": false,
+        "w": 1,
+        "count": 3,
+        "nonzero": true,
+        "evenodd": true
+      },
+      "(7, 7)": {
+        "boundary": false,
+        "w": 2,
+        "count": 2,
+        "nonzero": true,
+        "evenodd": false
+      }
+    },
+    "duplicate_same": {
+      "(0, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 4,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(2, 7)": {
+        "boundary": false,
+        "w": 2,
+        "count": 2,
+        "nonzero": true,
+        "evenodd": false
+      },
+      "(7, 7)": {
+        "boundary": false,
+        "w": 2,
+        "count": 2,
+        "nonzero": true,
+        "evenodd": false
+      }
+    },
+    "duplicate_reverse": {
+      "(0, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 4,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(2, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 2,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(7, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 2,
+        "nonzero": false,
+        "evenodd": false
+      }
+    },
+    "open_triangle": {
+      "(0, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 2,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(2, 7)": {
+        "boundary": false,
+        "w": 0,
+        "count": 2,
+        "nonzero": false,
+        "evenodd": false
+      },
+      "(7, 7)": {
+        "boundary": false,
+        "w": 1,
+        "count": 1,
+        "nonzero": true,
+        "evenodd": true
+      }
+    }
+  },
+  "audits": {
+    "triangle_cases": 504,
+    "triangle_queries": 12600,
+    "random_cases": 600,
+    "random_queries": 12000,
+    "boundary_queries": 4326,
+    "nonboundary_queries": 20274,
+    "reflection_queries": 20274,
+    "reflection_raw_count_changes": 2351
+  },
+  "crossings": {
+    "same": {
+      "(0, 7)": [
+        [
+          "1",
+          -1,
+          0,
+          3
+        ],
+        [
+          "4",
+          -1,
+          1,
+          3
+        ],
+        [
+          "10",
+          1,
+          1,
+          1
+        ],
+        [
+          "13",
+          1,
+          0,
+          1
+        ]
+      ],
+      "(2, 7)": [
+        [
+          "4",
+          -1,
+          1,
+          3
+        ],
+        [
+          "10",
+          1,
+          1,
+          1
+        ],
+        [
+          "13",
+          1,
+          0,
+          1
+        ]
+      ],
+      "(7, 7)": [
+        [
+          "10",
+          1,
+          1,
+          1
+        ],
+        [
+          "13",
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "opposite": {
+      "(0, 7)": [
+        [
+          "1",
+          -1,
+          0,
+          3
+        ],
+        [
+          "4",
+          1,
+          1,
+          3
+        ],
+        [
+          "10",
+          -1,
+          1,
+          1
+        ],
+        [
+          "13",
+          1,
+          0,
+          1
+        ]
+      ],
+      "(2, 7)": [
+        [
+          "4",
+          1,
+          1,
+          3
+        ],
+        [
+          "10",
+          -1,
+          1,
+          1
+        ],
+        [
+          "13",
+          1,
+          0,
+          1
+        ]
+      ],
+      "(7, 7)": [
+        [
+          "10",
+          -1,
+          1,
+          1
+        ],
+        [
+          "13",
+          1,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "curve": {
+    "single_control_deviation": 5.5,
+    "flattens": [
+      {
+        "segments": 1,
+        "bound": 5.5,
+        "mismatches": 9394,
+        "checked": 50176,
+        "points": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            12.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "segments": 2,
+        "bound": 1.375,
+        "mismatches": 2354,
+        "checked": 50176,
+        "points": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            7.0,
+            7.5
+          ],
+          [
+            12.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "segments": 4,
+        "bound": 0.34375,
+        "mismatches": 594,
+        "checked": 50176,
+        "points": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            4.5,
+            6.125
+          ],
+          [
+            7.0,
+            7.5
+          ],
+          [
+            9.5,
+            6.125
+          ],
+          [
+            12.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "segments": 8,
+        "bound": 0.0859375,
+        "mismatches": 152,
+        "checked": 50176,
+        "points": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            3.25,
+            4.40625
+          ],
+          [
+            4.5,
+            6.125
+          ],
+          [
+            5.75,
+            7.15625
+          ],
+          [
+            7.0,
+            7.5
+          ],
+          [
+            8.25,
+            7.15625
+          ],
+          [
+            9.5,
+            6.125
+          ],
+          [
+            10.75,
+            4.40625
+          ],
+          [
+            12.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "segments": 16,
+        "bound": 0.021484375,
+        "mismatches": 54,
+        "checked": 50176,
+        "points": [
+          [
+            2.0,
+            2.0
+          ],
+          [
+            2.625,
+            3.2890625
+          ],
+          [
+            3.25,
+            4.40625
+          ],
+          [
+            3.875,
+            5.3515625
+          ],
+          [
+            4.5,
+            6.125
+          ],
+          [
+            5.125,
+            6.7265625
+          ],
+          [
+            5.75,
+            7.15625
+          ],
+          [
+            6.375,
+            7.4140625
+          ],
+          [
+            7.0,
+            7.5
+          ],
+          [
+            7.625,
+            7.4140625
+          ],
+          [
+            8.25,
+            7.15625
+          ],
+          [
+            8.875,
+            6.7265625
+          ],
+          [
+            9.5,
+            6.125
+          ],
+          [
+            10.125,
+            5.3515625
+          ],
+          [
+            10.75,
+            4.40625
+          ],
+          [
+            11.375,
+            3.2890625
+          ],
+          [
+            12.0,
+            2.0
+          ]
+        ]
+      }
+    ]
+  },
+  "browser": {
+    "version": "158.0.8127.0",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "P": 224,
+    "S": 16,
+    "audits": {
+      "nested_same_nonzero": {
+        "safe": 45592,
+        "skipped": 4584,
+        "inside_safe": 33820,
+        "mismatch": 0
+      },
+      "nested_same_evenodd": {
+        "safe": 45592,
+        "skipped": 4584,
+        "inside_safe": 25356,
+        "mismatch": 0
+      },
+      "nested_opposite_nonzero": {
+        "safe": 45592,
+        "skipped": 4584,
+        "inside_safe": 25356,
+        "mismatch": 0
+      },
+      "nested_opposite_evenodd": {
+        "safe": 45592,
+        "skipped": 4584,
+        "inside_safe": 25356,
+        "mismatch": 0
+      },
+      "nested_three_nonzero": {
+        "safe": 45092,
+        "skipped": 5084,
+        "inside_safe": 33320,
+        "mismatch": 0
+      },
+      "nested_three_evenodd": {
+        "safe": 45092,
+        "skipped": 5084,
+        "inside_safe": 26140,
+        "mismatch": 0
+      },
+      "star_nonzero": {
+        "safe": 47186,
+        "skipped": 2990,
+        "inside_safe": 10326,
+        "mismatch": 0
+      },
+      "star_evenodd": {
+        "safe": 47186,
+        "skipped": 2990,
+        "inside_safe": 6962,
+        "mismatch": 0
+      },
+      "overlap_nonzero": {
+        "safe": 46136,
+        "skipped": 4040,
+        "inside_safe": 23990,
+        "mismatch": 0
+      },
+      "overlap_evenodd": {
+        "safe": 46136,
+        "skipped": 4040,
+        "inside_safe": 18470,
+        "mismatch": 0
+      },
+      "duplicate_same_nonzero": {
+        "safe": 47116,
+        "skipped": 3060,
+        "inside_safe": 35344,
+        "mismatch": 0
+      },
+      "duplicate_same_evenodd": {
+        "safe": 47116,
+        "skipped": 3060,
+        "inside_safe": 0,
+        "mismatch": 0
+      },
+      "duplicate_reverse_nonzero": {
+        "safe": 47116,
+        "skipped": 3060,
+        "inside_safe": 0,
+        "mismatch": 0
+      },
+      "duplicate_reverse_evenodd": {
+        "safe": 47116,
+        "skipped": 3060,
+        "inside_safe": 0,
+        "mismatch": 0
+      },
+      "open_triangle_nonzero": {
+        "safe": 48617,
+        "skipped": 1559,
+        "inside_safe": 10749,
+        "mismatch": 0
+      },
+      "open_triangle_evenodd": {
+        "safe": 48617,
+        "skipped": 1559,
+        "inside_safe": 10749,
+        "mismatch": 0
+      },
+      "curve_nonzero": {
+        "safe": 46636,
+        "skipped": 3540,
+        "inside_safe": 8500,
+        "mismatch": 0
+      },
+      "curve_evenodd": {
+        "safe": 46636,
+        "skipped": 3540,
+        "inside_safe": 8500,
+        "mismatch": 0
+      },
+      "separate_evenodd": {
+        "safe": 45592,
+        "skipped": 4584,
+        "inside_safe": 33820,
+        "mismatch": 0
+      }
+    },
+    "total_checked": 883758,
+    "total_skipped": 69586,
+    "total_mismatch": 0,
+    "captures": 21
+  }
+}

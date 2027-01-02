@@ -5178,5 +5178,15 @@
     "images": 20,
     "status": "archived_article",
     "related_versions": []
+  },
+  {
+    "id": "2027-06-27-vector-fill-rule-winding",
+    "title": "同样两条轮廓，为什么 SVG 有时会填出一个洞，有时却把洞涂满？",
+    "date": "2027-06-27",
+    "path": "articles/2027-06-27-vector-fill-rule-winding/read.md",
+    "public_sha256": "9b46ae6ad99486d31339d34299fcd77488ce0cf7493853b3fc8a1969a8fd3f91",
+    "images": 20,
+    "status": "archived_article",
+    "related_versions": []
   }
 ]

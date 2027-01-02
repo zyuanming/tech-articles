@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "自绘SVG实际Chromium截图衍生",
+    "role": "真实SVG同向内外轮廓两种填充结果",
+    "width": 960,
+    "height": 711,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创路径计算及机制示意",
+    "role": "精确嵌套轮廓方向和点的位置",
+    "width": 960,
+    "height": 1071,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创路径计算及机制示意",
+    "role": "中心射线两次正向交叉的精确计算",
+    "width": 960,
+    "height": 1015,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创路径计算及机制示意",
+    "role": "三个典型位置的实际判定表",
+    "width": 960,
+    "height": 548,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创路径计算和实际Chromium截图衍生",
+    "role": "反向内框交叉符号与真实浏览器孔",
+    "width": 960,
+    "height": 1434,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "自绘SVG实际Chromium截图衍生",
+    "role": "三层同向嵌套孔与岛的真实填充",
+    "width": 960,
+    "height": 767,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创路径计算及机制示意",
+    "role": "自交五角星的中心射线与绕数",
+    "width": 960,
+    "height": 1015,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "自绘SVG实际Chromium截图衍生",
+    "role": "自交五角星真实两填充方式",
+    "width": 960,
+    "height": 711,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创路径计算及机制示意",
+    "role": "斜边交点与叉积免除法判断",
+    "width": 960,
+    "height": 1068,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创路径计算及机制示意",
+    "role": "半开纵坐标区间在普通顶点和极值处的行为",
+    "width": 960,
+    "height": 1260,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创路径计算及机制示意",
+    "role": "横边与竖边上的点精确边界分类",
+    "width": 960,
+    "height": 1125,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "自绘SVG实际Chromium截图衍生",
+    "role": "交叠路径真实填充而非简单包含",
+    "width": 960,
+    "height": 711,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "自绘SVG实际Chromium截图衍生",
+    "role": "完全重合两个同反向子路径的实际浏览器结果",
+    "width": 960,
+    "height": 1186,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "自绘SVG实际Chromium截图衍生",
+    "role": "实际SVG开闭子路径的fill与stroke差别",
+    "width": 960,
+    "height": 711,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创路径计算及机制示意",
+    "role": "镜像坐标约定整体符号反转但填充保持",
+    "width": 960,
+    "height": 1204,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创路径计算及机制示意",
+    "role": "排序扫描线交点及各开区间累积状态",
+    "width": 960,
+    "height": 740,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创路径计算及机制示意",
+    "role": "实际二次Bezier与折线近似的几何偏离界",
+    "width": 960,
+    "height": 1340,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数值计算和实际Chromium截图衍生",
+    "role": "实际曲线填充与不同细分折线模型误差",
+    "width": 960,
+    "height": 1095,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创路径计算及机制示意",
+    "role": "真实Chromium远离边界中心核对结果",
+    "width": 960,
+    "height": 796,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "自绘SVG实际Chromium截图衍生",
+    "role": "同一复合路径与两个独立元素极易混淆的实际对比",
+    "width": 960,
+    "height": 767,
+    "minimum_font_px": 34
+  }
+]

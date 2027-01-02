@@ -51055,6 +51055,231 @@
     "sha256": "523ab91af39debb3859b1720de117ab3f60c3e78076f0e2d511b6e9bbd573e33"
   },
   {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/01.png",
+    "bytes": 49632,
+    "sha256": "aadfef0c8dbcc6039c1ed7174e53f903a3e0a04e7a2f71cb476ad34a4bcf6747"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/02.png",
+    "bytes": 51511,
+    "sha256": "47f658af254ffb23c91c6335e263c5a93b5ced0cafeff899d2039713813546e1"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/03.png",
+    "bytes": 51592,
+    "sha256": "7040506adb6b7e90dafe6ead97a3b8386770a713065d6d0a025bf2a16ed1cb01"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/04.png",
+    "bytes": 66038,
+    "sha256": "07a68d8270e0f09a6f1793796033d9632f8494146be994b37d7a11b1c18b3112"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/05.png",
+    "bytes": 44153,
+    "sha256": "977faf2fbbff23c6f6cc39a07d597b7ecb711c293dafb04c2e00eac5e2458def"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/06.png",
+    "bytes": 43560,
+    "sha256": "d67e47a289e511f38144b67fd40b9dadb88ddeab4a1807a71ed8ac330a0f359f"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/07.png",
+    "bytes": 54627,
+    "sha256": "6820e7719ec0572cde8744131fef19f4c1710b890c5665fa19aa5752978184b4"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/08.png",
+    "bytes": 48219,
+    "sha256": "3546ec318f6cccc1bb57767b1f45663bf733a16708ff8c7715925d6d44f8c350"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/09.png",
+    "bytes": 71764,
+    "sha256": "98a791737f83a256690bbd5fd11bfc99ddc2b18c96e4df92f077f0fa5583af05"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/10.png",
+    "bytes": 93504,
+    "sha256": "9802afd5d6f744204e7616627c5b254826dcd45b79a06cb379c6b1a6dbc73a23"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/11.png",
+    "bytes": 74913,
+    "sha256": "0104f1dbe9d78ec0560bc39aa697aa3ebe2a4faaf17e5b0eb7b58c2550eeee34"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/12.png",
+    "bytes": 47058,
+    "sha256": "a491a491ac48a0732ecf04de062de0669dfdb4a7eabddd6810ef5f2b8a7ceb45"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/13.png",
+    "bytes": 56458,
+    "sha256": "91dc1dede98a2b49b7b6954a57c65f5ad70fa1f28bc5d1c8fe634e9c162b5642"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/14.png",
+    "bytes": 52034,
+    "sha256": "2978db756206f689a294376f3ba5a3f316b06f23e05ae03dcc3c0517bc67cb6b"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/15.png",
+    "bytes": 92582,
+    "sha256": "f0556b12524bc02af460e44916b2c9fa949d790cb5730455bbfeac16e5d5b77e"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/16.png",
+    "bytes": 66305,
+    "sha256": "a62afe7041635d9b24f678ec1bc530505a6a8c8a24d23e6830758ca09b0fcaca"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/17.png",
+    "bytes": 83364,
+    "sha256": "21a68bfac989a9760f93e9686a7689d3045af82b4f88db974366aa3bfdea93cd"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/18.png",
+    "bytes": 89577,
+    "sha256": "5c68f8f31fd2435da49a2c10739896ffd0f7cad2aa594fdd21c6aa227ed212bf"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/19.png",
+    "bytes": 113133,
+    "sha256": "091d8cefc51902cb22a64c47a98639f9a822ef869903499e7596c16a23fdd5ca"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/assets/20.png",
+    "bytes": 59400,
+    "sha256": "9b15b4aa7f1afe9a525c0464669c5a917a7db78b5b2687bcda8057e93c990d4e"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/closed_stroke.png",
+    "bytes": 2003,
+    "sha256": "c349eca71c036a0be606f62b8340c38ad9a6026735b8dd7f810cfb2de879841d"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/curve_evenodd.png",
+    "bytes": 2351,
+    "sha256": "a32a2c72cae7112550a99a3cc95f75cd6974b417ecd48fd45d1bbc2f57863f53"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/curve_nonzero.png",
+    "bytes": 2351,
+    "sha256": "a32a2c72cae7112550a99a3cc95f75cd6974b417ecd48fd45d1bbc2f57863f53"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/demo.html",
+    "bytes": 8290,
+    "sha256": "6ca680cb7894a594d9d9785bf47a314fbce5170b2a1f1f1805aa11cf9e505af4"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/duplicate_reverse_evenodd.png",
+    "bytes": 662,
+    "sha256": "4c48ad930ff91eac3dee5107fd9bf5579b13ab70f22982d43aedf88b552d773c"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/duplicate_reverse_nonzero.png",
+    "bytes": 662,
+    "sha256": "4c48ad930ff91eac3dee5107fd9bf5579b13ab70f22982d43aedf88b552d773c"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/duplicate_same_evenodd.png",
+    "bytes": 662,
+    "sha256": "4c48ad930ff91eac3dee5107fd9bf5579b13ab70f22982d43aedf88b552d773c"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/duplicate_same_nonzero.png",
+    "bytes": 712,
+    "sha256": "d9fc1f5e2a5b1106ac5b24ddf2aa951fa741ba5e410aba9e8333f9db3ca82359"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/nested_opposite_evenodd.png",
+    "bytes": 731,
+    "sha256": "e9b3c4ed7d80182a70b64880db6fdb5026e742292d61cc8e0bc774f78e2ffa9b"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/nested_opposite_nonzero.png",
+    "bytes": 731,
+    "sha256": "e9b3c4ed7d80182a70b64880db6fdb5026e742292d61cc8e0bc774f78e2ffa9b"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/nested_same_evenodd.png",
+    "bytes": 731,
+    "sha256": "e9b3c4ed7d80182a70b64880db6fdb5026e742292d61cc8e0bc774f78e2ffa9b"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/nested_same_nonzero.png",
+    "bytes": 712,
+    "sha256": "d9fc1f5e2a5b1106ac5b24ddf2aa951fa741ba5e410aba9e8333f9db3ca82359"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/nested_three_evenodd.png",
+    "bytes": 750,
+    "sha256": "22a9559a1a2a8ef3ace38d990582d727b20085eb7818ee584116eadaa351e6ce"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/nested_three_nonzero.png",
+    "bytes": 712,
+    "sha256": "d9fc1f5e2a5b1106ac5b24ddf2aa951fa741ba5e410aba9e8333f9db3ca82359"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/open_stroke.png",
+    "bytes": 1889,
+    "sha256": "4937e568f309aef102ac62f33accf146a3ec7c07fa12dd714dd5ff657d429a55"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/open_triangle_evenodd.png",
+    "bytes": 1722,
+    "sha256": "991474a0bcc56103640d19538d5d30b93daa40645cbcfa87a7cb1def292e6fce"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/open_triangle_nonzero.png",
+    "bytes": 1722,
+    "sha256": "991474a0bcc56103640d19538d5d30b93daa40645cbcfa87a7cb1def292e6fce"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/overlap_evenodd.png",
+    "bytes": 736,
+    "sha256": "7a8d6fe4315ba2ef6877a5d7feb21567a213db9fe451addb72c95c7b08226af8"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/overlap_nonzero.png",
+    "bytes": 732,
+    "sha256": "766e77ad0a909e246883678ff99a1c026fd93d66a938b22fd1ce03b2dfb5cc01"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/separate_evenodd.png",
+    "bytes": 712,
+    "sha256": "d9fc1f5e2a5b1106ac5b24ddf2aa951fa741ba5e410aba9e8333f9db3ca82359"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/star_evenodd.png",
+    "bytes": 3101,
+    "sha256": "6fdb1580b3905d47d84b581c003683d3bce0bceb5755db321763dc374e566e14"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/examples/star_nonzero.png",
+    "bytes": 2616,
+    "sha256": "3d627d63dc97744c59baad0d68953ae88efc457c4acfc236416b1877a11e5884"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/figure-metadata.json",
+    "bytes": 4297,
+    "sha256": "892dc4d0a4e31b5d514b66d240fb97218e7ef608a31ec6c0b046560f95470c53"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/reproduce.py",
+    "bytes": 29036,
+    "sha256": "bc83b4f7087374eceec523515f1e0e1d8104271a8cc581057c8de562d7a8bec9"
+  },
+  {
+    "path": "articles/2027-06-27-vector-fill-rule-winding/results.json",
+    "bytes": 15295,
+    "sha256": "05c1124905cfc20b993e872126cf3606674e317c4b86dde38ed546c4b488c072"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"
