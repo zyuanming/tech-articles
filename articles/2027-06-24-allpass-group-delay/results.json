@@ -1,0 +1,286 @@
+{
+  "scope": "Synthetic discrete-time numerical signals, dimensionless amplitudes, illustrative fs=1000 Hz (not a device test). Real a=0.8 unless noted. Causal zero-state unless explicit periodic steady state or transported state.",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "seed": 20270102,
+  "a": 0.8,
+  "fs": 1000,
+  "rectangle": {
+    "start": 32,
+    "end_inclusive": 36,
+    "peak": 1.16,
+    "peak_index": 33,
+    "min": -0.21242879999999992,
+    "energy_input": 5.0,
+    "energy_output": 5.0,
+    "y_32_43": [
+      0.8,
+      1.16,
+      0.8720000000000001,
+      1.1023999999999998,
+      0.9180800000000001,
+      0.2655359999999999,
+      -0.21242879999999992,
+      0.16994303999999993,
+      -0.13595443199999996,
+      0.10876354559999997,
+      -0.08701083647999998,
+      0.06960866918399998
+    ]
+  },
+  "impulse": {
+    "first8": [
+      0.8,
+      0.3599999999999999,
+      -0.2879999999999999,
+      0.23039999999999997,
+      -0.18431999999999998,
+      0.14745599999999998,
+      -0.1179648,
+      0.09437184
+    ],
+    "energy_256": 1.0000000000000002,
+    "closed_tail_after_3": 0.14745599999999998
+  },
+  "freq": {
+    "omega_pi": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "phase_pi": [
+      0.0,
+      -0.02927895490617249,
+      -0.07044657495455453,
+      -0.16684292078180776,
+      -0.9999999999999997
+    ],
+    "group": [
+      0.11111111111111106,
+      0.12989961268200095,
+      0.21951219512195114,
+      0.7077848368072154,
+      8.99999999999999
+    ],
+    "magnitude_max_error": 6.661338147750939e-16,
+    "scipy_group_error": 3.375077994860476e-14
+  },
+  "two_tone": {
+    "k": [
+      4,
+      28
+    ],
+    "N": 64,
+    "amplitudes": [
+      1,
+      0.6
+    ],
+    "phase_pi": [
+      -0.014067881497948024,
+      -0.3243047997513498
+    ],
+    "input_peak": 1.6,
+    "output_peak": 1.3136392438247828,
+    "input_energy": 43.51999999999998,
+    "output_energy": 43.51999999999995,
+    "dft_abs_max_error": 2.0043956960678764e-14
+  },
+  "finite": [
+    {
+      "N": 40,
+      "peak_abs_spectrum_error": 0.6797721600000011,
+      "energy_kept": 4.948656645609881,
+      "tail_energy": 0.051343354390118376
+    },
+    {
+      "N": 48,
+      "peak_abs_spectrum_error": 0.11404684359106732,
+      "energy_kept": 4.9985548130518795,
+      "tail_energy": 0.0014451869481205539
+    },
+    {
+      "N": 64,
+      "peak_abs_spectrum_error": 0.0032101332643725833,
+      "energy_kept": 4.999998855004935,
+      "tail_energy": 1.1449950638918918e-06
+    },
+    {
+      "N": 128,
+      "peak_abs_spectrum_error": 2.015034361591006e-09,
+      "energy_kept": 5.0,
+      "tail_energy": 4.511510260230973e-19
+    },
+    {
+      "N": 1024,
+      "peak_abs_spectrum_error": 1.7763568394002505e-15,
+      "energy_kept": 5.0,
+      "tail_energy": 0.0
+    }
+  ],
+  "packets": [
+    {
+      "sigma": 6,
+      "frequency_pi": 0.12,
+      "centroid_delay": 0.11554303115964615,
+      "center_group_delay": 0.11510267369405142,
+      "energy_relative_error": 0.0
+    },
+    {
+      "sigma": 6,
+      "frequency_pi": 0.94,
+      "centroid_delay": 5.446623989276702,
+      "center_group_delay": 5.267748010571733,
+      "energy_relative_error": 1.6703367090890602e-16
+    },
+    {
+      "sigma": 12,
+      "frequency_pi": 0.12,
+      "centroid_delay": 0.1152121107953974,
+      "center_group_delay": 0.11510267369405142,
+      "energy_relative_error": 0.0
+    },
+    {
+      "sigma": 12,
+      "frequency_pi": 0.94,
+      "centroid_delay": 5.377993488213804,
+      "center_group_delay": 5.267748010571733,
+      "energy_relative_error": 1.6703367090890602e-16
+    },
+    {
+      "sigma": 18,
+      "frequency_pi": 0.12,
+      "centroid_delay": 0.11515125926899827,
+      "center_group_delay": 0.11510267369405142,
+      "energy_relative_error": 1.1135578060593734e-16
+    },
+    {
+      "sigma": 18,
+      "frequency_pi": 0.94,
+      "centroid_delay": 5.324404557556306,
+      "center_group_delay": 5.267748010571733,
+      "energy_relative_error": 1.1135578060593732e-16
+    },
+    {
+      "sigma": 28,
+      "frequency_pi": 0.12,
+      "centroid_delay": 0.11512274218978291,
+      "center_group_delay": 0.11510267369405142,
+      "energy_relative_error": 1.4317171800437094e-16
+    },
+    {
+      "sigma": 28,
+      "frequency_pi": 0.94,
+      "centroid_delay": 5.292696702729913,
+      "center_group_delay": 5.267748010571733,
+      "energy_relative_error": 0.0
+    }
+  ],
+  "blocks": {
+    "split": 40,
+    "good_error": 0.0,
+    "bad_error": 0.13595443199999996
+  },
+  "inverse": {
+    "short_max": 0.13595443199999996,
+    "long_max": 2.220446049250313e-16,
+    "causal_initial_error": 1e-09,
+    "causal_error_127": 2537.941836983814
+  },
+  "audits": [
+    {
+      "a": 0.0,
+      "lfilter_max": 0.0,
+      "magnitude_max": 2.220446049250313e-16,
+      "group_delay_max": 2.220446049250313e-16,
+      "energy_rel": 2.4013440267827094e-16,
+      "roundtrip_max": 0.0
+    },
+    {
+      "a": 0.2,
+      "lfilter_max": 4.440892098500626e-16,
+      "magnitude_max": 4.440892098500626e-16,
+      "group_delay_max": 1.1102230246251565e-15,
+      "energy_rel": 0.0,
+      "roundtrip_max": 4.440892098500626e-16
+    },
+    {
+      "a": -0.2,
+      "lfilter_max": 4.440892098500626e-16,
+      "magnitude_max": 4.440892098500626e-16,
+      "group_delay_max": 1.1102230246251565e-15,
+      "energy_rel": 0.0,
+      "roundtrip_max": 4.440892098500626e-16
+    },
+    {
+      "a": 0.8,
+      "lfilter_max": 4.440892098500626e-16,
+      "magnitude_max": 8.881784197001252e-16,
+      "group_delay_max": 4.085620730620576e-14,
+      "energy_rel": 0.0,
+      "roundtrip_max": 6.661338147750939e-16
+    },
+    {
+      "a": -0.8,
+      "lfilter_max": 6.661338147750939e-16,
+      "magnitude_max": 6.661338147750939e-16,
+      "group_delay_max": 4.085620730620576e-14,
+      "energy_rel": 0.0,
+      "roundtrip_max": 6.661338147750939e-16
+    },
+    {
+      "a": 0.99,
+      "lfilter_max": 1.3322676295501878e-15,
+      "magnitude_max": 1.1102230246251565e-14,
+      "group_delay_max": 2.3527491066488437e-10,
+      "energy_rel": 2.19920284137101e-16,
+      "roundtrip_max": 1.1102230246251565e-15
+    },
+    {
+      "a": -0.99,
+      "lfilter_max": 2.220446049250313e-15,
+      "magnitude_max": 1.1102230246251565e-14,
+      "group_delay_max": 2.3382540348393377e-10,
+      "energy_rel": 0.0,
+      "roundtrip_max": 1.9984014443252818e-15
+    }
+  ],
+  "state_energy": {
+    "step_checks": 3577,
+    "max_step_errors": [
+      {
+        "a": 0.0,
+        "max_step_error": 0.0
+      },
+      {
+        "a": 0.2,
+        "max_step_error": 3.552713678800501e-15
+      },
+      {
+        "a": -0.2,
+        "max_step_error": 3.552713678800501e-15
+      },
+      {
+        "a": 0.8,
+        "max_step_error": 3.552713678800501e-15
+      },
+      {
+        "a": -0.8,
+        "max_step_error": 3.552713678800501e-15
+      },
+      {
+        "a": 0.99,
+        "max_step_error": 8.881784197001252e-15
+      },
+      {
+        "a": -0.99,
+        "max_step_error": 8.881784197001252e-15
+      }
+    ],
+    "remaining_after_40": 0.05134335439011839
+  }
+}

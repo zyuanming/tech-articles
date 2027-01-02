@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "首屏真实短脉冲、纯延迟与全通输出",
+    "width": 960,
+    "height": 1587,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "复数旋转与幅度相位的区别",
+    "width": 960,
+    "height": 834,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "两频率稳态合成对照及幅度保留",
+    "width": 960,
+    "height": 1022,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "差分递推逐采样手算步骤",
+    "width": 960,
+    "height": 804,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "真实脉冲响应的首项、尾巴与衰减",
+    "width": 960,
+    "height": 785,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "z平面极零倒数关系与单位圆",
+    "width": 960,
+    "height": 906,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "逐项展开复数模平方的代数机制",
+    "width": 960,
+    "height": 656,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "滤波器幅频响应实际对照",
+    "width": 960,
+    "height": 830,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "实际相位展开及主值分支跳跃",
+    "width": 960,
+    "height": 886,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "相位导数与两频率局部斜率的量级",
+    "width": 960,
+    "height": 952,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "系数正负与群延迟分布",
+    "width": 960,
+    "height": 972,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "相位延迟与群延迟真实对比",
+    "width": 960,
+    "height": 896,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "两个载频的窄带复数包络实算",
+    "width": 960,
+    "height": 1474,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "窄带假设收敛的实际量化对照",
+    "width": 960,
+    "height": 1130,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "脉冲累计能量、有限窗口与无限极限",
+    "width": 960,
+    "height": 881,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "实际短记录DFT与遗漏尾巴的数值",
+    "width": 960,
+    "height": 676,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "流式分块状态正确与断尾反例",
+    "width": 960,
+    "height": 942,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "非最小相位因果逆不稳定的数值反例",
+    "width": 960,
+    "height": 876,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创数字信号模型与计算结果",
+    "role": "稳定反因果逆的有限记录边界与流程",
+    "width": 960,
+    "height": 792,
+    "minimum_font_px": 34
+  }
+]
