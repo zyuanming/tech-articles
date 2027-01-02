@@ -1,0 +1,154 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "同一人工颜色边界的真实亮度泄漏与消除",
+    "width": 960,
+    "height": 798,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "三根常见RCA连接与独立音视频信号路径",
+    "width": 960,
+    "height": 589,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "分离人工亮度和彩色边界输入",
+    "width": 960,
+    "height": 798,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "水平扫描周期、消隐及模型窗口区别",
+    "width": 960,
+    "height": 512,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "四倍载波采样的正交载波相位关系",
+    "width": 960,
+    "height": 728,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "亮度行谐波与色度半整数谐波的交错",
+    "width": 960,
+    "height": 652,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "实际载波两行反相采样",
+    "width": 960,
+    "height": 728,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "手算两行加减恢复亮度和瞬时色度",
+    "width": 960,
+    "height": 556,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "整行模型的非唯一分解反例",
+    "width": 960,
+    "height": 798,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "真实三抽头陷波的幅频响应和边界",
+    "width": 960,
+    "height": 786,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "实际边缘泄漏位置、大小和两行反相",
+    "width": 960,
+    "height": 1218,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "纯亮度纹理被三抽头模型误判成颜色",
+    "width": 960,
+    "height": 798,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "行间色度突变使梳状法产生横向挂点型误差",
+    "width": 960,
+    "height": 708,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "行间亮度突变进入色度估计",
+    "width": 960,
+    "height": 766,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "一行延迟缓冲与同步解调的功能链",
+    "width": 960,
+    "height": 814,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "同场顺序与两场合成空间行区别",
+    "width": 960,
+    "height": 830,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "精确计算场起点和帧相位循环",
+    "width": 960,
+    "height": 744,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "前后帧移动边界的时间梳状残影反例",
+    "width": 960,
+    "height": 844,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创静态教学模型/计算结果",
+    "role": "CVBS 与 S-Video 信号路径上的区别",
+    "width": 960,
+    "height": 782,
+    "minimum_font_px": 34
+  }
+]

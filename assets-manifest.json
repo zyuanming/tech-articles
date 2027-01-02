@@ -50130,6 +50130,116 @@
     "sha256": "83dd48131865ac0b63db8ab87aaa9a5bfd315becd94ffb03312d1d3375de0cac"
   },
   {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/01.png",
+    "bytes": 65428,
+    "sha256": "47b108dff71d2d657a1d273b9ff03e64aad5463766419cf992d23c09aa7d8e49"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/02.png",
+    "bytes": 65789,
+    "sha256": "86a27a0059d8402eaf4c5f7b3ec0277851d0332915ad1d9e22c0636c19d7036b"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/03.png",
+    "bytes": 53392,
+    "sha256": "037a6099ba095bb35ad86b949abff41acd05cfee022d74095e282ff104f0658c"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/04.png",
+    "bytes": 73564,
+    "sha256": "773ba929e1b8ad5182b85c69eb8c97565dc7fb8dea11cdd53486c593d0aa32c2"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/05.png",
+    "bytes": 59410,
+    "sha256": "852d4028b76ff8494e2ba7239c1a345a792d6a9083117866d53cfe7bdfb6c035"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/06.png",
+    "bytes": 59375,
+    "sha256": "a24a71b970efd1742a95e974a0c32803493c9cb96638ff88d577f58ad1aa20aa"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/07.png",
+    "bytes": 63164,
+    "sha256": "539aec6818b9750a7be9d0152117b6790143ef04b68fae078a454245bd9509b0"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/08.png",
+    "bytes": 69421,
+    "sha256": "c2b4f145c374c8c3ebc912f70734c1a0d5616e455c471f9e9fccb4e70efdd29d"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/09.png",
+    "bytes": 67068,
+    "sha256": "e1adead867ae6741ba293ca2698b23e50d45169ff07161cd91470cc9a2c9638b"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/10.png",
+    "bytes": 76495,
+    "sha256": "01764f1b1e275d7525db4a868c1017fe51682b7d3128643ad93b40c2293fda7d"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/11.png",
+    "bytes": 83481,
+    "sha256": "89dc8b98c86d650b15ca1b475e7c75bfef9c95d85203ce3f9914ace087184bd4"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/12.png",
+    "bytes": 76263,
+    "sha256": "76ce80e299eb60cc514a3184eb01f455058e9c11860d09ad9683f52e57203648"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/13.png",
+    "bytes": 63939,
+    "sha256": "f7ec44d8edc5878e99cc07a88b2894bd4b802b13a3d39ff70c322c7ee1669db8"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/14.png",
+    "bytes": 80228,
+    "sha256": "a3134bef09da924f0cb633a019be537a1974e814f8acb0d1e303a4397d657689"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/15.png",
+    "bytes": 94690,
+    "sha256": "7198464b36268b79d845184cec8514073a37d20c0a0af8e90988ca1104820219"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/16.png",
+    "bytes": 81963,
+    "sha256": "bbfc752bb59fd726574f7f99474e3601df573c4011b20134aebde07d8a7f8c59"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/17.png",
+    "bytes": 79727,
+    "sha256": "d38ca070ccdc48eedef3872e800d93acfd748504a335dc7272e487393760adde"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/18.png",
+    "bytes": 94048,
+    "sha256": "b62b673bc6a86decbd416ec2c9f2f771bfa3d61e113b6a2327345a647420c587"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/assets/19.png",
+    "bytes": 101852,
+    "sha256": "118c58c264fc5940e39f97fb20497aa00a1b1cb06359f013c4a8df31db0b110e"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/figure-metadata.json",
+    "bytes": 4079,
+    "sha256": "e8ae1ba99cceac82bebd2a4bc7b6fe8789c4f29e1e87a4e7edc688e81f5581ae"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/reproduce.py",
+    "bytes": 18963,
+    "sha256": "9e9835707757a1ab81e5c69d3cf211a77968249cc804395bb6f6cd813efe7182"
+  },
+  {
+    "path": "articles/2027-06-19-ntsc-composite-dot-crawl/results.json",
+    "bytes": 1908,
+    "sha256": "1b11767cb596b2c88acb58cebeec02c6855aa3265a5bf378dba27e8edca606b1"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

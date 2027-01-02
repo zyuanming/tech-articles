@@ -1,0 +1,81 @@
+{
+  "scope": "Static normalized model, 12 consecutive transmitted rows in one field, 64-sample window, one color-difference axis, 4 samples per carrier cycle; no sync, blanking, burst, analog hardware, RF, or real display measurement",
+  "numpy_version": "2.3.5",
+  "seed": 20270102,
+  "rows": 12,
+  "columns": 64,
+  "edge": 32,
+  "points": [
+    {
+      "y0": 0.5,
+      "y1": 0.5,
+      "c0": 0.25,
+      "c1": 0.25,
+      "s0": 0.75,
+      "s1": 0.25,
+      "yhat": 0.5,
+      "chat": 0.25,
+      "dy": 0.0,
+      "dc": 0.0
+    },
+    {
+      "y0": 0.75,
+      "y1": 0.25,
+      "c0": 0.0,
+      "c1": 0.0,
+      "s0": 0.75,
+      "s1": 0.25,
+      "yhat": 0.5,
+      "chat": 0.25,
+      "dy": -0.25,
+      "dc": 0.25
+    },
+    {
+      "y0": 0.5,
+      "y1": 0.5,
+      "c0": 0.25,
+      "c1": 0.0,
+      "s0": 0.75,
+      "s1": 0.5,
+      "yhat": 0.625,
+      "chat": 0.125,
+      "dy": 0.125,
+      "dc": -0.125
+    },
+    {
+      "y0": 0.7,
+      "y1": 0.3,
+      "c0": 0.25,
+      "c1": 0.25,
+      "s0": 0.95,
+      "s1": 0.04999999999999999,
+      "yhat": 0.5,
+      "chat": 0.44999999999999996,
+      "dy": -0.19999999999999996,
+      "dc": 0.19999999999999996
+    }
+  ],
+  "notch_vertical_edge_max_abs_interior_error": 0.125,
+  "comb_vertical_edge_max_abs_error": 0.0,
+  "stripe_notch_demod_interior_abs": 0.25,
+  "stripe_comb_color_residual_max_abs": 0.0,
+  "ambiguity_all_samples_equal": true,
+  "temporal_moved_edge_samples": 8,
+  "temporal_max_abs_error_y": 0.2,
+  "temporal_max_abs_error_c": 0.19999999999999998,
+  "luma_boundary_post_demod_max_abs_amplitude_error": 0.0,
+  "temporal_post_demod_max_abs_amplitude_error": 0.0,
+  "fh_hz": 15734.265734265735,
+  "fsc_hz": 3579545.4545454546,
+  "samples_per_line_4fsc": 910,
+  "frame_cycles": 119437.5,
+  "field_cycles": 59718.75,
+  "field_start_phase_degrees": [
+    0,
+    270,
+    180,
+    90,
+    0
+  ],
+  "exact_random_pair_checks": 4096
+}
