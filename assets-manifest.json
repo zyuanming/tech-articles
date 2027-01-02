@@ -50350,6 +50350,136 @@
     "sha256": "348cfc33c68a3db07ef428761af6521f5271ee4f82d2f0828cd299d0da90fd66"
   },
   {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/01.png",
+    "bytes": 934764,
+    "sha256": "9dd9c227412e64dfdd3d3c51dab5f388306e0b0f490c16608812e60486814e06"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/02.png",
+    "bytes": 853904,
+    "sha256": "ce00652e8365a4e56b70df40d26cded887d89a4258d07d317bdf48d6ccd84674"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/03.png",
+    "bytes": 103347,
+    "sha256": "2451a2bd581fe3823b016109c156eb9aa6301fc8013bf97f34a914c5a582d1b0"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/04.png",
+    "bytes": 61269,
+    "sha256": "0b64d884b3666a2905c7aa61de4b82f2a2e8b53baeab5aba0ce5913a04c9f21d"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/05.png",
+    "bytes": 101798,
+    "sha256": "818087f4d6f7ad3b25a3db7796a9822e3b99c94ab5f3046a6ea845b15ab01b15"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/06.png",
+    "bytes": 68916,
+    "sha256": "8554121c185093f73510a92166ab6ae5e20bcdc7f4bde5e670abf41e246645fd"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/07.png",
+    "bytes": 86108,
+    "sha256": "7f80d310e964867578d55630707dff1f0c20da3988dedfb4150547bff9a24d8b"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/08.png",
+    "bytes": 78488,
+    "sha256": "ea860a8901863af75b05f1c5b8d0bbaffe25970b301a263dc287a2c31edfd0be"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/09.png",
+    "bytes": 73518,
+    "sha256": "22cb568f36df2e6a7cb4dd321118d2fa3e89f0d299f496391703f9bd52ffbaf9"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/10.png",
+    "bytes": 68284,
+    "sha256": "48194bb257bce4bb7712588bd2039ea5d1d1d4c6baef0e9139fe2ae3ac0214f2"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/11.png",
+    "bytes": 73828,
+    "sha256": "03e4218b9ff7614a889d498ef3c02cc2f0194e56a0d39e8589b4e295650a786f"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/12.png",
+    "bytes": 86492,
+    "sha256": "125a7384f74c26b1b00bda7ca4e1c1f77ab27c285b4b95c100aa02e45cd1bffc"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/13.png",
+    "bytes": 84582,
+    "sha256": "e0bc618cfacff0a3f1a4876de2772fb9312eb754ee95f26f5aca1442a9b296ca"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/14.png",
+    "bytes": 182031,
+    "sha256": "27897b86406d11b7b895b3dd5917f531578524bfcd13f769d12e7bfbb084e331"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/15.png",
+    "bytes": 173785,
+    "sha256": "6e931bf5385de84f863be76aba40851a0f83eca8ff0097a98c03ac3a4c8bac6f"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/16.png",
+    "bytes": 333755,
+    "sha256": "0a5131321140175001bf6a91c615618147b0d4ea2d1a822d7270c739773003fd"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/17.png",
+    "bytes": 104569,
+    "sha256": "eba25c2d7db4c43e72adb18df92af3685c1a33f48197ce24e26cd7273ca6f9d3"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/18.png",
+    "bytes": 100242,
+    "sha256": "b0a0812f806e3a41eedd6f7a3eda637887ce680e63aa3264b68dd399d3f3d022"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/19.png",
+    "bytes": 80831,
+    "sha256": "cf97ce10e27ecd68bfee0ed7d3bc76174a31df914c34598381b89c13d7c5dbea"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/assets/20.png",
+    "bytes": 126646,
+    "sha256": "334e4feb04e0104ed18a92fbc1dc10c5b66add5927f87fa9acee5d0c84e67f8e"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/examples/progressive.jpg",
+    "bytes": 85071,
+    "sha256": "2b7816ed9ba4a3b3abffc15121f850648ea14942ab50900935605f4ba26f3920"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/examples/sequential.jpg",
+    "bytes": 88378,
+    "sha256": "e49eabcd7e58845466b0abaf7acf6781b4a6bded8c2e6181b8cc9d45818906ce"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/figure-metadata.json",
+    "bytes": 4842,
+    "sha256": "79bd1b86b5b0ff4642ac9cf5a445140332acefa33e7a900d41087dbbe471ecaa"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/originals/photos/french-consulate-pondicherry.jpg",
+    "bytes": 7212053,
+    "sha256": "1ed547d740440784e4712111b651345289debbbeeb01853ea58aab086da8bc87"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/reproduce.py",
+    "bytes": 23601,
+    "sha256": "532efa4b3f51c0be9334b3e7a88987c080238ec356a473460b7d013bcd9d96ea"
+  },
+  {
+    "path": "articles/2027-06-21-progressive-jpeg-scans/results.json",
+    "bytes": 19058,
+    "sha256": "fb99a3602cfc89de309e51333d8115e3f2a0ba2a73694a56c1abcad6c189b56d"
+  },
+  {
     "path": "articles/dijkstra-astar-pathfinding/assets/02-dijkstra.jpg",
     "bytes": 179407,
     "sha256": "a3e383abee80105e4659fa6ac7567f63c7e046ed1ecca5c159fe72c2ad64ab7e"

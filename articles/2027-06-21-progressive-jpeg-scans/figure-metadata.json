@@ -1,0 +1,162 @@
+[
+  {
+    "path": "assets/01.png",
+    "type": "Sandip Dey CC BY 3.0原照的缩放、重编码、部分解码或裁切/差值处理衍生图",
+    "role": "真实渐进JPEG的首次完整粗图和最终图",
+    "width": 960,
+    "height": 1604,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/02.png",
+    "type": "Sandip Dey CC BY 3.0原照的缩放、重编码、部分解码或裁切/差值处理衍生图",
+    "role": "真实来源与共同的缩放编码输入",
+    "width": 960,
+    "height": 950,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/03.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "顺序编码与渐进扫描在块系数方面的顺序差别",
+    "width": 960,
+    "height": 786,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/04.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "实际DCT基函数的DC与两个AC频率方向",
+    "width": 960,
+    "height": 637,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/05.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "完整之字扫描编号及低频谱选择范围",
+    "width": 960,
+    "height": 1096,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/06.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "教学习题的三种8×8实际逆变换结果",
+    "width": 960,
+    "height": 637,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/07.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "AC系数初始低精度与两次位平面细化",
+    "width": 960,
+    "height": 679,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/08.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "真实文件的扫描边界累计偏移与首屏字节预算",
+    "width": 960,
+    "height": 572,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/09.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "实际SOF0/SOF2精度、尺寸和采样字段",
+    "width": 960,
+    "height": 628,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/10.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "4:2:0交错MCU的亮度、色度块关系",
+    "width": 960,
+    "height": 676,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/11.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "真实首个SOS字节头及字段解释",
+    "width": 960,
+    "height": 679,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/12.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "字节填充、重启标记和真实扫描边界解析",
+    "width": 960,
+    "height": 679,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/13.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "完整十次真实渐进扫描SOS参数表",
+    "width": 960,
+    "height": 953,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/14.png",
+    "type": "Sandip Dey CC BY 3.0原照的缩放、重编码、部分解码或裁切/差值处理衍生图",
+    "role": "实际窗格细节随亮度AC扫描的变化",
+    "width": 960,
+    "height": 1998,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/15.png",
+    "type": "Sandip Dey CC BY 3.0原照的缩放、重编码、部分解码或裁切/差值处理衍生图",
+    "role": "实际两个色度AC扫描带来的局部变化",
+    "width": 960,
+    "height": 1796,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/16.png",
+    "type": "Sandip Dey CC BY 3.0原照的缩放、重编码、部分解码或裁切/差值处理衍生图",
+    "role": "同字节预算的真实渐进与顺序不完整解码对比",
+    "width": 960,
+    "height": 1420,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/17.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "十次真实前缀解码相对最终RGB的误差",
+    "width": 960,
+    "height": 953,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/18.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "实际文件大小与完整RGB相等及有损输入误差",
+    "width": 960,
+    "height": 614,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/19.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "实际不同内容的文件大小反例",
+    "width": 960,
+    "height": 556,
+    "minimum_font_px": 34
+  },
+  {
+    "path": "assets/20.png",
+    "type": "原创JPEG机制示意和真实编码/解码计算",
+    "role": "文件层、传输层和应用显示层分离",
+    "width": 960,
+    "height": 699,
+    "minimum_font_px": 34
+  }
+]
